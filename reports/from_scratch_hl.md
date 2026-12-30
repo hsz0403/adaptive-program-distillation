@@ -170,10 +170,13 @@ Scores use 64 starts per task. The last column subtracts exchanged playback from
 | New session | Normal score [95%] | Passes | Pass rate [95%] | Same playback | Exchanged playback | Paired gain [95%] |
 |---|---|---|---|---|---|---|
 | Spin A4 | 0.932 [0.922, 0.942] | 64/64 | 1.000 [0.943, 1.000] | 0.932 | 0.002 | 0.931 [0.922, 0.939] |
+| Tongs D4 | 0.906 [0.828, 0.969] | 58/64 | 0.906 [0.810, 0.956] | 0.906 | 0.438 | 0.469 [0.297, 0.625] |
 
 **Spin A4.** 8 version files, 4,318 candidate evaluations, 7,851 development rollouts and 1,938,347 commands. The last recorded stage ended around 152 s. The frozen program used 990 bytes and median execution took 1.93 µs per action. Exact playback changed 0 scores and 0 episode lengths. Normal execution beat exchanged playback on 64 starts and lost on 0. There were 0 commands outside declared limits across the three conditions. At a mean reward threshold of 0.90, 58/64 episodes passed.
 
-The follow-up has 3 closed CPU jobs, 700.3 CPU seconds, 2,452 allocated core seconds and 0 failed jobs. This includes the CPU pen check. Additional GPU, paid API and cloud spending were zero. Exact token counts are unavailable.
+**Tongs D4.** 6 version files, 20 candidate evaluations, 168 development rollouts and 43,049 commands. The last recorded stage ended around 147 s. The frozen program used 1,292 bytes and median execution took 18.45 µs per action. Exact playback changed 0 scores and 0 episode lengths. Normal execution beat exchanged playback on 31 starts and lost on 1. There were 0 commands outside declared limits across the three conditions. Across 64 normal trials, 64 made contact, 62 met the grasp proxy, 61 retained it for 25 steps, 64 displaced the tool and 64 achieved a first squeeze.
+
+The follow-up has 4 closed CPU jobs, 969.6 CPU seconds, 2,836 allocated core seconds and 0 failed jobs. This includes the CPU pen check. Additional GPU, paid API and cloud spending were zero. Exact token counts are unavailable.
 
 [Paired results](../tables/hl_followup.csv) · [Stage measurements](../tables/hl_followup_learning.csv)
 

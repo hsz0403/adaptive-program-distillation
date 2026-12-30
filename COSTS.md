@@ -66,4 +66,4 @@ Completed jobs consumed 3,134.5 CPU seconds and 1,483 allocated GPU seconds. Thi
 
 ### Independent follow-up
 
-The follow-up has 3 closed CPU jobs, 700.3 CPU seconds, 2,452 allocated core seconds and 0 failed jobs. This includes the CPU pen check. Additional GPU, paid API and cloud spending were zero. Exact token counts are unavailable.
+The follow-up has 4 closed CPU jobs, 969.6 CPU seconds, 2,836 allocated core seconds and 0 failed jobs. This includes the CPU pen check. Additional GPU, paid API and cloud spending were zero. Exact token counts are unavailable.

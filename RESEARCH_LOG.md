@@ -8,7 +8,7 @@ Three fresh contexts per task produced 15 executable policies. On shared unseen 
 
 **The pen metric warrants review.** One program passed the published numerical rule on 100 of 1,024 releases. None of those trajectories completed a full horizontal turn of the pen axis at the sampled rate. An additional 5 ms replay found the same discrepancy and substantial variation in which releases passed. [See the aggregate diagnostic](figures/pen_winding.png) and [test intervals](tables/hl_test.csv).
 
-**Additional replication.** Spin A4 achieved 0.932 mean score and passed 64/64. Its paired gain over exchanging actions was 0.931 [0.922, 0.939]. On the published CPU check the three frozen pen programs passed 0, 12 and 0 of 128 releases. None of the 12 passing trajectories spanned a complete horizontal turn at 5 ms resolution. The extra runs stay separate from the first blind tests.
+**Additional replication.** Spin A4 achieved 0.932 mean score and passed 64/64. Its paired gain over exchanging actions was 0.931 [0.922, 0.939]. Tongs D4 achieved 0.906 mean score and passed 58/64. Its paired gain over exchanging actions was 0.469 [0.297, 0.625]. On the published CPU check the three frozen pen programs passed 0, 12 and 0 of 128 releases. None of the 12 passing trajectories spanned a complete horizontal turn at 5 ms resolution. The extra runs stay separate from the first blind tests.
 
 
 [Advisor briefing](STATUS.md) · [Experiment reports](EXPERIMENTS.md)
