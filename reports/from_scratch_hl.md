@@ -138,3 +138,13 @@ Completed jobs consumed 3,134.5 CPU seconds and 1,483 allocated GPU seconds. Thi
 ## Next experiment and scientific review
 
 Investigate the GPU variability with controlled numerical settings and validate an additional orientation criterion against visible revolutions. Keep the original rule as a separate endpoint. Repeat under equal compute and compare numerical optimization of a fixed structure with unrestricted structural search. Should comparisons match elapsed discovery time, total simulated interaction, or both? What minimum nominal competence is necessary before introducing hardware variation?
+
+## Independent follow-up starting 30 December
+
+**Question.** Can a fresh solver reproduce nominal competence, and how much does a controller need observations specific to the current start? A high score could arise from a reusable motion that works on many starts.
+
+**Design recorded before the new submissions.** One new Spin session and one new tongs session, each with a fresh context and assignment files matching the first study. Neither receives hints, demonstrations, existing code for the task, earlier results or a scoring routine. Interaction caps remain 2 million and 100,000 commands respectively, with a 240 second time target. Freeze before drawing 64 new starts per task. Pair starts by random draw order. Compare normal execution, replay of its own actions on the identical start and playback of its partner’s actions. Hold the last command if the partner finished earlier. All replay happens after freeze, outside of discovery. Bootstrap 32 pairs to estimate the benefit of matching actions to starts. The comparison includes the influence of both initial and later observations.
+
+**Unitree feasibility.** The unmodified published CPU evaluator uses 128 public nominal releases. Its check is separate from the original blind GPU sample. Only the three previously frozen programs enter the check. Verify the command arrays before adapting the output interface. Neither the outcomes nor the test inputs are available to new solvers. The public releases cannot establish generalization to hidden starts.
+
+**Review questions.** Does exact replay reproduce the same decisions? If it does, can exchanging commands distinguish useful observation dependence from a broadly successful fixed motion? Does the pen scoring discrepancy persist in CPU physics?
