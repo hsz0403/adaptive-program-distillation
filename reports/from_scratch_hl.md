@@ -162,3 +162,19 @@ The check used the original 16 mm model, 100 solver iterations, all 128 publishe
 Across the 12 numerical passes, the largest unwrapped horizontal azimuth span was 0.469 turns or less, sampled at 5 ms. The numerical score and this rotation diagnostic also disagree under the original CPU evaluator. This is evidence against attributing the discrepancy solely to GPU execution. It leaves out-of-plane rotation and contact sensitivity open. No physics errors were recorded. Mean intervals resample starts 5,000 times. Uncertainty assumes these public cases represent the release distribution. Neither comparison with the different GPU starts nor repeat use of the public sample identifies a backend effect.
 
 The run took 45 seconds on 16 allocated cores and consumed 510.6 CPU seconds. Incremental API and rented cloud spending was zero. A next test should pair backend-specific rollouts using identical initial physics states and compare changes in contact timing before making claims about simulator differences. Which independent measure of full rotations should qualify a physical success?
+
+### Fresh submissions and the value of matching observations
+
+Scores use 64 starts per task. The last column subtracts exchanged playback from normal execution. Intervals on differences use 32 paired clusters and 5,000 bootstrap resamples. Rates use Wilson intervals. Mean score intervals resample the 64 original starts.
+
+| New session | Normal score [95%] | Passes | Pass rate [95%] | Same playback | Exchanged playback | Paired gain [95%] |
+|---|---|---|---|---|---|---|
+| Spin A4 | 0.932 [0.922, 0.942] | 64/64 | 1.000 [0.943, 1.000] | 0.932 | 0.002 | 0.931 [0.922, 0.939] |
+
+**Spin A4.** 8 version files, 4,318 candidate evaluations, 7,851 development rollouts and 1,938,347 commands. The last recorded stage ended around 152 s. The frozen program used 990 bytes and median execution took 1.93 µs per action. Exact playback changed 0 scores and 0 episode lengths. Normal execution beat exchanged playback on 64 starts and lost on 0. There were 0 commands outside declared limits across the three conditions. At a mean reward threshold of 0.90, 58/64 episodes passed.
+
+The follow-up has 3 closed CPU jobs, 700.3 CPU seconds, 2,452 allocated core seconds and 0 failed jobs. This includes the CPU pen check. Additional GPU, paid API and cloud spending were zero. Exact token counts are unavailable.
+
+[Paired results](../tables/hl_followup.csv) · [Stage measurements](../tables/hl_followup_learning.csv)
+
+Matching can matter even for a program that never stores experience between episodes. Differences can reflect initial observations, feedback later in the motion or differences in how long a trace ran. The comparison does not isolate these mechanisms. The next ablation should independently withhold initial and subsequent observations. One additional context per task does not identify variability across model families.
