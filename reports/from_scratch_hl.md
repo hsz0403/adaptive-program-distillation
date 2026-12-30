@@ -14,9 +14,9 @@ Can an independent coding model discover the entire high-level policy by interac
 |---|---|---|---|---|---|---|---|
 | Finger Spin | 3/3 | 240 s / 2M | 5,496,475 | 0.881 | 0.876 [0.857, 0.893] | 0.990 [0.974, 1.000] | 0.969–1.000 |
 | Finger Turn Easy | 3/3 | 240 s / 2M | 5,306,021 | 0.923 | 0.918 [0.903, 0.932] | 1.000 [1.000, 1.000] | 1.000–1.000 |
-| Dex5-S pen | 3/3 | 330 s / 15M | 32,655,360 | 0.010 | pending | pending | — |
+| Dex5-S pen | 3/3 | 330 s / 15M | 32,655,360 | 0.010 | 0.033 [0.027, 0.039] | 0.033 [0.027, 0.039] | 0.000–0.098 |
 | DexJoCo tongs | 3/3 | 240 s / 100k | 205,916 | 0.701 | 0.542 [0.417, 0.667] | 0.542 [0.417, 0.667] | 0.250–0.812 |
-| DexJoCo mouse | 3/3 | 240 s / 100k | 40,881 | 1.000 | 0.979 [0.938, 1.000] | 0.979 [0.938, 1.000] | 0.938–1.000 |
+| DexJoCo mouse | 3/3 | 240 s / 100k | 58,291 | 1.000 | 0.979 [0.938, 1.000] | 0.979 [0.938, 1.000] | 0.938–1.000 |
 
 A and B are Finger Spin and Turn Easy. C is the pen. D and E are tongs and mouse. The development column averages selected versions with reported measurements. For pen development, the selected version may have been picked from a larger trial bank. Held-out averages give each run equal weight. Paired 95% intervals resample common unseen starts 5,000 times with all programs together. Run ranges show variability across contexts. The intervals condition on the frozen programs. If every outcome is identical, the bootstrap interval collapses. Consult the per-run Wilson intervals below for uncertainty near zero or one.
 
@@ -30,23 +30,23 @@ Each independent Codex context receives only one task, a physical model, unscore
 
 ## Discovery process
 
-| Run | Stages | Candidate evaluations | Rollouts | Commands | First pass, index / time | Bytes | Syntax nodes / branches |
+| Run | Stages / version files | Candidate evaluations | Rollouts | Commands | First pass, index / time | Bytes | Syntax nodes / branches |
 |---|---|---|---|---|---|---|---|
-| A1 | 5 | 1,404 | 9,955 | 1,544,620 | 1,692 / 60s | 490 | 244 / 1 |
-| A2 | 8 | 3,215 | 10,080 | 1,965,805 | 6,151 / 54s | 904 | 378 / 13 |
-| A3 | 8 | 1,631 | 6,504 | 1,986,050 | 2,410 / 62s | 651 | 289 / 5 |
-| B1 | 7 | 10,937 | 21,945 | 1,974,830 | 2 / 34s | 10,517 | 5250 / 13 |
-| B2 | 7 | 1,127 | 12,188 | 1,642,796 | 6 / 44s | 955 | 517 / 18 |
-| B3 | 5 | 7,493 | 25,555 | 1,688,395 | 7 / 45s | 19,926 | 6768 / 9 |
-| C1 | 32 | 11,536 | 39,680 | 8,841,216 | — | 806 | 405 / 0 |
-| C2 | 8 | 15,329 | 44,032 | 11,206,656 | 43,582 / 313.64s | 1,079 | 501 / 0 |
-| C3 | 6 | 36,400 | 75,776 | 12,607,488 | — | 1,614 | 71 / 0 |
-| D1 | 11 | 11 | 115 | 39,147 | 17 / 90s | 694 | 424 / 3 |
-| D2 | 8 | 38 | 294 | 85,371 | 70 / 120s | 851 | 490 / 4 |
-| D3 | 7 | 63 | 294 | 81,398 | 3 / 115s | 846 | 536 / 9 |
-| E1 | 4 | 6 | 53 | 19,108 | 6 / 68s | 385 | 178 / 1 |
-| E2 | 3 | 3 | 30 | 9,662 | 2 / 67s | 711 | 291 / 4 |
-| E3 | 3 | 3 | 35 | 12,111 | 9 / 75s | 555 | 262 / 5 |
+| A1 | 5 / 5 | 1,404 | 9,955 | 1,544,620 | 1,692 / 60s | 490 | 244 / 1 |
+| A2 | 8 / 8 | 3,215 | 10,080 | 1,965,805 | 6,151 / 54s | 904 | 378 / 13 |
+| A3 | 8 / 8 | 1,631 | 6,504 | 1,986,050 | 2,410 / 62s | 651 | 289 / 5 |
+| B1 | 7 / 7 | 10,937 | 21,945 | 1,974,830 | 2 / 34s | 10,517 | 5250 / 13 |
+| B2 | 7 / 7 | 1,127 | 12,188 | 1,642,796 | 6 / 44s | 955 | 517 / 18 |
+| B3 | 5 / 5 | 7,493 | 25,555 | 1,688,395 | 7 / 45s | 19,926 | 6768 / 9 |
+| C1 | 32 / 32 | 11,536 | 39,680 | 8,841,216 | — | 806 | 405 / 0 |
+| C2 | 8 / 7 | 15,329 | 44,032 | 11,206,656 | 43,582 / 313.64s | 1,079 | 501 / 0 |
+| C3 | 6 / 5 | 36,400 | 75,776 | 12,607,488 | — | 1,614 | 71 / 0 |
+| D1 | 11 / 11 | 11 | 115 | 39,147 | 17 / 90s | 694 | 424 / 3 |
+| D2 | 8 / 8 | 38 | 294 | 85,371 | 70 / 120s | 851 | 490 / 4 |
+| D3 | 7 / 6 | 63 | 294 | 81,398 | 3 / 115s | 846 | 536 / 9 |
+| E1 | 4 / 4 | 6 | 53 | 19,108 | 6 / 68s | 385 | 178 / 1 |
+| E2 | 3 / 3 | 3 | 30 | 9,662 | 2 / 67s | 711 | 291 / 4 |
+| E3 | 3 / 3 | 3 | 35 | 12,111 | 9 / 75s | 555 | 262 / 5 |
 
 Stages distinguish structural revisions from numerical tuning in the CSV. Counts include repeated parameter evaluations. First passes use the first recorded episode meeting the criterion, including any required hold, with approximate discovery time. Rollout order includes short probes and imposes an index order within concurrent batches. A dash means no verified value. Complexity counts syntax nodes and control-flow constructs. The program size includes the frozen submission. These measures complement behavior and do not establish interpretability.
 
@@ -60,12 +60,15 @@ Stages distinguish structural revisions from numerical tuning in the CSV. Counts
 
 | Run | Pass | Wilson 95% | Mean score [95%] | Test commands | Execution errors | Latency µs |
 |---|---|---|---|---|---|---|
-| A1 | 64/64 | 1.000 [0.943, 1.000] | 0.957 [0.952, 0.961] | 64,000 | 0 | 3.8 |
-| A2 | 64/64 | 1.000 [0.943, 1.000] | 0.896 [0.879, 0.913] | 64,000 | 0 | 4.1 |
-| A3 | 62/64 | 0.969 [0.893, 0.991] | 0.776 [0.728, 0.817] | 64,000 | 0 | 3.7 |
-| B1 | 64/64 | 1.000 [0.943, 1.000] | 0.883 [0.852, 0.911] | 64,000 | 0 | 1.7 |
-| B2 | 64/64 | 1.000 [0.943, 1.000] | 0.943 [0.934, 0.951] | 64,000 | 0 | 1.0 |
-| B3 | 64/64 | 1.000 [0.943, 1.000] | 0.929 [0.912, 0.945] | 64,000 | 0 | 1.7 |
+| A1 | 64/64 | 1.000 [0.943, 1.000] | 0.957 [0.952, 0.961] | 64,000 | 0 | 3.77 |
+| A2 | 64/64 | 1.000 [0.943, 1.000] | 0.896 [0.879, 0.913] | 64,000 | 0 | 4.14 |
+| A3 | 62/64 | 0.969 [0.893, 0.991] | 0.776 [0.728, 0.817] | 64,000 | 0 | 3.72 |
+| B1 | 64/64 | 1.000 [0.943, 1.000] | 0.883 [0.852, 0.911] | 64,000 | 0 | 1.71 |
+| B2 | 64/64 | 1.000 [0.943, 1.000] | 0.943 [0.934, 0.951] | 64,000 | 0 | 1.02 |
+| B3 | 64/64 | 1.000 [0.943, 1.000] | 0.929 [0.912, 0.945] | 64,000 | 0 | 1.67 |
+| C1 | 0/1024 | 0.000 [0.000, 0.004] | 0.000 [0.000, 0.000] | 3,072,000 | 0 | 0.000411 |
+| C2 | 100/1024 | 0.098 [0.081, 0.117] | 0.098 [0.080, 0.116] | 3,072,000 | 0 | 0.00999 |
+| C3 | 0/1024 | 0.000 [0.000, 0.004] | 0.000 [0.000, 0.000] | 3,072,000 | 0 | 9.1e-05 |
 | D1 | 13/16 | 0.812 [0.570, 0.934] | 0.812 [0.625, 1.000] | 7,194 | 0 | 14.1 |
 | D2 | 4/16 | 0.250 [0.102, 0.495] | 0.250 [0.062, 0.500] | 12,998 | 0 | 32.8 |
 | D3 | 9/16 | 0.562 [0.332, 0.769] | 0.562 [0.312, 0.812] | 9,294 | 0 | 14.6 |
@@ -90,7 +93,11 @@ The native wrist and finger interface retains its built-in actuator servo. Contr
 
 ## Pen diagnostics
 
-Awaiting frozen runs.
+| Run | Hand contact | Off floor | Mean effective turns | Active late |
+|---|---|---|---|---|
+| C1 | 1024 | 0 | 0.281 | 0 |
+| C2 | 1024 | 100 | 3.621 | 100 |
+| C3 | 1024 | 0 | 0.138 | 0 |
 
 Every 5 ms the evaluator adds the vertical component of the cross product of consecutive unit pen axes. The absolute signed sum divided by 2π gives effective turns. Failed drops stop accruing credit at floor contact. Late activity means at least half an effective turn in the final five seconds while still off the floor and free of physics errors. This diagnostic alone cannot establish continuous full revolutions.
 
