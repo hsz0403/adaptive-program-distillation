@@ -4,6 +4,10 @@
 
 15 of 15 independent programs frozen and 15 tested. [Development curves](tables/hl_learning.csv). The original calibration track remains separate.
 
+Three fresh contexts per task produced 15 executable policies. On shared unseen starts, Spin averaged **0.876** reward and Turn Easy **0.918**. The native DexJoCo checks passed **26/48** times for tongs and **47/48** for mouse. These are nominal control results. They leave cross-device adaptation open.
+
+**The pen metric warrants review.** One program passed the published numerical rule on 100 of 1,024 releases. None of those trajectories completed a full horizontal turn of the pen axis at the sampled rate. An additional 5 ms replay found the same discrepancy and substantial variation in which releases passed. [See the aggregate diagnostic](figures/pen_winding.png) and [test intervals](tables/hl_test.csv).
+
 
 ## What survives program distillation?
 

@@ -10,6 +10,8 @@ Can an independent coding model discover the entire high-level policy by interac
 
 ## Results and uncertainty
 
+Three sessions on each of five tasks produced 15 frozen controllers. They completed 3,552 blind test episodes. The two Finger tasks and mouse showed high nominal utility. Tongs exposed large differences between sessions. **On the pen task, numerical success did not establish continuous spinning.**
+
 | Task | Frozen | Per-run cap, time / commands | Dev commands | Selected dev score | Test score [95%] | Held-out pass rate [95%] | Run range |
 |---|---|---|---|---|---|---|---|
 | Finger Spin | 3/3 | 240 s / 2M | 5,496,475 | 0.881 | 0.876 [0.857, 0.893] | 0.990 [0.974, 1.000] | 0.969–1.000 |
@@ -22,11 +24,13 @@ A and B are Finger Spin and Turn Easy. C is the pen. D and E are tongs and mouse
 
 ## Design and comparison groups
 
-Each independent Codex context receives only one task, a physical model, unscored simulation access and a bounded budget. Its own trajectory measurements guide search. No neural learning, gradient updates, outside solutions or model calls in deployment. The budget column counts 20 ms control steps across all simulations. Earlier programs and numerical revisions form within-run comparisons. There is no fixed human controller in this track. Compare independent runs and retain unsuccessful attempts.
+Each independent Codex context in the GPT-6 family receives only one task, a physical model, unscored simulation access and a bounded budget. Its own trajectory measurements guide search. No neural learning, gradient updates, outside solutions or model calls in deployment. Each budget combines a wall-time target with an interaction cap. A command advances 20 ms. Workloads use solver logs, excluding initialization and compiler warm-ups. The time limit was communicated to each solver and was not a hard process cutoff. Earlier programs and numerical revisions form within-run comparisons. This track has no supplied task controller. Compare independent runs and retain unsuccessful attempts.
 
-**Isolation limits.** The simulator subprocesses run with isolated mounts and networking. Editing tools share an account and are limited by instructions to separate directories. This is a bounded protocol-aligned pilot. There is no claim of fully enforced separation or of reproducing a published score.
+**Isolation limits.** The simulator subprocesses run with isolated mounts and networking. Editing tools share an account and are limited by instructions to separate directories. This is a bounded protocol-aligned pilot. There is no claim of fully enforced separation or of reproducing a published score. The [original Unitree protocol](https://trinkle23897.github.io/beating-neural-nets/#en-appendix-unitree) supplied the environment and rules. Budgets here were far shorter. The follow-up comparison of alternative programs on common new releases was incomplete. C2 froze near the deadline and C3 retracted two provisional successes after discovering floor contact. B3 explored controlled simulation start poses during development. Standard resets were used in every blind trial. Four score-free development interfaces matched the corresponding benchmark observations and dynamics to within 6 × 10⁻¹⁷ on 303 checked states each.
 
 **Sample and metrics.** The design uses three fresh contexts per task. Once all three programs for a task are frozen, the independent evaluator creates unseen starts. Finger uses 64 starts per run, mean official reward over 1,000 commands, and an added pilot pass threshold of 0.20. The suite has no native episode pass bit. DexJoCo uses 16 starts and native binary task success. The pen uses 1,024 releases, 100 solver iterations and a 60-second horizon. Its policy gets a single noisy release observation. The pen must touch the hand, avoid the floor and complete ten effective net turns. Pen and DexJoCo scores denote success fractions.
+
+**Sensitivity to the pass threshold.** The 0.20 threshold saturates. At a post-hoc 0.90 cutoff, Spin passes 116/192 episodes, 60.4% [55.2%, 65.6%], and Turn Easy 144/192, 75.0% [67.2%, 82.3%]. The original threshold and reward means remain primary.
 
 ## Discovery process
 
@@ -47,6 +51,8 @@ Each independent Codex context receives only one task, a physical model, unscore
 | E1 | 4 / 4 | 6 | 53 | 19,108 | 6 / 68s | 385 | 178 / 1 |
 | E2 | 3 / 3 | 3 | 30 | 9,662 | 2 / 67s | 711 | 291 / 4 |
 | E3 | 3 / 3 | 3 | 35 | 12,111 | 9 / 75s | 555 | 262 / 5 |
+
+The agents reported 122 stages, 119 numbered version files and 89,196 candidate evaluations, including repeated candidates. Stage totals cover 246,536 rollouts. E1 also ran a private check of 48 starts and 17,410 commands after choosing its program. Those are counted only in the task workload and the separate development workload columns. Across all sessions, development used 43,722,063 commands. The 48 extra checks have no role in the blind comparison. D3 remeasured its selected version, so its last stage repeats an earlier file. C1 reported about 316 seconds in total. C2 and C3 attributed 1/32 and 0/32 development passes respectively to the selected entries before equivalent repackaging.
 
 Stages distinguish structural revisions from numerical tuning in the CSV. Counts include repeated parameter evaluations. First passes use the first recorded episode meeting the criterion, including any required hold, with approximate discovery time. Rollout order includes short probes and imposes an index order within concurrent batches. A dash means no verified value. Complexity counts syntax nodes and control-flow constructs. The program size includes the frozen submission. These measures complement behavior and do not establish interpretability.
 
@@ -76,7 +82,7 @@ Stages distinguish structural revisions from numerical tuning in the CSV. Counts
 | E2 | 15/16 | 0.938 [0.717, 0.989] | 0.938 [0.812, 1.000] | 6,101 | 0 | 24.4 |
 | E3 | 16/16 | 1.000 [0.806, 1.000] | 1.000 [1.000, 1.000] | 6,250 | 0 | 12.7 |
 
-[Aggregate test metrics](../tables/hl_test.csv) include the command counts and any excursions beyond declared action limits. Each line includes a Wilson interval on the pass fraction and a bootstrap interval on mean score. Latency is the median of episode median action times, excluding communication. Pen planning is amortized over commands.
+[Aggregate test metrics](../tables/hl_test.csv) include the command counts and any excursions beyond declared action limits. Each line includes a Wilson interval on the pass fraction and a bootstrap interval on mean score. Latency is the median of episode median action times, excluding communication. Pen planning is amortized over all commands and all releases in a batch. For C1, C2 and C3, one call to plan the batch took 1.26, 30.69 and 0.28 ms respectively, excluding serialization. Two returned broadcast views. These small amortized times cannot be interpreted as independent closed-loop action latencies.
 
 ## DexJoCo milestones
 
@@ -91,6 +97,10 @@ Stages distinguish structural revisions from numerical tuning in the CSV. Counts
 
 The native wrist and finger interface retains its built-in actuator servo. Controllers receive only the headless 23-element robot observation. No demonstration replay or object truth enters the policy. A hand geom center within 10 cm of the object counts as near. Grasp is a proxy requiring simultaneous contact by two digits and 2 cm of lift, with 25 consecutive frames for stability. Displacement uses 2 cm horizontally. Function is one tongs cycle or a latched click. Only the official criterion counts as full success. A task may skip milestones. Tongs require three squeeze cycles and 30 successive steps at or above the lift threshold. Mouse requires a button press on the pad and ten consecutive qualifying steps.
 
+All tongs episodes made hand contact and achieved a first squeeze. They differed most in completing the remaining cycles and keeping the tool raised. The stable-grasp proxy occurred in 41/48 episodes, while only 26/48 succeeded. The center-distance proxy missed 19 actual contacts with the extended tool. That is a limitation of this proxy. On two of 16 starts all three programs passed and on one all failed. The exploratory D1 minus D2 paired gap was 56.3 percentage points [31.3, 81.3]. Program pairs were examined after testing.
+
+On mouse, all three programs succeeded on 15 of the 16 shared starts. All 48 trials displaced the object. One episode missed the on-pad click. No lifting was necessary. A second evaluation of the frozen mouse programs reproduced all 48 decisions. Across both tasks no submitted action exceeded declared bounds.
+
 ## Pen diagnostics
 
 | Run | Hand contact | Off floor | Mean effective turns | Active late |
@@ -101,14 +111,30 @@ The native wrist and finger interface retains its built-in actuator servo. Contr
 
 Every 5 ms the evaluator adds the vertical component of the cross product of consecutive unit pen axes. The absolute signed sum divided by 2π gives effective turns. Failed drops stop accruing credit at floor contact. Late activity means at least half an effective turn in the final five seconds while still off the floor and free of physics errors. This diagnostic alone cannot establish continuous full revolutions.
 
+### Did the pen make full turns?
+
+The score is $|\sum_t (u_t \times u_{t+1})_z|/(2\pi)$ for the unit shaft direction $u$. For small steps the summand approximates $r^2 d\phi$, where $r$ is horizontal projection length and $\phi$ is azimuth. An oscillation can accumulate signed area when the outward and return motions occur at different tilts. Net winding can remain close to zero.
+
+C2 supplied all 100 passes. In each of these primary trajectories, the full range of unwrapped azimuth was below 0.512 revolutions at the recorded 20 ms spacing. After the first five seconds, the shaft directions stayed within a single hemisphere in every passing trajectory. Both other programs lost every pen to the floor. All three generated identical actions across their own 1,024 camera readings. This independently recurring behavior provides no evidence of release-specific visual control.
+
+![Effective turns versus azimuth change on the instrumented replay](../figures/pen_winding.png)
+
+**Additional diagnostic.** With identical initial readings and saved commands, recording every 5 ms gave 114 passes. Only 30 releases passed both times. The 114 passing trajectories had 10.58–17.63 effective turns, median 16.85. None spanned a full horizontal turn. The maximum span was below 0.506 turns over the full minute and below 0.288 turns after five seconds. All 114 then remained within a single hemisphere. Minimum horizontal projection length exceeded 0.496, reducing concern about an undefined azimuth near vertical. This is a post-hoc kinematic check. It does not define a general test of spinning in arbitrary planes. The replay uses the same releases and contributes no new independent samples.
+
+**Repeatability control.** Two more runs of C2 with the initial monitoring setup, pose sampling every 20 ms and scoring every 5 ms gave 115 and 116 passes. Only 24 and 38, respectively, were also passes on the original run. The aggregate rate changes of +1.46 and +1.56 percentage points had paired 95% intervals of [−0.98, 3.91] and [−0.68, 3.91] points. The two repeats changed 167 and 140 individual decisions. Neither produced a passing trajectory spanning a full horizontal turn. The discrepancy persists without additional recording. Its physical or numerical cause is unresolved. Treat paired claims about specific pen releases cautiously. The first evaluation remains the reported primary result.
+
+The [repeatability table](../tables/hl_pen_repeats.csv) gives both rate uncertainty and decision agreement. The hemisphere check uses the minimum dot product between the sampled unit axis and its normalized mean after second five. Positive values throughout mean the axis stayed in one open hemisphere. The plot shows medians and central 90% bands across passing trajectories. These bands describe individual outcomes, not uncertainty in the mean.
+
 ## Compute and API costs
 
-Completed jobs consumed 2,735.1 CPU seconds and 1160 allocated GPU seconds. This includes interpreter and scheduling overhead where metered. Allocated GPU time includes idle time. The 13 closed jobs reserved 20,344 CPU core seconds and 0 jobs ended unsuccessfully. No incremental API or rented cloud spending. Exact model snapshots, token usage and upstream model charges are unavailable. Initial throughput probes yielded about 33,738 Finger commands per second on one worker, 158,562 on four, and 162–170 on the two DexJoCo tasks per worker. A GPU physics probe reached 102,749 commands per second across 1,024 worlds after compilation. These probe rates exclude policy search and do not predict end-to-end cost.
+Completed jobs consumed 3,134.5 CPU seconds and 1483 allocated GPU seconds. This includes interpreter and scheduling overhead where metered. Allocated GPU time includes idle time. The 18 closed jobs reserved 21,840 CPU core seconds and 1 jobs ended unsuccessfully. No incremental API or rented cloud spending. Exact model snapshots, token usage and upstream model charges are unavailable. Initial throughput probes yielded about 33,738 Finger commands per second on one worker, 158,562 on four, and 162–170 on the two DexJoCo tasks per worker. A GPU physics probe reached 102,749 commands per second across 1,024 worlds after compilation. The 9,647,473 primary test commands include no runtime model calls. The 5 ms recording check and two further pen repeats account for an additional 9,216,000 commands. The shared solver jobs do not provide defensible per-program CPU or GPU utilization. These probe rates exclude policy search and do not predict end-to-end cost.
 
 ## Interpretation and limitations
 
-**Negative results.** Early spin attempts missed the rotor or stalled. Early turn attempts jammed. Deployment evidence is kept separate from development. Small session counts and unequal simulation costs preclude a universal difficulty ranking. No hardware generalization or economic advantage is established.
+**Convergence across sessions.** Spin programs independently used recurring motion with feedback. Turn programs differed in the balance of stored routines and feedback. All six DexJoCo submissions varied their commands across starts and relied on robot measurements, with no object pose input at execution. This is a qualitative comparison. Variation alone cannot establish that the feedback caused better performance.
+
+**Negative results.** Early spin attempts missed the rotor or stalled. Early turn attempts jammed. Two local diagnostics failed during development, one on a missing file and one on an unavailable simulator attribute. A replay submission failed before simulation because of a working-directory error and was rerun. No deployment errors occurred in the primary trials. The original GPU model emitted a minimum-friction warning. No overflow or nonfinite-state flags were observed during the primary pen trials. Small session counts and unequal simulation costs preclude a universal difficulty ranking. No hardware generalization or economic advantage is established.
 
 ## Next experiment and scientific review
 
-Complete the matched-start evaluations. Repeat under equal compute and compare numerical optimization of a fixed structure with unrestricted structural search. Should comparisons match elapsed discovery time, total simulated interaction, or both? What minimum nominal competence is necessary before introducing hardware variation?
+Investigate the GPU variability with controlled numerical settings and validate an additional orientation criterion against visible revolutions. Keep the original rule as a separate endpoint. Repeat under equal compute and compare numerical optimization of a fixed structure with unrestricted structural search. Should comparisons match elapsed discovery time, total simulated interaction, or both? What minimum nominal competence is necessary before introducing hardware variation?

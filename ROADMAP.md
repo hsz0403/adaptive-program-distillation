@@ -27,3 +27,7 @@ The original Finger evaluation is closed. Its weak target sensitivity and failed
 - Does the correct state improve on a population estimate, or does an incompatible state merely cause damage?
 - Can a source reward tie hide information loss? Compare fidelity alone, simple and complexity-penalized mixtures, a fidelity constraint and a Pareto rule with reward alone.
 - Is at least 0.05 normalized target reward recoverable? A replay effect alone cannot justify an autonomous policy claim.
+
+## Parallel study of controller discovery
+
+The [from-scratch pilot](reports/from_scratch_hl.md) is separate from the closed calibration experiments. All 15 submissions remain frozen. Before 3 January, prioritize pen evaluation repeatability and agreement between the official score and visible revolutions. Retain the original score. Predeclare any additional physical criterion before a new discovery round. For tongs, measure whether failures come from loss of contact, insufficient cycles or maintaining lift. Compare new independent sessions at matched interaction and time limits before claiming a task is easier to learn. The manuscript deadline remains 8 January 2027.
