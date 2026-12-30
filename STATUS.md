@@ -1,12 +1,20 @@
 # Advisor briefing
 
-## Current review cycle · 30 December 2026
+## What survives program distillation?
 
-**Primary endpoint** is now matched memory minus a random other device’s memory. The [revised roadmap](ROADMAP.md) retains the 8 January deadline. The original test remains closed.
+**30 December 2026 · Independent follow-ups · Draft due 8 January 2027**
 
-**[DexJoCo feasibility](reports/study-0004.md).** Official replay succeeded on all eight checks for the two priority tasks. On fresh starts with image retrieval, the mouse scored 12/16 with matched calibration, 13/16 with swapped calibration and 13/16 with reset. Known compensation did not improve on reset. This is a weak transfer target under the tested flexion offset.
+The primary endpoint is reward with the correct device’s state minus reward with another device’s state. All student updates run locally without model calls. Two follow-ups used separate samples of 60 new devices each. The original test remains closed.
 
-**[Source selection](reports/study-0003.md).** Reward-only selection reproduced all 12 archived winners. In fresh pools, minimizing teacher error reduced mean error from 0.01654 to 0.00099 and source reward from 0.28827 to 0.28075. A source-only Codex pilot separates numerical judgments from authored estimators.
+![Matched versus swapped memory across programs and donor distances](figures/matching.png)
+
+| Advisor question | Current evidence | Decision |
+|---|---|---|
+| Does fidelity help? | [Source selection](reports/study-0003.md) reproduced all 12 archived winners. On [new devices](reports/study-0006.md) fidelity-only versus reward-only in fresh pools changed spin by −0.0040 and turn by +0.0125. The change in the turn matching effect was +0.0073 [−0.0063, +0.0203]. | Higher average target reward is plausible. Improved device specificity is unresolved. |
+| Did the model need a teacher? | The [no-label Codex writer](reports/study-0007.md) recovered the clean dynamics. Its turn matching effect was +0.0461 [+0.0095, +0.0783]. Aligned, shuffled and corrupted conditions were similar. [Sensor noise](reports/study-0009.md) changed estimator rankings. | Keep numerical judgments separate from model-authored estimators. One writer per arm cannot isolate label effects. |
+| Is DexJoCo a better test? | [Official replay and offset screen](reports/study-0004.md) passed eight replay checks. [Delay on restored scenes](reports/study-0005.md) and [delay on fresh starts](reports/study-0008.md) gave different answers. Correct lag hurt mouse clicks on the first new scenes. | Retain the negative result. Check the apparent glasses advantage independently before choosing any target. |
+
+**Read next** · [Literature and novelty assessment](FINDINGS.md) · [Revised roadmap](ROADMAP.md) · [Costs](COSTS.md) · [All results](RESULTS.md)
 
 ### Original study, retained for comparison
 

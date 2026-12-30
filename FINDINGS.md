@@ -1,5 +1,29 @@
 # Scientific findings
 
+## Scientific positioning · 30 December 2026
+
+**Working question** — What survives program distillation when a controller changes task but keeps a device? The evidence supports an evaluation study. A stronger claim that teaching improves transfer remains open.
+
+### What is already established?
+
+| Proposed claim | Close precedents | Defensible scope |
+|---|---|---|
+| Programs can control robots and aid new tasks | [Code as Policies](https://arxiv.org/abs/2209.07753) generates robot programs. [Learning and Transferring Closed-Loop Robot Software](https://arxiv.org/abs/2609.19906) reuses code with target demonstrations and execution feedback. [CaAP](https://arxiv.org/abs/2611.40563) incorporates execution monitoring and trial experience. | Both low-level skills in our study already exist. We ask what calibration state remains useful after freezing, with no target rewriting. Robot code generation and reuse have clear precedents. |
+| A short history identifies dynamics shared across policies | [UP-OSI](https://arxiv.org/abs/1702.02453) and [RMA](https://arxiv.org/abs/2107.04034) infer deployment context. [Torque Adaptation Module](https://arxiv.org/abs/2606.06218) reuses an adapter across manipulation policies. [Cross-controller transfer](https://arxiv.org/abs/2610.39280) and [INSIDE](https://arxiv.org/abs/2612.24804) infer controller or embodiment context from interaction. | History-based adaptation and portable calibration are established. Our narrower intervention changes the donor while holding the receiver, controller and start fixed. |
+| Source adequacy need not imply transfer | [Successor features](https://arxiv.org/abs/1606.05312) address changing rewards under shared dynamics. [Reward-predictive representations](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008317) study how representation choice affects transfer. [Poke and Strike](https://proceedings.mlr.press/v305/aoyama25a.html) weights identification by task sensitivity. | The broad information-loss hypothesis is established. Testing whether equal-budget ranking changes retention in actual executable programs is narrower. We still lack a clean pair of source-equivalent programs differing only in target-relevant information. |
+| Teacher imitation, performance and complexity can disagree | [PIRL](https://arxiv.org/abs/1804.02477), [VIPER](https://arxiv.org/abs/1805.08328), [neural-to-tree policy improvement](https://arxiv.org/abs/2108.06898) and [program distillation for interpretability](https://arxiv.org/abs/2503.08322) already connect extraction, performance and representation. | The six ranking rules are conventional objectives. A useful contribution would be evidence that a rule changes a **paired device-matching advantage** at preserved source utility. Our intervals do not resolve that improvement. |
+| Reusing experience and avoiding model calls has economic value | [When Experience Helps or Hinders](https://arxiv.org/abs/2611.38411) studies experience reuse and fixed strategies. [Agentic Compilation](https://arxiv.org/abs/2604.09718) addresses repeated inference costs in web automation. | Amortization alone is familiar. Calibration time, failure costs and quality constraints must enter the robot comparison. An unmetered model session cannot establish break-even. |
+
+### What could still be distinctive?
+
+For a fixed target controller, let M denote expected reward with the correct state, D the reward with a random other state, and P the reward with a population estimate formed before evaluation. The identity **M − D = (M − P) + (P − D)** distinguishes useful matching from damage due to mismatch. A high value of M − D can occur even when M equals P. A graded swap curve additionally probes sensitivity to physical distance.
+
+Compare this contrast **within the same proposal pool**, then measure the change in source utility, physical error and size. This combination is a candidate empirical contribution. A targeted search of robotics, adaptation, program extraction and transfer papers did not establish priority for this combination. Memory interventions and matched controls should be treated as experimental tools. Several recent works are preprints. This is a scoped literature check, with no systematic-review or first-in-field claim.
+
+**Current assessment.** [Independent ranking results](reports/study-0006.md) show a utility tradeoff. [Open-ended generation](reports/study-0007.md) recovered dynamics without labels. [Sensor perturbations](reports/study-0009.md) changed the estimator ranking. These results weaken a general claim about the need for a teacher. The next discriminating test would vary how observable the actuator dynamics are while keeping the estimator family constant.
+
+### Earlier findings
+
 [Advisor briefing](STATUS.md) · [Quantitative evidence](RESULTS.md)
 
 ### A better default can look like adaptation

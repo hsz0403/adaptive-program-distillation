@@ -1,16 +1,14 @@
-# Compile Once, Adapt Many?
-### Testing What Robot Programs Transfer Without Model Calls
+# What Survives Program Distillation?
+### Measuring adaptation and cross-task transfer in executable robot policies
 
-**[Start with the advisor briefing](STATUS.md)** · [Experiment index](EXPERIMENTS.md) · [Results](RESULTS.md) · [Costs](COSTS.md)
+**[Advisor briefing](STATUS.md)** · [Experiment index](EXPERIMENTS.md) · [Results](RESULTS.md) · [Costs](COSTS.md) · [Roadmap](ROADMAP.md)
 
-Can a robot learn something about a particular device while doing one job, then use it on a different job without another model call?
+A robot learns about its actuators while spinning a mechanism. Can the same calibration help it reach a different goal? We freeze the program, change the task and swap its memory with another device’s. The difference reveals how much the identity of the device matters.
 
-In a held-out simulation, calibration improved the source task by **0.1044** over a cold start. Swapping in another device’s memory reduced that advantage to **0.0093**. On the target task, correct memory and swapped memory performed similarly. The experiment separates the benefit of a better default from the benefit of remembering a particular device.
+![Turn reward gained by matching the device, with grouped confidence intervals](figures/matching.png)
 
-![Target reward and paired differences with 95% intervals](figures/transfer.png)
+- **[Source selection](reports/study-0006.md)** improved target reward in one program family. The extra benefit of matching a particular device is uncertain.
+- **[Independent Codex writers](reports/study-0007.md)** discovered accurate estimators even without teacher labels. The first numerical teacher was less accurate than the programs.
+- **[DexJoCo](reports/study-0008.md)** gave different answers on restored demonstrations and new scenes. Several controls failed to improve on reset.
 
-The left panel compares the first student with each control. Positive differences favor the student. On the right, both approaches have the same total simulated interaction time.
-
-This dashboard shares aggregate evidence from simulation. The main teacher used classical system identification. A strong external model and physical hardware remain untested.
-
-[Findings](FINDINGS.md) · [Research log](RESEARCH_LOG.md) · [Roadmap](ROADMAP.md)
+This public dashboard contains simulation evidence and [scientific limitations](FINDINGS.md). The original study, *Compile Once, Adapt Many?*, remains available in the [initial evaluation](reports/finger.md). This project has no physical deployment evidence or demonstrated economic break-even.
