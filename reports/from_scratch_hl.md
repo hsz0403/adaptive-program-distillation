@@ -1,0 +1,67 @@
+# From-scratch heuristic learning
+
+[Advisor briefing](../STATUS.md) · [Development curves as CSV](../tables/hl_learning.csv) · 30 December 2026
+
+## Question and motivation
+
+Can an independent coding model discover the entire high-level policy by interacting with a simulator, starting with no candidate controller, reward implementation, demonstrations or reference solutions? The earlier calibration work supplied both skills in advance.
+
+**Hypothesis.** An agent can discover useful behavior in a bounded session. Complex manipulation may reach contact well before functional success. The five tasks have different observations, per-step costs and pass definitions.
+
+## Results and uncertainty
+
+| Task | Frozen | Per-run cap, time / commands | Dev commands | Selected dev score | Held-out pass rate [95%] | Run range |
+|---|---|---|---|---|---|---|
+| Finger Spin | 2/3 | 240 s / 2M | 3,530,670 | 0.877 | pending | — |
+| Finger Turn Easy | 1/3 | 240 s / 2M | 1,642,796 | 0.948 | pending | — |
+| Dex5-S pen | 0/3 | 330 s / 15M | 0 | pending | pending | — |
+| DexJoCo tongs | 0/3 | 240 s / 100k | 0 | pending | pending | — |
+| DexJoCo mouse | 0/3 | 240 s / 100k | 0 | pending | pending | — |
+
+A and B are Finger Spin and Turn Easy. C is the pen. D and E are tongs and mouse. The development column averages selected versions with reported measurements. Unknown values remain pending until reviewed. Held-out averages give each run equal weight. Paired 95% intervals resample common unseen starts 5,000 times with all programs together. Run ranges show variability across contexts. The intervals condition on the frozen programs.
+
+## Design and comparison groups
+
+Each independent Codex context receives only one task, a physical model, unscored simulation access and a bounded budget. Its own trajectory measurements guide search. No neural learning, gradient updates, outside solutions or model calls in deployment. The budget column counts 20 ms control steps across all simulations. Earlier programs and numerical revisions form within-run comparisons. There is no fixed human controller in this track. Compare independent runs and retain unsuccessful attempts.
+
+**Isolation limits.** The simulator subprocesses run with isolated mounts and networking. Editing tools share an account and are limited by instructions to separate directories. This is a bounded protocol-aligned pilot. There is no claim of fully enforced separation or of reproducing a published score.
+
+**Sample and metrics.** Three fresh contexts are planned per task. Once all three programs for a task are frozen, the independent evaluator creates unseen starts. Finger uses 64 starts per run, mean official reward over 1,000 commands, and an added pilot pass threshold of 0.20. The suite has no native episode pass bit. DexJoCo uses 16 starts and native binary task success. The pen uses 1,024 releases, 100 solver iterations and a 60-second horizon. Its policy gets a single noisy release observation. The pen must touch the hand, avoid the floor and complete ten effective net turns. Pen and DexJoCo scores denote success fractions.
+
+## Discovery process
+
+| Run | Stages | Candidate evaluations | Rollouts | Commands | First pass, index / time | Bytes | Syntax nodes / branches |
+|---|---|---|---|---|---|---|---|
+| A1 | 5 | 1,404 | 9,955 | 1,544,620 | 1,692 / 60s | 490 | 244 / 1 |
+| A3 | 8 | 1,631 | 6,504 | 1,986,050 | 2,410 / 62s | 651 | 289 / 5 |
+| B2 | 7 | 1,127 | 12,188 | 1,642,796 | 6 / 44s | 955 | 517 / 18 |
+
+Stages distinguish structural revisions from numerical tuning in the CSV. Counts include repeated parameter evaluations. First passes are full development episodes with approximate elapsed times when recoverable. A dash means no verified value. Complexity counts syntax nodes and control-flow constructs. The program size includes the frozen submission. These measures complement behavior and do not establish interpretability.
+
+## Independent test
+
+Awaiting frozen runs.
+
+Each line includes a Wilson interval on the pass fraction and a bootstrap interval on mean score. Latency is the median of episode median action times, excluding communication. Pen planning is amortized over commands.
+
+## DexJoCo milestones
+
+Awaiting frozen runs.
+
+The native wrist and finger interface retains its built-in actuator servo. Controllers receive only the headless 23-element robot observation. No demonstration replay or object truth enters the policy. A hand geom center within 10 cm of the object counts as near. Grasp is a proxy requiring simultaneous contact by two digits and 2 cm of lift, with 25 consecutive frames for stability. Displacement uses 2 cm horizontally. Function is one tongs cycle or a latched click. Only the official criterion counts as full success. Milestones are separate events, not a mandatory sequence.
+
+## Pen diagnostics
+
+Awaiting frozen runs.
+
+## Compute and API costs
+
+Final job accounting pending. No incremental API or rented cloud spending. Exact model snapshots, token usage and upstream model charges are unavailable. Initial throughput probes yielded about 33,738 Finger commands per second on one worker, 158,562 on four, and 162–170 on the two DexJoCo tasks per worker. A GPU physics probe reached 102,749 commands per second across 1,024 worlds after compilation. These probe rates exclude policy search and do not predict end-to-end cost.
+
+## Interpretation and limitations
+
+**Negative results.** Early spin attempts missed the rotor or stalled. Early turn attempts jammed. Deployment evidence is kept separate from development. Small session counts and unequal simulation costs preclude a universal difficulty ranking. No hardware generalization or economic advantage is established.
+
+## Next experiment and scientific review
+
+Complete the matched-start evaluations. Repeat under equal compute and compare numerical optimization of a fixed structure with unrestricted structural search. Should comparisons match elapsed discovery time, total simulated interaction, or both? What minimum nominal competence is necessary before introducing hardware variation?

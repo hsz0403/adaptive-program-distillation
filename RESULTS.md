@@ -1,5 +1,10 @@
 # Results
 
+## [From-scratch heuristic learning](reports/from_scratch_hl.md)
+
+3 of 15 independent programs frozen and 0 tested. [Development curves](tables/hl_learning.csv). The original calibration track remains separate.
+
+
 [Advisor briefing](STATUS.md) · [All study reports](EXPERIMENTS.md)
 
 ## Finger on new devices

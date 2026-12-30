@@ -1,6 +1,8 @@
 # What Survives Program Distillation?
 ### Measuring adaptation and cross-task transfer in executable robot policies
 
+**[From-scratch heuristic learning](reports/from_scratch_hl.md)**
+
 **[Advisor briefing](STATUS.md)** · [Experiment index](EXPERIMENTS.md) · [Results](RESULTS.md) · [Costs](COSTS.md) · [Roadmap](ROADMAP.md)
 
 A robot learns about its actuators while spinning a mechanism. Can the same calibration help it reach a different goal? We freeze the program, change the task and swap its memory with another device’s. The difference reveals how much the identity of the device matters.

@@ -59,3 +59,7 @@ The jobs for the 30 December follow-up consumed **5,591.482 measured CPU seconds
 Interactive data preparation, local fitting by coding agents, audit checks and dashboard rendering are outside the scheduler total. Codex token usage, upstream inference cost and internal cluster prices are unavailable. All frozen controller evaluations used zero model calls. The earlier failure to demonstrate economic break-even remains on record.
 
 With comparable quality, let F denote incremental offline cost, S the per-device savings from reuse after calibration and failure costs, and D the number of devices. Reuse is cheaper when D × S exceeds F. A nonpositive S gives no finite break-even for positive F. The new evidence does not supply a measured commercial value of F or equivalent deployment quality.
+
+## Heuristic learning
+
+Final job accounting pending. No additional API or cloud purchases. [From-scratch heuristic learning](reports/from_scratch_hl.md)
