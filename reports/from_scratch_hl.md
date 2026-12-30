@@ -148,3 +148,17 @@ Investigate the GPU variability with controlled numerical settings and validate 
 **Unitree feasibility.** The unmodified published CPU evaluator uses 128 public nominal releases. Its check is separate from the original blind GPU sample. Only the three previously frozen programs enter the check. Verify the command arrays before adapting the output interface. Neither the outcomes nor the test inputs are available to new solvers. The public releases cannot establish generalization to hidden starts.
 
 **Review questions.** Does exact replay reproduce the same decisions? If it does, can exchanging commands distinguish useful observation dependence from a broadly successful fixed motion? Does the pen scoring discrepancy persist in CPU physics?
+
+### First follow-up result, published CPU evaluator
+
+The check used the original 16 mm model, 100 solver iterations, all 128 published starts and the official CPU scoring function. The three frozen programs produced the same 3,000 commands as in their respective GPU trials. We checked the full arrays before changing the output format for the CPU interface. No candidate was reselected. The observer saved the axes used by the evaluator without changing its returned values.
+
+| Program | Rule passes | Wilson 95% interval | Mean effective turns [95%] | Passes spanning a full horizontal turn |
+|---|---:|---:|---:|---:|
+| C1 | 0/128 | 0–2.91% | 0.254 [0.203, 0.317] | — |
+| C2 | 12/128 | 5.44–15.67% | 3.369 [2.427, 4.345] | 0/12 |
+| C3 | 0/128 | 0–2.91% | 0.134 [0.112, 0.156] | — |
+
+Across the 12 numerical passes, the largest unwrapped horizontal azimuth span was 0.469 turns or less, sampled at 5 ms. The numerical score and this rotation diagnostic also disagree under the original CPU evaluator. This is evidence against attributing the discrepancy solely to GPU execution. It leaves out-of-plane rotation and contact sensitivity open. No physics errors were recorded. Mean intervals resample starts 5,000 times. Uncertainty assumes these public cases represent the release distribution. Neither comparison with the different GPU starts nor repeat use of the public sample identifies a backend effect.
+
+The run took 45 seconds on 16 allocated cores and consumed 510.6 CPU seconds. Incremental API and rented cloud spending was zero. A next test should pair backend-specific rollouts using identical initial physics states and compare changes in contact timing before making claims about simulator differences. Which independent measure of full rotations should qualify a physical success?
