@@ -12,9 +12,9 @@ Can an independent coding model discover the entire high-level policy by interac
 
 | Task | Frozen | Per-run cap, time / commands | Dev commands | Selected dev score | Held-out pass rate [95%] | Run range |
 |---|---|---|---|---|---|---|
-| Finger Spin | 2/3 | 240 s / 2M | 3,530,670 | 0.877 | pending | — |
-| Finger Turn Easy | 1/3 | 240 s / 2M | 1,642,796 | 0.948 | pending | — |
-| Dex5-S pen | 0/3 | 330 s / 15M | 0 | pending | pending | — |
+| Finger Spin | 3/3 | 240 s / 2M | 5,496,475 | 0.881 | 0.990 [0.974, 1.000] | 0.969–1.000 |
+| Finger Turn Easy | 2/3 | 240 s / 2M | 3,331,191 | 0.950 | pending | — |
+| Dex5-S pen | 1/3 | 330 s / 15M | 8,841,216 | 0.000 | pending | — |
 | DexJoCo tongs | 0/3 | 240 s / 100k | 0 | pending | pending | — |
 | DexJoCo mouse | 0/3 | 240 s / 100k | 0 | pending | pending | — |
 
@@ -33,14 +33,21 @@ Each independent Codex context receives only one task, a physical model, unscore
 | Run | Stages | Candidate evaluations | Rollouts | Commands | First pass, index / time | Bytes | Syntax nodes / branches |
 |---|---|---|---|---|---|---|---|
 | A1 | 5 | 1,404 | 9,955 | 1,544,620 | 1,692 / 60s | 490 | 244 / 1 |
+| A2 | 8 | 3,215 | 10,080 | 1,965,805 | 6,151 / 54s | 904 | 378 / 13 |
 | A3 | 8 | 1,631 | 6,504 | 1,986,050 | 2,410 / 62s | 651 | 289 / 5 |
 | B2 | 7 | 1,127 | 12,188 | 1,642,796 | 6 / 44s | 955 | 517 / 18 |
+| B3 | 5 | 7,493 | 25,555 | 1,688,395 | 7 / 45s | 19,926 | 6768 / 9 |
+| C1 | 32 | 11,536 | 39,680 | 8,841,216 | — | 806 | 405 / 0 |
 
 Stages distinguish structural revisions from numerical tuning in the CSV. Counts include repeated parameter evaluations. First passes are full development episodes with approximate elapsed times when recoverable. A dash means no verified value. Complexity counts syntax nodes and control-flow constructs. The program size includes the frozen submission. These measures complement behavior and do not establish interpretability.
 
 ## Independent test
 
-Awaiting frozen runs.
+| Run | Pass | Wilson 95% | Mean score [95%] | Test commands | Execution errors | Latency µs |
+|---|---|---|---|---|---|---|
+| A1 | 64/64 | 1.000 [0.943, 1.000] | 0.957 [0.952, 0.961] | 64,000 | 0 | 3.8 |
+| A2 | 64/64 | 1.000 [0.943, 1.000] | 0.896 [0.879, 0.913] | 64,000 | 0 | 4.1 |
+| A3 | 62/64 | 0.969 [0.893, 0.991] | 0.776 [0.728, 0.817] | 64,000 | 0 | 3.7 |
 
 Each line includes a Wilson interval on the pass fraction and a bootstrap interval on mean score. Latency is the median of episode median action times, excluding communication. Pen planning is amortized over commands.
 
