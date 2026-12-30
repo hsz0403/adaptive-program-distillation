@@ -176,8 +176,20 @@ Scores use 64 starts per task. The last column subtracts exchanged playback from
 
 **Tongs D4.** 6 version files, 20 candidate evaluations, 168 development rollouts and 43,049 commands. The last recorded stage ended around 147 s. The frozen program used 1,292 bytes and median execution took 18.45 µs per action. Exact playback changed 0 scores and 0 episode lengths. Normal execution beat exchanged playback on 31 starts and lost on 1. There were 0 commands outside declared limits across the three conditions. Across 64 normal trials, 64 made contact, 62 met the grasp proxy, 61 retained it for 25 steps, 64 displaced the tool and 64 achieved a first squeeze.
 
-The follow-up has 4 closed CPU jobs, 969.6 CPU seconds, 2,836 allocated core seconds and 0 failed jobs. This includes the CPU pen check. Additional GPU, paid API and cloud spending were zero. Exact token counts are unavailable.
+The follow-up has 5 closed CPU jobs, 1,171.5 CPU seconds, 3,108 allocated core seconds and 0 failed jobs. This includes the CPU pen check. Additional GPU, paid API and cloud spending were zero. Exact token counts are unavailable.
 
 [Paired results](../tables/hl_followup.csv) · [Stage measurements](../tables/hl_followup_learning.csv)
 
 Matching can matter even for a program that never stores experience between episodes. Differences can reflect initial observations, feedback later in the motion or differences in how long a trace ran. The comparison does not isolate these mechanisms. The next ablation should independently withhold initial and subsequent observations. One additional context per task does not identify variability across model families.
+
+![Matched and exchanged playback](../figures/hl_playback.png)
+
+### Observed difficulty and failure audit
+
+Spin’s first two versions scored below 0.004 on their development samples. The first full qualifying episode was recorded by 67 seconds at rollout 4,013, including truncated search runs. The first reported stage mean above 0.90 arrived at 152 seconds. The final development mean was 0.928 on 54 starts. A4 passed 64/64 under normal execution and 0/64 on exchanged commands. Its first action already varied across starts, leaving initial and later feedback confounded.
+
+Tongs failed to meet the full criterion in its first three versions. Its first qualifying trial occurred at rollout 31, within a batch completed around 104 seconds. The last version succeeded on 39 of 40 development starts. Timing is approximate, and both solvers stopped early. Development trials used varying sample counts and included short exploratory trajectories.
+
+A post-hoc state-machine audit repeated all 64 tongs starts under normal command playback and exchanged playback. All 128 scores and episode lengths were reproduced. Normal execution failed four times before three pinches and twice because the required lift never followed. On exchanged playback these counts were 30 and six. No case failed solely because an adequate lift was too short. Exchanged playback held the final command past the donor’s termination in 48 trials. This limits a causal interpretation of the difference.
+
+All 64 initial robot observations for tongs were identical. The commands differed only after execution had begun. Therefore the matching effect here involves information acquired during the episode. The program starts with fresh state each time. These results do not demonstrate persistent learning or cross-task transfer. A useful next comparison is a frozen policy with the same initial observation and controlled availability of later sensor readings.
