@@ -1,0 +1,27 @@
+# Compute and cost ledger
+
+[Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
+
+## Measured research use
+
+| Resource | Amount | Scope |
+|---|---:|---|
+| CPU consumed | 4,441.45 seconds | Recorded research jobs, including one failed start |
+| CPU reserved | 6,746 seconds | Allocated core time |
+| GPU allocated | 230 seconds | Two local language-model diagnostics |
+| Local input / generated tokens | 569,655 / 9,291 | Both diagnostic rounds, including failed candidates |
+| Held-out evaluation | 1,407.61 event CPU seconds | A subset of the research total |
+| Simulated time in held-out evaluation | 2,275,840 seconds | 110,592 tests and 3,200 support episodes |
+| External model requests | 0 | No data submitted to a paid teacher |
+| Model calls during student adaptation and control | 0 | Frozen deployment path |
+| Incremental paid API and rented compute | $0 | Existing hardware allocation |
+
+CPU totals exclude interactive checks and document preparation. Internal hardware rates, staff time, storage and engineering-assistant billing are unknown. An unmeasured cost is never counted as a free service.
+
+## Modeled deployment
+
+With available logs, 100 devices and 100 attempts each, a hypothetical $0.05 per CPU hour gives **0.537 microdollars per success** for the student, **0.443** for direct target calibration and **0.415** for classical identification. This comparison defines success as an episode mean reward of at least 0.20. The student failed the separate noninferiority test on continuous reward.
+
+![Modeled cost across deployment sizes](figures/cost.png)
+
+The plot assumes no additional failure penalty. The grid also includes a hypothetical $0.001 penalty. Real model prices and performance for rewriting a program or calling a model on each attempt are unknown.

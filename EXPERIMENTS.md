@@ -1,0 +1,18 @@
+# Experiment index
+
+[Advisor briefing](STATUS.md) · [Effect estimates](RESULTS.md)
+
+| Study | Role and independent units | Question |
+|---|---|---|
+| [Analytic slider](reports/slider.md) | Development, 32 matched groups | Can equal endpoints hide different dynamics? |
+| [Simulated puck](reports/puck.md) | Development, 16 pairs | Does timing remain useful with contact and rotation? |
+| [Finger feasibility](reports/feasibility.md) | Development, 24 devices per task per screen | Can a controller recover the simulated actuator loss? |
+| [Held-out Finger study](reports/finger.md) | Exploratory, 48 primary and 16 extrapolation pairs | Does the correct memory improve a new goal? |
+| [Label ablation](reports/labels.md) | Three synthesis batches, shared evaluation devices | Does the teacher add information beyond a structural prior? |
+| [Pen manipulation](reports/pen.md) | Development, 8 tuning pens and 8 new exchange pairs | Can short probing improve on a population-wide action? |
+| [Local model diagnostic](reports/local-model.md) | Development, 2 rounds and 18 candidates | Can a small model supply useful labels or valid programs? |
+| [Deployment economics](reports/economics.md) | Scenario analysis, 48 paired groups | At comparable quality, when could reuse pay? |
+
+The primary Finger comparison uses the first synthesis batch. The remaining batches describe sensitivity to search randomness. A calibration episode supplies history. A test episode measures a cloned, frozen state. No test score enters calibration.
+
+## Subsequent experiments

@@ -1,0 +1,14 @@
+# Research log
+
+[Advisor briefing](STATUS.md) · [Experiment reports](EXPERIMENTS.md)
+
+## 30 December 2026
+
+1. Reproduced the two analytic slider label conditions. The shuffled control tied the matched fit. Retained this counterexample.
+2. Checked physical simulator observations against the reference environment. An initial sensor mapping mismatch stopped a search before selection. After correction, observation and action consistency checks passed.
+3. Ran three Finger feasibility screens. Reserving actuator range removed clipping, but privileged target recovery remained below 0.05. Kept the Finger study exploratory and added the simulated puck.
+4. Verified pen replay at both diameters. Compared global and per-object choices on new pens. Retained the negative result.
+5. Trained and validated 72 template candidates across three batches. Locked the analysis, generated independent evaluation starts, and included all 64 device pairs. Independent recomputation matched the paired contrasts and intervals. All 21 engineering checks passed.
+6. Tested a small local teacher separately after the held-out evaluation. Its valid first-round answers all copied the example. A revised prompt also failed to beat a constant. No candidate was sent back to the held-out study.
+
+## Subsequent updates

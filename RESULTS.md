@@ -1,0 +1,41 @@
+# Results
+
+[Advisor briefing](STATUS.md) · [All study reports](EXPERIMENTS.md)
+
+## Finger on new devices
+
+Mean per-step reward on a 0 to 1 scale. Positive contrasts favor the first matched-label student. Intervals resample whole device pairs 5,000 times. Each of 96 devices has 16 fresh starts per condition in the primary distribution.
+
+| Comparison | Student | Control | Difference [95% paired interval] |
+|---|---:|---:|---:|
+| Spin vs reset | 0.2492 | 0.1449 | +0.1044 [0.0840, 0.1243] |
+| Spin vs swapped state | 0.2492 | 0.2399 | +0.0093 [0.0040, 0.0154] |
+| Spin vs tuned fixed | 0.2492 | 0.2322 | +0.0171 [0.0122, 0.0224] |
+| Turn vs cold | 0.3263 | 0.3251 | +0.0012 [−0.0064, 0.0088] |
+| Turn vs swapped state | 0.3263 | 0.3281 | −0.0018 [−0.0071, 0.0032] |
+| Turn vs direct target calibration | 0.3263 | 0.3503 | −0.0240 [−0.0371, −0.0122] |
+| Turn vs classical identification | 0.3263 | 0.3512 | −0.0250 [−0.0379, −0.0131] |
+
+![Source calibration curve with controls](figures/adaptation.png)
+
+**Tail risk.** On 10.4% of devices, the student lost more than 0.05 target reward relative to cold start. Against direct calibration, this fraction was 27.1%. The primary student failed the 0.20 episode threshold in 63.0% of target episodes. No execution exception or calibration fallback occurred.
+
+**Extrapolation.** Across 16 additional pairs with greater attenuation, the student improved on cold start by 0.0861 [0.0582, 0.1170]. Its advantage over swapped memory was 0.0056 [−0.0036, 0.0160]. This distinction changes the scientific interpretation.
+
+## Other measured outcomes
+
+| Study | Outcome |
+|---|---|
+| Analytic slider | Correct and shuffled fits both achieved 99.97% target success. |
+| Simulated puck | Removing timing reduced target success from 100% to 52.73%. |
+| Pen | Per-object search trailed the tuned global action by 2.68 percentage points [−8.93, 2.23]. |
+| Small language model | One of 18 open candidates passed the restricted interface after normalization. It always returned the neutral state. |
+
+## Aggregate tables
+
+- [Finger means, intervals and risk](tables/finger.csv). Every row is a condition mean. The last three contrast columns subtract the named condition from the first matched-label student.
+- [Cost sensitivity](tables/costs.csv). Values are hypothetical dollars per threshold success. Lower and upper bounds use paired device resampling.
+- [Pen outcomes](tables/pen.csv). Success differences compare against the global fixed setting.
+- [Puck outcomes](tables/puck.csv). Differences compare correct state with the named control.
+
+## Subsequent results
