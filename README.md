@@ -9,6 +9,6 @@ A robot learns about its actuators while spinning a mechanism. Can the same cali
 
 - **[Source selection](reports/study-0006.md)** improved target reward in one program family. The extra benefit of matching a particular device is uncertain.
 - **[Independent Codex writers](reports/study-0007.md)** discovered accurate estimators even without teacher labels. The first numerical teacher was less accurate than the programs.
-- **[DexJoCo](reports/study-0008.md)** gave different answers on restored demonstrations and new scenes. Several controls failed to improve on reset.
+- **[DexJoCo](reports/study-0010.md)** gave different answers on restored demonstrations and new scenes. Several controls failed to improve on reset.
 
 This public dashboard contains simulation evidence and [scientific limitations](FINDINGS.md). The original study, *Compile Once, Adapt Many?*, remains available in the [initial evaluation](reports/finger.md). This project has no physical deployment evidence or demonstrated economic break-even.

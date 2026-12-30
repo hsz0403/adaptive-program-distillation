@@ -30,6 +30,7 @@ The plot assumes no additional failure penalty. The grid also includes a hypothe
 
 The ledger above covers the initial study. The following activities are separate.
 
+- 2026-12-30 · [DexJoCo · Independent replication on mouse and glasses](reports/study-0010.md) · Measured 1,420.09 CPU seconds. The 768 task episodes and 65 probes represent 8,063.78 simulated seconds. No failures of execution, GPU use, paid API or cloud charges.
 - 2026-12-30 · [How much depends on exact sensor readings?](reports/study-0009.md) · Measured 18.20 CPU seconds. No simulation, new model calls, GPU, paid API or cloud charges.
 - 2026-12-30 · [DexJoCo · Finger delay on unseen starts across six tasks](reports/study-0008.md) · Measured 1224.53 CPU seconds including rendering. The 576 task episodes and 17 probes represent 4914.7 simulated seconds. Zero failed jobs, GPU use or incremental API and cloud charges.
 - 2026-12-30 · [Can a source-only model discover calibration without labels?](reports/study-0007.md) · 17,416 distinct simulated episodes including support, each 20 simulated seconds. Measured 213.31 simulation CPU seconds, 6.50 isolated extraction CPU seconds and 0.14 analysis CPU seconds. No fallback, deployment inference or incremental paid API and cloud charges. Setup and scheduling overhead are excluded. Validation and the separate source audit added 12.80 instrumented CPU seconds including 624 validation episodes. Codex used the existing session. No separately billed API calls were made.
@@ -39,3 +40,22 @@ The ledger above covers the initial study. The following activities are separate
 - 2026-12-30 · [What does reward-only selection discard?](reports/study-0003.md) · The incremental source study recorded 34.62 CPU seconds across instrumented events and 864,000 new control steps, equivalent to 17,280 seconds of simulated time. Scheduler accounting across the three jobs measured 57.11 CPU seconds including orchestration, with 164 allocated core seconds. Timing hardware was Intel Xeon Gold 6242 at 2.80 GHz, one thread per worker. This excludes previously collected logs, archived training and archived validation rollouts. The experiment used no GPU or paid model calls and incurred $0 additional API charges. Model usage for coding assistance is unavailable. There were 0 failed events among the source experiment records and 90 candidates were scored. Coarse CPU timer resolution produced zero medians in an initial timing diagnostic. We retained those records privately and repeated timing with a high-resolution monotonic wall clock in a common job after freezing.
 - 2026-12-30 · [How often does reuse hurt a device?](reports/study-0002.md) · Secondary processing used 0.315 CPU seconds. No model calls or incremental paid API and cloud charges.
 - 2026-12-30 · [What survives a memory swap?](reports/study-0001.md) · Secondary analysis used 0.413 CPU seconds. No new simulator episodes or model calls. Incremental paid API and rented hardware charges were $0.
+
+## Post-review compute reconciliation
+
+The jobs for the 30 December follow-up consumed **5,591.482 measured CPU seconds** across the scheduler records. This is a reconciliation of the reports above. Adding their event-level costs again would double count. No new GPU work, paid API purchases or cloud rentals were used in this round.
+
+| Work | Measured CPU seconds |
+|---|---:|
+| DexJoCo environment checks and offset studies, including failures | 1,783.755 |
+| Restored delay | 393.523 |
+| New-start delay, six tasks | 1,224.526 |
+| New-start replication, two tasks | 1,420.092 |
+| Source ranking and candidate generation | 57.107 |
+| Independent selection and memory evaluation | 454.923 |
+| Codex program validation and independent evaluation | 237.463 |
+| Sensor stress | 20.093 |
+
+Interactive data preparation, local fitting by coding agents, audit checks and dashboard rendering are outside the scheduler total. Codex token usage, upstream inference cost and internal cluster prices are unavailable. All frozen controller evaluations used zero model calls. The earlier failure to demonstrate economic break-even remains on record.
+
+With comparable quality, let F denote incremental offline cost, S the per-device savings from reuse after calibration and failure costs, and D the number of devices. Reuse is cheaper when D × S exceeds F. A nonpositive S gives no finite break-even for positive F. The new evidence does not supply a measured commercial value of F or equivalent deployment quality.

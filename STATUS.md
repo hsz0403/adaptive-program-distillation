@@ -12,9 +12,9 @@ The primary endpoint is reward with the correct device’s state minus reward wi
 |---|---|---|
 | Does fidelity help? | [Source selection](reports/study-0003.md) reproduced all 12 archived winners. On [new devices](reports/study-0006.md) fidelity-only versus reward-only in fresh pools changed spin by −0.0040 and turn by +0.0125. The change in the turn matching effect was +0.0073 [−0.0063, +0.0203]. | Higher average target reward is plausible. Improved device specificity is unresolved. |
 | Did the model need a teacher? | The [no-label Codex writer](reports/study-0007.md) recovered the clean dynamics. Its turn matching effect was +0.0461 [+0.0095, +0.0783]. Aligned, shuffled and corrupted conditions were similar. [Sensor noise](reports/study-0009.md) changed estimator rankings. | Keep numerical judgments separate from model-authored estimators. One writer per arm cannot isolate label effects. |
-| Is DexJoCo a better test? | [Official replay and offset screen](reports/study-0004.md) passed eight replay checks. [Delay on restored scenes](reports/study-0005.md) and [delay on fresh starts](reports/study-0008.md) gave different answers. Correct lag hurt mouse clicks on the first new scenes. | Retain the negative result. Check the apparent glasses advantage independently before choosing any target. |
+| Is DexJoCo a better test? | [Official replay and offset screen](reports/study-0004.md) passed eight replay checks. [Delay on restored scenes](reports/study-0005.md) and [delay on fresh starts](reports/study-0008.md) gave different answers. Correct lag hurt mouse clicks on the first new scenes. | [Independent replication](reports/study-0010.md) on 64 fresh devices found −7.81 percentage points on mouse and −1.56 on glasses versus swaps. Both intervals include zero. Pause scaling. |
 
-**Read next** · [Literature and novelty assessment](FINDINGS.md) · [Revised roadmap](ROADMAP.md) · [Costs](COSTS.md) · [All results](RESULTS.md)
+**Read next** · [Literature and novelty assessment](FINDINGS.md) · [Revised roadmap](ROADMAP.md) · [Costs](COSTS.md) · [All results](RESULTS.md) · [DexJoCo table](tables/dexjoco.csv)
 
 ### Original study, retained for comparison
 
@@ -51,6 +51,7 @@ The main scientific question is whether a frozen program carries **device-specif
 
 ## Subsequent evidence
 
+- 2026-12-30 · [DexJoCo · Independent replication on mouse and glasses](reports/study-0010.md) · The glasses advantage did not replicate. Matching changed success by −1.56 percentage points on glasses and −7.81 points on mouse. Both intervals include zero.
 - 2026-12-30 · [How much depends on exact sensor readings?](reports/study-0009.md) · The no-label winner’s gain MAE rose to 0.0239 at the highest noise level. The corrupted-label winner had the lowest error there.
 - 2026-12-30 · [DexJoCo · Finger delay on unseen starts across six tasks](reports/study-0008.md) · Correct lag lost 18.75 percentage points against swapped lag on mouse. Folding glasses gained 31.25 points in a secondary screen.
 - 2026-12-30 · [Can a source-only model discover calibration without labels?](reports/study-0007.md) · The no-label program transferred with match effect +0.0461 [+0.0095, +0.0783]. Correct labels added no clear benefit.

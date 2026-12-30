@@ -15,6 +15,13 @@ The original Finger evaluation is closed. Its weak target sensitivity and failed
 | 4–6 January | Assess novelty against program extraction, system identification, latent adaptation and policy transfer. Revisit cost at comparable quality. Allocate larger studies only if the target has credible recoverable loss. |
 | 7–8 January | Audit experiments, uncertainty and resource ledgers. Assemble a private manuscript with complete ablations, including failed screens. |
 
+## Decisions after the first screens
+
+- The [64-device replication](reports/study-0010.md) did not support scaling mouse or glasses with current image retrieval and command preview. The initial DexJoCo window is closed. Any new control work starts on development scenes.
+- [Six-rule evaluation](reports/study-0006.md) found a difference in target reward with an uncertain change in the matching advantage. The original Finger benchmark stays exploratory. No further large Finger run is scheduled.
+- The [Codex pilot](reports/study-0007.md) motivates multiple independent writers per arm and a common estimator family. [Sensor sensitivity](reports/study-0009.md) and observability are next. The [literature assessment](FINDINGS.md) narrows the claim to evaluation of retained information.
+- Preserve 8 January for a private draft. Include the original negative findings, the failed replication, a quality-matched cost analysis and explicit uncertainty about model usage.
+
 ## Questions for review
 
 - Does the correct state improve on a population estimate, or does an incompatible state merely cause damage?
