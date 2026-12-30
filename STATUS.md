@@ -4,9 +4,9 @@
 
 **Primary endpoint** is now matched memory minus a random other device’s memory. The [revised roadmap](ROADMAP.md) retains the 8 January deadline. The original test remains closed.
 
-**DexJoCo feasibility.** A separate MuJoCo 3.4 environment is installed for DexJoCo 1 v1.1. We retrieved action data and replay initialization for 100 demonstrations in each of six tasks. Tongs and mouse share a 23-component command with 16 finger positions. The first official demonstration succeeded without rendering on both tasks. A single replay says little about robustness or autonomous control. A paired recovery screen is underway.
+**[DexJoCo feasibility](reports/study-0004.md).** Official replay succeeded on all eight checks for the two priority tasks. On fresh starts with image retrieval, the mouse scored 12/16 with matched calibration, 13/16 with swapped calibration and 13/16 with reset. Known compensation did not improve on reset. This is a weak transfer target under the tested flexion offset.
 
-**Selection and generation.** Reward-only re-scoring reproduced all 12 archived winners. A source-only Codex pilot separates numerical judgments from authored estimators.
+**[Source selection](reports/study-0003.md).** Reward-only selection reproduced all 12 archived winners. In fresh pools, minimizing teacher error reduced mean error from 0.01654 to 0.00099 and source reward from 0.28827 to 0.28075. A source-only Codex pilot separates numerical judgments from authored estimators.
 
 ### Original study, retained for comparison
 
@@ -43,6 +43,7 @@ The main scientific question is whether a frozen program carries **device-specif
 
 ## Subsequent evidence
 
+- 2026-12-30 · [DexJoCo 1 v1.1 · From tongs to mouse clicks](reports/study-0004.md) · On 16 new mouse starts, matched memory scored 12/16 and swapped memory 13/16. Known calibration did not improve on reset.
 - 2026-12-30 · [What does reward-only selection discard?](reports/study-0003.md) · Fidelity-only selection reduced teacher error in both pools. Source reward also fell in both.
 - 2026-12-30 · [How often does reuse hurt a device?](reports/study-0002.md) · The student lost over 0.05 target reward against direct calibration on 27.1% [17.7%, 36.5%] of devices.
 - 2026-12-30 · [What survives a memory swap?](reports/study-0001.md) · On the primary turn task, the difference in matching effects between classical identification and the student was +0.0286 [+0.0148, +0.0437].
