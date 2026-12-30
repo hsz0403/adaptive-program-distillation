@@ -13,9 +13,9 @@ Can an independent coding model discover the entire high-level policy by interac
 | Task | Frozen | Per-run cap, time / commands | Dev commands | Selected dev score | Held-out pass rate [95%] | Run range |
 |---|---|---|---|---|---|---|
 | Finger Spin | 3/3 | 240 s / 2M | 5,496,475 | 0.881 | 0.990 [0.974, 1.000] | 0.969–1.000 |
-| Finger Turn Easy | 2/3 | 240 s / 2M | 3,331,191 | 0.950 | pending | — |
+| Finger Turn Easy | 3/3 | 240 s / 2M | 5,306,021 | 0.923 | 1.000 [1.000, 1.000] | 1.000–1.000 |
 | Dex5-S pen | 1/3 | 330 s / 15M | 8,841,216 | 0.000 | pending | — |
-| DexJoCo tongs | 0/3 | 240 s / 100k | 0 | pending | pending | — |
+| DexJoCo tongs | 1/3 | 240 s / 100k | 85,371 | 0.438 | pending | — |
 | DexJoCo mouse | 0/3 | 240 s / 100k | 0 | pending | pending | — |
 
 A and B are Finger Spin and Turn Easy. C is the pen. D and E are tongs and mouse. The development column averages selected versions with reported measurements. Unknown values remain pending until reviewed. Held-out averages give each run equal weight. Paired 95% intervals resample common unseen starts 5,000 times with all programs together. Run ranges show variability across contexts. The intervals condition on the frozen programs.
@@ -35,9 +35,11 @@ Each independent Codex context receives only one task, a physical model, unscore
 | A1 | 5 | 1,404 | 9,955 | 1,544,620 | 1,692 / 60s | 490 | 244 / 1 |
 | A2 | 8 | 3,215 | 10,080 | 1,965,805 | 6,151 / 54s | 904 | 378 / 13 |
 | A3 | 8 | 1,631 | 6,504 | 1,986,050 | 2,410 / 62s | 651 | 289 / 5 |
+| B1 | 7 | 10,937 | 21,945 | 1,974,830 | 2 / 34s | 10,517 | 5250 / 13 |
 | B2 | 7 | 1,127 | 12,188 | 1,642,796 | 6 / 44s | 955 | 517 / 18 |
 | B3 | 5 | 7,493 | 25,555 | 1,688,395 | 7 / 45s | 19,926 | 6768 / 9 |
 | C1 | 32 | 11,536 | 39,680 | 8,841,216 | — | 806 | 405 / 0 |
+| D2 | 8 | 38 | 294 | 85,371 | 70 / 120s | 851 | 490 / 4 |
 
 Stages distinguish structural revisions from numerical tuning in the CSV. Counts include repeated parameter evaluations. First passes are full development episodes with approximate elapsed times when recoverable. A dash means no verified value. Complexity counts syntax nodes and control-flow constructs. The program size includes the frozen submission. These measures complement behavior and do not establish interpretability.
 
@@ -48,6 +50,9 @@ Stages distinguish structural revisions from numerical tuning in the CSV. Counts
 | A1 | 64/64 | 1.000 [0.943, 1.000] | 0.957 [0.952, 0.961] | 64,000 | 0 | 3.8 |
 | A2 | 64/64 | 1.000 [0.943, 1.000] | 0.896 [0.879, 0.913] | 64,000 | 0 | 4.1 |
 | A3 | 62/64 | 0.969 [0.893, 0.991] | 0.776 [0.728, 0.817] | 64,000 | 0 | 3.7 |
+| B1 | 64/64 | 1.000 [0.943, 1.000] | 0.883 [0.852, 0.911] | 64,000 | 0 | 1.7 |
+| B2 | 64/64 | 1.000 [0.943, 1.000] | 0.943 [0.934, 0.951] | 64,000 | 0 | 1.0 |
+| B3 | 64/64 | 1.000 [0.943, 1.000] | 0.929 [0.912, 0.945] | 64,000 | 0 | 1.7 |
 
 Each line includes a Wilson interval on the pass fraction and a bootstrap interval on mean score. Latency is the median of episode median action times, excluding communication. Pen planning is amortized over commands.
 
@@ -63,7 +68,7 @@ Awaiting frozen runs.
 
 ## Compute and API costs
 
-Final job accounting pending. No incremental API or rented cloud spending. Exact model snapshots, token usage and upstream model charges are unavailable. Initial throughput probes yielded about 33,738 Finger commands per second on one worker, 158,562 on four, and 162–170 on the two DexJoCo tasks per worker. A GPU physics probe reached 102,749 commands per second across 1,024 worlds after compilation. These probe rates exclude policy search and do not predict end-to-end cost.
+Completed jobs consumed 220.8 CPU seconds and 98 allocated GPU seconds. This includes interpreter and scheduling overhead where metered. Allocated GPU time includes idle time. No incremental API or rented cloud spending. Exact model snapshots, token usage and upstream model charges are unavailable. Initial throughput probes yielded about 33,738 Finger commands per second on one worker, 158,562 on four, and 162–170 on the two DexJoCo tasks per worker. A GPU physics probe reached 102,749 commands per second across 1,024 worlds after compilation. These probe rates exclude policy search and do not predict end-to-end cost.
 
 ## Interpretation and limitations
 

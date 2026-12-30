@@ -2,7 +2,7 @@
 
 ## [From-scratch heuristic learning](reports/from_scratch_hl.md)
 
-6 of 15 independent programs frozen and 3 tested. [Development curves](tables/hl_learning.csv). The original calibration track remains separate.
+8 of 15 independent programs frozen and 6 tested. [Development curves](tables/hl_learning.csv). The original calibration track remains separate.
 
 
 ## What survives program distillation?
