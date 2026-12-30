@@ -25,3 +25,10 @@ With available logs, 100 devices and 100 attempts each, a hypothetical $0.05 per
 ![Modeled cost across deployment sizes](figures/cost.png)
 
 The plot assumes no additional failure penalty. The grid also includes a hypothetical $0.001 penalty. Real model prices and performance for rewriting a program or calling a model on each attempt are unknown.
+
+## Subsequent analyses
+
+The ledger above covers the initial study. The following activities are separate.
+
+- 2026-12-30 · [How often does reuse hurt a device?](reports/study-0002.md) · Secondary processing used 0.315 CPU seconds. No model calls or incremental paid API and cloud charges.
+- 2026-12-30 · [What survives a memory swap?](reports/study-0001.md) · Secondary analysis used 0.413 CPU seconds. No new simulator episodes or model calls. Incremental paid API and rented hardware charges were $0.
