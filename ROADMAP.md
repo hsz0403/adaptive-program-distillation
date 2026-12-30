@@ -1,14 +1,22 @@
-# Research roadmap
+# What survives program distillation?
 
-[Advisor briefing](STATUS.md) · [Findings](FINDINGS.md)
+[Advisor briefing](STATUS.md) · [Initial results](RESULTS.md) · [Scientific review](FINDINGS.md)
 
-## Next decisions
+**Revised 30 December 2026 · Draft deadline 8 January 2027**
 
-1. **Measure headroom first.** On new development devices, compare target controllers using nominal reward, saturation and recoverable loss. Require a credible 0.05 recovery opportunity before a new confirmatory study.
-2. **Test what compression discards.** Compare reward-only selection with fidelity-constrained selection at equal source budgets. Report performance against swapped states, tuned fixed settings and classical identification.
-3. **Separate task effects from estimator effects.** Cross the source of calibration records with the estimator family. Keep episode count, simulated time and sensor access matched.
-4. **Check teacher quality before synthesis.** Compare against a constant and classical identification on independent source devices. Test formatting sensitivity. External inference remains unapproved.
-5. **Lock a fresh evaluation.** Decide practical thresholds, sample size and the primary contrast in advance. Retain negative transfer and all failed candidates. Keep the completed study closed.
-6. **Revisit costs only at matched quality.** Measure real execution costs and failure consequences if a deployment setting becomes available.
+The original Finger evaluation is closed. Its weak target sensitivity and failed screens remain part of the record. Evaluate new programs on independent simulated devices. No paid inference or cloud rental is authorized.
 
-These are proposed studies. No physical trials, paid inference or additional hardware purchases are scheduled.
+| Window | Work and decision |
+|---|---|
+| First 24 hours | Screen DexJoCo 1 v1.1 on MuJoCo. Start with tongs and mouse, check four alternative tasks. Distinguish replay, recovery with known calibration and performance on new starts. Stop the initial investigation within one day. |
+| 30–31 December | Re-score existing pools under six fixed rules. Repeat on fresh pools with identical budgets within each comparison. Freeze before independent evaluation. |
+| 30 December–1 January | Run a source-only Codex pilot. Separate direct numerical judgments, an authored estimator and independent program writers with no labels, aligned, shuffled or corrupted labels. Record unavailable usage as unknown. |
+| 1–3 January | Estimate same-device minus random-device reward as the primary endpoint. Include nearest, middle and farthest devices, population mean, reset, tuned fixed and classical identification. Report losses as well as gains. |
+| 4–6 January | Assess novelty against program extraction, system identification, latent adaptation and policy transfer. Revisit cost at comparable quality. Allocate larger studies only if the target has credible recoverable loss. |
+| 7–8 January | Audit experiments, uncertainty and resource ledgers. Assemble a private manuscript with complete ablations, including failed screens. |
+
+## Questions for review
+
+- Does the correct state improve on a population estimate, or does an incompatible state merely cause damage?
+- Can a source reward tie hide information loss? Compare fidelity alone, simple and complexity-penalized mixtures, a fidelity constraint and a Pareto rule with reward alone.
+- Is at least 0.05 normalized target reward recoverable? A replay effect alone cannot justify an autonomous policy claim.

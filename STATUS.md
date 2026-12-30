@@ -1,5 +1,15 @@
 # Advisor briefing
 
+## Current review cycle · 30 December 2026
+
+**Primary endpoint** is now matched memory minus a random other device’s memory. The [revised roadmap](ROADMAP.md) retains the 8 January deadline. The original test remains closed.
+
+**DexJoCo feasibility.** A separate MuJoCo 3.4 environment is installed for DexJoCo 1 v1.1. We retrieved action data and replay initialization for 100 demonstrations in each of six tasks. Tongs and mouse share a 23-component command with 16 finger positions. The first official demonstration succeeded without rendering on both tasks. A single replay says little about robustness or autonomous control. A paired recovery screen is underway.
+
+**Selection and generation.** Reward-only re-scoring reproduced all 12 archived winners. A source-only Codex pilot separates numerical judgments from authored estimators.
+
+### Original study, retained for comparison
+
 **30 December 2026 · Initial simulation study complete · Exploratory evidence**
 
 The main scientific question is whether a frozen program carries **device-specific experience** across goals. The source controller spins a mechanism. The target controller aligns it to a position. Both skills exist before calibration. Only a two-number calibration state crosses the task boundary.
