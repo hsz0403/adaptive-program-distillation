@@ -62,4 +62,4 @@ With comparable quality, let F denote incremental offline cost, S the per-device
 
 ## Heuristic learning
 
-Completed jobs consumed 1,081.3 CPU seconds and 1160 allocated GPU seconds. This includes interpreter and scheduling overhead where metered. Allocated GPU time includes idle time. The 10 closed jobs reserved 5,092 CPU core seconds and 0 jobs ended unsuccessfully. No additional API or cloud purchases. [From-scratch heuristic learning](reports/from_scratch_hl.md)
+Completed jobs consumed 2,735.1 CPU seconds and 1160 allocated GPU seconds. This includes interpreter and scheduling overhead where metered. Allocated GPU time includes idle time. The 13 closed jobs reserved 20,344 CPU core seconds and 0 jobs ended unsuccessfully. No additional API or cloud purchases. [From-scratch heuristic learning](reports/from_scratch_hl.md)
