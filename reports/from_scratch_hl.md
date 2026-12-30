@@ -10,15 +10,15 @@ Can an independent coding model discover the entire high-level policy by interac
 
 ## Results and uncertainty
 
-| Task | Frozen | Per-run cap, time / commands | Dev commands | Selected dev score | Held-out pass rate [95%] | Run range |
-|---|---|---|---|---|---|---|
-| Finger Spin | 3/3 | 240 s / 2M | 5,496,475 | 0.881 | 0.990 [0.974, 1.000] | 0.969–1.000 |
-| Finger Turn Easy | 3/3 | 240 s / 2M | 5,306,021 | 0.923 | 1.000 [1.000, 1.000] | 1.000–1.000 |
-| Dex5-S pen | 1/3 | 330 s / 15M | 8,841,216 | 0.000 | pending | — |
-| DexJoCo tongs | 1/3 | 240 s / 100k | 85,371 | 0.438 | pending | — |
-| DexJoCo mouse | 0/3 | 240 s / 100k | 0 | pending | pending | — |
+| Task | Frozen | Per-run cap, time / commands | Dev commands | Selected dev score | Test score [95%] | Held-out pass rate [95%] | Run range |
+|---|---|---|---|---|---|---|---|
+| Finger Spin | 3/3 | 240 s / 2M | 5,496,475 | 0.881 | 0.876 [0.857, 0.893] | 0.990 [0.974, 1.000] | 0.969–1.000 |
+| Finger Turn Easy | 3/3 | 240 s / 2M | 5,306,021 | 0.923 | 0.918 [0.903, 0.932] | 1.000 [1.000, 1.000] | 1.000–1.000 |
+| Dex5-S pen | 2/3 | 330 s / 15M | 20,047,872 | 0.016 | pending | pending | — |
+| DexJoCo tongs | 1/3 | 240 s / 100k | 85,371 | 0.438 | pending | pending | — |
+| DexJoCo mouse | 1/3 | 240 s / 100k | 12,111 | 1.000 | pending | pending | — |
 
-A and B are Finger Spin and Turn Easy. C is the pen. D and E are tongs and mouse. The development column averages selected versions with reported measurements. Unknown values remain pending until reviewed. Held-out averages give each run equal weight. Paired 95% intervals resample common unseen starts 5,000 times with all programs together. Run ranges show variability across contexts. The intervals condition on the frozen programs.
+A and B are Finger Spin and Turn Easy. C is the pen. D and E are tongs and mouse. The development column averages selected versions with reported measurements. For pen development, the selected version may have been picked from a larger trial bank. Held-out averages give each run equal weight. Paired 95% intervals resample common unseen starts 5,000 times with all programs together. Run ranges show variability across contexts. The intervals condition on the frozen programs. If every outcome is identical, the bootstrap interval collapses. Consult the per-run Wilson intervals below for uncertainty near zero or one.
 
 ## Design and comparison groups
 
@@ -26,7 +26,7 @@ Each independent Codex context receives only one task, a physical model, unscore
 
 **Isolation limits.** The simulator subprocesses run with isolated mounts and networking. Editing tools share an account and are limited by instructions to separate directories. This is a bounded protocol-aligned pilot. There is no claim of fully enforced separation or of reproducing a published score.
 
-**Sample and metrics.** Three fresh contexts are planned per task. Once all three programs for a task are frozen, the independent evaluator creates unseen starts. Finger uses 64 starts per run, mean official reward over 1,000 commands, and an added pilot pass threshold of 0.20. The suite has no native episode pass bit. DexJoCo uses 16 starts and native binary task success. The pen uses 1,024 releases, 100 solver iterations and a 60-second horizon. Its policy gets a single noisy release observation. The pen must touch the hand, avoid the floor and complete ten effective net turns. Pen and DexJoCo scores denote success fractions.
+**Sample and metrics.** The design uses three fresh contexts per task. Once all three programs for a task are frozen, the independent evaluator creates unseen starts. Finger uses 64 starts per run, mean official reward over 1,000 commands, and an added pilot pass threshold of 0.20. The suite has no native episode pass bit. DexJoCo uses 16 starts and native binary task success. The pen uses 1,024 releases, 100 solver iterations and a 60-second horizon. Its policy gets a single noisy release observation. The pen must touch the hand, avoid the floor and complete ten effective net turns. Pen and DexJoCo scores denote success fractions.
 
 ## Discovery process
 
@@ -39,9 +39,17 @@ Each independent Codex context receives only one task, a physical model, unscore
 | B2 | 7 | 1,127 | 12,188 | 1,642,796 | 6 / 44s | 955 | 517 / 18 |
 | B3 | 5 | 7,493 | 25,555 | 1,688,395 | 7 / 45s | 19,926 | 6768 / 9 |
 | C1 | 32 | 11,536 | 39,680 | 8,841,216 | — | 806 | 405 / 0 |
+| C2 | 8 | 15,329 | 44,032 | 11,206,656 | 43,582 / 313.64s | 1,079 | 501 / 0 |
 | D2 | 8 | 38 | 294 | 85,371 | 70 / 120s | 851 | 490 / 4 |
+| E3 | 3 | 3 | 35 | 12,111 | 9 / 75s | 555 | 262 / 5 |
 
-Stages distinguish structural revisions from numerical tuning in the CSV. Counts include repeated parameter evaluations. First passes are full development episodes with approximate elapsed times when recoverable. A dash means no verified value. Complexity counts syntax nodes and control-flow constructs. The program size includes the frozen submission. These measures complement behavior and do not establish interpretability.
+Stages distinguish structural revisions from numerical tuning in the CSV. Counts include repeated parameter evaluations. First passes use the first recorded episode meeting the criterion, including any required hold, with approximate discovery time. Rollout order includes short probes and imposes an index order within concurrent batches. A dash means no verified value. Complexity counts syntax nodes and control-flow constructs. The program size includes the frozen submission. These measures complement behavior and do not establish interpretability.
+
+[Discovery times and workload](../tables/hl_discovery.csv) give the first recorded stages averaging at least 0.20, 0.50 and 0.90 on the agent’s own development samples. Blank means unobserved. Times include agent work up to that stage, except that C1 reported allocated seconds per batch member and has no cumulative time estimates. Execution wall time sums all submitted processes including analysis. Stages and candidate evaluations differ because a single revision can test many parameter settings. The development logs use agent classifications and different sample sizes and horizons.
+
+![Learning curves on matched starts](../figures/hl_learning.png)
+
+[Matched version scores and changes](../tables/hl_versions.csv) come from 40 archived Finger policies replayed after freeze on 16 additional starts per task. No solver saw these measurements. Across 23 structural changes, 17 improved mean reward, with median change +0.1045. Across 11 tuning changes, eight improved it, with median change +0.0202. The biggest positive change was a tuning step. Some new structures lost nearly all prior reward. Search stages, starting scores and computation vary, so these are descriptive associations. Each change has a paired bootstrap interval in the table.
 
 ## Independent test
 
@@ -54,21 +62,23 @@ Stages distinguish structural revisions from numerical tuning in the CSV. Counts
 | B2 | 64/64 | 1.000 [0.943, 1.000] | 0.943 [0.934, 0.951] | 64,000 | 0 | 1.0 |
 | B3 | 64/64 | 1.000 [0.943, 1.000] | 0.929 [0.912, 0.945] | 64,000 | 0 | 1.7 |
 
-Each line includes a Wilson interval on the pass fraction and a bootstrap interval on mean score. Latency is the median of episode median action times, excluding communication. Pen planning is amortized over commands.
+[Aggregate test metrics](../tables/hl_test.csv) include the command counts and any excursions beyond declared action limits. Each line includes a Wilson interval on the pass fraction and a bootstrap interval on mean score. Latency is the median of episode median action times, excluding communication. Pen planning is amortized over commands.
 
 ## DexJoCo milestones
 
 Awaiting frozen runs.
 
-The native wrist and finger interface retains its built-in actuator servo. Controllers receive only the headless 23-element robot observation. No demonstration replay or object truth enters the policy. A hand geom center within 10 cm of the object counts as near. Grasp is a proxy requiring simultaneous contact by two digits and 2 cm of lift, with 25 consecutive frames for stability. Displacement uses 2 cm horizontally. Function is one tongs cycle or a latched click. Only the official criterion counts as full success. Milestones are separate events, not a mandatory sequence.
+The native wrist and finger interface retains its built-in actuator servo. Controllers receive only the headless 23-element robot observation. No demonstration replay or object truth enters the policy. A hand geom center within 10 cm of the object counts as near. Grasp is a proxy requiring simultaneous contact by two digits and 2 cm of lift, with 25 consecutive frames for stability. Displacement uses 2 cm horizontally. Function is one tongs cycle or a latched click. Only the official criterion counts as full success. A task may skip milestones. Tongs require three squeeze cycles and 30 successive steps at or above the lift threshold. Mouse requires a button press on the pad and ten consecutive qualifying steps.
 
 ## Pen diagnostics
 
 Awaiting frozen runs.
 
+Every 5 ms the evaluator adds the vertical component of the cross product of consecutive unit pen axes. The absolute signed sum divided by 2π gives effective turns. Failed drops stop accruing credit at floor contact. Late activity means at least half an effective turn in the final five seconds while still off the floor and free of physics errors. This diagnostic alone cannot establish continuous full revolutions.
+
 ## Compute and API costs
 
-Completed jobs consumed 220.8 CPU seconds and 98 allocated GPU seconds. This includes interpreter and scheduling overhead where metered. Allocated GPU time includes idle time. No incremental API or rented cloud spending. Exact model snapshots, token usage and upstream model charges are unavailable. Initial throughput probes yielded about 33,738 Finger commands per second on one worker, 158,562 on four, and 162–170 on the two DexJoCo tasks per worker. A GPU physics probe reached 102,749 commands per second across 1,024 worlds after compilation. These probe rates exclude policy search and do not predict end-to-end cost.
+Completed jobs consumed 305.8 CPU seconds and 98 allocated GPU seconds. This includes interpreter and scheduling overhead where metered. Allocated GPU time includes idle time. The 9 closed jobs reserved 844 CPU core seconds and 0 jobs ended unsuccessfully. No incremental API or rented cloud spending. Exact model snapshots, token usage and upstream model charges are unavailable. Initial throughput probes yielded about 33,738 Finger commands per second on one worker, 158,562 on four, and 162–170 on the two DexJoCo tasks per worker. A GPU physics probe reached 102,749 commands per second across 1,024 worlds after compilation. These probe rates exclude policy search and do not predict end-to-end cost.
 
 ## Interpretation and limitations
 
