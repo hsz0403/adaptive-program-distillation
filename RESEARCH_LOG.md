@@ -12,3 +12,5 @@
 6. Tested a small local teacher separately after the held-out evaluation. Its valid first-round answers all copied the example. A revised prompt also failed to beat a constant. No candidate was sent back to the held-out study.
 
 ## Subsequent updates
+
+- 2026-12-30 · [What survives a memory swap?](reports/study-0001.md) · On the primary turn task, the difference in matching effects between classical identification and the student was +0.0286 [+0.0148, +0.0437].

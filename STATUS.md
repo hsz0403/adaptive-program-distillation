@@ -32,3 +32,5 @@ The main scientific question is whether a frozen program carries **device-specif
 [Proposed experiments](ROADMAP.md) · [Methods and limits](FINDINGS.md) · [Milestones](RESEARCH_LOG.md) · [Compute ledger](COSTS.md)
 
 ## Subsequent evidence
+
+- 2026-12-30 · [What survives a memory swap?](reports/study-0001.md) · On the primary turn task, the difference in matching effects between classical identification and the student was +0.0286 [+0.0148, +0.0437].

@@ -16,3 +16,5 @@
 The primary Finger comparison uses the first synthesis batch. The remaining batches describe sensitivity to search randomness. A calibration episode supplies history. A test episode measures a cloned, frozen state. No test score enters calibration.
 
 ## Subsequent experiments
+
+- 2026-12-30 · [What survives a memory swap?](reports/study-0001.md) · On the primary turn task, the difference in matching effects between classical identification and the student was +0.0286 [+0.0148, +0.0437].

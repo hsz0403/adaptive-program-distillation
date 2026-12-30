@@ -39,3 +39,5 @@ Mean per-step reward on a 0 to 1 scale. Positive contrasts favor the first match
 - [Puck outcomes](tables/puck.csv). Differences compare correct state with the named control.
 
 ## Subsequent results
+
+- 2026-12-30 · [What survives a memory swap?](reports/study-0001.md) · On the primary turn task, the difference in matching effects between classical identification and the student was +0.0286 [+0.0148, +0.0437].
