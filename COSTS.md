@@ -274,6 +274,10 @@ Six further recurring searches used 1,095.13 recorded CPU seconds in 12,246 allo
 
 The 128-layout analysis used 1,267,711 primary commands, 27,837 for a second driver, 35,117 for a finer contact audit and 27,837 for separate command comparisons. The pilot with changed commands used another 214,768 plus 26,452 replayed commands. Together these cost 5,252.95 measured CPU seconds and 5,891 allocated core seconds. All 90 first-start pilot histories reproduced in the second driver. These are evaluation costs using frozen files. No GPU or new paid model services. The new 128-start projection of 1,537 seconds on 16 cores is a planning estimate for the simulation stage only.
 
+### Calibrating at launch
+
+The completed pilot used 327,688 simulator actions including preparation and a further 46,801 in an independent driver. Including the unsuccessful launch and subsequent checks, scheduler records give 1,257.53 CPU seconds and 1,588 reserved core seconds. Unrecorded partial actions before the first logging exception are unknown. No additional paid inference or GPU use. The next simulation stage projects 2,372 seconds with 20 CPU cores including a reserve for slower execution. This is a planning figure.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

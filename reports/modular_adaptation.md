@@ -1089,3 +1089,34 @@ The slow standalone case exceeded the 50-command pilot threshold. Under commitme
 If this intervention helps, can an executable motor reproduce that benefit without access to a second version of the world? The more immediate review question is whether changing a prefix tests a meaningful aspect of feedback when the downstream controller remembers proposing different commands.
 
 [Pilot success](../tables/x24_contact_action_pilot_cells.csv) · [Effects](../tables/x24_contact_action_pilot_effects.csv) · [Response times](../tables/x24_contact_action_pilot_timing.csv) · [Costs](../COSTS.md)
+
+## How much calibration has to persist?
+
+A fresh pilot asked whether D4 needs an entire earlier episode to handle finger offsets of different signs. We compared a 350-command prior measurement with short measurements charged inside the ordinary 1,000-command job. This is a researcher-designed classical control baseline. It knows the affected actuator channels. D4 itself is frozen, starts from its actual pose and receives only ordinary robot observations. No state, time or motion is restored after the probe.
+
+Twelve new development devices formed six exchange pairs. On each device we tested a common offset, opposing signs across digits and opposing signs within each digit. The absolute per-axis magnitude was held constant across laws for each device. The primary pilot summary pools the two heterogeneous laws equally. Each condition had 24 jobs sharing six clusters. The prior estimate used the last 70 measurements **before** the final support commands. The earlier sign-pattern screen used post-command measurements. This small timing difference matters for exact reproduction. The short estimate used the latest five readings after a preamble. We tested one value per channel and one shared value. All versions at a given duration received identical preambles. We verified zero finger contact with the tool during the mixed-law preambles.
+
+| Startup cost and correction | Completed | Mean capped commands | Mean error, rad |
+|---|---:|---:|---:|
+| No measurement | 9/24 | 710.67 | .05506 |
+| Prior record, released immediately | 23/24 | 261.25 | .00678 |
+| Exchanged prior record | 14/24 | 550.00 | .06458 |
+| True offsets available | 21/24 | 324.96 | 0 |
+| 8 current commands, separate estimates | 5/24 | 839.88 | .03656 |
+| 16 current commands, separate estimates | 22/24 | 308.08 | .00644 |
+| 32 current commands, separate estimates | 23/24 | 292.08 | .00677 |
+| 32 commands, no correction | 8/24 | 753.83 | .05506 |
+| 32 commands, shared estimate | 9/24 | 722.79 | .05547 |
+| 32 commands, prior record | 21/24 | 353.50 | .00678 |
+
+The table gives the average within-job RMS offset error. The separate estimates after 32 commands improved on the identical uncorrected wait by 62.5 points [41.7, 79.2] and on a single estimate by 58.3 [37.5, 79.2]. At eight commands all 24 trials reached a first pinch and elevation, yet only five completed three closures. Shortening calibration can damage the intended task even when a recognizable grasp survives. True offsets also failed to guarantee success. The diagnostic has no optimality guarantee.
+
+The 32-command option won the development rule on the two heterogeneous laws. Relative to it, using an existing own record immediately changed no completion outcome and saved 30.83 commands [27.54, 32.88] per job. That timing estimate omits the prior support. At these point estimates 12 repeat jobs would repay 350 setup commands if timing and success held and prior work had no value. These are selected, pointwise 95% intervals over only six pairs. A zero empirical difference is particularly uninformative in so few clusters. Longer calibration with the same physical wait even produced two additional failures. This deserves independent testing.
+
+### Confirmation before drawing new devices
+
+Commitment `f6d8cdae3505e6d4` fixes 128 fresh devices in 64 pairs, two fresh task starts per device, all three sign laws, 384 charged supports and 12,288 readouts. Test prior versus current calibration with and without matching the 32-command wait, then separate current estimates versus no correction and versus a common estimate with that same wait. Compare completion and failure-capped actions, for eight tests. Require a sign-consistent 99.375% whole-pair interval and at least five points or 20 commands, respectively. Use 50,000 shared draws and show conservative bounded limits. Include all other probe lengths and the common law as secondary. Reconstruct all assignments on three fixed pairs with an independent driver. No program changes or secondary selection. The projected simultaneous half-width can reach ten points on success and 77 commands on time. A null result would leave smaller effects open.
+
+A logging failure stopped the first pilot launch. We checked equality of the replacement development bank and preserved the original controller. An independent audit subsequently found a difference of less than one millionth of a command from serializing a standard deviation. Repeating that audit at the exact export precision verified all 64 rows and 96 contrasts. The independent physics driver reproduced all 96 designated readouts and six supports. A review question is whether a previous job should receive productive credit when comparing preparation with measurement at startup.
+
+[All pilot cells](../tables/x24_cold_pilot_cells.csv) · [All differences](../tables/x24_cold_pilot_effects.csv) · [Costs](../COSTS.md)

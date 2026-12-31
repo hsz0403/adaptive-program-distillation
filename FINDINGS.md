@@ -242,6 +242,10 @@ Making numerical search outputs legal did not make the continued choices useful.
 
 In the [new contact study](reports/modular_adaptation.md), reducing mean peak overlap by 4.70 mm cost 1.37 percentage points. Increasing overlap did not guarantee success. Almost nine in ten failures under the slowest contact response came from two standalone programs. Even an ordinary grasp could leave the tool unable to complete the required closures.
 
+### The cost of replacing a stored calibration
+
+After 32 current measurements, separate corrections reached 23 of 24 heterogeneous-offset completions in the [development pilot](reports/modular_adaptation.md). Applying a common estimate on the identical launch gave 9 of 24. At eight measurements the separate correction scored 5 of 24. An insufficiently settled measurement can be worse than the original uncorrected motion.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -455,3 +455,7 @@ The [device and timing experiment](modular_adaptation.md) supports a complementa
 ### Does contact geometry undermine the motor result?
 
 The [physical intervention](modular_adaptation.md) weakened the strongest version of this concern. Completion for the eight hour-long discoveries remained 98.44% when mean peak overlap fell by 62%. The slowest response exposed real differences within the roster, particularly in producing three closures. Overlap varied together with other forces, and even the fastest model still permits overlap. Hardware safety remains unresolved. In the early-command pilot the most interesting contrast favored replacing live commands with unavailable reference commands. A larger paired study will test both signs. Should the paper present the contact evidence as a simulator robustness check or require calibration against measured materials first?
+
+### How short can a calibration be?
+
+The [pilot](modular_adaptation.md) found a large effect from allowing separate estimates on different actuators. The strongest probe was also selected for high development success. A realistic assessment has to count the 350-command support as an alternative use of time, test the selected probe independently and check the cost of a cold probe with no correction. A plateau in completion can conceal value in latency, while faster production can hide a large startup cost.

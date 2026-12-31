@@ -4,6 +4,10 @@
 
 **[Twelve-hour scientific assessment](reports/scientific_review.md)** · [Main results](RESULTS.md) · [Next experiments](ROADMAP.md) · [Measured cost](COSTS.md)
 
+**Current work.** Independent searches on recurring starts and the 128-device sign-pattern test continue. The paired command intervention has a public protocol. A new 128-device experiment will compare short measurements with prior calibration. The separate 11-task study remains queued for its own window after the adaptive campaign.
+
+**Pilot evidence on the value of waiting.** With heterogeneous finger offsets, a 32-action measurement completed the same 23/24 cases as an earlier 350-action calibration. Just eight actions gave 5/24 despite first pinch and elevation on every trial. These are six exchange pairs. [Calibration pilot and independent design](reports/modular_adaptation.md)
+
 An hour of search produced competent standalone controllers on both tasks. Correct records added under one point over reset in all four final groups. In three groups a wrong record cost over 75 points. The same controller can use a record extensively and still do nearly as well without it.
 
 ![The difference between sensitivity to a wrong record and benefit over reset](figures/x24_interim_memory.png)
@@ -38,7 +42,7 @@ The startup effect replicated on new devices. Short jobs under changing dynamics
 
 **Most tongs completions survived a large reduction in simulated overlap.** On 128 fresh starts shared by eight frozen controllers, faster contact response reduced mean peak finger–tool overlap from 7.55 to 2.85 mm. Completion fell from 1,022 to 1,008 of 1,024. Slower response cost 9.08 points [7.13, 11.04]. Two files accounted for 85 of its 95 failures. [Contact study](reports/modular_adaptation.md) · [Figure](figures/x24_compliance.png)
 
-**Current work.** Recurring-start discovery and the independent sign-pattern experiment continue. The next contact experiment will measure whether early command changes help. Numerical-search and short startup measurements are in analysis. The separate 11-task study remains pending.
+
 
 **For advisor review.** Should evidence for learning require an advantage over the first encounter with *each* distinct start? Should we assess a typical search or the outcome of a development tournament? Our proposed tests separate these objectives.
 

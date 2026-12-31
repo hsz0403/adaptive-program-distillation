@@ -1,5 +1,9 @@
 # Can a frozen robot program keep learning?
 
+### Calibration within the task horizon
+
+A [fresh development study](modular_adaptation.md) identified a short classical alternative to full-episode preparation for a competent inherited motor. The independent comparison is committed for 128 devices.
+
 ### New physical check
 
 A [128-layout contact study](modular_adaptation.md) preserved most tongs success at substantially reduced overlap. The next intervention tests whether the response to contact helps or hinders task completion.

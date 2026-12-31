@@ -2,6 +2,8 @@
 
 ## Current findings
 
+**Pilot evidence on the value of waiting.** With heterogeneous finger offsets, a 32-action measurement completed the same 23/24 cases as an earlier 350-action calibration. Just eight actions gave 5/24 despite first pinch and elevation on every trial. These are six exchange pairs. [Calibration pilot and independent design](reports/modular_adaptation.md)
+
 **Most tongs completions survived a large reduction in simulated overlap.** On 128 fresh starts shared by eight frozen controllers, faster contact response reduced mean peak finger–tool overlap from 7.55 to 2.85 mm. Completion fell from 1,022 to 1,008 of 1,024. Slower response cost 9.08 points [7.13, 11.04]. Two files accounted for 85 of its 95 failures. [Contact study](reports/modular_adaptation.md) · [Figure](figures/x24_compliance.png)
 
 **A familiar device can look easier even when carrying memory costs work.** Across 256 fresh Spin triples, ten standalone short-job programs gained 10.13 points on return versus a different history. Clearing memory at both jobs earned 6.17 more points across switch and return together. Three of four groups passed the primary rule. Only one passed both sensitivity checks. [Return study](reports/continual_adaptation.md) · [Figure](figures/x24_switch_replication.png)

@@ -258,6 +258,10 @@ Verified the short-switch replication across all 60 deadline searches and 256 in
 
 Completed the planned 128-layout sensitivity study, independent command checks and the stage and tail audit. A separate eight-start intervention met the cost criterion in one of four comparisons. We recorded its independent follow-up before drawing new layouts. A static filter flagged an intermediate fixed controller's dormant diagnostic. A separate compiled control-flow check established that the deployed interface cannot reach the output call. We verified rejection of modified bytes and kept the original submission. No evaluation scores were consulted.
 
+### December 31 · Short measurements before grasp
+
+A 12-device calibration pilot and its two independent checks finished. We retained an initial logging failure and a later precision mismatch. The developmental choice of 32 startup commands is locked for an independent test of measurements under heterogeneous offsets. The separate early command substitution experiment received its own independent release.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
