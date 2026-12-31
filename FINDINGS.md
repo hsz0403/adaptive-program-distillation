@@ -48,6 +48,8 @@ Completed work and information available when selecting a program differ. In 13 
 
 Keeping records improved short-horizon work over restarting cold, but clearing every five jobs gave similar average scores. A missed deadline can also leave a stale record in place. [Evidence and failure counts](reports/continual_adaptation.md)
 
+Extending a job by 40 actions helped two selected controllers repair their records after a remount. A precisely timed cold calibration remained competitive. One separate numerical search gained little over its own unchanged five-minute starting point. [Timing](reports/startup_memory.md) · [Search controls](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

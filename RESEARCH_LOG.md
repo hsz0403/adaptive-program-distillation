@@ -52,6 +52,8 @@ All 20 explicit one-minute solvers produced an eligible archive. We compared the
 
 All histories in the 24-device development comparison passed verification. Two persistent failure patterns motivated a study of interrupted reacquisition. We also specified a one-time handoff comparison before sampling. A literature update documents earlier neural state transplants and autonomous robot discovery scaling.
 
+The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repeated readouts. A new evaluation will test whether using an observed warning to trigger recovery beats the same number of untimed interventions. A richer fixed structure improved the numerical control on a single search path.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -107,3 +107,17 @@ These are separate medians of five searches per column and row. In 6 of 20 expli
 The explicit one-minute group used 2,422,622 commands in 87 requests. One final request timed out with 3,788 commands charged. It was still active when the solver signed off. That leaves 2,418,834 commands in requests completed by the deadline and 2,248,295 before selection. The 16 new searches within this group shared six allocations, using 236.5 CPU seconds and 3,626 allocated core-seconds. The four earlier attempts shared allocations already counted. No GPU or additional paid API service was used. Per-agent inference cost and token counts are unavailable.
 
 This descriptive timing comparison uses exact archived counts for the selected sessions. The five-minute agents had a larger total command budget and no one-minute command cap. Advertised time, scheduling, search strategy and interaction volume may all differ. The first-minute archives do not establish comparable competence. The sealed numerical comparison still matches commands completed between deadlines. A question for review is whether a second comparison should match commands available at the selected submission. [All 40 timings](../tables/x24_first_minute.csv) · [Discovery denominators](../tables/x24_discovery.csv) · [Activity](../tables/x24_effort.csv)
+
+## Can changing the starting structure rescue numerical search?
+
+In a single Spin discovery trajectory, the one-minute program had three eligible numerical constants and never used sensor feedback. The five-minute program had 19 eligible constants and could act on observations and memory. We repeated the fixed-structure numerical continuation from this later point. Each branch received the interaction ceiling corresponding to the commands the agent completed after that branch point. We compared all choices on the identical 12 development devices, in six matched pairs with two fresh starts, following one support. The numerical search saw its own separate development cases.
+
+| After one support | Minute 5 | Minute 15 | Minute 30 | Minute 60 |
+|---|---:|---:|---:|---:|
+| Agent can revise structure and numbers | .467 | .965 | .975 | .979 |
+| Tune numbers from minute 1 | .143 | .141 | .140 | .177 |
+| Tune numbers from minute 5 | .467 | .355 | .403 | .478 |
+
+The later branch gained .302 [.278, .327] over the earlier numerical branch at the final deadline. It gained only .011 [−.006, .029] over leaving the five-minute selection unchanged, while the continuing agent gained .512 [.498, .526]. Yet the final gain from memory over reset was just .007 for the agent and .004 for the later numerical branch. Pointwise 95% intervals resample device pairs, conditional on this single path. The experiment demonstrates sensitivity to what is held fixed. The agent could also change its search objective, test suite and proposal distribution. These results do not isolate the contribution of structure or establish a scaling law.
+
+The later continuation used 21,711,000 of 21,711,126 available commands in 7,237 evaluations, with 5,788 distinct proposals and zero invalid proposals. Matched evaluation added 529,000 commands. These additional jobs used 1,532 CPU seconds and 1,606 allocated core-seconds. No GPU or additional paid API use. Total agent inference cost remains unavailable. [All arms](../tables/x24_late.csv) · [Paired effects](../tables/x24_late_contrasts.csv) · [Search effort](../tables/x24_late_cost.csv)

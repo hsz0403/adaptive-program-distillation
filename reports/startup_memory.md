@@ -159,3 +159,41 @@ Shorter supports, including 65 versus 66, are mechanistic diagnostics. We will c
 We tested the evaluation pipeline on eight development devices and three fresh starts each. It used six previously available five-minute programs, the original case and the historical motor. The independent implementation reproduced all six effect estimates. All 120 support-prefix comparisons passed. The audit checked 720 repeated memory conditions, including 40 explicit readout replays. The study ran 712 physical episodes and 559,768 commands, with no invalid action, in 19.8 CPU seconds and 49 allocated core-seconds. No GPU or extra paid API use.
 
 The first-50 reward difference relative to reset was .172 for the two standalone development programs and .062 for the two modules. The adjusted development bootstrap ranges were [.095, .363] and [−.027, .148]. These coarse estimates use only 500 resamples, four device pairs and two searches per group. Extreme quantiles cannot support a claim here. This checks measurement of first-50 reward, stability, action equality, memory changes and preparation costs. The independent hour-budget programs and devices are separate.
+
+## What if the job ends while a record is being repaired?
+
+In the repeated short-job study, two programs sometimes stayed below .20 reward for ten consecutive jobs. For X46 we kept all ten adaptive programs and followed those two selected cases on 48 new development devices. After five 500-action supports, we remounted the device with changed offsets and gain, or left it unchanged. We varied only the duration available for the next update. The two subsequent non-updating readouts always lasted 100 actions. We checked 8,640 matched prefixes and replayed 960 repeated readout conditions. All agreed.
+
+![Matched support duration and subsequent work](../figures/x24_interrupted.png)
+
+| After the remount | Standalone 2 | Module 4 |
+|---|---:|---:|
+| Changed record at 100 actions | 0/48 | 5/48 |
+| Changed record at 140 actions | 22/48 | 46/48 |
+| Next-job reward after 100 | .154 | .139 |
+| Next-job reward after 140 | .363 | .444 |
+| Paired difference | +.209 [.140, .284] | +.305 [.244, .363] |
+| Identical extension without remount | +.004 [−.009, .019] | −.002 [−.024, .022] |
+| Recalibrate cold for 100 actions at the remount | .483 | .453 |
+
+Intervals are pointwise 95% from 10,000 whole-device resamples with both starts together. All the measured improvement in these two cases came from devices where the earlier record survived at 100 and was replaced by 140. Mean error in the two stored angle corrections fell from .348 to .162 radians and .305 to .024. We verified their meaning for these programs only. This supports a timing explanation for the selected failures. The 40 extra commands incur costs. Starting cold at exactly the event remained stronger in the standalone case and was statistically unresolved for the module. The event's timing is hidden in deployment.
+
+In a researcher-designed control we allowed the extension only when fewer than 20 of 100 measured speeds reached the task threshold. Mean preparation cost was then 126.7 and 135.8 actions, with subsequent reward .363 and .438. Clearing the record on that same warning also helped after a remount, but cost .032 [.007, .061] and .040 [.008, .077] on unchanged devices. Across the eight remaining controllers the benefit of always extending varied from zero to .156. The two selected cases should not be treated as typical.
+
+The intervention used 20,794 simulated episodes, 3,639,400 commands, 161 CPU seconds and 224 allocated core-seconds. All policies ran without model calls. No GPU or additional paid service. [All 10 programs](../tables/x24_interrupt_windows.csv) · [Paired contrasts](../tables/x24_interrupt_effects.csv) · [When a record changed](../tables/x24_interrupt_delay.csv)
+
+## X47 prospective short deployments and fallback timing
+
+We fixed **128 independent devices in 64 pairs** before sampling. This separate stress test keeps all five stream-trained searches for each of standalone, modular and fixed control. They originally expected 500-action supports. All actual deployments here last 50 jobs. The short, hard limit is 100 actions. We compare the full program with cold restart, freezing after one job, matched-time peer exchange and the mean fixed controller. The main outcome is the fraction of all commands rewarded, averaged equally over gradual drift and remount with changing gain. Include noisy stationary devices to check false alarms. Also compare clearing every five jobs, classical calibration each job and informed correction.
+
+We independently test two **researcher-designed** fallback rules on these same programs. One clears the next record on the low-speed warning. The other allows 40 more commands in the current job, only for settings with flexible deadlines. Each gets a timing control with its own realized decisions shifted cyclically by a random nonzero amount and replayed from a cold start. This offline diagnostic matches counts and command exposure. For clearance, compare against both the unmodified program and the shifted schedule. For extensions compare against the shifted schedule and against always using 140 actions. Charge every command and report reward in the first 100 separately.
+
+Each role contributes eight contrasts. Use 50,000 whole-pair and whole-search bootstrap draws, with two-sided 99.6875% intervals for 16 comparisons. A practical effect requires an improvement above .01 and a positive lower bound. Require all four autonomous contrasts, or both clearance contrasts, for their respective claims. An extension timing effect requires beating the shifted schedule. Superiority to always-long jobs is a separate test.
+
+The four-device pilot generated 64,800 logical episodes and reproduced both intervention trajectories in 12,000 separate fixed-duration replays. It used 6,608,740 simulator commands, 204 CPU seconds and 254 allocated core-seconds without GPUs or paid API calls. The largest adjusted device-only half-width projected from two pairs was .00714 at 128 devices. This was below the .02 expansion rule and cannot quantify search variability. The projected main run takes 7.6 minutes on 20 cores with a 25% margin, excluding queue and analysis time.
+
+| Pre-draw commitment | SHA-256 |
+|---|---|
+| Original archived programs | `2fbe8b2caa3c2c0abd60bbadfa95ce9e0429154c1db311d84f30b41c21a08ab7` |
+| Measurement | `b6037d62e1460d806122dcd2ececdb1580cb6c36f7f5a52725e22d56cf943ef3` |
+| Statistics | `d3cd20a087ba4cae434fd8ecb596f78fbcdde8f285ada3983bcbffb8ab0eed3d` |

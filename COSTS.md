@@ -50,6 +50,8 @@ Six further allocations for 16 short attempts used 236.5 CPU seconds and 3,626 a
 
 The history intervention on 24 development devices used 126,626,700 commands including independent replays. Its worker and both development analyses used 4,333 CPU seconds. A separate single-handoff pilot cost 419 CPU seconds. [Accounting](reports/continual_adaptation.md)
 
+The later numerical branch with paired review used 1,532 CPU seconds. The interrupted-recovery study and short deployment pilot used 161 and 204 CPU seconds. The latter verified the original end-of-job state against separate fixed-length replays. No model costs were imputed.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

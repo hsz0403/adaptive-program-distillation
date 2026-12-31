@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Latest mechanism test.** A matched experiment on 48 development devices found that a job can end before two selected controllers replace a stale record. In a separate one-path comparison, tuning a later program structure helped but did little better than keeping it unchanged. [Next-job figure](figures/x24_interrupted.png) · [Short-deadline protocol](reports/startup_memory.md) · [Numerical branches](reports/hl_scaling.md)
+
 **Latest development result.** Shorter jobs increased the mean benefit of memory over reset on 24 new devices. Clearing memory every five jobs performed similarly to keeping all history. Two programs sometimes stayed below 20% reward for ten jobs after a change. [Chart](figures/x24_depth.png) · [Evidence and new handoff protocol](reports/continual_adaptation.md) · [Updated novelty review](reports/literature_review.md)
 
 **Latest discovery audit.** The first-minute audit covers 40 independent searches. In 13, most simulator commands completed after the selected submission. The continual comparison has been submitted and the two new history checks are separate diagnostics. [Timing figure](figures/x24_first_minute.png) · [Evidence and caveats](reports/hl_scaling.md)

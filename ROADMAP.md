@@ -34,6 +34,8 @@ Check how much of the online difference comes from the first 100 actions. On sep
 
 Test the consequences of a one-time wrong record on 256 new devices. Check whether the timing of reacquisition explains repeated failures at short deadlines. Report the independently specified 128-device continual estimates before making deployment claims.
 
+Run the separate short-deadline test on 128 new devices. Distinguish the value of a program's continued updating from two supervisory interventions, one under fixed deadlines and one that spends additional time. Complete the independent paired scaling panels.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

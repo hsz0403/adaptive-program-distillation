@@ -50,6 +50,8 @@ Twenty dedicated one-minute sessions submitted on time. For short tongs searches
 
 With a change and return in offsets and motor strength, shortening jobs from 500 to 100 actions increased the full-history advantage over reset by .040 [.005, .078] for standalone and .029 [.011, .050] for inherited modules. This development study used 24 devices, five independent searches per group and pointwise intervals. [All comparisons](reports/continual_adaptation.md)
 
+With a matched remount, giving two selected programs 140 instead of 100 actions improved the next short job by .209 [.140, .284] and .305 [.244, .363]. Gains on unchanged devices were near zero. [All 10 programs and caveats](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
