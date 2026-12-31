@@ -1,5 +1,48 @@
 # Discovery time and reliability
 
+## Spin discovery improves control much more than retention
+
+![Held-out Spin by search deadline and controller inheritance](../figures/x24_scale_a_curves.png)
+
+**Question.** Does time to change a program's structure buy better control or better use of past experience? X21A compares all 30 Spin attempts, five per combination of advertised deadline (1, 5 or 60 minutes) and scope (standalone S or a module M with the frozen A4 motor). The ten hour-long trajectories supply correlated checkpoints. Separate numerical continuations start at minute one with the agent's subsequent command ceiling. They use a researcher-designed objective and search. This comparison cannot isolate structure from objective choice, debugging, strategy or interactions actually consumed.
+
+**Independent test.** Each of five replication indices shares 128 new devices across versions. Two hidden angle shifts per device are uniform within ±.35 radians. Two nominal starts, one 500-action support and two fresh shifted starts per memory condition measure the fraction of 1,000 actions attaining the Spin velocity criterion. Programs never update between readouts. Adjacent devices exchange state. An absent version scores zero. Of 130 version opportunities, five numerical entries were unavailable across two stopped searches. Checks accounted for 16,000 available device-version assignments and 123,869,000 simulated commands. Charging a failed support against the downstream score left every primary difference unchanged.
+
+| Mean after support | 1 min | 5 min | 15 min | 30 min | 60 min |
+|---|---:|---:|---:|---:|---:|
+| Standalone, hour trajectory | .116 | .705 | .962 | .974 | .980 |
+| Standalone meeting .80 | 0/5 | 2/5 | 5/5 | 5/5 | 5/5 |
+| With motor, hour trajectory | .929 | .939 | .965 | .969 | .971 |
+| With motor meeting .80 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| Standalone, advertised short deadline | .163 | .923 | | | |
+| With motor, advertised short deadline | .924 | .946 | | | |
+
+The five-minute standalone checkpoint lagged the explicitly short attempts by .218 [.055, .382]. Every paired index favored the short attempt. Search timing and the available strategies differed, so this association warrants a randomized resource comparison. The last 45 minutes added .0180 [.0102, .0278] standalone and .0068 [.0052, .0084] with A4. At sixty minutes the median, best and sample standard deviation were .9810, .9826, .0021 standalone and .9713, .9749, .0029 with A4.
+
+| One-hour advantage after support | Mean | Whole path interval | Device interval conditional on paths |
+|---|---:|---:|---:|
+| S over own first minute | +.8643 | [.8035, .9508] | [.8559, .8726] |
+| S over numerical continuation | +.8102 | [.7546, .8968] | [.8047, .8158] |
+| M over own first minute | +.0422 | [.0361, .0485] | [.0385, .0460] |
+| M over numerical continuation | +.4211 | [.0386, .9692] | [.4181, .4243] |
+
+**Uncertainty.** The four primary rows use 50,000 bootstrap draws and 99.375% intervals for eight comparisons across two tasks. Resample whole indices or complete exchange pairs within index. All four improve on all five paths. Only the third misses the .05 practical threshold. The smallest attainable two-sided whole-path sign-flip probability is .0625, observed in each row. Five discoveries give weak population inference even when the bootstrap excludes zero. Other intervals are descriptive pointwise 95%.
+
+**Failure concentration.** Numerical controls averaged .1701 and .5502. In M, one stopped branch scores zero, and one available branch fell from .9314 at minute 30 to .0023 at minute 60. Carrying a valid saved file forward or falling back to minute one reduces the M difference to .2354 [.0402, .6036]. Objective failure, drift and invalid commands need separate investigation. No failed branch was removed.
+
+| Terminal performance | Nominal | Reset | Retain | Peer | Retain minus reset | Retain minus peer |
+|---|---:|---:|---:|---:|---:|---:|
+| S | .9745 | .9746 | .9803 | .1811 | +.0057 [.0031, .0080] | +.7992 [.6744, .8839] |
+| M | .9682 | .9684 | .9713 | .2078 | +.0029 [.0014, .0045] | +.7635 [.7086, .8184] |
+
+Memory changed at least one action on every paired terminal job. The first action changed beyond tolerance on 75.6% and 53.4%. Scores improved over reset on 78.4% and 55.9% of starts and deteriorated on 9.8% and 27.4%. Over the last half hour, action sequences changed on 86.2% and 76.6% of starts. The new version improved 64.2% and 33.0%, and harmed 8.6% and 15.4%. Average reset performance improved faster than retained performance after minute fifteen. These outcomes show strong device dependence with a small return to using a correct record on top of current feedback. One support cannot establish continual learning.
+
+**Forecast check.** In five leave-one-path-out predictions of the terminal standalone score, carrying the other paths' preceding mean forward achieved .0061 mean absolute error and beat the fitted shapes. For modules one saturating curve scored .0028 versus .0038 for that reference. No single scaling law is supported.
+
+**Measurement and review.** Evaluation and checks used 4,277.4 CPU seconds and 5,150 reserved core seconds, including a failed checker. Its expected 31 comparisons per path and scope disagreed with the specified 18 version and 10 state comparisons. The revised checker independently recovered 71,680 paired comparisons without changing scores. Terminal files ranged from 8,933 to 23,499 bytes, state was 16 bytes and measured action means spanned 1.44 to 3.81 microseconds. Offline discovery and numerical costs are separate. No paid API or GPU, inference cost unknown. Should a conservative numerical search with feasibility checks and a protected incumbent close the gap? The interrupted-branch development continuation passed its pilot checks (X121L, fcc2534e4ddf0118). We will keep those outcomes distinct and inspect the legal regression on development starts.
+
+[Individual versions](../tables/x24_scale_a_individual.csv) · [Distribution](../tables/x24_scale_a_distribution.csv) · [Paired effects](../tables/x24_scale_a_effects.csv) · [Threshold crossing](../tables/x24_scale_a_crossing.csv) · [Support audit](../tables/x24_support_a_effects.csv) · [Fallback](../tables/x24_fallback_a_means.csv) · [Held-out forecasts](../tables/x24_forecast_a_errors.csv) · [Action changes](../tables/x24_action_a_rates.csv)
+
 Can the coding agent use more discovery time to develop new control structures, or does it mainly tune constants? We record development-selected, time-stamped versions from each solver. The latest eligible selection at 1, 5, 15, 30 and 60 minutes is binding within its trajectory. Missing submissions count as discovery failures. A controller retained after search stops cannot be described as further reasoning. Independent short sessions test whether knowledge of a shorter deadline changes the strategy.
 
 ## First five-minute sessions

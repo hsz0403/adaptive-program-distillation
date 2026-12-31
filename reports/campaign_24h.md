@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**Longer discovery mainly improved Spin control.** On five independent paths and 640 unseen devices, standalone programs rose from .116 at one minute to .962 at fifteen and .980 at sixty. Reset scored .975 at sixty. Substituting a peer record cost .799 relative to the correct record. [Discovery curves](../figures/x24_scale_a_curves.png) · [Evidence and limits](hl_scaling.md)
+
 **December 31, 15:50 UTC.** Two stopped numerical searches exceeded a public action limit almost immediately after a restart. The original controllers were valid on all 39 settings per branch. [Mechanism and control intervention](hl_scaling.md)
 
 **December 31, 15:45 UTC.** The first full accounting of the Spin numerical control found two interrupted branches. All five independent Spin panels have now completed simulation. [Where the command budget went](hl_scaling.md) · [Figure](../figures/x24_num_a_exposure.png)

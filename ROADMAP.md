@@ -164,6 +164,8 @@ Check both stopped Spin alternatives on their original development conditions. S
 
 Test an output safeguard with and without continued numerical search using only the previously unspent allowance. Preserve the cost of rejected trials. Study all qualifying interrupted paths on new evaluation settings.
 
+Use the short versus hour Spin discrepancy to motivate the prespecified time and command comparison. Diagnose the numerical collapse on development cases. Keep the interrupted-branch study separate.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

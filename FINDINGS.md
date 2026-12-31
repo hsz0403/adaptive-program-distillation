@@ -188,6 +188,8 @@ A matched command offer does not ensure equal exposure to useful alternatives. T
 
 In two Spin continuations, limiting an illegal command at execution recovered much of the lost development credit. The one-minute program remained competitive. Both primary failures stand. [Diagnosis](reports/hl_scaling.md)
 
+On 640 held-out Spin devices, the benefit over reset at one hour was .0057 standalone and .0029 with A4. A foreign record cost .799 and .764 versus a correct record. [Paired estimates](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

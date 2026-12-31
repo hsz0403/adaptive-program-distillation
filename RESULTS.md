@@ -190,6 +190,8 @@ The [discovery audit](reports/hl_scaling.md) found that the final source first a
 
 A single coefficient change caused illegal actions in 12/39 and 17/39 Spin development settings. Reverting it in isolation removed every observed violation. [Limits and paired intervals](reports/hl_scaling.md)
 
+**Longer discovery mainly improved Spin control.** On five independent paths and 640 unseen devices, standalone programs rose from .116 at one minute to .962 at fifteen and .980 at sixty. Reset scored .975 at sixty. Substituting a peer record cost .799 relative to the correct record. [Discovery curves](figures/x24_scale_a_curves.png) · [Evidence and limits](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

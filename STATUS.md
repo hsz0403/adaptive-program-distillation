@@ -2,13 +2,15 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Longer discovery mainly improved Spin control.** On five independent paths and 640 unseen devices, standalone programs rose from .116 at one minute to .962 at fifteen and .980 at sixty. Reset scored .975 at sixty. Substituting a peer record cost .799 relative to the correct record. [Discovery curves](figures/x24_scale_a_curves.png) · [Evidence and limits](reports/hl_scaling.md)
+
 **The longer sessions produced late revisions.** The median final file first appeared at 54.4 minutes on Spin and 43.9 minutes on tongs. The last quarter included new controller files in 10 of 10 Spin and 5 of 10 tongs attempts. [Twenty timelines](figures/x24_occupancy.png) · [Audit and caveats](reports/hl_scaling.md)
 
-**Current work.** All five Spin scaling panels and their independent verification passes have finished. Score release follows the supplementary action audit. The tongs scaling cohort is incomplete. Three hour-budget fixed controllers are in discovery. The [sensor comparison](reports/modular_adaptation.md) and [matched change test](reports/continual_adaptation.md) use separate 128-device cohorts. The twelve-hour review is due at 16:58 UTC. The manuscript target remains January 8. [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**Current work.** The tongs scaling cohort is incomplete. Hour-budget fixed controllers and the [matched change test](reports/continual_adaptation.md) are in progress. The next release examines the [sensor comparison](reports/modular_adaptation.md) on 128 independent devices. The twelve-hour review is due at 16:58 UTC. The manuscript target remains January 8. [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
 **An obsolete calibration caused 105 additional failures in 120 tongs starts.** After an unannounced change, all five modules retained the initial record. All five standalone programs revised it. Both groups achieved 120/120 after reset. The 12 development histories deliberately violated the stationary discovery contract. [Results and physical failures](reports/continual_adaptation.md) · [Figure](figures/x24_remount.png)
 
-**All 20 one-hour adaptive searches have finished.** They supplied 100 correlated versions at five deadlines. The newest numerical control has no adjustable parameters and carries the original early file forward. The four Spin and three tongs evaluation panels completed so far remain masked. [Search accounting and memory diagnostic](reports/hl_scaling.md)
+**All 20 one-hour adaptive searches have finished.** They supplied 100 correlated versions at five deadlines. The newest numerical control has no adjustable parameters and carries the original early file forward. The five Spin panels are open. Tongs remains masked. [Search accounting and memory diagnostic](reports/hl_scaling.md)
 
 **Decision pending.** How often is prior calibration helpful when current feedback is unreliable, and what happens if the system loads an unrelated record? The [scenario analysis](reports/economic_analysis.md) separates those risks. Real incident frequencies are unknown.
 
@@ -21,7 +23,7 @@
 | [Does updating beat one calibration?](reports/continual_adaptation.md) | On 128 devices running 50 long jobs, retained programs gained 5.97 and 4.27 points over a frozen first record. | Gains against reset and robust fixed controls were uncertain. |
 | [Does startup dominate?](reports/startup_memory.md) | On 256 fresh Spin devices, 84.3% of the gain came in the first 100 actions. With repeated short jobs, retention beat reset by 5.03 and 2.86 points. | The short jobs were outside the original contract. Missed jobs rose on average, and clearing every five remained competitive. |
 | [What limits tongs performance?](reports/modular_adaptation.md) | Changing only wrist motion raised success from 101 to 119 of 128 positive-shift starts. | The trajectory came from another simulation of the same start. [Crossed controls](figures/x24_wrist.png) |
-| [What did longer discovery buy?](reports/hl_scaling.md) | Twenty adaptive searches and one fixed control have submissions at all five cutoffs. | Performance remains sealed until all five panels for each task pass independent checks. |
+| [What did longer discovery buy?](reports/hl_scaling.md) | Standalone Spin rose from .116 to .980 over an hour. With A4 it rose from .929 to .971. | Late gains were small and short independent attempts outscored the five-minute snapshots. |
 
 **Limitations and corrections.** The initial fixed Spin archive exceeded its interaction ceiling. The eligible earlier archive was used in the later locked comparisons. Some candidate annotations were cumulative. We retain raw sums and report the [meter audit](reports/hl_scaling.md). A successful replay, feedback dependence or a comparison to exchanged memory alone cannot establish persistent learning.
 

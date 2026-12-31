@@ -200,6 +200,8 @@ The Spin numerical accounting and its independent validation used 9.55 CPU secon
 
 Diagnosing two interrupted numerical searches used 42.0 CPU seconds and 73 reserved core seconds. This includes an interrupted check, 516,000 simulated commands and 1,504 more steps during direct verification. No paid API or GPU. Earlier discovery and failed searches remain charged.
 
+Spin scaling evaluation and linked audits used 4,277.4 CPU seconds, 5,150 reserved core seconds and 123,869,000 physical commands. Includes one checker failure. Already counted where applicable in cumulative snapshots. No GPU or paid API. Model costs unknown.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

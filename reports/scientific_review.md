@@ -311,3 +311,7 @@ The [Spin numerical control](hl_scaling.md) had 20 trajectories. Two stopped whe
 ## Was the numerical comparator fragile?
 
 A very small excess over a public action limit turned two otherwise viable Spin alternatives into failed submissions. A supervisor's diagnostic projection improved credited performance by 28 and 41 points on the respective development settings, yet neither protected version surpassed the original one-minute controller. Conditional on these failures, the strongest alternative explanation for an apparent advantage of program revision is a brittle search protocol. [The next comparison](hl_scaling.md) preserves the failed charges and asks whether the remaining allowance can improve on a valid fallback. It does not alter any existing comparison.
+
+## Spin budget interpretation
+
+An hour-long standalone program scored .9803 on average after support and .9746 on reset. All five paths crossed .80 by the 15-minute checkpoint. Most of the discovery gain persisted on reset. The numerical alternative failed dramatically on two inherited-motor paths, for different reasons. The top priority for interpreting this [comparison](hl_scaling.md) is to vary command and time ceilings independently and examine safeguards against regression. A model-level scaling law is unsupported.
