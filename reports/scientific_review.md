@@ -201,3 +201,7 @@ Under equal five-candidate screening, a fixed motor beat both adaptive groups in
 ## Is repeated context an alternative explanation for learning?
 
 Changing only the initial rotor angle reversed the effect of preparation in more than two thirds of the balanced four-angle sets. Choosing with angle alone improved the development estimate by 1.59 points over a single timing. The physical grid deliberately excludes starts incompatible with any other configuration in its block. Repeated-start benefits may not survive ordinary resets. A repeatability study should condition on the same initial calibration and measure how much later experience adds, including failures while exploring. [Grid evidence](startup_memory.md)
+
+## What is the right donor?
+
+The new learner reconstructs task work from the normal velocity sensor and keeps an outcome history after calibration. An unrelated history erased its advantage on tight repeats. This donor changed both the robot and the setup. The next experiment varies those matches independently. The donor with the same setup and different device is especially important for any claim of device-specific learning. The method also depends on a large fixed development table. Should the paper report it as an engineered positive control for what later learning could achieve, alongside whatever independent agents discover? [Methods and limits](continual_adaptation.md) · [Precedents](literature_review.md)

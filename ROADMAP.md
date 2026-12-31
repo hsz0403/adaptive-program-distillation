@@ -108,6 +108,10 @@ End the fixed-duration preparation experiment at development. Use the reversal o
 
 Measure performance of a frozen first calibration with and without additional memory about earlier starts. Compare ordinary resets, repeated setups and return after a change. Restrict the result to the type of recurrence actually tested.
 
+### Is a familiar device necessary?
+
+Test agents' recorded work separately from the numerical calibration. The next study keeps the recipient's calibration, varies whether a donor used the same device or the same starting settings, and measures the value of the original session above a physical match.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

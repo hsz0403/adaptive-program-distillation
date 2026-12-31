@@ -136,6 +136,10 @@ A fresh physical sample confirmed the advantage of the selected fixed program. I
 
 Independently reproduced 7,168 launch decisions and 193 aggregate checks. The new development study keeps the first calibration frozen and varies repeatability of task starts. [Crossed grids](reports/startup_memory.md) · [Next experiment](reports/continual_adaptation.md)
 
+### December 31 · Memory about repeated settings
+
+The selected rule was executed independently on every development history. The action, work and memory checks matched 12,800 jobs. Only the tight repeat conditions cleared the development rule. We registered a crossed follow-up to exchange outcome records without exchanging calibration. [Study](reports/continual_adaptation.md) · [Prior work](reports/literature_review.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

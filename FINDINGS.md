@@ -124,6 +124,10 @@ Mean fixed feedback lost to the adaptive groups, yet the selected fixed motor wo
 
 Immediate launch made contact six actions earlier but more often started the rotor in the wrong direction. Posture and angle each explained roughly a quarter of the variation within the balanced grids. The remaining half cannot be assigned to one factor. [Mechanism check](reports/startup_memory.md)
 
+### A roster of initial conditions can explain memory effects
+
+A fixed table plus one measurement improved the original motor on independent starts. Further updates added about zero. On tight repeats, subsequent interaction gained 2.85 points and reduced missed jobs. The history is about local action outcomes and can be useful even with an unchanged physical estimate. [Details](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

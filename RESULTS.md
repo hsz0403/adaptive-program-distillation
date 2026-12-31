@@ -126,6 +126,10 @@ On 128 unseen pairs the selected fixed feedback program won all twelve compariso
 
 In a 64-device crossed experiment, moving before release gained 2.88 points [0.72, 5.04] over immediate use of a stored estimate and only .43 points [−1.24, 2.09] over current feedback. With arm posture fixed, changing the rotor angle reversed the effect in 69.5% of four-angle sets. [Study and interpretation](reports/startup_memory.md) · [Figure](figures/x24_grid.png)
 
+### Continued launch learning on development settings
+
+After the first calibration, an engineered rule gained 2.85 points [1.69, 4.19] on nearly repeated starts, .92 [.09, 1.81] on broader repeats and approximately zero on independent starts. Only the tight schedules passed the development criterion. All 12,800 action sequences on the follow-on jobs matched in live replay. [Evidence](reports/continual_adaptation.md) · [Learning curves](figures/x24_recurrence.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

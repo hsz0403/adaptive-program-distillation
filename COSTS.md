@@ -126,6 +126,10 @@ Held-out scoring and independent verification used 120,960,000 commands, 4,092.4
 
 The posture experiment used 884,000 commands, 101.4 CPU seconds and 147 allocated core-seconds. By the December 31 accounting snapshot at 12:30 UTC, 362 settled campaign allocations had consumed 410,852 CPU seconds and 584,941 allocated core-seconds. Running jobs and unsettled records are excluded. A counter at 12:28 UTC displayed 14,617,391 tokens. The share of each solver, supervisory work and cached input is unknown. No GPU or added API spend. [Details](reports/startup_memory.md)
 
+### Offline selection and continued learning
+
+The new 64-device study and live replay, including pilots and checks, used 5,086,400 commands, 401.4 CPU seconds and 518 allocated core-seconds. The earlier grid and motor acquisition costs remain separate. The new program has 71,738 bytes of fixed development data in its 76,582-byte source. Its bounded mutable record used up to 664 numerical bytes. No GPU or additional paid API. [Timing and verification](reports/continual_adaptation.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
