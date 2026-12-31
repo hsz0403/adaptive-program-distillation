@@ -1039,3 +1039,53 @@ On both devices of each of the first two pairs we replayed all 14 conditions on 
 The main test used 7,168 readouts and 256 paid support episodes. The independent driver also re-executed 336 readouts and 12 supports. The next question is whether a short measurement before motion works for less correlated perturbations. How should a robot detect that the information it needs has arrived if the decision time itself is uncertain?
 
 [All conditions](../tables/x24_reading_cells.csv) · [All effects and adverse counts](../tables/x24_reading_effects.csv) · [Physical audit](../tables/x24_reading_main_audit.csv) · [Resource accounting](../COSTS.md)
+
+## Does the simulator require deep contact overlap for high success?
+
+A tongs motor can satisfy the official event sequence while the simulator reports substantial overlap between finger and tool collision geometries. To test sensitivity, we held the tool geometry, timing, action interface and task logic fixed. We changed the positive contact reference time on 20 colliding digit shapes. This also affects some other contacts and transient forces. A smaller reference time corresponds to a faster solver response. We measured the mixed constants directly. These custom settings are sensitivity tests, with no claim that the resulting contacts correspond to real materials.
+
+Each of the eight fixed one-hour programs and historical D4 faced 128 new starts shared across all conditions. All were cold with healthy sensors, receiving robot measurements only. There were 4,608 physical jobs including D4. The primary estimates average the eight discoveries within start, then pair across starts. They condition on four standalone and four modular files. D4 is a separate reference. The six simultaneous contrasts use 50,000 whole-start resamples at 99.1667% each. Differences below are **native minus modified**. Positive success differences favor native. Positive depth differences indicate less overlap under the modification.
+
+![Completion and peak digit to tool overlap across contact settings](../figures/x24_compliance.png)
+
+| Digit and mixed time, ms | Completions | Success difference, points | Mean peak, mm | Peak difference, mm |
+|---|---:|---:|---:|---:|
+| Native 20 and 10.5 | 1,022/1,024 | Reference | 7.55 | Reference |
+| 12 and 6.5 | 1,016/1,024 | +0.59 [−0.20, 1.46] | 4.53 | +3.03 [2.94, 3.12] |
+| 8 and 4.5 | 1,008/1,024 | +1.37 [0.49, 2.34] | 2.85 | +4.70 [4.61, 4.79] |
+| 30 and 15.5 | 929/1,024 | +9.08 [7.13, 11.04] | 11.68 | −4.12 [−4.31, −3.93] |
+
+All depth effects cleared the 1 mm rule. Only the slower response cleared the five-point loss rule. The fastest response sharply reduced measured overlap and still gave 98.44% completion. Deep overlap at the native level therefore appears unnecessary for most jobs in this roster. The contrast cannot isolate overlap as a causal mechanism. D4 fell from 124/128 to 113/128 at the fastest setting.
+
+In the slow condition two standalone programs accounted for 85 of the 95 failures. DS82 finished 73/128 and DS83 finished 98/128. The modules using an inherited motor finished 511/512 together. Of the 95 failures, 86 made only one or two closures. Nine reached three without the required sustained lift. All 16 failures under the fastest response met the independent grip criterion. That condition included two jobs without any closure. A grasp alone is an inadequate proxy for task completion.
+
+### Contact resolution and feedback
+
+In the secondary tail analysis the native 95th percentile of peak overlap was 11.97 mm, with maximum 17.56 mm. The 30 ms variant reached 24.08 mm. A control sample every 20 ms can miss sharper peaks. On the 27 planned native checks, sampling all 2 ms steps raised the mean peak from 7.38 to 7.57 mm and added up to 2.37 mm on an individual job. We also checked eight motor and start combinations flagged by a timing discrepancy, keeping their results separate. None of these distances alone measures force or safety.
+
+On the first, middle and last start, all 81 contrasts with native changed at least one requested action. Changes above the specified per-coordinate tolerance of 0.00001 occurred in 78. All 36 modular comparisons changed wrist translation above tolerance, with zero detectable changes in requested finger angles. Standalone programs changed finger targets in 12 of 36. The same physical response can have different consequences depending on what the motor does next. Did those command changes actually improve the chance of completion?
+
+[All policies](../tables/x24_compliance_cells.csv) · [Matched contrasts](../tables/x24_compliance_effects.csv) · [Failure stages and tails](../tables/x24_contact_tail.csv) · [Resolution](../tables/x24_contact_resolution.csv) · [Command responses](../tables/x24_feedback_contact_audit.csv) · [Cost](../COSTS.md)
+
+## Did reacting to different contacts help?
+
+The sensor audit established that the command changed. We now test the effect of those changes. On eight new development starts we used the same nine controllers and substituted the first 150 commands from each program's own native run on that start. We replaced the wrist, the fingers, or both. The original motor still received its current measurements, and the lower-level servo remained active. After the intervention the program controlled every action normally. This is an evaluator counterfactual requiring an unavailable reference trajectory. It isolates early commands and their downstream consequences. It cannot measure the effect of removing all feedback.
+
+The 720 jobs included an exact native replay. A second driver reproduced all 90 assigned trajectories on the first start. Each row averages four frozen programs and pairs the full and substituted versions on the eight starts. Failure costs 1,000 commands. The bounds here are pointwise 95% bootstrap intervals. The conservative success limits all include zero.
+
+| Group and digit time | Full versus substituted | Success difference, points | Extra commands under full |
+|---|---:|---:|---:|
+| Standalone, 8 ms | 31 vs 30 of 32 | +3.13 [−6.25, 12.50] | −21.75 [−91.09, 48.69] |
+| Standalone, 30 ms | 24 vs 27 of 32 | −9.38 [−25.00, 6.25] | +66.75 [−34.79, 179.25] |
+| Module, 8 ms | 31 vs 31 of 32 | 0 [0, 0] | −0.41 [−0.81, 0] |
+| Module, 30 ms | 32 vs 32 of 32 | 0 [0, 0] | +0.63 [−0.06, 1.50] |
+
+In the slow standalone case, substitution rescued five failures and spoiled two successes. On the first DS83 example the original commands lifted the tool but missed the third closure. Substituting wrist targets reached the third closure on command 249 and completed at 285. Substituting fingers alone left the failure unchanged. In the first DS82 case replacing the wrist alone succeeded and replacing both failed. These examples motivate the channel contrast. The identical modular totals are weak evidence about the size of the true effect with only eight starts.
+
+### Prospective follow-up
+
+The slow standalone case exceeded the 50-command pilot threshold. Under commitment `61cad084cc1dff17`, draw 128 fresh layouts for 11,520 total assignments across nine files and ten conditions. For both roles and both altered settings, test full minus both-channel replacement on completion and failure-capped commands. Use 50,000 whole-start paired draws, 99.375% intervals for the eight primary comparisons and separate bounded-outcome limits. Require a sign-consistent adjusted interval and an absolute effect of five points or 35 commands respectively. Either sign counts. Pilot variability gives planning half-widths up to 5.54 points and 39.3 commands, so an inconclusive result remains possible. Include separate wrist, finger, interaction and D4 estimates as descriptive. The reference physics and all configurations remain paired. No further search or stopping on the result.
+
+If this intervention helps, can an executable motor reproduce that benefit without access to a second version of the world? The more immediate review question is whether changing a prefix tests a meaningful aspect of feedback when the downstream controller remembers proposing different commands.
+
+[Pilot success](../tables/x24_contact_action_pilot_cells.csv) · [Effects](../tables/x24_contact_action_pilot_effects.csv) · [Response times](../tables/x24_contact_action_pilot_timing.csv) · [Costs](../COSTS.md)

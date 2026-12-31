@@ -2,6 +2,8 @@
 
 ## Current findings
 
+**Most tongs completions survived a large reduction in simulated overlap.** On 128 fresh starts shared by eight frozen controllers, faster contact response reduced mean peak finger–tool overlap from 7.55 to 2.85 mm. Completion fell from 1,022 to 1,008 of 1,024. Slower response cost 9.08 points [7.13, 11.04]. Two files accounted for 85 of its 95 failures. [Contact study](reports/modular_adaptation.md) · [Figure](figures/x24_compliance.png)
+
 **A familiar device can look easier even when carrying memory costs work.** Across 256 fresh Spin triples, ten standalone short-job programs gained 10.13 points on return versus a different history. Clearing memory at both jobs earned 6.17 more points across switch and return together. Three of four groups passed the primary rule. Only one passed both sensitivity checks. [Return study](reports/continual_adaptation.md) · [Figure](figures/x24_switch_replication.png)
 
 **One well-timed reading was enough in two tongs outages.** On 64 new device pairs a stale same-device measurement raised completions from 12 to 255 and 70 to 256 per 256 attempts. Giving fresh information one action too early changed no action. [Sensor experiment](reports/modular_adaptation.md) · [Figure](figures/x24_reading_age.png)

@@ -36,7 +36,9 @@ The startup effect replicated on new devices. Short jobs under changing dynamics
 
 **One well-timed reading was enough in two tongs outages.** On 64 new device pairs a stale same-device measurement raised completions from 12 to 255 and 70 to 256 per 256 attempts. Giving fresh information one action too early changed no action. [Sensor experiment](reports/modular_adaptation.md) · [Figure](figures/x24_reading_age.png)
 
-**Current work.** Independent recurring-start searches continue. The new tongs sign-pattern study is committed and submitted. Physical sensitivity and numerical-search diagnostics are in verification and analysis. A development test is comparing short startup measurements with an entire prior support.
+**Most tongs completions survived a large reduction in simulated overlap.** On 128 fresh starts shared by eight frozen controllers, faster contact response reduced mean peak finger–tool overlap from 7.55 to 2.85 mm. Completion fell from 1,022 to 1,008 of 1,024. Slower response cost 9.08 points [7.13, 11.04]. Two files accounted for 85 of its 95 failures. [Contact study](reports/modular_adaptation.md) · [Figure](figures/x24_compliance.png)
+
+**Current work.** Recurring-start discovery and the independent sign-pattern experiment continue. The next contact experiment will measure whether early command changes help. Numerical-search and short startup measurements are in analysis. The separate 11-task study remains pending.
 
 **For advisor review.** Should evidence for learning require an advantage over the first encounter with *each* distinct start? Should we assess a typical search or the outcome of a development tournament? Our proposed tests separate these objectives.
 

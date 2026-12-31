@@ -254,6 +254,10 @@ The first pilot reduction merged two uncertainty labels, then a new launcher che
 
 Verified the short-switch replication across all 60 deadline searches and 256 independent triples. Verified all 34 sensor contrasts on 64 new pairs, with official replay and a separate contact audit. The preregistered 128-device offset study was submitted after independent verification of the previous dashboard version. A separate pilot stopped on an input logging error. The original controllers and exact development cases were retained for the retry.
 
+### December 31 · Contact response
+
+Completed the planned 128-layout sensitivity study, independent command checks and the stage and tail audit. A separate eight-start intervention met the cost criterion in one of four comparisons. We recorded its independent follow-up before drawing new layouts. A static filter flagged an intermediate fixed controller's dormant diagnostic. A separate compiled control-flow check established that the deployed interface cannot reach the output call. We verified rejection of modified bytes and kept the original submission. No evaluation scores were consulted.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

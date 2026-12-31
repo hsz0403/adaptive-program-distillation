@@ -209,6 +209,10 @@ Confirm heterogeneous actuator errors without changing any of the eight frozen d
 
 Test a fixed short probe against the value of a record collected during a previous episode on tongs. Compare ongoing learning against retrieval of the first record on recurrent Spin starts. Keep the cost of the intervening job in every assessment of a return.
 
+### Physical response
+
+Measure the consequences of substituting the first 150 commands in nine frozen programs. Commitment `61cad084cc1dff17` fixes 128 new layouts, 11,520 assignments, two custom settings, two discovery roles and two outcomes. Neither the native reference trajectory nor the alternative world's state can enter a deployed controller.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -238,6 +238,10 @@ Making numerical search outputs legal did not make the continued choices useful.
 
 [Spin](reports/continual_adaptation.md) shows how a gain over a different device history can coincide with harm over a full transition. [Tongs](reports/modular_adaptation.md) shows that a measurement need only contain the right information when consumed. It can already be 300 ms old in one of these programs. Supplying a newer reading one action earlier had no effect. Neither result establishes a general advantage from continual learning.
 
+### Strong official completion can coexist with large simulated overlap
+
+In the [new contact study](reports/modular_adaptation.md), reducing mean peak overlap by 4.70 mm cost 1.37 percentage points. Increasing overlap did not guarantee success. Almost nine in ten failures under the slowest contact response came from two standalone programs. Even an ordinary grasp could leave the tool unable to complete the required closures.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

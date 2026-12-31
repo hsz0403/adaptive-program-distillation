@@ -1,5 +1,9 @@
 # Can a frozen robot program keep learning?
 
+### New physical check
+
+A [128-layout contact study](modular_adaptation.md) preserved most tongs success at substantially reduced overlap. The next intervention tests whether the response to contact helps or hinders task completion.
+
 ### Two independent checks of a memory advantage
 
 The [switch study](continual_adaptation.md) confirmed useful familiarity and a switch cost in three of four discovery groups. The [one-reading intervention](modular_adaptation.md) replicated all six predictions. A matching history can help relative to the wrong history even when alternatives with much less preparation earn more work.

@@ -270,6 +270,10 @@ Six further recurring searches used 1,095.13 recorded CPU seconds in 12,246 allo
 - Tongs measurement study and audits used 13,835.94 CPU seconds and 15,065 reserved core seconds. Counts were 3,643,277 primary actions plus 172,960 independent replay actions and 59,485 for the physical audit.
 - Both studies used CPU simulation. The offline generation bill remains unknown. No new paid model services were used. Foreign sensor readings and evaluator retrieval are counterfactuals, with simulated costs distinct from a deployable method.
 
+### Physical sensitivity and early command intervention
+
+The 128-layout analysis used 1,267,711 primary commands, 27,837 for a second driver, 35,117 for a finer contact audit and 27,837 for separate command comparisons. The pilot with changed commands used another 214,768 plus 26,452 replayed commands. Together these cost 5,252.95 measured CPU seconds and 5,891 allocated core seconds. All 90 first-start pilot histories reproduced in the second driver. These are evaluation costs using frozen files. No GPU or new paid model services. The new 128-start projection of 1,537 seconds on 16 cores is a planning estimate for the simulation stage only.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
