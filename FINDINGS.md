@@ -1,5 +1,10 @@
 # Scientific findings
 
+## Within-episode feedback already explains part of the apparent difficulty
+
+On tongs, masking two readings retained all 64 lifts yet lost 40 third pinches. On Spin, a strong robust alternative tolerated large additive offsets. These development controls motivate a more demanding test of persistent adaptation. [Mechanism](reports/modular_adaptation.md) · [Novelty assessment](reports/literature_review.md)
+
+
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
 **Spin shows a small one-time benefit.** Relative to reset, reward rose by 0.019 after one episode and stayed there. The robust fixed comparison is inconclusive. Swapping states is highly damaging, which explains most of the much larger matched-versus-swapped difference. The effect-size gate for Turn was missed. An exploratory [timing analysis](figures/ahl_timing.png) locates most of the benefit in the first 100 actions.

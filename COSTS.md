@@ -1,5 +1,10 @@
 # Compute and cost ledger
 
+## December 31 research campaign
+
+The first three development studies used 986,389 simulation commands and about 992 worker CPU seconds. Separate discovery time and unobserved model costs remain outside those totals. [Cost ledger and decision rule](reports/economic_analysis.md)
+
+
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
 ## Measured research use

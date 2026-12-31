@@ -1,5 +1,10 @@
 # Results
 
+## New development evidence
+
+[Paired motor interventions](reports/modular_adaptation.md) show an advantage of .531 for live feedback over exchanged vertical motion across 32 pairs of starts. [Spin screens](reports/continual_adaptation.md) show that simple informed corrections can underperform robust feedback. No new held-out learning claim follows.
+
+
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
 **Spin shows a small one-time benefit.** Relative to reset, reward rose by 0.019 after one episode and stayed there. The robust fixed comparison is inconclusive. Swapping states is highly damaging, which explains most of the much larger matched-versus-swapped difference. The effect-size gate for Turn was missed. An exploratory [timing analysis](figures/ahl_timing.png) locates most of the benefit in the first 100 actions.

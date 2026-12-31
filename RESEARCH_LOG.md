@@ -1,5 +1,10 @@
 # Research log
 
+## 2026-12-31 · New campaign
+
+Preserved the historical cohorts and verified the frozen evidence. Completed a Spin uncertainty screen and a tongs milestone diagnosis. Followed the masking result with a new paired trajectory intervention. Began independent coding sessions on both tasks. [Campaign overview](reports/campaign_24h.md)
+
+
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
 **Spin shows a small one-time benefit.** Relative to reset, reward rose by 0.019 after one episode and stayed there. The robust fixed comparison is inconclusive. Swapping states is highly damaging, which explains most of the much larger matched-versus-swapped difference. The effect-size gate for Turn was missed. An exploratory [timing analysis](figures/ahl_timing.png) locates most of the benefit in the first 100 actions.

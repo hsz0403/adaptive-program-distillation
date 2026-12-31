@@ -1,0 +1,6 @@
+condition,pairs,starts,success,low,high,feedback_advantage,low_advantage,high_advantage,worse_pair_share,better_pair_share
+feedback,32,64,0.984375,0.953125,1,0,0,0,0,0
+same,32,64,0.984375,0.953125,1,0,0,0,0,0
+swapped,32,64,0.453125,0.296875,0.625,0.53125,0.359375,0.703125,0,0.5625
+fixed,32,64,0.4375,0.328125,0.546875,0.546875,0.4375,0.65625,0,0.84375
+masked,32,64,0.375,0.265625,0.484375,0.609375,0.484375,0.734375,0,0.84375

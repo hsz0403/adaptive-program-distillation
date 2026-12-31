@@ -1,5 +1,12 @@
 # Advisor briefing
 
+## [Adaptive HL research campaign](reports/campaign_24h.md) · December 31, 2026
+
+**Current finding.** Live tongs feedback succeeded on 63/64 new development starts. Replacing vertical motion with another start's trajectory reduced success to 29/64. The paired difference was .531 [.359, .703]. Lifting alone missed the main failure. [Motor diagnostics](reports/modular_adaptation.md) · [Full controls](tables/x24_timing.csv)
+
+**In progress.** Independent, time-limited motor and adaptation discovery has begun on both tasks. New held-out results are pending. The [Spin screen](reports/continual_adaptation.md) found strong ordinary feedback, making a frozen-after-one control and a [prospective startup test](reports/startup_memory.md) priorities. [Advisor review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
+
+
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
 **Spin shows a small one-time benefit.** Relative to reset, reward rose by 0.019 after one episode and stayed there. The robust fixed comparison is inconclusive. Swapping states is highly damaging, which explains most of the much larger matched-versus-swapped difference. The effect-size gate for Turn was missed. An exploratory [timing analysis](figures/ahl_timing.png) locates most of the benefit in the first 100 actions.

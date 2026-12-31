@@ -1,5 +1,8 @@
 # What Survives Program Distillation?
 
+**Latest campaign**  [Can frozen programs continue learning?](reports/campaign_24h.md) · [Current advisor briefing](STATUS.md)
+
+
 **Current study**  [Adaptive heuristic learning](reports/adaptive_hl.md)  ·  [Paired evidence](STATUS.md)
 
 ### Measuring adaptation and cross-task transfer in executable robot policies

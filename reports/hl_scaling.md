@@ -1,0 +1,7 @@
+# Discovery time and reliability
+
+Can the coding agent use more discovery time to develop new control structures, or does it mainly tune constants? We record development-selected, time-stamped versions from each solver. The latest eligible selection at 1, 5, 15, 30 and 60 minutes is binding within its trajectory. Missing submissions count as discovery failures. A controller retained after search stops cannot be described as further reasoning. Independent short sessions test whether knowledge of a shorter deadline changes the strategy.
+
+The opening pilot allocated five minutes and two CPU cores per session. Command limits were two million for Spin and 100,000 for tongs. Two tongs searches are sealed so far. The from-scratch session used 67,272 commands and the module session used 94,518. Both made the one-minute and five-minute checkpoints. Agent-reported candidate counts disagree with some archive annotations and need reconciliation. Tokens and inference expense are unobserved. No extra paid service or GPU was used.
+
+These records establish operational feasibility. There is no independent performance comparison yet. The unit of discovery is one agent session. Scores from different cutoffs of that session are correlated. The next comparison needs independent short runs, longer genuine structural search and a fixed-structure numerical baseline. A central review question is whether the same quantity of simulator interaction yields different outcomes when search can modify structure.
