@@ -426,3 +426,7 @@ Only B2–B4 enter the primary average. B1–B5 have .008 rad between-start scat
 **Next scientific question.** Would shorter jobs increase the importance of the initial benefit enough to compensate for disrupted jobs? Compare to erasing the record after short intervals, a development-selected fixed rival and a program explicitly given a short deadline during discovery. No dynamic result can reopen the stationary transfer tests.
 
 [All estimates](../tables/x24_continual_effects.csv) · [Individual programs and resources](../tables/x24_continual_programs.csv) · [Online performance and fresh-start area](../tables/x24_continual_totals.csv) · [Readouts](../tables/x24_continual_windows.csv) · [Changes and recovery](../tables/x24_continual_change.csv)
+
+## Shorter opportunities changed the result
+
+In a separate [100-action trial](startup_memory.md) both families exceeded their reset and one-record controls on independent devices. Their deployment claim still failed against the robust family. A five-job clearing schedule was competitive. Because the same programs were designed for longer episodes, we propose a new independent comparison between explicit 100-action and 500-action discovery contracts. The shorter experiment also has more restarts per simulated second and different primary schedules. Comparing the sizes of its effects to the earlier 500-action effects is descriptive.

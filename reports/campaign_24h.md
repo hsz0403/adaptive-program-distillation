@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**Repeated short jobs.** Both families beat reset, freeze and exchange on average work in a new 128-device trial. Neither cleared the fixed control. Shorter memory remained competitive, and total work and missed jobs moved in opposite directions. [Full study](startup_memory.md) · [Costs](economic_analysis.md)
+
 **Fifty-job study.** With drift and remounts, continuous updates outperformed a frozen first record. Neither role cleared all four alternatives. [Results and uncertainty](continual_adaptation.md) · [Early versus late actions](startup_memory.md) · [Adjusted estimates](../figures/x24_continual.png)
 
 **Single handoff.** On 256 unseen devices, the opportunity to replace an incorrect record mattered much more for programs developed on changing conditions. Clearing that record once was competitive with unperturbed operation. [Full results](continual_adaptation.md) · [Response curves](../figures/x24_handoff.png)

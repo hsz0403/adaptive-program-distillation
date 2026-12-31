@@ -212,3 +212,45 @@ On 128 new devices we divided every online job at action 100, a diagnostic speci
 S and M gained 28.8 and 19.5 percentage points in the chance of any rewarded action by step 25 over reset. By step 100 the differences were −2.1 and −.6 points. Getting started earlier and making a later deadline are different outcomes. The late component offsets the early gain on these point estimates. Dividing by the small total would give a misleading percentage. The independent short-job study tests actual repeated deadlines, including the consequences of ending adaptation early.
 
 The analysis reused sealed measurements and took 13.7 CPU seconds. [By transition](../tables/x24_prefix_effects.csv) · [By program](../tables/x24_prefix_programs.csv)
+
+## X47 results on repeated 100-action jobs
+
+**Does a startup advantage survive when the episode actually ends early?** On 128 fresh devices, retention improved average work over resetting by 5.03 points for standalone programs and 2.86 points for modules. Continual updating also beat one record held forever. Both roles failed the planned test against the independent robust fixed family. Failure frequency and total work moved in opposite directions.
+
+![Fifty jobs per device with a hard deadline](../figures/x24_deadlines.png)
+
+**Scope.** This is the prospective short-job test above. The code was discovered for longer episodes. We imposed a 100-action deadline on 50 consecutive jobs, with all actions charged. Each adaptive program received only observations and a bounded state. We followed the previous program after each interrupted job. We did not infer updates from a prefix of a longer episode. The primary outcome averages actual rewarded fraction over drift and remount with gain change, with 64 independent device pairs and five searches per contract. A separate stationary noisy condition checks unnecessary interventions.
+
+| Continuous minus comparator | From scratch | Module on the historical motor |
+|---|---:|---:|
+| Reset every job | +.0503 [.0024, .1220] | +.0286 [.0019, .0598] |
+| Freeze after one | +.0662 [.0011, .1270] | +.0696 [.0120, .1334] |
+| Exchange every job | +.2110 [.0407, .3482] | +.1801 [.0215, .3050] |
+| Robust fixed feedback | +.0945 [−.0758, .2280] | +.0684 [−.0855, .1665] |
+
+The prespecified gain threshold was .01. We used 50,000 paired bootstrap resamples over device pairs and discoveries. All 16 primary tests, including the supervisor interventions below, use 99.6875% component intervals. For the two reset comparisons none of the 128 devices declined in mean S work and 7.0% declined in M. Across individual paths, all ten reset differences were positive, from approximately .001 to .133. Small numbers of independent searches make extreme bootstrap limits fragile. The new test devices are independent of the 500-action study. The same programs appear in both.
+
+**Does the entire history matter?** Full retention scored .4191 for S and .3930 for M. Clearing at the start of each five-job block scored .4304 and .4071. The paired differences for full retention were −.0113 [−.0494, .0136] and −.0140 [−.0459, .0057] with pointwise 95% intervals. This simple intervention discarded all previous blocks. The results are compatible with short-lived useful information. They do not establish a need for a long history.
+
+**How strong was the competition?** The five fixed controllers averaged .3246, ranging from .2364 to .5105. The most productive adaptive path averaged .5210. Both maxima are retrospective. The historical motor without correction scored .1200, with observation-only calibration .2643 and with informed correction .3764. The frozen motor is a different policy from a new standalone discovery. The opportunity cost of classical calibration is charged in full.
+
+**Failures.** At fewer than 20 rewarded actions per job, standalone retention failed 13.22 times per 50 jobs versus 11.57 from reset. Modules failed 15.01 versus 13.93. Two particular programs were below the threshold for the full ten jobs following a remount or return in 31 and 50 of 256 event windows respectively. Events share devices. The same programs did better with five-job clearing, improving from .4005 to .4835 and .3434 to .4203. In the noisier stationary control, the standalone average gain over reset was .0831 [.0344, .1308], a descriptive comparison. The largest gains need not involve tracking drift.
+
+### Did human-designed recovery rules help?
+
+Both rules use the same threshold observable from rotor speed. One clears before the following job after a low score. The other grants the current job 40 extra actions, so it requires a flexible deadline. We also shifted each intervention schedule in time without changing how many interventions occurred. Those schedules are diagnostics with access to a completed path.
+
+| Difference in reward per action | From scratch | Module |
+|---|---:|---:|
+| Clear after low work minus full | +.0046 [−.0355, .0685] | +.0112 [−.0126, .0585] |
+| Clear after low work minus shifted timing | +.0049 [−.0072, .0195] | +.0043 [−.0020, .0121] |
+| Extend after low work minus shifted timing | −.0118 [−.0435, .0268] | −.0267 [−.0366, −.0137] |
+| Extend after low work minus always 140 | −.0985 [−.1099, −.0848] | −.1072 [−.1214, −.0821] |
+
+Neither rule met its joint or timing-specific success requirement. In modules, allocating the extra actions specifically to low-work jobs produced less total reward per action than the shifted schedule at identical cost. Its first-100 score was .4178 versus .4085, so the conclusion depends on what the deployment values. Even on the stationary control the extension fired 11.0 and 12.1 times per 50 jobs on average. A low score does not identify a change reliably.
+
+**Cost and checks.** The evaluator processed 2,073,600 logical jobs, 1,605,286 simulated jobs and 170,858,120 commands plus 629,200 independent verification commands. All 16 primary estimates were reconstructed. Independently resampled limits differed by at most .0032. Simulation and analyses used 5,708 CPU seconds and 6,145 allocated core-seconds. No GPU or additional API purchase. Offline model cost is unknown. Tables report proposed writes even for conditions that subsequently discard them. No inference of learning is made from the number of writes.
+
+**Next test.** Does a fresh search explicitly optimized for a 100-action deadline find better fixed feedback, better memory, or both? We will independently vary the discovery horizon and deployable memory, holding the wall time and command ceiling fixed. For scientific review, should the quality floor refer to average productive work, missed jobs or a weighted combination?
+
+[Primary and secondary comparisons](../tables/x24_short_effects.csv) · [Every program](../tables/x24_short_programs.csv) · [Work and failures](../tables/x24_short_totals.csv) · [Failure windows](../tables/x24_short_events.csv)

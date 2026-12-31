@@ -58,6 +58,8 @@ The single-handoff study used 9,864 CPU seconds including verification and 10,82
 
 The 50-job main study used 37,357 CPU seconds including analyses and 39,080 allocated core-seconds. It executed 1.166 billion main and 3.264 million verification commands. [Deployment accounting](reports/economic_analysis.md)
 
+A 100-action evaluation and its two independent analyses used 5,708 CPU seconds, 6,145 allocated core-seconds and 171,487,320 physical commands including audits. Triggered extensions used roughly 10% more actions per deployment than fixed deadlines. [Rates and limitations](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

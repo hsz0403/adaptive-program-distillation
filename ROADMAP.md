@@ -42,6 +42,8 @@ Investigate the small-mismatch exception with a randomized direction and distanc
 
 Test actual 100-action repeated deadlines separately from prefix accounting. Check whether short memory or robust fixed control chosen entirely on development streams can recover the same work. Keep exploratory selection separate from replication.
 
+Add 30 fresh five-minute discoveries across 100 and 500 action contracts and three roles. Match development banks across horizons, randomize deadline order within each role and retain every attempted search. Assess a development-selected fixed controller on new devices. Continue the hour-budget trajectories.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

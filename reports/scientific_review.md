@@ -103,3 +103,7 @@ A one-time exchange of stored state induced lasting losses in every five-minute 
 ## Is stale memory too weak a control?
 
 Across 128 new devices in changing conditions, continued updating beat the first record held forever. Resetting eliminated most of the apparent gain. The strongest fixed-feedback run scored .884 versus an average .757 among five fixed discoveries. Whether an engineer can reliably select such a rival before deployment is an important missing comparison. We recommend a development-only selection procedure evaluated on fresh matched trajectories. An early action advantage and a reduction in rare outright failures could be valuable even with small total reward differences. A decision model would need to specify the penalty for a missed job.
+
+## Short deadlines as a possible boundary condition
+
+The first positive reset and frozen-record comparisons in the new changing-task series occur under a 100-action deadline. The underlying searches were trained on longer episodes, the fixed comparison remains unresolved and a simple five-job erasure did at least as well on the point estimates. Failures increased with retention. Two interpretations are plausible. Prior experience may save repeated setup work, or early terminations may systematically handicap programs that did not anticipate them. The next independent discovery experiment varies the task horizon and includes fixed control in each condition. A strong claim about continued memory requires a stronger comparison than keeping an obsolete record. [Evidence](startup_memory.md)

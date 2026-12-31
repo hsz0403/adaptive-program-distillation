@@ -60,6 +60,8 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 **December 31, 08:55 UTC.** The 50-job study passed independent verification with 6,144 blocks. Both roles beat the frozen-first and peer controls. Neither beat all four alternatives. The early-work analysis reuses this cohort and is not an independent replication. [Study](reports/continual_adaptation.md)
 
+**December 31, 09:01 UTC.** Short deadlines completed on 128 fresh devices. All supervised recovery hypotheses failed. Continuous memory beat reset on work but missed more jobs. Five-job clearing remained competitive. [Results](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

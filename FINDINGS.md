@@ -56,6 +56,8 @@ A single memorized mistake persisted for ten jobs in many stationary programs. C
 
 Updating a stale record and starting over are different interventions. In the 50-job study both adaptive families beat the first, while their gains over reset were uncertain. Early gains coexisted with later losses. [Mechanism](reports/startup_memory.md)
 
+At 100 actions per job, correct memory improved average work against reset and freezing in both adaptive roles. It also increased the mean number of missed jobs. A simple reset every five jobs had slightly higher point estimates for work. [Results and uncertainty](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -2,6 +2,10 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Short deadlines changed the answer.** Across 50 jobs of 100 actions on 128 new devices, persistent state raised work over reset by 5.03 points from scratch and 2.86 points with a module. Both gains passed adjustment. The programs missed more jobs, and neither beat the robust fixed group with confidence. Clearing every five jobs remained competitive. [Results and intervals](reports/startup_memory.md) · [All controls](tables/x24_short_effects.csv)
+
+![Work and missed jobs](figures/x24_deadlines.png)
+
 **Fifty-job study.** Programs maintained more useful records than a first calibration held forever. Resetting at each job remained competitive. Adjusted gains over the first record were 5.97 and 4.27 percentage points for standalone and modular programs. Gains over reset were +.96 and −.15 points, both uncertain. [All controls](reports/continual_adaptation.md) · [Early work](reports/startup_memory.md) · [Costs](reports/economic_analysis.md)
 
 ![Continual adaptation against four controls](figures/x24_continual.png)
@@ -12,7 +16,7 @@
 
 ![Tongs with and without a device record](figures/x24_stationary_tongs.png)
 
-**Current work.** We are testing whether changing dynamics during discovery make further updating useful. Separate experiments cover 50-episode streams, a single record exchange and short deadlines. Hour-budget searches and numerical comparisons continue. [Study index](reports/campaign_24h.md) · [Continual adaptation](reports/continual_adaptation.md) · [Startup](reports/startup_memory.md) · [Scaling](reports/hl_scaling.md)
+**Current work.** We are testing whether the deadline specified during discovery changes the result. Additional studies isolate the effect of small record mismatches and tongs joint limits. Hour-budget searches and numerical comparisons continue. [Study index](reports/campaign_24h.md) · [Continual adaptation](reports/continual_adaptation.md) · [Startup](reports/startup_memory.md) · [Scaling](reports/hl_scaling.md)
 
 **Stationary Spin.** On 256 unseen devices, all 15 adaptive programs wrote a record after the first support. None changed it over 34,560 further opportunities. From-scratch programs gained .026 over reset and .715 over exchange. [Paired comparisons](tables/x24_main_a_contrasts.csv)
 

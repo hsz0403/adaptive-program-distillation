@@ -58,6 +58,8 @@ With a matched remount, giving two selected programs 140 instead of 100 actions 
 
 **Fifty-job main study.** Continuous updates gained .0597 [.0142, .0982] from scratch and .0427 [.0097, .0713] for modules over a frozen first record. Gains over resetting were .0096 [−.0090, .0403] and −.0015 [−.0247, .0234]. Neither role cleared all four controls. [Primary results](reports/continual_adaptation.md)
 
+**Repeated 100-action tasks.** The adjusted gain over reset was .0503 [.0024, .1220] for standalone programs and .0286 [.0019, .0598] for modules. Both also beat freezing after one job. The robust control was unresolved, and the number of failed jobs increased. [All 16 tests](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
