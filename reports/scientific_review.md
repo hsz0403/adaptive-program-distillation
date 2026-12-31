@@ -209,3 +209,7 @@ The new learner reconstructs task work from the normal velocity sensor and keeps
 ## What if the device match is unresolved?
 
 The crossed evaluation makes a setup match independent of a device match. With a one-point equivalence margin the planned precision could still be insufficient. A null difference cannot establish that devices are interchangeable. Any claim needs to identify which donor was used, what stayed fixed and how much benefit already came from offline samples. [Analysis lock](continual_adaptation.md)
+
+## What should be held constant in a memory control?
+
+Preserving the overall number of each decision left an apparent 5.84-point benefit on independent starts where later updating was worth about zero. Preserving counts within the initial recommendation nearly removed it. A fair control needs to preserve usable offline information as well as action counts. Repeated starts still showed a positive residual. Can a solver independently discover a way to exploit this recurrence, and would it work on genuinely different configurations? [Control analysis](continual_adaptation.md)

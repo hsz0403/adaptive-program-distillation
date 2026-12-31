@@ -819,3 +819,56 @@ The two-block software pilot verified 3,696 executions against the original moto
 We froze the controller at `c8257acb45f9157d`, the physical design at `d39d7f67b0dcea31` and the qualified assessment at `e8a4ff470b1a822e`. Independent sampling follows public verification. The eight tests resample all sessions of 64 independent blocks together using 40,000 draws and 99.375% two-sided intervals. The first four estimate continued learning versus freezing after the first measurement. The remaining four compare the narrow effect with ordinary resets and then ask whether matching the layout, matching the device or retaining the original session adds work.
 
 The observed narrow-condition half-width in development was about 1.25 points. With 64 independent blocks, doubling the number of blocks and adjusting eight comparisons suggests roughly 1.24 points if variability is similar and replication within a block adds no precision. That may leave a one-point equivalence test unresolved. We will retain all 64 blocks. The pilot projects about six minutes of parallel simulation with a 40% margin, excluding queueing and verification. These estimates do not cover different programs or hardware.
+
+## Can experience replace the initial table?
+
+The result depends on how often the robot sees a similar start. Here we vary the initial table while preserving the same motor, first calibration, three available launch choices and live learning rule. This is a development analysis of one engineered program. We tested whether a weak starting point could inflate the apparent value of memory.
+
+![Offline table size and work on independent and recurring starts](../figures/x24_offline.png)
+
+We used 64 development devices in 32 independent pairs, one charged calibration and 50 paid jobs of 100 actions each. Work is the fraction of successful actions over all 5,100 commands. A missed job has fewer than 20 successes. With no table the three choices have equal initial value and the original motor wins ties. Training subsets came from 16 fixed, nested orderings of intact physical grids. The averages at each intermediate size include every ordering. Two additional tie orders were tested without a table. Intervals are pointwise 95% bootstraps of the 32 pairs, conditional on this development bank.
+
+| Starts | Fixed, independent | Updating, independent | Fixed, tight | Updating, tight | Tight gain [95% interval] |
+|---:|---:|---:|---:|---:|---:|
+| 0 | .4871 | .4878 | .4895 | .5414 | .0519 [.0362, .0683] |
+| 16 | .4748 | .4754 | .4682 | .5306 | .0623 [.0528, .0717] |
+| 64 | .4909 | .4916 | .4875 | .5390 | .0515 [.0419, .0611] |
+| 256 | .5148 | .5154 | .5102 | .5491 | .0390 [.0314, .0467] |
+| 1,024 | .5339 | .5339 | .5319 | .5603 | .0285 [.0169, .0413] |
+
+One small table made performance worse on average. All 16 entries contribute to every prediction at this size. At tight starts, updating without the table approached full-table fixed performance, a difference of +.0096 [−.0044, .0250]. It still trailed full-table updating by .0189 [.0126, .0253]. The apparent learning gain rose to .1112 with a different default, yet this variant finished at .5358, below the original .5414. On broad and returning starts the no-table gains were .0320 [.0237, .0401] and .0416 [.0283, .0552]. On independent starts the same rule gained .0006 [−.0003, .0016].
+
+### Does the record need actual local outcomes?
+
+We re-ran decisions chronologically on measured development outcomes. Each executable variant saw the result of its chosen action only. For the other-device diagnostic, a simulator supplied the same choice's outcome on an unrelated device at the same job position. That intervention is unavailable during real operation. Binary and graded credit here both come from angular-speed observations. Neither receives an external task flag.
+
+| Credited information | Tight, no table | Tight, full table | Independent, full table |
+|---|---:|---:|---:|
+| Actual work | .5414 | .5603 | .5339 |
+| Whether 20 actions succeeded | .5211 | .5522 | .5342 |
+| Sign against prediction | .5371 | .5440 | .5333 |
+| Prediction itself | .4895 | .5304 | .5340 |
+| Previous average for that choice across starts | .5027 | .5367 | .5333 |
+| Other device and start | .4767 | .5156 | .5333 |
+| Hold initial decision rule | .4895 | .5319 | .5339 |
+
+With the full table and tight recurrence, actual local work beat binary credit by .0082 [.0034, .0136] and the across-start average by .0236 [.0163, .0311]. Actual work reduced misses from 7.53 to 5.42 per 51 jobs versus holding the initial decision rule. Even so, 19 of 64 histories lost work against that rule. Storing the prediction itself can change actions because nearby starts need not have the same prediction.
+
+### A misleading permutation control
+
+An unrestricted shuffle assigns the same number of each choice to random jobs within a history. On independent starts the full program beat this control by .0584 [.0546, .0622], even though actual updates added essentially nothing. The shuffle also removed useful information available before any outcome.
+
+We therefore randomized choice placement **within the same original recommendation**, retaining counts and all physical exposures. We calculated the exact expected work under permutations, then independently checked it by cycling all possible shifts within each group. These are retrospective controls that use future choices. Let L be live work, F fixed work and S expected work with these restricted assignments. Then L − F = (S − F) + (L − S). The first term allows different counts and the second measures where those choices are used.
+
+| Full table | Overall gain | Count term | Visit assignment [95% interval] |
+|---|---:|---:|---:|
+| Independent | −.00005 | −.00028 | .00023 [−.00038, .00088] |
+| Broad | .00921 | −.00035 | .00956 [.00540, .01401] |
+| Tight | .02847 | .01235 | .01612 [.00961, .02357] |
+| Return | .02176 | .00093 | .02084 [.01499, .02707] |
+
+On tight starts without a table the placement term was .0474 [.0347, .0606]. This supports a role for matching decisions to particular visits. It leaves open whether the valuable information concerns the physical robot or familiar starting configurations. The independently locked donor experiment addresses that question.
+
+The two audits checked 1,331,200 offline-size decisions and 179,200 credit decisions plus 51,200 cyclic shifts. Together they cost 20.8 CPU seconds and 53 allocated core-seconds with no new physical simulation, GPU or paid API. Earlier measurements, candidate generation and model costs are additional. These repeated analyses reuse development devices and cannot count as independent replications.
+
+[Table size](../tables/x24_offline_size.csv) · [Subset sensitivity](../tables/x24_offline_sequences.csv) · [Credit controls](../tables/x24_credit.csv) · [Accounting identity](../tables/x24_credit_parts.csv)

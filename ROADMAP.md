@@ -116,6 +116,10 @@ Test agents' recorded work separately from the numerical calibration. The next s
 
 After the prospective donor comparison, examine how much knowledge is available before deployment. Vary the initial sample size on development histories only. Continue the independent extended-search trajectories and their matched numerical branches without releasing partial test scores.
 
+### Separate matching the robot from matching the job
+
+The crossed assessment now runs under the verified public lock. Evaluate all eight contrasts and report harms before interpreting the deployment value of local outcome records. Keep the independent discovery comparisons masked until their complete cohorts pass audit.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

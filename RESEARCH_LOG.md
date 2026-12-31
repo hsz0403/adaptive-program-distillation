@@ -144,6 +144,10 @@ The selected rule was executed independently on every development history. The a
 
 The pilot qualified the fixed executable and independent statistical reconstruction. The current status now separates active decisions from the archive of earlier notes. The long-search comparison has three Spin and two tongs panels closed under mask. [Locked design](reports/continual_adaptation.md)
 
+### December 31 · What changes when outcomes are removed?
+
+After the crossed design was publicly verified, independent sampling began. Separately, the development analysis varied the offline table and the information credited after each job. Restricted permutations gave much smaller effects than unrestricted permutations. [Details](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

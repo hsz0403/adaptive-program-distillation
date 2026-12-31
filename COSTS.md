@@ -134,6 +134,10 @@ The new 64-device study and live replay, including pilots and checks, used 5,086
 
 The pilot and its verification consumed 161.0 CPU seconds and 177 allocated core-seconds on 3,184,000 actual commands, with no GPU or paid API. The outcome, controller and analysis commitments precede independent sampling. [Resource projection](reports/continual_adaptation.md)
 
+### Offline size and credit analysis
+
+The development replays and independent checks used 20.8 CPU seconds and 53 core-seconds with no new simulator commands or paid API. A minimal reproduction of the full table would require 313,600 commands in addition to discovery. [Assumptions](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

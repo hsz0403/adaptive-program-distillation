@@ -2,7 +2,7 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
-**Current decision at 12:49 UTC.** The crossed donor pilot passed. After public verification, 128 unseen devices and 128 layouts will test whether later experience matches the robot, the setup, or the history of one particular session. The unit of uncertainty is a block of eight sessions. [Eight comparisons and design lock](reports/continual_adaptation.md)
+**Current decision at 12:55 UTC.** The verified, locked donor assessment is running on 128 new devices and 128 layouts. On separate development data, removing offline knowledge made the apparent improvement larger while reducing total work. [Credit controls](reports/continual_adaptation.md) · [Offline size](figures/x24_offline.png)
 
 **Strongest new evidence.** A selected fixed feedback motor won all twelve prospective deployment comparisons, yet the result depended on one discovery. Adding a researcher-designed history rule to that motor helped on tightly repeated starts in development and added almost nothing on independent starts. [Selection](reports/economic_analysis.md) · [Learning curves](figures/x24_recurrence.png)
 

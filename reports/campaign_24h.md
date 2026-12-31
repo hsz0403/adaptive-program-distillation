@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 12:55 UTC.** The crossed donor experiment has begun. Separately, preserving the original recommendation removed almost the entire apparent benefit of assigning decisions to particular visits on independent starts. The tight recurrence result persisted. [Method and data](continual_adaptation.md) · [Resource assumptions](economic_analysis.md)
+
 **December 31, 12:49 UTC.** The crossed device and setup pilot passed. The eight-test assessment is now locked prior to independent sampling. Three Spin and two tongs extended-search panels are closed under mask. [Prospective design](continual_adaptation.md) · [Scaling](hl_scaling.md)
 
 **December 31, 12:42 UTC.** Development work after first calibration improved only enough to pass our screen on highly repeatable schedules. We verified execution of all selected decisions. The planned donor experiment will keep the recipient's calibration and change the device and layout matches separately. [Evidence and prospective design](continual_adaptation.md)

@@ -134,6 +134,10 @@ After the first calibration, an engineered rule gained 2.85 points [1.69, 4.19] 
 
 The observation-only program matched all 3,696 original motor controls in the pilot. The study of device and layout identity has 64 independent blocks and eight tests. Pilot data do not enter the main comparison. [Frozen design](reports/continual_adaptation.md)
 
+### Offline information and live outcomes
+
+On tightly repeated development starts the same live rule reached .5414 without an initial table and .5603 with it. Holding the full initial rule gave .5319. On independent starts the full fixed and live rules both reached .5339. [Experimental controls](reports/continual_adaptation.md) · [Curves](figures/x24_offline.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
