@@ -233,6 +233,10 @@ Check whether a short history suffices in a stationary environment with recurrin
 
 Audit every 2 ms contact on the saved layout. An inherited wrist movement can affect the grasp before the tool is touched. Separately reconstruct complete alternating reset schedules for Spin. They charge the cold job required to create each recent record. No changes to the twelve primary deadline comparisons.
 
+### Test independent offsets
+
+Commitment `06f2f52d634da5ab` freezes all 22 alternatives, 128 fresh devices with independently perturbed fingers, two new jobs each, and an eight-comparison family. Require verification before a new draw. Separately, a development-only study varies the proportional gain of the finger actuators to test the dependence of launch measurement on known response dynamics.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

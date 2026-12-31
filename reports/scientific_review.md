@@ -475,3 +475,7 @@ The planned 60-search experiment strengthens the claim that a frozen executable 
 ### Reversal of a small pilot
 
 Substituting a nominal tongs command sequence appeared to help one role under slow finger contacts in development. On the independent cohort both the success difference and the time difference favored live control. One standalone program went the other way. Physical contacts in the slower setting frequently overlap by more than a centimeter. The claim is limited to an evaluator intervention in a simulator. The sensitivity to the uncertainty method and to the discovery roster merits more weight than the threshold crossing on its own. [Paired investigation](modular_adaptation.md)
+
+### Price a replacement measurement
+
+The same observation acquired in an earlier layout or at the beginning of a new job gave identical corrections on 36 initializations in a highly repeatable model. Exchanging records with other devices strongly reduced success. Prior information already obtainable in 20 ms may have little economic value despite its causal importance. The exact identity check is stronger than matching success rates. Test more heterogeneous offsets and modest uncertainty in the nominal actuator response before attributing this behavior to all contact-rich tasks. [Methods and caveats](modular_adaptation.md)

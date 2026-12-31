@@ -300,6 +300,10 @@ Across the ten short-contract programs per role at 100 actions, median file size
 
 The independent study used 10,871.76 CPU seconds and 11,317 allocated core-seconds. All 11,520 assignments ran, with 3,349,894 production actions, including the counterfactuals. An independent implementation repeated 270 assignments and 77,186 actions on the three prespecified layouts. The separately recorded 90 full traces from the first layout also passed the data checks. No additional coding-agent discovery, paid API or GPU. The earlier one-hour discoveries and D4 have sunk acquisition costs. Counterfactual replay is an evaluator expense. [Conditional timings](tables/x24_contact_action_cells.csv)
 
+### Control after one motion
+
+The 12-device tongs pilot cost 1,967.96 CPU seconds and 2,415 allocated core-seconds. We observed 426,528 actions across 36 calibration and 792 production jobs, plus 63,613 for an independent replay of six and 132 jobs respectively. No additional model services or GPUs. The earlier 99 nominal probes are reused. The mean estimator time was about 14 microseconds for the full one-command correction on the two mixed sign patterns, excluding sensor acquisition and simulator time. The 350-action support takes seven simulated seconds. The mixed-condition savings of 0.96 production commands per job with the prior first reading is a descriptive pilot estimate. Equal success counts on six pairs do not establish comparable quality or a break-even volume. [Timing by condition](tables/x24_transient_control_pilot_cells.csv)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

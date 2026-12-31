@@ -278,6 +278,10 @@ Opened the 128-device study only after the full replay and inference checks. Sev
 
 Verified all 11,520 assignments and 270 independently driven replays. The larger study reversed the slow-model pilot. On one fixed audit layout the same wrist intervention prevented a closure in one file and rescued a third closure in another. [Failures and counterfactuals](reports/modular_adaptation.md)
 
+### December 31, 20:00 UTC | One-command control pilot
+
+D4 passed both response-duration screens on six new exchange pairs. Prior calibration and fresh measurement reproduced the same actions after equal waiting. The shorter, more accurate estimator did worse than a 32-command residual. The next test breaks common magnitude and sign restrictions. [Design](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

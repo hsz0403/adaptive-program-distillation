@@ -1182,3 +1182,45 @@ We inspected the first opposite outcomes among the three layouts fixed for indep
 A question for review is which part of the early signal the motor uses. Applied commands under substitution diverged after 52 steps on both examples, well before the first sampled finger-to-tool contact. Other contacts and the robot's own motion may have driven this response. We are checking the sequence at 2 ms resolution. This result concerns online feedback under altered simulated physics. No persisted record was used.
 
 [All 110 conditions](../tables/x24_contact_action_cells.csv) · [All 88 comparisons](../tables/x24_contact_action_effects.csv) · [First changes, zero-based indices](../tables/x24_contact_action_timing.csv) · [Costs](../COSTS.md)
+
+## Can a motor act on just one measured response?
+
+A strong classical baseline should test the need for a stored calibration. The identification study found that the very first change in measured finger position was informative if we accounted for normal motion. An accurate estimate could still introduce delay, move the hand to a poor launch state or have no consequence for task success.
+
+We ran the unchanged historical D4 with the response map fitted using only legal command variations on a nominal simulated hand. The map was fixed before the new 12-device development sample. Each device contributed the common-offset control, a balanced sign pattern across fingers and a balanced pattern within fingers. One paid 350-command support and one new production layout per device and pattern. The task ends on official success with a maximum of 1,000 commands including all startup measurements. None of 792 production runs produced an invalid command. No official task output, hidden offset, object state or contact information entered the motor. The true-offset rows are separate evaluator diagnostics.
+
+### What happened under the two mixed sign patterns?
+
+| Startup measurement | Completed out of 24 | Mean actions with failures charged at 1,000 | Mean RMS error in mrad |
+|---|---:|---:|---:|
+| Wait one command, no correction | 3 | 904.04 | 91.66 |
+| One command, raw tracking error | 0 | 1,000.00 | 166.36 |
+| One command, nominal response inverse | 21 | 326.04 | 0.16 |
+| One command, true offset | 21 | 325.96 | 0 |
+| One command, response inverse with 5 mrad noise | 16 | 486.46 | 16.54 |
+| Eight commands, recent tracking error | 9 | 713.63 | 36.17 |
+| Eight commands, response inverse | 22 | 299.88 | 0.09 |
+| Eight commands, response inverse with 5 mrad noise | 22 | 300.21 | 5.24 |
+| 32 commands, recent tracking error | 24 | 260.96 | 6.67 |
+| Earlier support, first reading used immediately | 21 | 325.08 | 0.16 |
+| Earlier support, late readings used immediately | 23 | 260.88 | 6.67 |
+| Another device's first reading | 5 | 839.17 | 139.81 |
+
+Figures exclude earlier setup time in the three prior-record rows. All three pay a full 350 commands outside the job. The 24 jobs contain only **six independent exchange pairs**. All intervals below are pointwise 95% from 20,000 whole-pair resamples. The common-offset results and remaining interventions are included in the tables.
+
+* After one command, the response estimate gained 75.00 points [58.33, 91.67] over the identical wait without correction. At eight commands it gained 79.17 points [62.50, 95.83] over waiting and 54.17 [41.67, 66.67] over the raw recent residual.
+* A 5 mrad independent error on the estimator's single input packet cost 20.83 points [8.33, 33.33] at one command. At eight it cost zero on average [−12.50, 12.50], with one loss and one gain. The motor still receives healthy measurements. This tests a noisy calibration reading only.
+* In all 36 comparisons across all patterns, the measured first finger packet and inferred offset were identical between the earlier and current starts. After the same one-command preamble, every input, raw motor output and issued action sequence matched. With immediate access to the earlier first reading, the mean saving was 0.96 commands [0.75, 1.13] on the mixed conditions, with no observed success gain. Exchanging that prior reading cost 66.67 points [58.33, 75.00]. Large exchange harm can coexist with a readily replaceable record.
+* The one-step full estimate had much less error than the slower 32-step tracking estimate, yet it lost three completions and 65.08 commands per job [0.42, 130.00] on this small panel. All three failures were on the across-finger sign pattern and reached elevation and two pinches. Within each finger, the one-command correction completed 12/12. True correction at the same handoff failed on the same starts. One layout reached its first two pinches by command 185 and lift by 207, then failed to execute the third by 1,000. Timing, saturation and contact can matter after identification. The simpler diagonal response also matched the one-step success count despite higher error.
+
+The study passed its prespecified .65 completion and .20 advantage over waiting at both durations. It shows a classical one-shot alternative on repeatable simulation starts. It gives no evidence that an autonomous model discovered the response map. It also leaves open whether the gain survives less predictable actuator dynamics.
+
+[Every control](../tables/x24_transient_control_pilot_cells.csv) · [All paired differences](../tables/x24_transient_control_pilot_effects.csv) · [Prior records](../tables/x24_transient_control_pilot_support.csv) · [Costs](../COSTS.md)
+
+### New distribution locked before sampling
+
+Under commitment `06f2f52d634da5ab` we will use 128 new devices in 64 pairs. Each of the 16 finger offsets will be an independent uniform draw from ±.15 radians. This breaks the shared magnitude and balanced sign structure without expanding the individual ranges. Each device receives a distinct 350-action calibration, two production layouts and all 22 unchanged treatments. There are 5,632 production assignments. No retuning or reranking. The first, middle and final pairs require direct independent replay of every treatment and official outcome.
+
+Eight primary success differences compare each response duration with its uncorrected preamble, eight with its recent residual, one with eight, immediate prior with current one, immediate prior with exchanged prior, and both clean estimators with their noisy counterparts. Require at least five points absolute and a sign-consistent 99.375% interval from 50,000 synchronized whole-pair draws. Also report conservative bounded limits. Separate the gain from an earlier launch from the gain from a different record by inserting the prior estimate after the same one-command preamble. We will check action identity when supplied estimates agree. No scores before the independent checks.
+
+For review, should we evaluate the memory of a controller against the best available short measurement when this requires extra knowledge of a nominal model? We retain its nominal acquisition and storage costs separately.
