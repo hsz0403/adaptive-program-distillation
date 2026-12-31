@@ -620,3 +620,40 @@ Use 128 fresh devices, 64 random pairs and two starts per device. Retain the off
 Let the net gain be retained success minus reset success for each sensor schedule. Require the early gain itself, its difference from the intact gain and its difference from the later gain each to exceed .05 with a positive lower bound from two-sided 98.333% intervals, using 50,000 whole-pair bootstrap samples. These are three Bonferroni-adjusted comparisons conditional on the recorded discoveries. Resample discovery indices and physical pairs jointly as a sensitivity analysis and show all four index effects. The smallest two-sided discovery sign probability is .125. Preserve all losses. No interim outcome can change inclusion or sample size. The entire bank and independent checks must finish before reporting.
 
 Even a positive test concerns a single retained record under deliberately interrupted sensing. It cannot establish continual learning. A recommendation for deployment would also require a comparison with a fixed controller and the cost of obtaining the record. [Related work](literature_review.md)
+
+## Why the small interruption tests disagreed
+
+**One stale observation was sufficient to reproduce every command of the 12-update interruption in the standalone program.** This finding concerns one inspected executable. The independent study with eight other discoveries remains unchanged.
+
+![Tongs success by offset sign and a one-reading intervention](../figures/x24_packet_sign.png)
+
+The earlier samples differed in how many devices occupied the negative end of the command-offset range. To separate a device effect from a fortunate start, X104 paired each of 24 independent layouts with 11 offsets from −.14 to +.14 radians. The sign pairs had identical physical starts and equal magnitudes. Each layout provided a different support and production start. We evaluated six timing and memory conditions per combination. The outcome was full official task success within 1,000 commands. Prior records cost one intact 350-command support. All other diagnostic conditions started cold.
+
+At magnitudes of .10, .12 and .14 radians, a cold controller exposed to the initial 12-sample interruption succeeded on **16/72 negative** and **72/72 positive** cases. With a retained device record, success was 72/72 for each sign. The difference between the two retention effects was .778 [.611, .917]. On 19 of 24 layouts the negative side benefited more, on five it tied and none reversed. Under intact sensing every condition succeeded from reset. At .08 magnitude the sign interaction fell to .208 [.042, .375]. At .04 it was zero.
+
+### A controlled intervention at one reading
+
+The first calibration decision in this executable provided a way to distinguish broadly impaired feedback from an error made at a particular time. We could restore one current packet while leaving the preceding readings stale. Conversely we could replace only that one packet with a copy of the initial reading, after otherwise healthy reception. These interventions were selected from inspection of one program. They give no estimate of ordinary hardware fault rates.
+
+| Test condition | Successes in 264 paired cases | Complete command sequences identical to a comparator |
+|---|---:|---:|
+| Cold with normal sensing | 264 | Reference |
+| Cold with initial hold | 203 | Reference |
+| Prior record with initial hold | 264 | 0 identical to cold with initial hold |
+| Restore only the final update of the hold | 264 | 264 identical to normal sensing |
+| Replace only that update with the initial reading | 203 | 264 identical to the initial hold |
+| Replace it with a packet only one step old | 264 | 0 identical to normal sensing |
+
+One-step staleness changed all command paths without changing any success. Restoring the final update rescued the same 61 cases as retention, .231 [.178, .277] on this grid. This contrast is conditional on a uniform weighting of a deliberate grid. All intervals are pointwise 95% paired bootstrap intervals over the 24 layout blocks, each preserving all signs, settings and treatments. A ceiling cannot establish a zero failure rate.
+
+### Recovery of the estimate came too late
+
+On the negative .14 setting the mean absolute residual on a nominally neutral command component fell from .140 radian at command 13 to .000021 at command 56 after the outage. Nevertheless only 7 of 24 layouts produced even one pinch and 5 succeeded. At positive .14 the later residual was larger at .00181, yet every layout succeeded. In the first archived layout the negative-offset wrist command departed from the fully observed reference by more than 30 cm around command 101 and never achieved the first closure. The corresponding positive setting differed by about 1 mm at that time and succeeded. This failure occurred after the motor had already begun a different approach. Improving a late scalar estimate would be a poor proxy for recovering the grasp.
+
+### Validation, cost and next comparison
+
+All 1,584 readouts had valid actions. We checked 792 paired prefixes before changing the relevant observation. The first replay check compared double precision archival actions against values rounded to single precision and failed. The unchanged archive passed at its actual precision. The audit reproduced 150 recorded cold action paths with 54,300 controller calls. A separate check reran 30 supports and their 30 retained trials from the simulator. Including the failed audit and replays, the study used 606,764 physical commands, 3,912.1 CPU seconds and 4,306 reserved core-seconds, no GPU or paid API. Model discovery costs were incurred earlier and remain incompletely priced.
+
+The next alternative is a controller that waits briefly for a fresh packet using only its own observations. Every wait command counts under the original deadline. A successful substitute would limit the economic value of an earlier support even when retention wins over an immediate restart. How much of an apparent memory benefit should be attributed to an avoidable dependency on one observation?
+
+[Scores, milestones and residuals](../tables/x24_packet_sign_score.csv) · [Paired signs and effects](../tables/x24_packet_sign_effects.csv) · [Exact trajectory agreements](../tables/x24_packet_sign_timing.csv)

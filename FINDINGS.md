@@ -164,6 +164,8 @@ A returning controller can still use past information even when it has fallen be
 
 A tongs program that benefited from a prior measurement during an initial packet interruption showed no such gain on a second small sample. A sustained lag still harmed its work. The offset ranges actually sampled were different under the same distribution. [Replication commitment](reports/modular_adaptation.md)
 
+The same tongs controller initially appeared to benefit from retention and then failed to repeat that result. Holding the layout constant showed a strong dependence on the sign of the offset. Restoring one current reading was sufficient to reproduce normal sensing on every measured trajectory in the [development grid](reports/modular_adaptation.md).
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

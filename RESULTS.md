@@ -166,6 +166,8 @@ At 14:07 UTC, 18 one-hour searches had supplied all 90 checkpoints. The held-out
 
 **Tongs startup pilot.** Early loss of 12 finger updates caused no retention advantage on six new devices. Both adaptive programs achieved 12/12 with their own record or reset. A persistent 40 ms delay reduced standalone performance to 7/12 in both conditions. Three independent pairs cannot demonstrate equivalence. [Report and next protocol](reports/modular_adaptation.md) · [Figure](figures/x24_packet_dev.png)
 
+In 24 paired layouts at 11 tongs actuator offsets, retaining memory rescued 56/72 large negative cases and 0/72 matched positive cases during an initial interruption. Restoring one fresh reading reproduced all 264 intact command paths. This source-informed intervention concerned a single program. [Diagnostic](reports/modular_adaptation.md) · [Figure](figures/x24_packet_sign.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

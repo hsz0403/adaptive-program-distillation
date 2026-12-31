@@ -255,3 +255,7 @@ Two comparisons address different questions. Comparing with an uninterrupted sim
 ## How much does the sampled device mix matter?
 
 The same frozen standalone tongs program lost six successes after reset in the first early hold and none in the next. The later pilot had no device in the negative tail associated with the original losses. The contrast could reflect sampling variability, an asymmetric physical limit, or both. We will investigate the sign and timing mechanism in development and preserve the independent test across other discoveries. Whole-start success dropped under continuous lag even with matched memory. An outage that exposes a useful old record in one program can simply disable another. What physical frequency and severity would justify this as a deployment claim? [Protocol, uncertainty and decision](modular_adaptation.md)
+
+## Can one observation explain an apparent need for memory?
+
+A large effect can be genuine and narrow. A signed actuator error with a stale reading at a calibration decision caused the same failures as a longer interruption. Restoring that reading reproduced normal command paths in all tested cases. This establishes the mechanism on a specific controller and grid, without demonstrating how often an independent program will have the same dependency. A more practical competitor should wait for a credible measurement and pay for that delay. [Readout intervention](modular_adaptation.md)

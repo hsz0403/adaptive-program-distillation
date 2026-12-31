@@ -176,6 +176,8 @@ Reconciled all 18,263 numerical trials on four development search branches, incl
 
 14:17 UTC. Audited 504 development readouts and 150 direct replays. The earlier tongs interruption advantage did not repeat. Committed to a paired replication with eight different discoveries. Started the separate sign and measurement timing diagnostic. [Results](reports/modular_adaptation.md)
 
+14:25 UTC. Matched physical starts across 11 offset values, audited 1,584 readouts and isolated the effect of one stale packet on an earlier controller. An initial precision mismatch in the verifier was retained and resolved against the original archive. Began a no-memory waiting comparison. No primary replication program was selected using this diagnostic. [Evidence](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

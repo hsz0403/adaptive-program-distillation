@@ -172,6 +172,10 @@ As of 14:01 UTC, 435 closed allocations accounted for 461,290.7 CPU seconds and 
 
 The development study and direct replay used 324,767 commands. Together with two statistical checks this took 952.3 CPU seconds and 1,443 reserved core-seconds. No GPU or new paid service. The 128-device follow-up would use roughly 51,400 CPU seconds at the pilot rate, before separate verification. Success, early termination and identical histories affect actual throughput. [Measurements](reports/modular_adaptation.md)
 
+### One-packet intervention
+
+The study required 588,702 commands plus 18,062 during independent simulation replay. A further 54,300 actions were checked against recorded observations without advancing the simulator. Including the initial failed replay check, CPU consumption was 3,912.1 seconds and the reservation was 4,306 core-seconds. No new model discovery, GPU or paid API. [Direct evidence](reports/modular_adaptation.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

@@ -140,6 +140,8 @@ At 14:07 UTC the two remaining hour-long scaling attempts were in progress along
 
 Following the failed early interruption replication, preserve the original device law in the eight-program test. A separate paired sign intervention uses one earlier program. The two studies answer different questions about generality and mechanism. The new test requires frozen program identities and full simulator checks before unmasking. [Decision](reports/modular_adaptation.md)
 
+A source-informed one-reading intervention isolated a failure of the initial tongs program. Test a low-cost substitute that spends commands waiting for current readings. Preserve the independent 128-device assessment and all previous negative results. [Mechanism](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

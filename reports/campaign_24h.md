@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 14:25 UTC.** The pilot disagreement depended on the offset sign in one frozen tongs controller. A single measurement reproduced or reversed a longer outage. [Matched-sign test](modular_adaptation.md) · [Figure](../figures/x24_packet_sign.png)
+
 **December 31, 14:17 UTC.** The same controller gave different answers on two small device samples. A matched sensor interruption pilot failed to reproduce a prior advantage. [Observations and locked follow-up](modular_adaptation.md) · [Research context](literature_review.md)
 
 **December 31, 14:07 UTC.** Eighteen hour-budget searches are archived. First-job contrasts distinguish erasing memory from returning to a saved record. [Search effort](hl_scaling.md) · [Return experiment](continual_adaptation.md) · [Prior work on interference](literature_review.md)
