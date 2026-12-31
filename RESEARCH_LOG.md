@@ -84,6 +84,8 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 **December 31, 10:12 UTC.** Reconstructed all 1,344 development choices on the friction grid. The advantage was concentrated at the lowest level. The separate 256-device motion study remains sealed. Deadline-specific discovery has started under the previously assigned order.
 
+**December 31, 10:25 UTC.** Independently verified the full tongs motion study and its three primary decisions. Saved and current calibration met both interval requirements for practical equivalence. The improvement over the independently tuned movement missed its practical margin. A separate friction study now has a frozen selector.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

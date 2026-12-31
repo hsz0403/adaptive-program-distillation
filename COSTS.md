@@ -82,6 +82,8 @@ The Spin recovery sweep and pilot used 192 CPU seconds and 343 allocated core-se
 
 The tongs friction pilot, 48-block development study and checks took 3,634 CPU seconds and 3,903 allocated core-seconds. At 10:09 UTC the active-goal counter showed 10,067,509 combined tokens. Agent attribution and prices are unavailable. The additional cash budget remains unused. [Calibration throughput](reports/economic_analysis.md)
 
+The independent tongs calibration study used 16,669 CPU seconds, 18,270 allocated core-seconds and 5,642,293 commands including repeat verification. No GPU or additional paid API use. [Calibration overhead](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

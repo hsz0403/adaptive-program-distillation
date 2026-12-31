@@ -80,6 +80,8 @@ Earlier recovery was an incomplete remedy. In a sustained change, an earlier tri
 
 The observation-based grasp choice produced 25 more completions in 336 development starts. It gained 28 at the minimum friction alone and lost three on the remaining 288 starts. A fixed motor can dominate over much of the tested range while losing on average. [Figure](figures/x24_contact.png)
 
+A stored value changed the actions in every readout, yet its measured success benefit over remeasurement was equivalent to zero within the prespecified two points. The success loss from using a different device's reading was about 50 points. Most of that contrast reflects harm from a wrong reading. [Study](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

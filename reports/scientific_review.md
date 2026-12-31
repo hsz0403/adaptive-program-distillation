@@ -137,3 +137,7 @@ For both selected Spin cases, changing only the recovery timing could shorten so
 ## Can a hard friction regime justify persistence?
 
 One prior grasp contained information that could change which of four frozen motors worked well. The evidence is narrow. A supervised engineering selector benefited mainly at the lowest friction level in a seven-level development grid. This is one-shot selection and its apparent effect depends on which levels receive mass. We need an independent continuous draw, a strong fixed alternative for the low range and identical deployment opportunities. The history question also has close motor-learning precedents, which constrain what we can claim from first-return work. [Contact experiment](modular_adaptation.md) · [Motor memory literature](literature_review.md)
+
+## An explicit equivalence result
+
+The saved measurement improved success by .29 points over a current reading and by 50.68 points over the wrong reading. Both corrected uncertainty procedures met the two-point equivalence margin against current sensing. This result establishes a narrow limit on persistence in a sensor-rich setting where one can afford to measure again. It says little about tool properties hidden until grasping. The global movement alternative absorbed much of the improvement over plain calibration. A claim of at least two additional points over that stronger alternative did not pass. [Controls and results](modular_adaptation.md)

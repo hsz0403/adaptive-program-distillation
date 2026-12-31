@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**Independent tongs evidence.** Reusing an offset instead of measuring again gained .29 points [−.78, 1.37]. Both adjusted intervals were within the predeclared two-point margin. The conditional movement missed its practical margin against the tuned global change. We have also locked a separate continuous friction trial. [Three decisions and next test](modular_adaptation.md)
+
 **A decision that depended on friction.** A supervised selector using one 350-action grasp gained 7.44 points over a fixed choice in development. The entire net gain depended on one extreme level. A continuous follow-up is planned. [Evidence](modular_adaptation.md) · [Nine extended discovery paths](hl_scaling.md)
 
 **Recovery under a deadline.** In 48 new development blocks, the timing that maximized average work left long runs of misses in 39.6% and 56.3% of sequences under sustained change. We also locked the tongs study of current sensing versus preservation on 256 new devices. [Timing experiment](continual_adaptation.md) · [Precommitment](modular_adaptation.md)

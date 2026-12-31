@@ -82,6 +82,8 @@ A one-constant intervention on two programs reduced long failure streaks at some
 
 Contact measurements raised development success by 7.44 points [2.08, 13.69] over a global choice under equal weight on seven friction levels. The sign reversed outside the lowest level. [Study](reports/modular_adaptation.md) · [Paired estimates](tables/x24_contact_effects.csv)
 
+In 1,024 matched starts on 256 devices, retention gained .29 points [−.78, 1.37] over current sensing and met the ±2 point equivalence rule. It gained 50.68 points over a same-sign peer. [Three primary decisions](reports/modular_adaptation.md) · [Intervals](tables/x24_wrist_effects.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

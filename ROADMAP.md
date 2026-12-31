@@ -66,6 +66,8 @@ The next independent tongs test fixes both the global and conditional motion rul
 
 Freeze a contact-based grasp selector using only development examples. Compare it to a fixed choice under continuous friction with separate evidence for the lowest range. Keep the deadline-specific search experiment independent, preserve all failures, and keep both previously closed transfer routes closed.
 
+Use the approved continuous friction protocol to test whether contact measurements help on unseen coefficients. Investigate how the phase of a grasp contributes to friction sensitivity. The earlier command-offset cohort remains closed for selection.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

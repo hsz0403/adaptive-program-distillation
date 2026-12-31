@@ -2,6 +2,10 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Independent result on 256 tongs devices.** Saved calibration and a new reading on every start were equivalent within two points. The very same saved calibration beat a same-sign donor by 50.68 points. [Primary tests](reports/modular_adaptation.md) · [Paired outcomes](tables/x24_wrist_effects.csv) · [Cost](reports/economic_analysis.md)
+
+![Stored versus current calibration](figures/x24_wrist_test.png)
+
 **New contact experiment.** Measuring the earlier grasp raised out-of-fold success from 72.9% to 80.4% on a seven-level friction grid. At the lowest friction the measurement gained 28 completions. Elsewhere it lost three in aggregate. [Findings](reports/modular_adaptation.md) · [Setup costs](reports/economic_analysis.md) · [New literature](reports/literature_review.md)
 
 ![Grasp outcomes by friction](figures/x24_contact.png)
@@ -20,7 +24,7 @@
 
 ![History and intervening costs](figures/x24_history.png)
 
-**Running and masked.** Nine hour-budget searches have closed. The first randomized deadline block is underway. The first tongs and Spin scaling panels completed all 832 and 1,664 blocks respectively. Scores remain masked until all five panels for each task finish. A separate tongs experiment has fixed its globally tuned baseline. An independent [deadline comparison](reports/startup_memory.md) will use 60 fresh coding sessions across ten development blocks.
+**Running and masked.** Nine hour-budget searches have closed. The first randomized deadline block is underway. The first tongs and Spin scaling panels completed all 832 and 1,664 blocks respectively. Scores remain masked until all five panels for each task finish. The separate tongs measurement study is complete, and the continuous friction follow-up is locked. An independent [deadline comparison](reports/startup_memory.md) will use 60 fresh coding sessions across ten development blocks.
 
 ### Evidence by research question
 
