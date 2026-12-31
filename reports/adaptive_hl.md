@@ -224,7 +224,7 @@ Physical execution counts exclude reused identical readouts. The development scr
 | discovery | 4 | 0 | 2239.839 | 14988 | 1455 |
 | pilot | 2 | 0 | 393.887 | 668 | 167 |
 | main | 3 | 0 | 11859.08 | 13832 | 892 |
-| diagnostic | 1 | 0 | 127.891 | 155 | 31 |
+| diagnostic | 2 | 0 | 1195.713 | 1355 | 151 |
 
 Completed batch jobs only. Parallel jobs overlap. Discovery includes the simulator workers for both programs. Evaluation includes support, readouts and controls. GPU allocation and extra purchases were zero. Codex inference time, price and token counts are unavailable. Failures are physical outcomes with no assumed dollar penalty. There is no like-for-like break-even estimate.
 
@@ -259,6 +259,14 @@ The classical reference unexpectedly fell from 0.892 at one probe to 0.814 at te
 
 An exploratory time split localized most of the small benefit. The first 100 actions account for 0.0162 of the 0.0191 full-episode gain over reset, about 85% of the point estimate. In the remaining 900 actions, the score difference was 0.0032 [−0.0118, 0.0260]. Cold execution largely catches up. The penalty for swapped state persists late into the episode. A prospective test could vary the allowed start-up time while keeping the physical shift fixed.
 
+## What would make deployment worthwhile?
+
+One Spin support episode consumes 500 commands, or 10 simulated seconds. Ten consume 5,000 commands, or 100 seconds, before a 1,000-command evaluation. Across these five programs the last nine windows consume 4,500 commands per device with no change to the measured score or memory. A tongs window costs 350 commands, or 7 simulated seconds. Ten consume 70 seconds. A robust fixed program needs no separate support window. A real deployment might credit useful work completed during support, so these counts are separate from monetary cost.
+
+At comparable performance, a break-even number of deployments could be calculated by dividing additional up-front cost by positive net savings per deployment, including support, execution and the cost of failed attempts. Neither a narrow performance-equivalence bound nor a model price was established here. No dollar savings or deployment threshold can be inferred. The single-session time cap covers both submissions jointly and does not show how much more it costs to generate the adaptive version.
+
+The nominal development diagnostic exposes a substantial skill gap on tongs. The cold adaptive programs solved 10% of unshifted trials and the robust programs solved 20%, against 87.5% for the historical controller on the same starts. Even without a shift, joint synthesis seldom produced a reliable manipulator. This limits what a failed adaptation comparison can establish. A new study should independently replicate competence under a longer matched development budget before comparing persistence, with no retrospective deletion of weak sessions.
+
 ## Frozen discovery cohort
 
 | Task | Sessions | Commands | Rollouts | Reported candidate evaluations | Structure stages | Tuning stages |
@@ -286,3 +294,14 @@ After examining the five-session main result, we specified a split between the f
 | Last 900 | Robust fixed | 0.950 [0.860, 0.993] | 0.002 [-0.015, 0.025] |
 
 [Segment results](../tables/ahl_spin_windows.csv) · Weight the early gap by 0.1 and the late gap by 0.9 to recover the full-episode gap. This reanalysis cannot validate a new policy or establish a causal mechanism.
+
+## How competent are the new programs without a shift?
+
+This retrospective diagnostic uses the first nominal start for each of 16 earlier development configurations. Reuse the historical controller’s score on each start. Run each newly frozen program on that same start with zero offsets and no support. The question is whether the underlying task is already difficult before any hidden shift. This is separate from the main unseen-device study. No entry was changed or selected.
+
+| Nominal task | Historical | Cold adaptive | Robust fixed | Cold minus historical | Robust minus historical | New commands |
+|---|---:|---:|---:|---:|---:|---:|
+| Spin | 0.933 [0.903, 0.954] | 0.870 [0.775, 0.928] | 0.875 [0.777, 0.933] | -0.063 [-0.158, 0.007] | -0.058 [-0.154, 0.010] | 160000 |
+| Tongs | 0.875 [0.688, 1.000] | 0.100 [0.000, 0.250] | 0.200 [0.037, 0.412] | -0.775 [-0.950, -0.562] | -0.675 [-0.887, -0.412] | 141906 |
+
+The intervals resample five sessions and 16 paired starts independently. Historical references were developed separately and had different resources. The task of jointly discovering two new policies under a short deadline can limit basic motor skill. This comparison cannot isolate the cost of adding memory.
