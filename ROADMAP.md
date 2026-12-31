@@ -174,6 +174,8 @@ Next compare an intact calibration against waits and an independently tested pil
 
 **December 31, 16:43 UTC.** Compare the cost of retaining a record with fresh identification under sensor interruptions. Keep the [remount result](reports/continual_adaptation.md) separate from continual discovery under explicit change exposure. Resolve eligibility and time-limit handling before the next independent sessions.
 
+**December 31, 16:49 UTC.** Compare the final numerical controller against a version selected with a protected command reserve on fresh devices. Retain the failed branches. Quantify completion speed and charged work after success saturates. Consider the crossed interaction and time budget experiment at the interim review. [Design](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

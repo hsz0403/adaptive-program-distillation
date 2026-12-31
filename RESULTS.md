@@ -200,6 +200,8 @@ A single coefficient change caused illegal actions in 12/39 and 17/39 Spin devel
 
 **Matched history.** On 128 new tongs histories, keeping an obsolete record reduced success by 71.48 percentage points [63.13, 79.38] after five new jobs for modules. The matched standalone loss was .08 points. [Readouts, support work and controls](reports/continual_adaptation.md) · [Three primary tests](tables/x24_switch_primary.csv)
 
+**Independent tongs search.** Across 320 new devices, standalone programs reached .9969 with prior calibration, .9984 from reset and .9984 with a peer record. With the inherited motor the respective rates were .9984, .9953 and .2453. [Full comparison](reports/hl_scaling.md) · [Primary intervals](tables/x24_scale_d_effects.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

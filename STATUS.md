@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**With an hour for discovery, both tongs groups reached near-perfect success.** Standalone rose from zero at one minute to 97.7% at fifteen and 99.7% at sixty. Resetting the final program achieved 99.8%. The modules remained highly vulnerable to a peer record. [Full comparison](reports/hl_scaling.md) · [Figure](figures/x24_scale_d_curves.png)
+
 **An obsolete calibration survived five opportunities to replace it.** On 128 new tongs histories, modules fell from 100% to 28.5% when only the prior setting changed. Clearing the record every job achieved 99.9%. Standalone discoveries stayed near 99.6%. This stress test used controllers developed on stationary devices. [Independent evidence](reports/continual_adaptation.md) · [Figure](figures/x24_switch.png)
 
 **A short wait recovered most of the outage loss in a pilot.** On eight development devices, saved calibration won 128/128 interrupted jobs. Reset won 89 and each waiting strategy won 122. A cold program chosen on those data won all 24 of its own jobs. [Fresh test commitment](reports/modular_adaptation.md) · [Cost scenarios](reports/economic_analysis.md)
@@ -14,11 +16,11 @@
 
 **The longer sessions produced late revisions.** The median final file first appeared at 54.4 minutes on Spin and 43.9 minutes on tongs. The last quarter included new controller files in 10 of 10 Spin and 5 of 10 tongs attempts. [Twenty timelines](figures/x24_occupancy.png) · [Audit and caveats](reports/hl_scaling.md)
 
-**Current work.** We are checking the masked tongs discovery results and comparing saved calibration with waiting on 256 fresh devices. Two hour-budget Spin searches are active. The interim allocation review is due at 16:58 UTC. The manuscript target is January 8. [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**Current work.** We have opened both discovery panels after verification. The comparison of saved calibration against waiting on 256 devices remains masked. Two final Spin sessions are active for a separate startup replication. The allocation review is due at 16:58 UTC. The manuscript target is January 8. [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
 **An obsolete calibration caused 105 additional failures in 120 tongs starts.** After an unannounced change, all five modules retained the initial record. All five standalone programs revised it. Both groups achieved 120/120 after reset. The 12 development histories deliberately violated the stationary discovery contract. [Results and physical failures](reports/continual_adaptation.md) · [Figure](figures/x24_remount.png)
 
-**All 20 one-hour adaptive searches have finished.** They supplied 100 correlated versions at five deadlines. The newest numerical control has no adjustable parameters and carries the original early file forward. The five Spin panels are open. Tongs remains masked. [Search accounting and memory diagnostic](reports/hl_scaling.md)
+**All 20 one-hour adaptive searches have finished.** They supplied 100 correlated versions at five deadlines. The newest numerical control has no adjustable parameters and carries the original early file forward. Both task panels have now been verified and opened. [Search accounting and memory diagnostic](reports/hl_scaling.md)
 
 **Decision pending.** How often is prior calibration helpful when current feedback is unreliable, and what happens if the system loads an unrelated record? The [scenario analysis](reports/economic_analysis.md) separates those risks. Real incident frequencies are unknown.
 

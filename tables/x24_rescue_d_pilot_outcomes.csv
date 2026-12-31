@@ -1,0 +1,6 @@
+origin,version,available,guard,devices,nominal,reset,retained,swapped,support,benefit,matching,jobs,support_fail,invalid_support,invalid,edits,affected,requests,executed,actor_ns,guard_ns
+DM84,agent,1,0,4,1.0,1.0,1.0,0.125,1.0,0.0,0.875,36,0,0,0,0,0,14189,14189,722952196,0
+DM84,first,1,0,4,1.0,0.875,0.875,0.0,0.75,0.0,0.875,36,1,0,0,0,0,16421,16421,479960662,0
+DM84,fallback,1,0,4,1.0,0.875,0.875,0.0,0.75,0.0,0.875,36,1,0,0,0,0,16421,16421,486838187,0
+DM84,protected,1,1,4,1.0,0.875,0.875,0.0,0.75,0.0,0.875,36,1,0,0,1711,14,16432,16432,518684125,140040308
+DM84,continued,1,1,4,1.0,0.875,0.875,0.0,0.75,0.0,0.875,36,1,0,0,1711,14,16432,16432,509020881,140157178

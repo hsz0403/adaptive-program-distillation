@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**With an hour for discovery, both tongs groups reached near-perfect success.** Standalone rose from zero at one minute to 97.7% at fifteen and 99.7% at sixty. Resetting the final program achieved 99.8%. The modules remained highly vulnerable to a peer record. [Full comparison](hl_scaling.md) · [Figure](../figures/x24_scale_d_curves.png)
+
 **An obsolete calibration survived five opportunities to replace it.** On 128 new tongs histories, modules fell from 100% to 28.5% when only the prior setting changed. Clearing the record every job achieved 99.9%. Standalone discoveries stayed near 99.6%. This stress test used controllers developed on stationary devices. [Independent evidence](continual_adaptation.md) · [Figure](../figures/x24_switch.png)
 
 **A short wait recovered most of the outage loss in a pilot.** On eight development devices, saved calibration won 128/128 interrupted jobs. Reset won 89 and each waiting strategy won 122. A cold program chosen on those data won all 24 of its own jobs. [Fresh test commitment](modular_adaptation.md) · [Cost scenarios](economic_analysis.md)

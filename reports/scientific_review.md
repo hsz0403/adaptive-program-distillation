@@ -333,3 +333,9 @@ Fixed waiting cost three healthy jobs in 64 development starts. A detector recov
 ## Can successful one-shot calibration be a deployment hazard?
 
 In the [paired history study](continual_adaptation.md), changing the earlier setting alone caused 915 failures in the modular cohort after five new jobs. The three simultaneous lower limits for persistence and the difference between roles all exceeded 63 points. With no saved state, the modules succeeded on all but one readout. Standalone programs refreshed their records and also operated near ceiling without a refresh. Studying the prior in matched conditions rules out a simple difference in current-task difficulty. The relative role of inheritance and development exposure remains open. A useful next test of retention must compete with recalibrating during execution.
+
+## Control success converged and memory behavior differed
+
+On 320 unseen tongs devices, the [two hour-budget cohorts](hl_scaling.md) both reached nearly 100% success after one support. Standalone agents did almost as well with unrelated records, whereas modules lost 75.31 percentage points. A program can change every first action in response to memory without improving the success rate. Better motor discovery removed much of the original short-budget competence deficit. Success by a long deadline can obscure improvements in speed. Study full completion curves before proposing a shorter test. A causal claim about inheritance would require more control over the choice of estimator and motor.
+
+All twenty paths are also frozen for an independent comparison of fixed-structure selection using a validation reserve. At least two mechanisms can make an optimizer look weak. A program can fail a safety check or remain valid while losing useful behavior. Neither warrants retroactively changing the primary comparator.

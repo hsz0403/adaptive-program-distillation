@@ -535,3 +535,67 @@ X121P, design commitment 805895592004ecd9, was recorded before the scaling score
 ## A validation reserve for numerical search
 
 X126P, commitment 3a184ba09c81d782, followed the Spin regression study while the tongs discovery scores remained masked. Enroll all 20 one-hour path origins. Reconstruct the original numerical search until reserving enough of its remaining command ceiling for five options on all 39 development settings. Compare available early files, the original minute-one file and the last affordable valid incumbent using fresh paired support and readout starts. Rank by mean post-support work, then support work, then earlier submission. Disqualify any file returning an invalid action and charge its failed reservation. Keep every path, including absent or unchanged submissions. A later independent evaluation compares this supervised alternative with the unrestricted agent, original numerical endpoint, last valid fallback and first controller. This study keeps the original performance panels closed. Is a more careful numerical selection rule enough, or is the early structure itself limiting?
+
+## Tongs discovery closed the motor gap
+
+![Independent tongs success by search deadline](../figures/x24_scale_d_curves.png)
+
+**Question.** Did five-minute standalone agents lack an effective learning rule or an effective motor? We evaluated all 30 tongs discovery attempts, five per combination of motor provision and advertised deadline of one, five or sixty minutes. The ten one-hour searches offered the agent repeated opportunities to diagnose trajectories, rewrite its algorithm and tune it. Checkpoints from a common session share a development history. A supervisor's numerical continuation preserves the first minute's structure and caps later simulation commands at the matched agent's allowance. Objectives, realized consumption and reasoning remain unmatched.
+
+**Independent test.** Five replication indices each have 64 new devices, shared across scopes, durations and continuations within the index. Each device has one hidden common finger offset uniform within ±.15 radians, two independent nominal starts, one 350-action support and two new shifted starts per record condition. The official event requires three qualifying closures and a sustained lift within 1,000 commands. No test outcome reaches a solver. Four of 130 opportunities were unavailable at later numerical checkpoints of one stopped branch and contribute zero. Checks covered 8,064 available device-version assignments, 71,414 executed episodes and 42,470,262 simulator commands. No invalid action appeared in this evaluation. Charging invalid support against dependent readouts left all four primary effects unchanged.
+
+| Mean success after support | 1 min | 5 min | 15 min | 30 min | 60 min |
+|---|---:|---:|---:|---:|---:|
+| Standalone, hour trajectory | .000 | .472 | .977 | .997 | .997 |
+| Standalone meeting .50 | 0/5 | 3/5 | 5/5 | 5/5 | 5/5 |
+| With motor, hour trajectory | .819 | .930 | .992 | .997 | .998 |
+| With motor meeting .50 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| Standalone, advertised short deadline | .000 | .277 | | | |
+| With motor, advertised short deadline | .881 | .939 | | | |
+
+After five minutes standalone results varied widely. Three of five paths reached the competency threshold, compared with one of five explicitly short searches. The checkpoint advantage was .1953 [−.1656, .5094]. The last 45 minutes added .0203 [.0031, .0375] standalone and .0063 [.0000, .0156] with the motor. Terminal standalone success ranged from .9844 to 1.0000 with median 1 and sample standard deviation .0070. With the motor the range was .9922 to 1.0000, median 1 and standard deviation .0035.
+
+| One-hour gain after support | Mean | Whole path interval | Conditional device interval |
+|---|---:|---:|---:|
+| Standalone over own first minute | +.9969 | [.9875, 1.0000] | [.9906, 1.0000] |
+| Standalone over numerical continuation | +.9922 | [.9688, 1.0000] | [.9797, 1.0000] |
+| Module over own first minute | +.1797 | [.1469, .2281] | [.1344, .2266] |
+| Module over numerical continuation | +.3734 | [.1531, .8406] | [.3328, .4172] |
+
+Each primary row improved in all five paths, exceeded .10 and had a positive lower limit in 50,000 simultaneous bootstrap draws. Resample complete indices or intact exchange pairs within index. Bonferroni coverage was 99.375% for eight comparisons across tasks. The exact whole-index sign-flip probability was .0625 in each row, the smallest two-sided value possible with five indices. The intervals describe the limited observed set of searches. Other intervals are pointwise 95%.
+
+**The numerical baseline matters.** Keeping the original structure scored .0047 standalone and .6250 with the motor. One modular continuation stopped before all four deadlines. Carrying the valid first file forward reduces the terminal module gap to .2063 [.1578, .2781]. This leaves an appreciable difference in every path. It does not isolate structural change from objective choice or verification effort. No stopped branch was dropped.
+
+| Terminal version | Nominal | Reset | Retain | Peer | Retain minus reset | Retain minus peer |
+|---|---:|---:|---:|---:|---:|---:|
+| Standalone | .9953 | .9984 | .9969 | .9984 | −.0016 [−.0047, .0000] | −.0016 [−.0094, .0047] |
+| With motor | 1.0000 | .9953 | .9984 | .2453 | +.0031 [.0000, .0094] | +.7531 [.7219, .7766] |
+
+**Action and task effects.** The correct record changed the first action and full command stream on every final matched comparison with reset. It repaired one failure and introduced two in 640 standalone jobs. Modules repaired two and introduced none. Relative to a peer record, modules rescued 482 starts and lost none. The standalone group was essentially insensitive to the donor at the success threshold. In the last half hour every standalone command sequence changed, with two gains and two losses. Among modules 80.78% changed and one additional trial succeeded. At ceiling, timing is more informative than the success indicator. In 61.25% of standalone readouts and 53.75% with a motor, retention changed first event timing while leaving success tied. Scoring a timeout at action 1,001, retention moved the mean first event by +1.04 actions standalone and −2.44 in modules. The last half hour of discovery brought the standalone mean forward by 36.43 actions [0.05, 82.56] despite zero net additional successes. This timing result is descriptive.
+
+**Interpretation.** A short search greatly understated achievable standalone competence. A strong inherited motor was most valuable early. Final success was similar in both groups, yet they responded very differently to exchanged state. The [matched remount study](continual_adaptation.md) isolates the corresponding stale-record risk on other devices. A single support provides no evidence of continual learning. Four curve families tied at mean absolute forecast errors of .0031 and .0016 when predicting the final score out of path. Ceiling effects make a general scaling law indefensible. The opposite directions of the five-minute comparisons across tasks motivate separately randomizing interaction ceilings and search time.
+
+**Resources and review.** Simulation and checks used 130,003.1 CPU seconds and 135,349 allocated core seconds. Terminal code including inherited files ranged from 3,200 to 6,147 bytes. Each stored eight bytes and average action latency ranged from 23.86 to 47.72 microseconds. Discovery costs are in the [effort record](../tables/x24_discovery.csv). No paid API or GPU, inference cost unknown. Would delaying or interrupting a job reveal a practical benefit obscured by the long terminal deadline? We will keep that question separate from interpreting memory as necessary for success.
+
+[Individual versions](../tables/x24_scale_d_individual.csv) · [Distributions](../tables/x24_scale_d_distribution.csv) · [Paired effects](../tables/x24_scale_d_effects.csv) · [Thresholds](../tables/x24_scale_d_crossing.csv) · [Support audit](../tables/x24_support_d_effects.csv) · [Fallback](../tables/x24_fallback_d_means.csv) · [Forecasts](../tables/x24_forecast_d_errors.csv) · [Changed actions](../tables/x24_action_d_rates.csv)
+
+## Can validation protect a numerical search against regression?
+
+The first comparison could penalize a numerical optimizer for keeping an invalid or degraded candidate. We now examine two supervisor-designed alternatives without changing any previous outcome or consulting a new agent.
+
+**Validation under a command ceiling (X126).** Start with each minute-one version from the twenty adaptive hour-budget paths. Reserve capacity for five files on 39 development devices, each with one support and one independently drawn readout. Take the longest affordable prefix of the original search. Compare the starting file, eligible five-, fifteen- and thirty-minute numerical archives and the last valid prefix incumbent. Do not duplicate exact copies. Select by post-support work, then support work, then the earlier file. All failed cost remains charged. Search reuse is a counterfactual accounting exercise. Only validation adds new search simulations.
+
+| Task | Development files evaluated | Paired cases | New commands | Chose starting file | Total debit / offer |
+|---|---:|---:|---:|---:|---:|
+| Spin | 46 | 1,794 | 2,691,000 | 4/10 | 215,073,000 / 238,934,148 |
+| Tongs | 35 | 1,365 | 1,466,231 | 8/10 | 8,115,022 / 10,808,351 |
+
+Every delivered file passed these new development trials. A path with no tunable parameter carries the original forward without spending the reserve. Among the two development fixtures per task, the stopped Spin module regained a score of .9255 by reverting to minute one. The checked standalone Spin choice scored .1701 versus .1650 without the reserve. A tongs module rose from .625 to .750 and the standalone remained at zero. The corresponding agent versions achieved .978, .981, 1 and 1 on these fixtures. The four-device panels contain only two exchange pairs. Resampling them cannot quantify the variability of discovering new programs.
+
+**Guarded rescue (X122).** An independent four-device executable check on one interrupted Spin path obtained .8774 after continuing with a command guard, below its saved fallback at .9165. An early feasibility version for one tongs path tied the original fallback at .875. The tongs continuation remains separate from that preliminary version. The guarded programs change execution, while validation changes only election among original files.
+
+**Prospective independent assessment.** X126L, commitment **d0c9db683b56cc1a**, freezes 50 assessment slots on each task before sampling. All ten paths per task remain. Compare validation with unrestricted numerical continuation, a last valid fallback, minute one and the final coding agent. Use a common bank of 128 new Spin devices or 64 new tongs devices, each with two nominal and two shifted evaluation starts, one distinct support and a peer device. Reports will include within-path changes, harm and pointwise 95% intervals over 50,000 intact pair resamples, with a second analysis resampling all five discovery indices per role. Missing versions score zero. This is a descriptive follow-up to earlier findings. It cannot replace the original primary comparison. Does a selected fallback explain the gap for modules while motor discovery still limits the standalone search?
+
+**Costs.** Validation, both validation pilots and checks added 6,265.0 CPU seconds and 7,427 reserved core seconds. Both guarded assessment fixtures used a further 439.2 CPU seconds and 754 reserved core seconds. Reused numerical search effort is counted once. No paid API or GPU, inference cost unavailable.
+
+[Spin validation](../tables/x24_validation_a_pilot_outcomes.csv) · [Tongs validation](../tables/x24_validation_d_pilot_outcomes.csv) · [Spin guard](../tables/x24_rescue_a_pilot_outcomes.csv) · [Tongs guard](../tables/x24_rescue_d_pilot_outcomes.csv)

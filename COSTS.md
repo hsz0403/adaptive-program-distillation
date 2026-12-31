@@ -210,6 +210,8 @@ Eight-device tongs pilot and checks, including a failed direct replay, used 962.
 
 X116 used 69,837.6 CPU seconds and 72,524 reserved core seconds, with 20,337,305 measurement commands and 500,857 replay commands. The X128 failure audit used 1.86 CPU seconds and four reserved core seconds. These are evaluation costs. No GPU or paid API, offline model price unknown.
 
+Tongs discovery evaluation and checks consumed 130,003.1 CPU seconds, 135,349 reserved core seconds and 42,470,262 measurement commands. X126 validation and preflights cost 6,265.0 CPU seconds and 7,427 reserved core seconds. Guarded assessment fixtures used 439.2 and 754 respectively. No paid API or GPU, model cost unknown. [Accounting](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

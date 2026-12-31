@@ -210,6 +210,8 @@ December 31, 15:50 UTC. Confirmed two development interruptions by directly repr
 
 **December 31, 16:43 UTC.** X116 and X128 closed. All three precommitted effects cleared the ten-point criterion on 64 device pairs. Holding the current setting constant separated previous calibration from the physical difficulty of the new task. The exploratory failure-stage report includes increased and decreased offsets. [Report](reports/continual_adaptation.md)
 
+**December 31, 16:49 UTC.** Tongs discovery scores opened following all verification passes, including 35,840 paired action comparisons. A separate development reserve test checked 81 numerical alternatives across 3,159 cases. Frozen X126L commits to all 100 evaluation slots before a new draw. The two primary discovery panels remain unchanged. [Results and negative controls](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

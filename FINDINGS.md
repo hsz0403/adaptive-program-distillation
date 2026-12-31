@@ -198,6 +198,8 @@ A saved record can insure against a startup loss but unrelated records are costl
 
 **Memory can retain a mistake indefinitely within the observed window.** All 640 modular histories preserved the initial calibration through five jobs after a remount. In 399 histories the module completed none of those five jobs. Resetting each time left zero such histories. [Paired study](reports/continual_adaptation.md)
 
+**A short search concealed motor competence.** Among five hour-budget tongs searches starting from scratch, none completed a task with the one-minute file. All exceeded 95% by minute fifteen. With a motor, all already exceeded 50% in the first minute. Correct history rarely added a final success in either role. [Individual discoveries](tables/x24_scale_d_individual.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
