@@ -158,6 +158,8 @@ Carry the development remount failure forward to a new cohort with repeated supp
 
 Compare one and five opportunities for tongs recalibration on a new bank. Keep the analysis of record reliability separate. It will use only aggregate cells audited and published for the sensor study. Leave all transfer stopping rules unchanged.
 
+Audit how much of any improvement at late checkpoints is already visible on reset, then decide whether independent time and interaction assignments are feasible. Preserve every failed search and score late checkpoints within their own trajectories.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

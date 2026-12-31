@@ -182,6 +182,8 @@ A good calibration can outlive its usefulness. After the setting changed, every 
 
 A stationary test cannot distinguish a program that refuses to revise its record from one that repeatedly measures the same value. The next study changes only the prior actuator setting. [Paired design](reports/continual_adaptation.md)
 
+Simulation requests occupied 16.8% of observed Spin time and 80.1% of tongs time on average in the twenty one-hour searches. This is one reason the [interaction and time budgets](reports/hl_scaling.md) deserve separate controls.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -194,6 +194,8 @@ The development remount challenge used 1,748.1 CPU seconds and 2,051 reserved co
 
 At 15:33 UTC, 498 closed scheduler allocations accounted for 543,597.7 CPU seconds and 770,724 reserved core seconds. Active work was excluded. The complete remount preflight, partly included in that snapshot, used 2,215.3 CPU seconds including two failed replay checks. Neither it nor the risk arithmetic used paid APIs or GPUs. The combined campaign token counter reached 19,807,177 at 15:30 UTC. Attribution, caching, marginal price and model-by-model cost remain unknown.
 
+The audit of 2,916 simulator requests required 14.7 CPU seconds and 27 reserved core seconds. It used stored receipts, with no additional simulation or inference. The 101,571,950 commands returned in the second half of the twenty searches were previously charged to the original sessions.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

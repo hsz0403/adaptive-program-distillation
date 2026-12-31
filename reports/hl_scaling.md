@@ -358,3 +358,33 @@ Against the first record alone, one of the five standalone programs accounted fo
 **Checks and costs.** All 960 history comparisons were valid. We reconstructed action changes directly from archived arrays and verified 80 sampled trajectory bundles. Replaying the cold latest stream reproduced every checked action and updated record. A separate check reproduced the exact record comparisons and scalar error means. These studies used 1,320,000 physical commands, 1,296,000 replay commands, 1,710.4 CPU seconds and 2,006 reserved core seconds. The earlier software fixtures are separate. No GPU or paid API. Discovery inference prices are unavailable.
 
 [Per-path control effects](../tables/x24_history_input_cells.csv) · [Intervals and thresholds](../tables/x24_history_input_effects.csv) · [Record matches by discovery](../tables/x24_record_identity_paths.csv) · [Record uncertainty](../tables/x24_record_identity_effects.csv) · [Calibration errors](../tables/x24_record_identity_scalars.csv)
+
+## Was an hour of search actually used?
+
+The late part of the search can contain new controllers, new tests of an existing program, or neither. We audited timestamps and content changes before opening the performance panels. X118 is descriptive. We expected later effort to include revision and testing on both tasks. A deadline alone is insufficient evidence of either.
+
+![Last distinct submissions and final tests on every discovery path](../figures/x24_occupancy.png)
+
+**Coverage.** Twenty independent one-hour adaptive attempts, five in each task and role, generated 2,916 simulator requests. Two implementations reconstructed the 80 quarter-hour records. Every attempt first submitted its eventual final source after minute 30. The earliest such appearance was at 36.3 minutes and the latest at 58.0 minutes. Actual sessions lasted 50.6 to 59.8 minutes. The fact that the final file was submitted late does not establish improvement.
+
+| Observed work | Spin | Tongs |
+|---|---:|---:|
+| Complete paths | 10 | 10 |
+| Median minute when the final source first appeared | 54.4 | 43.9 |
+| Mean session time inside a simulator request | 16.8% | 80.1% |
+| Successful physical requests returned after minute 30 | 551 | 261 |
+| Commands in those requests | 96,792,239 | 4,779,711 |
+| First appearances of distinct submitted files after minute 30 | 97 | 30 |
+| First appearances after masking numerical constants | 93 | 22 |
+| Paths with a new controller file in the last 15 minutes | 10 | 5 |
+| Paths with a new experiment script in the last 15 minutes | 10 | 10 |
+
+Mean request occupancy had descriptive 95% intervals of 14.8–19.0% for Spin and 76.0–83.4% for tongs. We averaged the two roles within each of the five replication indices and enumerated all 3,125 whole-index bootstrap samples per task. There are only five such indices. The intervals describe timing in this campaign. The tasks differ in more than simulator speed.
+
+**How to read the records.** Returns are assigned to the quarter in which the response arrived. Service time is split across quarter boundaries. A physical request had to complete successfully and report at least one simulated command. All attempts completed such a request and ran an experiment with previously unseen numeric-masked syntax during the final quarter. Only 14 of 20 submitted new controller syntax then. A syntax change can be cosmetic, while a single unchanged experiment can test many numerical alternatives. A controller present in a snapshot may never be called. New syntax counts therefore measure observable editing, with no claim about the number of distinct algorithms.
+
+**Why this matters.** On tongs much more of the wall clock overlapped a simulator request. A solver may also reason or edit concurrently. Subtraction cannot recover inference time. The timing evidence supports a comparison that independently varies the time and interaction allowances. Does more time change the controller's cold performance, the incremental value of its record, or both? Held-out comparisons remain separate.
+
+The audit itself took 14.7 CPU seconds and 27 reserved core seconds without simulations or model calls. Original discovery costs appear in the [effort table](../tables/x24_discovery.csv). Per-session model cost is unknown.
+
+[All late contributions](../tables/x24_search_late.csv) · [Quarterly accounting](../tables/x24_search_quarters.csv) · [Time-budget literature](literature_review.md)

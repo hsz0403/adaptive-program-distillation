@@ -2,7 +2,9 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
-**Current work.** Three new hour-budget fixed controllers are in discovery. Four Spin and three tongs scaling panels have finished under mask. The independent [sensor comparison](reports/modular_adaptation.md) is running. A second [128-history test](reports/continual_adaptation.md) will start after verification of this release. The twelve-hour review is due at 16:58 UTC. The manuscript target remains January 8. [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**The longer sessions produced late revisions.** The median final file first appeared at 54.4 minutes on Spin and 43.9 minutes on tongs. The last quarter included new controller files in 10 of 10 Spin and 5 of 10 tongs attempts. [Twenty timelines](figures/x24_occupancy.png) · [Audit and caveats](reports/hl_scaling.md)
+
+**Current work at 15:39 UTC.** Three new hour-budget fixed controllers are in discovery. Four Spin and three tongs scaling panels have finished under mask. The independent [sensor comparison](reports/modular_adaptation.md) is running. A second [128-history test](reports/continual_adaptation.md) was drawn after the public protocol was verified. Both comparisons remain masked. The twelve-hour review is due at 16:58 UTC. The manuscript target remains January 8. [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
 **An obsolete calibration caused 105 additional failures in 120 tongs starts.** After an unannounced change, all five modules retained the initial record. All five standalone programs revised it. Both groups achieved 120/120 after reset. The 12 development histories deliberately violated the stationary discovery contract. [Results and physical failures](reports/continual_adaptation.md) · [Figure](figures/x24_remount.png)
 

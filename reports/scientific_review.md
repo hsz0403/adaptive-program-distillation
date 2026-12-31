@@ -299,3 +299,7 @@ A real intervention on the actuator setting resolves an ambiguity left by replay
 ## Two different questions about deployment risk
 
 The [matched history design](continual_adaptation.md) changes only the physical setting used for a prior support job. It will identify the causal effect of that history in the frozen programs, conditional on fixed discovery paths. The separate [record risk calculation](economic_analysis.md) considers what a blind service could expect when the record may have come from an unrelated device. It will use aggregate cells from the sensor comparison. The two studies have different timings and must not be pooled. A result for the second question may be dominated by the unknown frequency of rare incidents.
+
+## What can the time audit support?
+
+A late evaluation could simply repeat the first solution. The [hour-budget audit](hl_scaling.md) found later controller submissions on every path and first appearances of new experiment scripts into the final quarter on all twenty paths. Yet only four tongs discoveries submitted previously unseen controller syntax in that quarter, compared with all ten Spin attempts. The gap in service time was also large. Motor difficulty, simulation time, harness overhead and the controller search itself can all contribute. The relevant follow-up is to vary offered interactions at a fixed advertised time within a task. For any scaling claim, ask whether late work improved retained performance beyond its effect on cold control.

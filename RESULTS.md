@@ -184,6 +184,8 @@ In the [tongs remount pilot](reports/continual_adaptation.md), live modular memo
 
 The [matched calibration design](reports/continual_adaptation.md) passed 455 direct replay comparisons on development inputs. Performance for the 128 new histories is unobserved. The [risk analysis](reports/economic_analysis.md) will reuse only the published sensor aggregates.
 
+The [discovery audit](reports/hl_scaling.md) found that the final source first appeared after 30 minutes in 20 of 20 hour-budget adaptive sessions. Only 14 of 20 still filed new syntax in the final quarter. The clock alone cannot establish improved held-out performance.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
