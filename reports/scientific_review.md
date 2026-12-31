@@ -111,3 +111,7 @@ The first positive reset and frozen-record comparisons in the new changing-task 
 ## Why repeat independent discovery?
 
 The device cohorts often estimate conditional effects much more precisely than the distribution of new programs. We increased the planned deadline experiment from five to ten independent six-program blocks before any attempt. Whether time-constrained discovery finds a strong fixed feedback policy is central. A new controlled intervention did not clearly reproduce the apparent persistence of smaller errors, despite an observable response in record writes. [Mechanism](continual_adaptation.md) · [Discovery replication](startup_memory.md)
+
+## A limit of the informed reference
+
+In tongs, the arithmetic inverse can demand an infeasible command. With positive bias, physically restoring the thumb while keeping all other shifts increased third pinch completions with no change in lift frequency. These observations localize an effect of feasible motion. They leave the contribution of initial contact sensing versus later grip unresolved. A sensing intervention could test whether a deployable estimator can bridge any of the remaining gap. [Experiment](modular_adaptation.md)

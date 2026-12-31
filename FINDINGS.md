@@ -60,6 +60,8 @@ At 100 actions per job, correct memory improved average work against reset and f
 
 A controlled increase in offset distance raised record replacement but did not establish that small mismatches have a larger persistent cost. Separately, the mean short-job failure increase is imprecise across searches. A deployment decision based only on total reward misses this uncertainty. [Failure costs](reports/economic_analysis.md)
 
+A known setpoint error can leave a physical constraint unresolved. Restoring thumb authority improved success for positive shifts, without changing lift frequency. This signal was absent for negative shifts. [Figure](figures/x24_thumb.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

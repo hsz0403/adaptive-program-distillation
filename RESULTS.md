@@ -62,6 +62,8 @@ With a matched remount, giving two selected programs 140 instead of 100 actions 
 
 **Controlled mismatch.** Larger discrepancies increased first-job writes in changing-development programs. Later deficits at .10 versus .30 radians differed by −.001 [−.029, .020] and +.003 [−.001, .008]. The proposed reversal in damage remains uncertain. [Analysis](reports/continual_adaptation.md)
 
+**Tongs joint limits.** Under positive offset, removing only the thumb bias raised success by .156 [.063, .266] on 32 new matched magnitudes. Lift frequency stayed at 63/64. Completed third pinches rose from 52 to 62. [Paired contrasts](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

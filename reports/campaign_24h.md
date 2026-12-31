@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**Tongs joint limits.** With positive shifts, restoring the thumb alone recovered 10 more third pinches on 64 starts. Lifts were unchanged. [Mechanism](modular_adaptation.md) · [Figure](../figures/x24_thumb.png)
+
 **New evidence.** [Controlled record mismatch](continual_adaptation.md) did not clearly reproduce the earlier distance reversal. [Failure-cost scenarios](economic_analysis.md) expose the sensitivity of short jobs to the value of a miss. The [independent deadline design](startup_memory.md) now contains ten prespecified blocks.
 
 **Repeated short jobs.** Both families beat reset, freeze and exchange on average work in a new 128-device trial. Neither cleared the fixed control. Shorter memory remained competitive, and total work and missed jobs moved in opposite directions. [Full study](startup_memory.md) · [Costs](economic_analysis.md)

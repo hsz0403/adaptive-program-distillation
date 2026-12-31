@@ -316,3 +316,34 @@ Intervals use 50,000 crossed draws of searches and 64 whole device pairs, preser
 **Cost.** The searches used 1,324,816 measured commands in 7,449 resets with two failed requests. Evaluation used 86,820 CPU seconds and 90,208 allocated core-seconds. Statistical, independent and accounting checks added 12.4 CPU seconds. No GPU or newly purchased API service was used. Model inference prices and per-session tokens are unknown. See [deployment accounting](economic_analysis.md).
 
 [Curves](../tables/x24_main_d_curves.csv) · [Adjusted comparisons](../tables/x24_main_d_contrasts.csv) · [All programs](../tables/x24_main_d_programs.csv) · [Actions and memory](../tables/x24_main_d_histories.csv) · [Milestones](../tables/x24_main_d_milestones.csv) · [Resources](../tables/x24_main_d_resources.csv) · [Exposure](../tables/x24_main_d_exposure.csv) · [Changes](../tables/x24_main_d_changes.csv) · [Recovery](../tables/x24_main_d_recovery.csv)
+
+## Why did a controller with known parameters leave room for improvement?
+
+**Hypothesis.** Subtracting a common setpoint error from a desired position only works if the corrected command is feasible. The earlier tongs trial suggested that a calibration module may recover some of the remaining loss by altering movement. We asked which joints limit the reference. This exploratory follow-up uses entirely new development draws.
+
+![Thumb and other finger offset interventions](../figures/x24_thumb.png)
+
+**Design.** Draw 32 independent offset magnitudes uniformly up to .15 rad, pair both signs and use the same two new readout starts per magnitude. This produces 128 signed trials but only 32 independent clusters and 64 distinct readout starts. D4 uses bounded subtraction with the true offset. Independently restore the thumb or the other fingers by eliminating bias from those joints in the simulator and updating the evaluator correction accordingly. For a desired command $u$, feasible projection $P$ and bias $b$, the delivered target under simple correction is $P(P(u-b)+b)$. It can differ from $u$ even when $b$ is known exactly.
+
+| Intervention | Positive | Negative | Both |
+|---|---:|---:|---:|
+| Nominal D4 | .922 | .922 | .922 |
+| Untreated D4 | .188 | .094 | .141 |
+| Parameter-aware D4 | .797 | .938 | .867 |
+| Remove physical thumb bias | .953 | .922 | .938 |
+| Remove bias from the other fingers | .797 | .953 | .875 |
+| D4 with each module's estimated correction | .813 | .941 | .877 |
+| Five actual modules on D4 | .859 | .959 | .909 |
+| Replace vertical commands only | .838 | .944 | .891 |
+
+The modules received observations and one 350-action support. Physical interventions were confined to reference trials. The last row replays the module's vertical motion while keeping D4's other commands with the same estimated offset. We used 20,000 paired magnitude resamples preserving sign, trial and all five modules. Uncertainty conditions on these modules. Intervals are descriptive.
+
+**Location of the loss.** With positive bias, removing only the thumb error added .156 [.063, .266]. Removing the other twelve errors changed success by .000 [.000, .000] on these starts. With negative bias the effects were −.016 [−.063, .031] and +.016 [−.031, .063]. A zero sample interval reflects identical observed results. It cannot exclude effects on other devices.
+
+**Trajectory evidence.** With positive bias the mean contact signal arrived 5.2 commands later with simple correction than with restored thumb authority. Both arms lifted the object on 63 of 64 starts. The third pinch count rose from 52 to 62. In one matched failure the signal arrived six actions later, the wrist was about 9 mm lower at the end of the approach and the final pinch never occurred. The restored condition completed it. These observations implicate a constraint that affects the contact signal. Later closing mechanics could also contribute. The next intervention restores authority selectively before or after closure begins.
+
+**Limits of the explanation.** Averaged over signs, modules beat known correction by .042 [−.008, .097]. This smaller follow-up did not independently establish the earlier difference. Substitution of the estimated offset alone gained .009 [−.006, .028]. Replaying vertical motion added .014 [−.031, .067] over using only the estimate and left a gap of .019 [.006, .034] to the original module. Only 30 of 640 vertical substitutions reproduced every command exactly, and 22 changed final success. When a counterfactual outlasted its recorded trajectory we repeated the final vertical command, needed in 119 cases. Other motion differences and numerical precision can both affect contact.
+
+**Audit and costs.** We checked all 2,880 episodes, 981,754 commands and 160 stored trajectory segments. Main evaluation and analysis took 3,177 CPU seconds and 4,022 allocated core-seconds. A four-magnitude pilot took 1,141 CPU seconds and 168,241 commands. An initial pilot submission was cancelled before allocation to correct a vector comparison in the experimental wrapper. No new model calls or GPU. Can observation-only calibration compensate for the lost contact signal without changing physical authority?
+
+[Success and milestones](../tables/x24_reach_arms.csv) · [Paired interventions](../tables/x24_reach_effects.csv)

@@ -62,6 +62,8 @@ A 100-action evaluation and its two independent analyses used 5,708 CPU seconds,
 
 At 09:03 UTC the accounting snapshot covered 160 closed or terminated allocations totaling 230,692 CPU seconds, 318,272 allocated core-seconds and no GPU. Ongoing allocations are excluded. A combined usage counter read 7,774,568 tokens at 08:56 UTC. It cannot isolate search reasoning, supervision, context or caching, and does not supply an inference price. Additional paid API spending remains zero. [Failure scenarios](reports/economic_analysis.md)
 
+The tongs joint study and pilot consumed 4,318 CPU seconds. These are diagnostic physical interventions, with 1,149,995 simulation commands. [Accounting and limitations](reports/modular_adaptation.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
