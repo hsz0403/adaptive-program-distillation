@@ -112,6 +112,8 @@ Freeze the mapping before drawing another 64 devices with shared hidden offsets.
 
 Reset minus swapped was 0.656 [0.561, 0.751]. Recovery fraction was 0.168. Mean failures in ten support episodes were 1.250 [1.000, 1.500] for adaptive programs and 10.000 [10.000, 10.000] for active classical probes.
 
+The first support changed reward by 0.055 [0.043, 0.066]. The next nine changed it by 0.000 [0.000, 0.000]. Of 4 session–device cases, stored values changed in 0, scores improved in 0 and scores declined in 0 between episodes 1 and 10. A counter can change without affecting actions. This descriptive split was motivated by the pilot.
+
 This pilot has two independent swap pairs. A collapsed interval reflects no observed variability across those pairs. It does not establish equivalence.
 
 ## Pilot · Tongs
@@ -139,6 +141,8 @@ This pilot has two independent swap pairs. A collapsed interval reflects no obse
 
 Reset minus swapped was 0.000 [0.000, 0.000]. Recovery fraction was 0.000. Mean failures in ten support episodes were 9.250 [9.000, 9.500] for adaptive programs and 10.000 [10.000, 10.000] for active classical probes.
 
+The first support changed reward by 0.000 [0.000, 0.000]. The next nine changed it by 0.000 [0.000, 0.000]. Of 4 session–device cases, stored values changed in 4, scores improved in 0 and scores declined in 0 between episodes 1 and 10. A counter can change without affecting actions. This descriptive split was motivated by the pilot.
+
 This pilot has two independent swap pairs. A collapsed interval reflects no observed variability across those pairs. It does not establish equivalence.
 
 [Curves and intervals](../tables/ahl_curves.csv) · [Synthesis sessions](../tables/ahl_sessions.csv) · [Runtime](../tables/ahl_runtime.csv) · [Job totals](../tables/ahl_costs.csv) · [Cumulative failures](../tables/ahl_failures.csv)
@@ -152,8 +156,8 @@ The runtime table measures physically executed calls. It omits repeated, cached 
 | Component | Jobs | Failed | CPU s | Allocated core s | Sum of job durations (s) |
 |---|---:|---:|---:|---:|---:|
 | screen | 4 | 0 | 833.542 | 1112 | 62 |
-| infrastructure | 5 | 0 | 16.959 | 45 | 30 |
-| discovery | 2 | 0 | 1514.328 | 7348 | 717 |
+| infrastructure | 6 | 0 | 663.585 | 1057 | 283 |
+| discovery | 3 | 0 | 2166.284 | 12556 | 1151 |
 | pilot | 2 | 0 | 393.887 | 668 | 167 |
 
 Completed batch jobs only. Parallel jobs overlap. Discovery includes the simulator workers for both programs. Evaluation includes support, readouts and controls. GPU allocation and extra purchases were zero. Codex inference time, price and token counts are unavailable. Failures are physical outcomes with no assumed dollar penalty. There is no like-for-like break-even estimate.
@@ -169,6 +173,8 @@ Both pilots ran to completion. We are retaining these programs and expanding bot
 
 ## Replication and resource limits
 
-The first five independent coding sessions froze both entries. The second and third tongs sessions reported 4 versus 5 and 0 versus 2 successes in separate 12-device development checks, comparing adaptive with robust. Different solver-defined protocols preclude pooling these numbers. The second tongs session uses upper bounds for its first three command counts. All are Codex coding contexts, with no externally billed model service. Exact model variants and per-session usage were unavailable.
+All five tongs sessions and the first three Spin sessions froze both entries. The second and third tongs sessions reported 4 versus 5 and 0 versus 2 successes in separate 12-device development checks, comparing adaptive with robust. Different solver-defined protocols preclude pooling these numbers. The second tongs session uses upper bounds for its first three command counts. All are Codex coding contexts, with no externally billed model service. Exact model variants and per-session usage were unavailable.
 
-Re-executing the Spin pilot with the same frozen inputs reproduced all score, length and memory records exactly. Runtime measurements are excluded from equality checks. The remaining sessions receive no evaluation feedback. The manuscript checkpoint remains 8 January 2027.
+Re-executing both pilots with the same frozen inputs reproduced all score, length and memory records exactly. Runtime measurements are excluded from equality checks. No independent session receives evaluation feedback. The manuscript checkpoint remains 8 January 2027.
+
+The fourth tongs development check found 1 of 12 cold successes, 3 of 12 with one support episode and 3 of 12 with robust fixed control. The fifth found 2 of 16 successes with each submitted method at a shortened horizon. No development scores were used to drop sessions. All ten tongs programs were locked before the 64-device draw. A pending allocation was replaced for scheduling reasons without using any CPU time or modifying that draw.
