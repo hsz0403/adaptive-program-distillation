@@ -54,6 +54,8 @@ A D4 module can succeed under shifted conditions without retaining any prior rec
 
 A single memorized mistake persisted for ten jobs in many stationary programs. Changing-development programs recovered most of their undisturbed score. Clearing once was at least as effective on group point estimates. The experiment identifies recovery from corruption and leaves the value of routine retention open. [Response curves](figures/x24_handoff.png)
 
+Updating a stale record and starting over are different interventions. In the 50-job study both adaptive families beat the first, while their gains over reset were uncertain. Early gains coexisted with later losses. [Mechanism](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -99,3 +99,7 @@ Across five searches per role, tongs modules beat from-scratch control by 67.6 p
 ## Recovery is a separate estimand
 
 A one-time exchange of stored state induced lasting losses in every five-minute stationary Spin discovery tested in the two adaptive roles. Programs developed under changing conditions recovered most of their performance. This intervention is closely related to prior memory-swapping experiments. What matters here is the comparison to a one-time clear, a frozen wrong state, repeated substitution and uninterrupted operation. Do the smaller discrepancies trigger less repair? A randomized distance intervention should test that hypothesis. [Controls and uncertainty](continual_adaptation.md)
+
+## Is stale memory too weak a control?
+
+Across 128 new devices in changing conditions, continued updating beat the first record held forever. Resetting eliminated most of the apparent gain. The strongest fixed-feedback run scored .884 versus an average .757 among five fixed discoveries. Whether an engineer can reliably select such a rival before deployment is an important missing comparison. We recommend a development-only selection procedure evaluated on fresh matched trajectories. An early action advantage and a reduction in rare outright failures could be valuable even with small total reward differences. A decision model would need to specify the penalty for a missed job.

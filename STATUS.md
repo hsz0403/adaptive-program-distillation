@@ -2,6 +2,10 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Fifty-job study.** Programs maintained more useful records than a first calibration held forever. Resetting at each job remained competitive. Adjusted gains over the first record were 5.97 and 4.27 percentage points for standalone and modular programs. Gains over reset were +.96 and −.15 points, both uncertain. [All controls](reports/continual_adaptation.md) · [Early work](reports/startup_memory.md) · [Costs](reports/economic_analysis.md)
+
+![Continual adaptation against four controls](figures/x24_continual.png)
+
 **Can a controller recover from one bad record?** On 256 new Spin devices the next nine jobs averaged .833 versus .166 for standalone programs developed on changing versus stationary devices. After a one-time clear they averaged .849 and .841. This establishes a difference in recovery. The value of routine updating needs its own controls. [Paired results](reports/continual_adaptation.md) · [Figure](figures/x24_handoff.png) · [Scientific review](reports/scientific_review.md)
 
 **What the tongs study established.** On 128 new devices, modules built on D4 succeeded 90.9% of the time from reset, 90.7% after ten supports and 19.8% with a peer’s record. The adjusted effect of retaining memory was −0.16 [−1.72, +1.17] percentage points. All six stationary source groups across both tasks failed the transfer rule. [Main study](reports/modular_adaptation.md) · [Transfer decision](reports/transfer_followup.md) · [Costs](reports/economic_analysis.md)

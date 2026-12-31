@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**Fifty-job study.** With drift and remounts, continuous updates outperformed a frozen first record. Neither role cleared all four alternatives. [Results and uncertainty](continual_adaptation.md) · [Early versus late actions](startup_memory.md) · [Adjusted estimates](../figures/x24_continual.png)
+
 **Single handoff.** On 256 unseen devices, the opportunity to replace an incorrect record mattered much more for programs developed on changing conditions. Clearing that record once was competitive with unperturbed operation. [Full results](continual_adaptation.md) · [Response curves](../figures/x24_handoff.png)
 
 **Stationary main results.** D4 modules nearly recovered nominal tongs success under shifted conditions from the first episode. None of the six groups across tongs and Spin cleared the source rule for transfer. [Study and figure](modular_adaptation.md) · [Costs](economic_analysis.md) · [Stopping decision](transfer_followup.md)
@@ -15,7 +17,7 @@ Across 64 new tongs starts, feedback succeeded 63 times. An exact own-start repl
 | Investigation | Evidence and next decision |
 |---|---|
 | [Motor competence and modules](modular_adaptation.md) | X02, X04 and X05 complete. Both main task comparisons are complete. D4 modules can handle shifted devices from reset. |
-| [Continued updating](continual_adaptation.md) | Independent 128-device timing test complete. The new 15-program continual study is locked for 128 devices. |
+| [Continued updating](continual_adaptation.md) | Independent 128-device timing test complete. The 15-program continual study is complete on 128 new devices. |
 | [Startup value](startup_memory.md) | Independent 256-device replication complete. Both startup criteria passed. |
 | [Discovery scaling](hl_scaling.md) | Initial five-minute sessions and one-minute checkpoints complete. Three hour-budget trajectories archived. All 20 dedicated one-minute attempts closed. Further hour-budget paths and numerical controls are active. |
 | [Cross-task transfer](transfer_followup.md) | Both source tasks failed the prespecified gate. No target trials were opened. |

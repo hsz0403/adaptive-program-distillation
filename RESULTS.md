@@ -56,6 +56,8 @@ With a matched remount, giving two selected programs 140 instead of 100 actions 
 
 **Single exchange on 256 Spin devices.** Programs developed under changing conditions gained .667 [.516, .771] from scratch and .722 [.657, .774] as modules over their stationary-development counterparts in the next nine jobs. Both loss-reduction checks also passed. [Adjusted results](reports/continual_adaptation.md)
 
+**Fifty-job main study.** Continuous updates gained .0597 [.0142, .0982] from scratch and .0427 [.0097, .0713] for modules over a frozen first record. Gains over resetting were .0096 [−.0090, .0403] and −.0015 [−.0247, .0234]. Neither role cleared all four controls. [Primary results](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

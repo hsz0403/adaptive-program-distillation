@@ -382,3 +382,47 @@ The actual cost including the handoff was 3,375 and 3,780 lost rewarded actions 
 **Limits for review.** Development regimes differed in environment access and task descriptions, and programs share a coding platform. We cannot isolate a single training ingredient or generalize five searches to all model families. A transient wrong record simulates an information error. A physical device replacement can also change control difficulty. Would a low-cost consistency check outperform a deliberate reset when actual changes are infrequent?
 
 [Registered results](../tables/x24_pulse_primary.csv) · [Controls](../tables/x24_pulse_summary.csv) · [Individual programs](../tables/x24_pulse_programs.csv) · [Time courses](../tables/x24_pulse_responses.csv) · [Mismatch distance](../tables/x24_pulse_distance.csv)
+
+## Fifty jobs under changing dynamics
+
+**What does a second update buy?** Both adaptive families delivered more work than reusing only the first record. Neither established the prespecified advantage over reset and robust fixed control. This distinction matters because the first estimate goes stale. An effective controller can also start from scratch on every job.
+
+![Adjusted comparisons in the continual main test](../figures/x24_continual.png)
+
+**Held-out experiment.** We kept all 15 five-minute searches exposed to changing environments, five each from scratch (S), on the historical motor (M) and without persistent state (R). Each program ran on 128 new devices in 64 exchange pairs. Each device experienced six paired schedules. Fifty 500-action jobs contributed all 25,000 actions per schedule, including identification and failed starts. Programs had nine sensor readings and up to 128 persistent numbers. There was no outcome signal or model call. Separate 1,000-action evaluations at seven checkpoints operated on copies. Hidden conditions, starts and rollout outcomes stayed outside the coding context.
+
+For the primary measure we gave equal weight to smooth drift, abrupt remount with return, and remount with changed actuator effectiveness. We required gains above .01 and a positive lower bound for each of four controls. Two-sided 99.375% intervals use 50,000 crossed bootstrap draws across whole device pairs and discovery sessions with Bonferroni adjustment for eight comparisons.
+
+| Continuous minus alternative | From scratch | Module |
+|---|---:|---:|
+| Frozen at one | +.0597 [.0142, .0982] | +.0427 [.0097, .0713] |
+| Reset every job | +.0096 [−.0090, .0403] | −.0015 [−.0247, .0234] |
+| Replace every job with a peer record | +.1302 [.0266, .2440] | +.0801 [.0185, .1334] |
+| Robust fixed control | +.0689 [−.0405, .1579] | +.0893 [−.0075, .1589] |
+
+Both contracts passed the frozen and exchange comparisons. Neither passed the other two. The mean retained score was .8263 for S and .8466 for M. Starting over on every job achieved .8167 and .8481. On 17.2% and 62.5% of devices respectively, reset beat continuous memory after averaging over discoveries. Two of five programs per role lost to their own resets. Omitting one S discovery at a time gave effects from −.00054 to +.01424. The discovery sample limits precision even when a device-only interval is narrow.
+
+| Schedule | S work | S minus reset | M work | M minus reset |
+|---|---:|---:|---:|---:|
+| B0 clean stationary | .8533 | +.0228 | .8583 | +.0043 |
+| B1 noisy stationary | .8444 | +.0210 | .8573 | +.0046 |
+| B2 drift | .8333 | +.0093 | .8491 | −.0036 |
+| B3 remount and return | .8322 | +.0095 | .8534 | +.0008 |
+| B4 remount and gain change | .8134 | +.0101 | .8374 | −.0018 |
+| B5 outside the discovery range | .7718 | +.0410 | .7272 | +.0220 |
+
+Only B2–B4 enter the primary average. B1–B5 have .008 rad between-start scatter and .004 rad reading noise. B2 uses sinusoidal drift of .04–.10 rad with periods of 50–90 jobs. Remounts begin at indices 9–17 and reverse at 31–40, counting from zero. B4 and B5 also resample shared actuator effectiveness in [.94, 1.06]. B5 magnitudes of .35–.4725 rad exceed the discovery range. Its nominally larger retention gain comes with more failures. This is a deliberate stress test.
+
+**Recovery and return.** At the first abrupt remount S fell from .8465 across the preceding three jobs to .6967, then .8060 on the next job. At return it fell from .8472 to .7078, then .8102. The analogous M sequences were .8593, .7675, .8464 and .8568, .7719, .8468. The fraction missing two consecutive jobs with at least .80 reward in the following ten jobs was 8.8% and 11.6% for S at the two changes, 2.2% and 1.3% for M. A return to familiar dynamics still carried an immediate penalty. The data leave storage and retrieval of an earlier regime unresolved.
+
+**Repeated work and new starts.** A job with fewer than 20% rewarded actions counts as a failure for this diagnostic. S averaged 20,657 rewarded actions and .241 failed jobs in 50, versus 20,417 and .863 after resetting. M averaged 21,166 and .047 versus 21,204 and .065 after resetting. Equal-weight fresh-start scores at 0, 1, 2, 5, 10, 20 and 50 supports were .875, .901, .896, .901, .886, .893 and .893 for S. For M they were .920, .920, .923, .921, .917, .917 and .918. Normalized trapezoidal area was .893 and .918, versus .886 and .922 from reset. These longer fresh-start episodes answer a different question from the stream. In the window table the column for change from one compares the same condition to its own one-support evaluation. The primary frozen comparison instead uses the same physical job at each time.
+
+**Stronger alternatives.** Averaging the five robust programs gives .7574, but one scored .8837, higher than every adaptive program's primary mean. That observation is retrospective. A deployable choice needs independent development-only selection. The unchanged historical controller scored .1493. Parameter-aware correction on that motor scored .8141. Observation-based calibration every job, once, alternately and after a low observed velocity count scored .7868, .4858, .7867 and .7832. The informed reference has a limited control law. Gains over it need not imply better parameter estimates.
+
+**Mechanism.** One standalone discovery changed its numerical state after every support and nevertheless changed only 3.2% of action sequences relative to its frozen first state over jobs 3–50. Its benefit over freezing was .0011. One other standalone program gained .0502 over reset while two lost .0089 and .0076. Exact action agreement, threshold counts and early work help separate memory use from meaningful improvement. [Early-work analysis](startup_memory.md)
+
+**Verification and cost.** The run covered 2,232,576 logical episodes, 2,103,539 executed episodes and 1,166,150,500 main commands plus 3,264,000 verification commands. Independent reconstruction checked 5,814 replay episodes and all eight primary contrasts. Independently sampled interval limits differed by at most .0022. Simulation, inference checks and the prefix analysis used 37,357 CPU seconds and 39,080 allocated core-seconds. No GPU or new API purchase. Model costs remain unknown. [Accounting](economic_analysis.md)
+
+**Next scientific question.** Would shorter jobs increase the importance of the initial benefit enough to compensate for disrupted jobs? Compare to erasing the record after short intervals, a development-selected fixed rival and a program explicitly given a short deadline during discovery. No dynamic result can reopen the stationary transfer tests.
+
+[All estimates](../tables/x24_continual_effects.csv) · [Individual programs and resources](../tables/x24_continual_programs.csv) · [Online performance and fresh-start area](../tables/x24_continual_totals.csv) · [Readouts](../tables/x24_continual_windows.csv) · [Changes and recovery](../tables/x24_continual_change.csv)

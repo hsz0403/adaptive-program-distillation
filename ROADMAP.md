@@ -40,6 +40,8 @@ The two stationary source routes are closed. Next isolate the effect of joint li
 
 Investigate the small-mismatch exception with a randomized direction and distance intervention. Preserve the separation between recovery from a bad record and incremental gain from routine updating.
 
+Test actual 100-action repeated deadlines separately from prefix accounting. Check whether short memory or robust fixed control chosen entirely on development streams can recover the same work. Keep exploratory selection separate from replication.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -197,3 +197,18 @@ The four-device pilot generated 64,800 logical episodes and reproduced both inte
 | Original archived programs | `2fbe8b2caa3c2c0abd60bbadfa95ce9e0429154c1db311d84f30b41c21a08ab7` |
 | Measurement | `b6037d62e1460d806122dcd2ececdb1580cb6c36f7f5a52725e22d56cf943ef3` |
 | Statistics | `d3cd20a087ba4cae434fd8ecb596f78fbcdde8f285ada3983bcbffb8ab0eed3d` |
+
+## Within the 500-action continual study
+
+On 128 new devices we divided every online job at action 100, a diagnostic specified before opening the [50-job study](continual_adaptation.md). We measured reward counts on actual trajectories, averaging the same drift, remount and combined schedules. The pointwise 95% intervals below resample whole device pairs and discoveries. This decomposition did not give programs a chance to update after just 100 actions.
+
+| Retained minus comparator | Actions 1–100 | Actions 101–500 | Total |
+|---|---:|---:|---:|
+| S versus reset | +7.22 [2.85, 11.21] | −2.41 [−10.80, 7.94] | +4.80 |
+| M versus reset | +5.35 [1.20, 9.67] | −6.11 [−13.75, 1.39] | −.76 |
+| S versus first record | +9.16 [4.31, 12.96] | +20.69 [7.52, 33.17] | +29.85 |
+| M versus first record | +9.28 [3.94, 13.62] | +12.08 [4.71, 19.15] | +21.36 |
+
+S and M gained 28.8 and 19.5 percentage points in the chance of any rewarded action by step 25 over reset. By step 100 the differences were −2.1 and −.6 points. Getting started earlier and making a later deadline are different outcomes. The late component offsets the early gain on these point estimates. Dividing by the small total would give a misleading percentage. The independent short-job study tests actual repeated deadlines, including the consequences of ending adaptation early.
+
+The analysis reused sealed measurements and took 13.7 CPU seconds. [By transition](../tables/x24_prefix_effects.csv) · [By program](../tables/x24_prefix_programs.csv)
