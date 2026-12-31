@@ -44,6 +44,8 @@ X19A and independent recomputation passed. The 15 adaptive programs changed memo
 
 X38V and X38S compared online motor selection on five distributions. X39A varied gain around the nominal setting over six orders of magnitude. Delayed estimation and impaired physical control contributed differently at short and long horizons.
 
+X40V located the support-length discontinuity on 64 development devices. Angular noise alone was enough to delay formation of the first record. The prospective hourly replication excludes this selected case from the primary comparison.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

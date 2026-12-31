@@ -42,6 +42,8 @@ The stationary Spin test, analysis, history and independent review used 4,641 CP
 
 The selector and precision studies cost another 11,364,000 simulation commands, 470.9 CPU seconds and 737 allocated core-seconds. A 500-action calibration consumes ten opportunities for a 50-action job. Unknown model and institutional costs remain unpriced.
 
+The preparation-window intervention required 172.2 CPU seconds and 276 allocated core-seconds. Its short-deadline advantage depends on whether an uninterrupted setup window exists. [Workload assumptions](reports/startup_memory.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

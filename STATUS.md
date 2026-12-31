@@ -23,7 +23,7 @@
 **For review.** Does a memory method need to beat both per-episode reset and a strong fixed feedback controller to justify deployment? How representative is a sudden remount? [Scientific review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
 
 
-**Latest stress test.** A memory-based motor selector helped when devices could be exactly nominal. With continuously varying gain it lost to a single fixed motor. In a separate 32-device check, a gain shift of ten parts per million reduced the number of devices with an estimate after 50 actions from 32 to zero for one frozen program. A longer support restored coverage. [Diagnostic figure](figures/x24_gain_resolution.png) · [Controls](reports/startup_memory.md)
+**Latest stress test.** A memory-based motor selector helped when devices could be exactly nominal. With continuously varying gain it lost to a single fixed motor. In a separate 32-device check, a gain shift of ten parts per million reduced the number of devices with an estimate after 50 actions from 32 to zero for one frozen program. A follow-up on 64 devices located the jump between actions 65 and 66. We have specified a separate study of five new searches per contract. [Diagnostic figure](figures/x24_gain_resolution.png) · [Controls](reports/startup_memory.md)
 
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)

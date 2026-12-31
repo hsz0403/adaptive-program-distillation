@@ -40,6 +40,8 @@ The strongest abrupt correction depended on the second sensor channel. Giving ve
 
 The strength distribution matters beyond its range. When switching between three discrete strengths, periodic retries helped. Replacing the same range by a continuous distribution removed the gain. This finding is conditional on two selected motors and a 50-step work window.
 
+In the selected standalone motor, actuator variation or a noisy encoder delayed usable calibration from the opening steps to a fixed fallback. Its record was identical after 66 and 500 actions on every one of the 64 new devices across four settings.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

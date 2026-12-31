@@ -84,3 +84,7 @@ The [full Spin comparison](modular_adaptation.md) covered 256 unseen devices and
 ## Discovery can exploit a precise measurement model
 
 [Online motor selection](continual_adaptation.md) helped for discrete changes with a nominal setting and lost over continuous gains. A [fine-grained gain sweep](startup_memory.md) separated delayed estimation from loss of physical control in one hour-budget program. These are development studies, separate from the independent discovery comparisons.
+
+## Locating the preparation threshold
+
+A follow-up on 64 new development devices located a sharp change between 65 and 66 preparation actions under continuous variation. A prospective study will compare fresh hour-budget discoveries under the original support contract. [Measurements and decision rule](startup_memory.md)

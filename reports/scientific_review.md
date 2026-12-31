@@ -69,3 +69,7 @@ All 15 stationary adaptive discoveries wrote memory and used it. The ten-support
 ## Is a gain distribution with an atom at nominal scientifically appropriate?
 
 The same retry policy that beat a frozen decision under discrete strength changes lost under continuous changes. A separate perturbation of one motor suggests a numerical check delayed its calibration and made early rotation rare outside nominal conditions. Exact nominal settings may stand for a factory-calibrated device, but assigning substantial probability to exact analytical dynamics needs justification. Report both distributions and avoid extrapolating from the two selected controllers. The next falsification should vary support duration and test additional independent programs.
+
+## When is a restart effect worth paying for?
+
+A 66-action setup rescued short starts for one motor, but did not make that motor the strongest on the full episode. A deployment with a strict 50-action cap cannot collect that record in the first place. Compare an explicit setup period with a fixed controller that can use the same uninterrupted time for production. Replication must use fresh discoveries, because we chose this program after observing its sensitivity.

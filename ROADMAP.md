@@ -26,6 +26,8 @@ Spin did not qualify for transfer. Complete the tongs comparison and test whethe
 
 Test shorter preparation windows on fresh devices to separate calibration delay from task difficulty. The 128-device tongs comparison is in progress. Keep the next changing-device validation and scale choices blinded to held-out outcomes.
 
+Assign five new one-hour standalone searches, five modules and five equally budgeted fixed controls to the prospective startup comparison. Keep the original demonstration case separate. Report startup yield, sustained work and preparation cost under the same time allocation.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -42,6 +42,8 @@ On 32 more Spin development devices the reward gain from a sensor correction fel
 
 A selector that retries a motor after poor rotation gained .0328 over freezing on discrete changes and lost .0278 on continuous changes. A separate experiment traced the short-deadline sensitivity to delayed calibration in one motor. [Choice study](reports/continual_adaptation.md) · [Numerical stress test](reports/startup_memory.md)
 
+The first-50 reward fraction increased from .003 after 65 support actions to .515 after 66 on 64 new devices with varying actuator strength. All 64 produced a record at 66 and none at 65. This mechanism test concerns one particular program. [Full results and replication protocol](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
