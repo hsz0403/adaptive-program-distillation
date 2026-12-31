@@ -2,6 +2,8 @@
 
 ## Current findings
 
+**A tongs pilot reversed on 128 fresh layouts.** With slower contact response, standalone live feedback completed 410/512 jobs versus 375/512 with a substituted nominal prefix. Live commands gained 6.84 points [0.39, 13.28] and saved 47.62 actions. Conservative bounds include zero. One of four programs did worse. [Paired results](reports/modular_adaptation.md) · [Failure cases](figures/x24_action_rescue.png)
+
 **Short histories improved work on changing devices.** In 60 independent five-minute Spin searches and 128 unseen devices, updating beat freezing after job one by 6.64 points from scratch and 1.56 with a motor. Neither role clearly beat clearing every five jobs. Only the modules cleared all four comparison thresholds including independently synthesized fixed feedback. [Primary results](reports/continual_adaptation.md) · [Program selection](reports/hl_scaling.md) · [Figure](figures/x24_horizon.png)
 
 **The first measured motion already carried calibration information.** On 24 new development devices the classical response estimate had 0.076 milliradian RMS error after one action. Adding 5 milliradians of measurement noise raised it to 16.755. The setup assumes highly repeatable motion and a known disturbance channel. [Identification experiment](reports/modular_adaptation.md) · [Figure](figures/x24_transient.png)

@@ -4,7 +4,9 @@
 
 **[Twelve-hour scientific assessment](reports/scientific_review.md)** · [Main results](RESULTS.md) · [Next experiments](ROADMAP.md) · [Measured cost](COSTS.md)
 
-**Current work.** The eighth block of recurring-start searches is in progress. The short-deadline evaluation has cleared all audits. We are testing how far the first tongs measurement can substitute for a stored calibration. The separate 11-task study remains queued with its own window after this campaign.
+**Current work.** Recurring-start searches continue. The 128-device Spin analysis passed all checks. We are reconstructing the actual cost of frequently clearing memory and checking tongs contact timing at simulation resolution. The 11-task campaign is registered separately and will start after this campaign closes.
+
+**A tongs pilot reversed on 128 fresh layouts.** With slower contact response, standalone live feedback completed 410/512 jobs versus 375/512 with a substituted nominal prefix. Live commands gained 6.84 points [0.39, 13.28] and saved 47.62 actions. Conservative bounds include zero. One of four programs did worse. [Paired results](reports/modular_adaptation.md) · [Failure cases](figures/x24_action_rescue.png)
 
 **Short histories improved work on changing devices.** In 60 independent five-minute Spin searches and 128 unseen devices, updating beat freezing after job one by 6.64 points from scratch and 1.56 with a motor. Neither role clearly beat clearing every five jobs. Only the modules cleared all four comparison thresholds including independently synthesized fixed feedback. [Primary results](reports/continual_adaptation.md) · [Program selection](reports/hl_scaling.md) · [Figure](figures/x24_horizon.png)
 

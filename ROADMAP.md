@@ -229,6 +229,10 @@ On a fresh development panel, compare early response correction with the same wa
 
 Check whether a short history suffices in a stationary environment with recurring poses. Keep measurement of long-term improvement separate from a controller's ability to replace an obsolete calibration. In parallel, measure the sensitivity of the tongs response estimator to hidden variation in the strength of finger servos.
 
+### Is early correction responding to the tool?
+
+Audit every 2 ms contact on the saved layout. An inherited wrist movement can affect the grasp before the tool is touched. Separately reconstruct complete alternating reset schedules for Spin. They charge the cold job required to create each recent record. No changes to the twelve primary deadline comparisons.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -274,6 +274,10 @@ A nominal-response screen passed on both heterogeneous sign laws pooled across 2
 
 Opened the 128-device study only after the full replay and inference checks. Seven of twelve comparisons passed. Updating helped against a frozen first record and against reset in both adaptive roles. No gain over clearing every five jobs met the rule. Discovery variation changed the conclusion against fixed feedback. [Full results](reports/continual_adaptation.md)
 
+### December 31, 19:54 UTC | Tongs early actions
+
+Verified all 11,520 assignments and 270 independently driven replays. The larger study reversed the slow-model pilot. On one fixed audit layout the same wrist intervention prevented a closure in one file and rescued a third closure in another. [Failures and counterfactuals](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -296,6 +296,10 @@ The independent study after development selection used 85,592.19 CPU seconds and
 
 Across the ten short-contract programs per role at 100 actions, median file sizes including inherited code were 1,948.5, 4,547 and 1,587 bytes for standalone, modular and fixed. Median peak record sizes were 24, 32 and 0 numeric bytes. Medians of program-average action times were 1.69, 60.84 and 1.30 microseconds. Differences in implementation and wrapper calls are included. These measurements cannot price model reasoning or guarantee real-time operation. [All program outcomes and costs](tables/x24_horizon_programs.csv)
 
+### Early tongs command substitution
+
+The independent study used 10,871.76 CPU seconds and 11,317 allocated core-seconds. All 11,520 assignments ran, with 3,349,894 production actions, including the counterfactuals. An independent implementation repeated 270 assignments and 77,186 actions on the three prespecified layouts. The separately recorded 90 full traces from the first layout also passed the data checks. No additional coding-agent discovery, paid API or GPU. The earlier one-hour discoveries and D4 have sunk acquisition costs. Counterfactual replay is an evaluator expense. [Conditional timings](tables/x24_contact_action_cells.csv)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

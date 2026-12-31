@@ -1151,3 +1151,34 @@ All 16 response directions were measurable at the first 20 ms update. The ratio 
 The primary error screen passed. The earliest passing shorter interval was one action. We are testing whether substituting these estimates actually improves completion and whether it beats simply waiting for the same number of actions. A task benefit is still unestablished. For scientific review, how much of the apparent need for history in this class of devices can be ruled out by a strong model of the first physical response?
 
 [Every estimate and interval](../tables/x24_transient_errors.csv) · [Pair differences](../tables/x24_transient_effects.csv) · [Conditioning and contacts](../tables/x24_transient_response.csv) · [Costs](../COSTS.md)
+
+## Did early command changes help the robot finish?
+
+A tongs program may change hundreds of commands in response to altered contact physics and still get no more work done. In an eight-layout pilot, the standalone group actually finished sooner when the evaluator substituted the first 150 nominal commands. We tested that finding on 128 new starts. **The direction reversed.** With slower contact response, live control earned 35 more completions and saved 47.62 commands per job on average.
+
+### Design and scope
+
+We kept the four standalone and four modular one-hour discoveries fixed and reported historical D4 separately. Each program ran cold on every layout. We recorded its first 150 commands on the same start under nominal physics. Under each of two custom contact settings, the evaluator either passed the program's actual commands through or replaced wrist, fingers or both parts of that prefix. The program still received live measurements at each step and controlled the remainder of its job. Reference commands from a different physical model are an experimental intervention unavailable to the deployed controller. All 1,152 same-physics replays agreed with the original.
+
+Changing the contact time constant for finger geometries from 20 ms to 8 or 30 ms affects multiple collision partners. Control stays at 50 Hz. The slower model permits substantial simulated overlap. The mean sampled peak depth in standalone live control was 14.26 mm there, compared with 8.67 mm under native physics. These are stress tests in simulation. The task criterion and 1,000-action limit are unchanged.
+
+| Role and contact setting | Live wins | Prefix replacement wins | Completion difference, points | Difference in capped actions |
+|---|---:|---:|---:|---:|
+| Standalone, 8 ms | 501/512 | 503/512 | −0.39 [−2.73, 1.95] | +3.52 [−12.79, 20.06] |
+| Standalone, 30 ms | 410/512 | 375/512 | +6.84 [0.39, 13.28] | −47.62 [−91.63, −3.17] |
+| With motor, 8 ms | 504/512 | 503/512 | +0.20 [−1.17, 1.76] | −1.76 [−13.63, 8.79] |
+| With motor, 30 ms | 512/512 | 510/512 | +0.39 [0.00, 1.37] | −2.45 [−9.90, 0.75] |
+
+Differences are live minus both-channel replacement. A negative time difference means live control was faster. Failures cost 1,000 actions. The eight primary intervals use 50,000 paired whole-layout resamples at 99.375%, with the same four files per role in each draw. The slow standalone comparison crossed both registered materiality thresholds (five points or 35 actions) and both intervals exclude zero. The other six comparisons did not pass. The secondary conservative limits for the slow standalone contrast include zero, from −22.85 to +35.73 points and −338.08 to +248.42 commands. The bootstrap result is sensitive to the uncertainty method. No inference across future coding agents is justified. The earlier pilot's higher trigger for proceeding to a larger sample is separate from these decision rules.
+
+![Comparing only-live to only-replacement completions within each file](../figures/x24_action_rescue.png)
+
+### Why averages conceal different failures
+
+Under slower response, 318 standalone pairs succeeded in both conditions, 92 only live, 57 only after replacement and 45 in neither. DS82, DS83 and DS84 gained 17, 17 and 10 completions respectively. DS85 lost nine. Live wrist control alone compared with replacing the wrist was worth 4.69 points [0.39, 8.98]. The corresponding finger-only difference was 2.54 [−0.39, 5.47]. These are descriptive pointwise 95% intervals. In modules, replacing the finger portion left every action unchanged in both stresses. All complete replacements changed some applied command on all 2,048 custom-model comparisons in the two groups. A changed command by itself is weak evidence of useful feedback.
+
+We inspected the first opposite outcomes among the three layouts fixed for independent replay. On DS82, live control achieved a third closure at command 300, lift at 317 and completion at 346. Replacing the wrist or both parts prevented even one closure. Both versions first contacted the tool at the sampled command 126. The longest sampled contact run fell from 116 to 41 commands. The opposite failure arose on DS85. The live program retained sampled contact for 894 consecutive commands and raised the tool by 283 mm but reached only two closures. Replacing the wrist allowed a third at 187 and completion at 241. The task requires repeated functional manipulation. Contact duration and lift alone can be misleading.
+
+A question for review is which part of the early signal the motor uses. Applied commands under substitution diverged after 52 steps on both examples, well before the first sampled finger-to-tool contact. Other contacts and the robot's own motion may have driven this response. We are checking the sequence at 2 ms resolution. This result concerns online feedback under altered simulated physics. No persisted record was used.
+
+[All 110 conditions](../tables/x24_contact_action_cells.csv) · [All 88 comparisons](../tables/x24_contact_action_effects.csv) · [First changes, zero-based indices](../tables/x24_contact_action_timing.csv) · [Costs](../COSTS.md)
