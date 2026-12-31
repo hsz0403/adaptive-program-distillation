@@ -174,3 +174,9 @@ The last row gives the selector a shorter cutoff. Comparing both at 350 removes 
 Independent integer counts verified all 72 rate rows and 90 contrasts. The analysis and check together used 1.29 CPU seconds and four allocated core-seconds. There were no additional controller or model calls. The next question is whether shorter stopping deadlines generalize to independent motion programs and surfaces. A matched commercial cost comparison would also need actual prices for resets and failures.
 
 [All rates](../tables/x24_cutoff_rates.csv) · [All paired differences](../tables/x24_cutoff_pairs.csv)
+
+## A deployment decision depends on the history of replacements
+
+With stable dynamics, retention from scratch earned 8.35 additional rewarded actions per 100 on repeated short jobs after charging the first job. At a 50% chance of a replacement, the same programs lost 8.55 actions and incurred 5.27 additional misses in 21 jobs relative to clearing. Modules went from +5.62 to −8.16 actions and incurred 4.49 additional misses at 50% risk. Both means favor clearing in the latter case even before assigning a separate cost to failures. These are measured opportunity differences. They exclude any cost of an external signal that could identify remounts. At equal implementation cost, a strategy with both less work and more failures cannot recover its disadvantage through a nonnegative penalty for failure.
+
+A break-even calculation must use the state distribution at the deployment frequency. The gain on a continuing device after a stable history was a poor estimate of the gain on a continuing device after many replacements. See [all risk levels and uncertainty](continual_adaptation.md). The study fixes no dollar value for a successful action and does not establish a field replacement rate.

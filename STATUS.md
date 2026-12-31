@@ -2,6 +2,10 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Latest finding on Spin.** Between 0% and 50% replacement probability, the observed short-job advantage of memory over reset changed from +8.35 to −8.55 points for standalone programs and +5.62 to −8.16 for modules. At 50% both still beat freezing after one job. [Risk and recovery](reports/continual_adaptation.md) · [Costs](reports/economic_analysis.md)
+
+![Risk of replacing the device between jobs](figures/x24_hazard.png)
+
 **Latest development result.** An extra pinch interrupted 77 previously successful grasps. Delaying ascent reduced the damage, but no variant met the low-friction threshold. [Why the search stopped](reports/modular_adaptation.md) · [Paired effects](tables/x24_cycle_pairs.csv) · [Figure](figures/x24_cycle.png)
 
 **New cost comparison.** Ending failed grasps sooner raised fixed-control throughput from 2.23 to 3.29 completions per 1,000 actions. With equal deadlines, the prior-grasp selector gave 3.27. [Independent checks and uncertainty](reports/economic_analysis.md) · [Figure](figures/x24_cutoff.png) · [Changing-device pilot](reports/continual_adaptation.md)

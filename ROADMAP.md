@@ -78,6 +78,8 @@ Complete the 32-start developmental comparison of nine frozen contact movements,
 
 The fixed-height and timing screen has stopped. A small structural follow-up will separate adding one more closure from making time for that extra movement. The replacement-risk experiment has advanced to 24 new development pairs. Finish the first set of 30 deadline discoveries, then resume hour-long searches on both tasks.
 
+Determine whether the full history adds work over recent calibration or a cheap periodic reset. Next evaluate whether an observation-only decision to clear memory can avoid prolonged failures. Separate any researcher-designed rule from what the original coding agents discovered. Keep the replacement-frequency data development-only.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

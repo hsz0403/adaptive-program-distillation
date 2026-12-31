@@ -159,3 +159,7 @@ A later ascent increased the marginal rates of third pinches and lifts, yet the 
 ### When more progress signals accompany poorer task completion
 
 In a paired developmental intervention, the extra pinch retained 108 third-pinches across 128 cases. It lost 77 completions. Of those, 74 still attained the required height and third pinch at some point. Delaying the lift nearly eliminated the extra movement's harm, but only three independent poses accounted for the advantage of delaying alone. Our stopping criterion rejects every modification in this screen. The strongest evidence concerns coordination and the risk of relying on marginal milestones. No discovery or adaptation claim follows from this engineering intervention.
+
+### Frozen after one is a weak comparator at high turnover
+
+At a 50% unannounced replacement risk, both short-job groups gained about 5.5 points over their first frozen estimate and lost more than eight against clearing it. Previous replacement history also reduced the value of memory when the current device stayed in place. An immediate decision based on a stable calibration premium overstates the range over which retention pays. Test a short-history alternative and a practical reset rule before concluding that continual state updates are valuable in this setting. These are sensitivity results on development devices. Neither a universal threshold nor a new transfer gate follows.

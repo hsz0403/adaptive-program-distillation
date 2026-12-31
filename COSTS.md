@@ -92,6 +92,8 @@ The fixed-movement screen, pilot and checks used 4,647 CPU seconds and 4,818 all
 
 The additional grasp study included 170 native repeats and 680 primary executions. With the pilot and checks these cost 434,566 actions, 1,380 CPU seconds and 1,455 allocated core-seconds. The first 30 deadline searches separately used 2,667 CPU seconds over 26,268 allocated core-seconds. These totals overlap the cumulative ledger. At 11:07 UTC the accounting snapshot had 263 closed allocations totaling 347,683 CPU seconds and 505,250 allocated core-seconds. Pending and recently closing allocations were excluded. No GPU or extra paid calls. Inference charges remain unknown.
 
+The replacement-frequency study and the subsequent event alignment cost 295,105,300 actions, 8,942 CPU seconds and 9,687 allocated core-seconds. These totals include counterfactuals and independent replay. The separate history-length implementation pilot ran 18,889,200 actions including verification. No GPU, external paid inference or cloud purchases. Controller reasoning and institutional compute prices remain unknown.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

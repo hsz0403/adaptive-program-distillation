@@ -90,6 +90,8 @@ More third pinches and more lifts can accompany fewer successful holds. By delay
 
 **Milestones can conceal failure.** In the extra-pinch study, 74 of 77 lost grasps still reached both the third pinch and the requested height. Joint timing and the sustained hold determine utility. A later ascent reduced that harm but did not meet the low-friction improvement rule.
 
+**Replacement risk changes the utility of memory.** On 100-action jobs, the conditional value of retaining state on an unchanged device decreased as prior changes became more frequent. In the 50% replacement runs, both groups still beat a record frozen after one episode while losing more than eight points to reset. [Mechanism, limitations and individual results](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

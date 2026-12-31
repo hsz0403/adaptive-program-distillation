@@ -96,6 +96,8 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 December 31, 11:09 UTC. The 32-pose factorial study closed after exact parity with the original movement. We stopped the search because no alternative met the low-range criterion. The first 30 deadline-specific searches qualified. Three independent hour-budget searches began, and all held-out scaling scores remain masked.
 
+December 31, 11:15 UTC. The paired replacement study completed all seven risk levels and both deadlines. A follow-up alignment retained all isolated changes at 10% risk. We locked a study of history length before opening the first results. The pilot matched original reset, retention and periodic-clearing arms exactly.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

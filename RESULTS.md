@@ -92,6 +92,8 @@ Eight memory-free movement adjustments failed to improve the original tongs cont
 
 **A movement that broke an existing grasp.** An extra pinch reduced tongs success from 91 to 14 of 128 paired varied settings. With a later ascent, the same comparison was 100 versus 97. No variant met the lowest-range improvement criterion. [Paired results and uncertainty](reports/modular_adaptation.md)
 
+**Twenty-one paid jobs under an unknown replacement rate.** On 48 paired development histories, the actual advantage of retention over reset changed from +8.35 to −8.55 points for standalone programs and +5.62 to −8.16 for modules when per-job replacement probability went from zero to 50%. Both comparisons counted the cold start. [All seven risks](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

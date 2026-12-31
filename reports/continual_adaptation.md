@@ -566,3 +566,48 @@ The four-history implementation pilot exercised all 16 frozen programs and the t
 The first check wrongly assumed that equal recipient histories imply identical exchange trials. Across 420 comparisons with different donor histories it found 322 divergences. Every one involved a different input record on the exchange arm. After including the partner history, 38,868 shared-history checks and 67,200 record links passed. A separate bootstrap shape assertion stopped the first statistics pass before it could report an interval. We corrected the number of resamples and checked their weights. Independent integer counts then reproduced 196 arm summaries, 224 margins, 28 paired branch summaries and 140 program summaries. The raw pilot trajectories are unchanged.
 
 These two independent pairs establish computational feasibility only. The measured cost, with a 40% reserve, projects about 27 minutes on 16 cores for the development comparison. The new 24 pairs are separate. No transfer gate changes.
+
+## Frequent device changes can reverse the value of memory
+
+We evaluated 48 independent development histories in 24 exchange pairs. Each took 21 paid jobs. Every program saw both lengths and each of seven replacement rates on common random draws. A replacement drew independent joint offsets and actuator effectiveness. The five standalone and five modular discoveries were trained on changing 500-action jobs. The shorter deadline is a stress test outside their development contract. We also ran all five fixed discoveries and raw, classical and informed versions of the original motor. At every transition, a separate simulation evaluated the other possible device on the same start. It could not modify the realized state.
+
+**Gain from retention over clearing every job.** Entries are extra rewarded actions per 100, including the common cold start. We integrate over the present replacement draw, averaging over earlier histories generated at each rate. The pointwise 95% intervals use 20,000 crossed resamples of 24 physical pairs and five searches per role. These seven risks are coupled, and all comparisons are exploratory.
+
+| Replacement probability | Standalone, 100 | Module, 100 | Standalone, 500 | Module, 500 |
+|---|---:|---:|---:|---:|
+| 0% | +8.35 [3.49, 13.06] | +5.62 [1.38, 10.39] | +1.88 [0.15, 3.89] | +0.22 [−1.60, 2.25] |
+| 2% | +6.28 [1.93, 10.96] | +4.70 [1.14, 8.37] | +1.52 [−0.16, 3.73] | +0.23 [−1.66, 2.39] |
+| 5% | +4.99 [0.51, 9.80] | +3.25 [0.45, 6.24] | +1.12 [−0.71, 3.62] | +0.02 [−1.98, 2.27] |
+| 10% | +2.42 [−2.56, 7.38] | +1.57 [−1.31, 4.58] | +0.20 [−2.35, 3.29] | −0.61 [−2.47, 1.45] |
+| 25% | −2.99 [−9.60, 3.01] | −2.96 [−7.24, 1.13] | −2.15 [−6.03, 1.36] | −1.95 [−3.96, 0.25] |
+| 50% | −7.90 [−14.74, −1.19] | −7.51 [−13.64, −1.39] | −5.17 [−10.83, −0.21] | −3.99 [−6.97, −0.97] |
+| 100% | −15.17 [−22.85, −6.38] | −14.32 [−24.14, −4.50] | −11.08 [−19.69, −3.58] | −7.86 [−12.76, −2.78] |
+
+![Separating the benefit of continuity from the cost of a new device](../figures/x24_hazard.png)
+
+**Why a fixed break-even probability is misleading.** For short jobs, standalone retention gained 8.77 points on a continuation after stable history and lost 15.41 on an unexpected replacement. Substituting those into a static formula gives 36.3% indifference. But after histories generated with 25% risk, continuation gained only 1.19 and replacement lost 16.14. The implied one-job indifference probability was then 6.9%. The actual 25% run lost 2.95 points. At 50% risk the mean continuation effect itself became slightly negative. Even a job with unchanged physics can inherit an obsolete record. Observing a crossover in sample means does not locate a precise population threshold.
+
+**Realized controls.** With a 10% chance per transition on short jobs, standalone retention achieved .383 against .359 reset, .308 frozen after one and .398 clearing every five. Modules achieved .373, .357, .299 and .377. Fixed feedback, classical calibration and informed correction achieved .311, .263 and .355. The informed correction uses the historical motor. It has no upper-bound interpretation. At 50% risk the actual effects against reset were −8.55 and −8.16 points, even though updating beat freezing by 5.52 and 5.72. In both groups 47 of 48 history means were lower with retention than with reset. At zero risk the full versus frozen differences were only +.52 and +.06 points. Some individual searches were nearly insensitive at every rate.
+
+### What happened immediately after replacement?
+
+An additional exploratory alignment used 34 isolated changes on 26 histories in 19 pairs at 10% risk. We selected change indices 4 through 16 with no other change within three jobs in either direction. This alignment was chosen after inspecting failures. All five searches per group contribute to each physical event. A miss means work below .20.
+
+| Short-job work | Previous | Changed | Next | Two later | Three later |
+|---|---:|---:|---:|---:|---:|
+| Standalone retained | .425 | .210 | .293 | .342 | .372 |
+| Standalone reset | .379 | .372 | .343 | .360 | .361 |
+| Module retained | .369 | .209 | .335 | .305 | .348 |
+| Module reset | .354 | .379 | .366 | .322 | .355 |
+
+The event-aligned losses at the change were −.162 [−.259, −.060] and −.170 [−.296, −.052]. Across 170 program-event combinations per group there were 23 and 20 four-job miss streaks, compared with four and two under reset. In 15 and 17 of the streaks, respectively, the record stayed byte-identical through all four jobs. Their frequencies have wide uncertainty and the combinations share physical paths. The matched 500-action jobs produced no four-job miss streaks. On one common short-job sequence, a standalone program that kept the record earned only seven rewarded actions across four jobs. A second standalone program changed its record at the first failure and reached 76 rewarded actions on the next job. Different motors limit this comparison. A changed record alone cannot establish recovery.
+
+The study used 967,057 separate executions and reused 120,239 exact matches. Another 10,584 independent replays brought the cost to 295,105,300 actions. Checks reconciled 417,220 common history comparisons, 806,400 state links, 196 control summaries, 224 margins, 28 paired fork summaries and 140 program summaries. Including the event analysis, the study used 8,942 CPU seconds and 9,687 allocated core-seconds. No GPU or extra paid calls.
+
+[Controls](../tables/x24_hazard_arms.csv) · [Contrasts](../tables/x24_hazard_margins.csv) · [Forks and uncertainty](../tables/x24_hazard_forks.csv) · [All programs](../tables/x24_hazard_programs.csv) · [Event windows](../tables/x24_hazard_windows.csv) · [Individual event summaries](../tables/x24_hazard_paths.csv)
+
+### How much of the past do we need?
+
+Before reading the replacement results, we fixed a second diagnostic on the same development inputs. Start from cold at each possible previous job and replay the intervening history with the same physical conditions. For each of the final eleven jobs, compare the whole history against 0, 1, 2, 5 and 10 previous jobs. Separately score executable periodic clearing over all 21 jobs. Only the periodic strategy can be run directly without reconstructing alternate histories. This design adds no independent settings. The pilot reproduced 20,160 original outcomes with their state and action fingerprints and checked 73,920 history links. Protocol fingerprint `76f947dcb99840e5`.
+
+For review, should a deployment claim require evidence that a long history helps beyond one recent calibration? Should the model of replacement frequency be supplied by the operator or learned from past behavior? The present simulations do not determine either quantity in the field.
