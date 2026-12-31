@@ -216,6 +216,8 @@ December 31, 15:50 UTC. Confirmed two development interruptions by directly repr
 
 **After the twelve-hour review.** Verified all tongs completion times at three checkpoints and charged the opportunity cost of extended search. Tested validation on 128 new Spin devices. Closed the final two one-hour searches. The startup replication roster is sealed before its independent draw. The second deadline comparison is in discovery.
 
+**December 31, after the startup commitment.** X125 closed with a 26.95-point advantage over average reset but no advantage over the development-selected controller. The observed vulnerability changed with interruption length. Locked a longer stress pilot and a separate diagnostic of which past jobs help under recurrence. The startup replication uses newly drawn devices after verification of its public roster.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

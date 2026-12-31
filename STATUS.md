@@ -14,7 +14,9 @@ The startup effect replicated on new devices. Short jobs under changing dynamics
 
 **Validation protected a strong starting motor.** On 128 new Spin devices, numerical search with a validation reserve reached .930 in modules and .171 standalone. Hour-long searches reached .972 and .980. One avoided collapse explained almost the entire modular improvement over simply using the last available file. [Paired comparisons](tables/x24_validation_a_groups.csv)
 
-**Current work.** The final two hour-long searches have closed. The 15-program startup replication will draw new devices after public verification. Fresh five-minute searches are testing whether developing for shorter deadlines changes the later value of memory. Independent tongs checks continue.
+**Choosing a different program erased the measured need for a stored calibration during two tongs outages.** On 256 new devices, retention beat ordinary reset by 26.95 points [25.77, 28.06]. A cold motor selected on eight separate development devices completed all 1,024 interrupted jobs. Its own retained version did too. [Study and limitations](reports/modular_adaptation.md) · [All eight discoveries](figures/x24_pause.png)
+
+**Current work.** The 15-program startup replication and the tongs validation assessment have entered independent evaluation. New short-deadline searches are underway. The next tongs pilot tests whether a program chosen on shorter outages remains robust when fresh measurements arrive later.
 
 **For advisor review.** Should evidence for learning require an advantage over the first encounter with *each* distinct start? Should we assess a typical search or the outcome of a development tournament? Our proposed tests separate these objectives.
 

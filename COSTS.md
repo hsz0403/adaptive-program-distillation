@@ -218,6 +218,8 @@ The current [discovery ledger](tables/x24_discovery.csv) covers 139 concluded se
 
 **Discovery time and service time.** The [tongs time calculation](reports/economic_analysis.md) compares 36 deployment scenarios using actual completions, including failures. An extension from 30 to 60 minutes would recover its delay at 2,463 successful jobs for the pooled standalone group if discovery delay and simulated operational time were equally costly and reset were instantaneous. Clearing the record gave a similar 2,366. These are conditional projections. The time analysis used 7.9 CPU seconds. The separate Spin validation panel used 1,171.0 CPU seconds. Together they reserved 1,500 core seconds and used no GPU or paid API. Inference cost remains unknown.
 
+**Comparing sensor protections.** The [256-device intervention](reports/modular_adaptation.md) used 41,482 CPU seconds, 42,801 allocated core seconds and 13,808,504 commands including direct verification. No GPU or paid API. The chosen cold motor required eight prior hour-long opportunities, a development tournament and the inherited motor. A successful cold job has no calibration charge. A retained record costs 350 extra commands per device and program. The measurement does not include a price for model inference.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

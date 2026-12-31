@@ -204,6 +204,8 @@ A saved record can insure against a startup loss but unrelated records are costl
 
 **Faster control survived clearing memory.** The last half hour of standalone tongs search saved 36.43 actions per attempt with a record and 37.50 without it. At a shorter deadline most of the gains and reversals were attributable to individual searches. Avoid projecting the pooled speed advantage onto every controller.
 
+**Mean and selected policies answer different questions.** Under two known startup interruptions, previous calibration protected a randomly drawn member of the eight-program tongs cohort on average. The selected cold version completed every interrupted job. A new failure appeared at the longer delay in a different program. Treat the result as specific to the observed interruption lengths.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

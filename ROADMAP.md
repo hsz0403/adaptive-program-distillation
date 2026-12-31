@@ -2,6 +2,8 @@
 
 ## Current priorities for January 8
 
+The next fault test will preserve the original development choice. Test both longer interruptions and the effect of restoring one measurement. Keep all program assignments unchanged. Follow this with the committed recurring-start and resource studies.
+
 1. Complete the prospective startup replication and the second group of 30 independent short discovery attempts. Include every assignment and all original failures.
 2. Run ten independent blocks of recurring Spin discovery. Use standalone, modular and robust roles with 15 minutes per search. Compare to the first record held fixed, resetting, distinct donors and the separately acquired fixed program.
 3. Retain the complete nine-block resource comparison for each task only if all 72 sessions, checks and reporting can finish by the deadline. Begin by 21:40 UTC or defer. Distinguish the effect of offering more time from the effect of permitting more simulated actions.

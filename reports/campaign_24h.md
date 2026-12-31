@@ -1,5 +1,9 @@
 # Can a frozen robot program keep learning?
 
+**Choosing a different program erased the measured need for a stored calibration during two tongs outages.** On 256 new devices, retention beat ordinary reset by 26.95 points [25.77, 28.06]. A cold motor selected on eight separate development devices completed all 1,024 interrupted jobs. Its own retained version did too. [Study and limitations](modular_adaptation.md) · [All eight discoveries](../figures/x24_pause.png)
+
+**Current work.** The 15-program startup replication and the tongs validation assessment have entered independent evaluation. New short-deadline searches are underway. The next tongs pilot tests whether a program chosen on shorter outages remains robust when fresh measurements arrive later.
+
 **More discovery time saved actions on tongs, even after clearing memory.** The last half hour saved 36.43 actions per attempt with the correct record and 37.50 with no record. Most of the gain preceded the first pinch. Two searches drove almost all of the change. The short-deadline result for modules depended sharply on the deadline. [Timing and reversals](hl_scaling.md) · [Figure](../figures/x24_service_deadlines.png) · [Cost sensitivity](economic_analysis.md)
 
 **Validation protected a strong starting motor.** On 128 new Spin devices, numerical search with a validation reserve reached .930 in modules and .171 standalone. Hour-long searches reached .972 and .980. One avoided collapse explained almost the entire modular improvement over simply using the last available file. [Paired comparisons](../tables/x24_validation_a_groups.csv)

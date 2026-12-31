@@ -800,3 +800,35 @@ On twelve deliberately changed tongs devices, initial modular support succeeded 
 ## Transport after a physical change
 
 The [paired history experiment](continual_adaptation.md) changed calibration only in the first job while holding the current physical setting and starts equal. After five new jobs the five modules completed 365/1,280 fresh trials with an obsolete record and 1,280/1,280 with an unchanged history. All five retained the earlier estimate. Reset achieved 1,279/1,280. Standalone programs were already near ceiling without any new support. These ten hour-budget programs had been developed under a stationary contract. The result identifies a failure of record reuse on particular programs. Motor provision, estimation method and action strategy vary together across groups.
+
+## A development-selected policy survived two sensor outages without a record
+
+![Interrupted and healthy tongs jobs by frozen controller](../figures/x24_pause.png)
+
+**Question.** Does keeping a healthy calibration provide an advantage over waiting for new data or choosing a less vulnerable cold program? The previous interruption study found a large mean benefit concentrated in two searches. We committed the competing protections and the choice of cold controller before sampling a new panel. This tests the same eight frozen discoveries on new devices. It estimates neither the probability of discovering another such program nor the frequency of real sensor faults.
+
+**Setup.** Independent joint-command offsets common to the fingers were drawn uniformly within ±.15 radian across 256 devices. Each had one intact 350-action calibration opportunity and two new production starts. Repeat the first 16-finger reading for another 12 or 18 commands at 50 Hz. The wrist stays current. Retain uses calibration. Reset has no support. A fixed pause consumes 19 commands and assumes a known upper limit on fault duration. A monitor stalls the cold motor when it recognizes an exact duplicate in the startup window. Both spend their waiting time within the original 1,000 commands. Selection uses the best cold program across all three schedules on eight prior development devices, with timing as first tiebreak. That elected DM83, a module with an inherited motor. It receives no prior job at deployment.
+
+| Comparator | Healthy | Hold 12 | Hold 18 | Retained minus comparator, points [98.75%] |
+|---|---:|---:|---:|---:|
+| Retain | 99.76% | 99.78% | 99.78% | Reference |
+| Reset | 99.66% | 77.54% | 68.12% | +26.95 [25.77, 28.06] |
+| Wait 19 | 95.95% | 95.95% | 95.95% | +3.83 [2.98, 4.71] |
+| Monitor duplicates | 99.66% | 91.58% | 91.60% | +8.19 [7.30, 9.06] |
+| Selected cold | 100% | 100% | 100% | −0.22 [−0.44, −0.05] |
+
+The four contrasts average the two holds, weighting each start and program equally within device. The first four rows have 4,096 jobs per schedule. The selected program has **512** per schedule. Its score enters each paired comparison without increasing sample size. Its own retained version also succeeded on all 1,024 interrupted jobs. Against ordinary reset, retention gained 2,224 starts and lost 16. The 50,000 bootstrap replicates resample complete devices. The adjusted intervals apply to the four primary differences only.
+
+**Which alternative passed?** Retention beat reset and monitoring by more than the five-point criterion. Waiting passed the stated test of an upper confidence limit below five points but imposed an almost identical penalty on healthy jobs. A second bound guards against extrapolating from a saturated rate. With n independent devices and observed mean positive contribution p, the upper q solves n KL(p ‖ q) = log(160). It bounds only the advantage of retaining, counting no offsetting harm. The simultaneous limits were 36.52, 9.15, 14.96 and 1.96 points for the four rows. Only the selected alternative qualified by both checks. Even zero observed failures cannot establish zero population risk.
+
+**Failure analysis.** DS83 and DM84 lost 994 and 826 net successes under reset. A third controller, DM85, contributed 386 more, all at the longer interruption. Together those three accounted for 2,206 of 2,208 net gains. On the longer hold DM85 lifted in 510 of 512 cold jobs but completed three pinches in only 126. The duplicate monitor did recognize the simulated repeats. Yet DM84 completed only 176 and 174 jobs out of 512 under the two holds. Moving the hand while blocking new controller measurements changed the physical state. The earlier pause analysis gives a related example.
+
+**Cost and interpretation.** Across the two interruptions, capped actions per job averaged 254.3 for retention, 454.8 for reset, 301.9 for a fixed wait and 331.2 for the monitor. The selected program averaged 226.5 using no record. Retention additionally requires 350 actions per device and controller. Of 2,048 supports, 80 fell short of the task goal. All produced valid actions. The selected comparison inherits eight one-hour discovery opportunities plus development selection and initial motor acquisition. Choosing the right executable can shift cost to the offline stage.
+
+We verified 49,152 assigned readouts over all schedules with 8,160 shared executions and a separate raw-engine replay of 576 readouts. Main simulation used 13,619,700 commands. Independent replay added 188,804. Evaluation and checks used 41,482 CPU seconds and 42,801 allocated core seconds. No new model calls during execution, additional paid API or GPU use. Model cost of discovery is unavailable.
+
+**Scientific review.** How much do these results depend on the longest delay shown during validation? The extra loss at 18 commands motivates testing longer interruptions and isolating individual measurements. This prospective stress test is motivated by examining the programs and these results. It keeps the elected motor unchanged and cannot revise the original outcome.
+
+[Complete program results](../tables/x24_pause_cells.csv) · [Paired intervals, rescues and harms](../tables/x24_pause_contrasts.csv) · [Support accounting](../tables/x24_pause_support.csv)
+
+**Next diagnostic.** X133L **2fea271496d546ac** retains all eight files and the same selected program. The development pilot extends interruptions to 30 commands. It tests whether changing one measurement can reproduce or reverse a failure, and whether allowing an informed wait for the full interruption is competitive. The timing hypothesis came from the new failure pattern and a review of these particular programs. Expand only on a ten-point selected loss or a ten-point gap over waiting, with new devices and a public commitment before the draw. Longer holds are stress tests.
