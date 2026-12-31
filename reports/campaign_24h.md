@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 14:44 UTC.** Both ways of waiting cost 18 ticks. Changing what the wrist held changed success from 0/20 to 20/20. [Motion during waits](modular_adaptation.md) · [When would retention save work?](economic_analysis.md)
+
 **December 31, 14:36 UTC.** Waiting can substitute for retained tongs calibration on one outage schedule. A different study isolated the cost of one invalid numerical update. [Timing](modular_adaptation.md) · [Economics](economic_analysis.md) · [Numerical alternative and prespecified fallback](hl_scaling.md)
 
 **December 31, 14:25 UTC.** The pilot disagreement depended on the offset sign in one frozen tongs controller. A single measurement reproduced or reversed a longer outage. [Matched-sign test](modular_adaptation.md) · [Figure](../figures/x24_packet_sign.png)

@@ -144,6 +144,8 @@ A source-informed one-reading intervention isolated a failure of the initial ton
 
 The main discovery scores remain masked. After the independent checks, retain the original failure convention and show a second analysis with fallback to a previously submitted program. Next measure whether keeping the robot in place during a pause avoids the new failure mode. The twelve-hour decision includes two proposals, independent synthesis on recurring starts and a randomized comparison of clock and command allowances. [Details](reports/hl_scaling.md)
 
+Test how the no-support wait behaves when data repeat imperfectly and the startup outage has unknown length. Keep the independent eight-program outage study unchanged.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

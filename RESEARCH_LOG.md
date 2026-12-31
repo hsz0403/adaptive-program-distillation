@@ -180,6 +180,8 @@ Reconciled all 18,263 numerical trials on four development search branches, incl
 
 14:36 UTC. Tested three low-cost alternatives to keeping a calibration. One tick substituted for retention under one outage schedule. Longer faults exposed a residual advantage. A separate numerical search failed after changing a scalar bound. We preserved that failure, reproduced the event and committed to a pre-unmasking sensitivity analysis. Three tongs and four Spin scaling panels have now completed without releasing results.
 
+**December 31, 14:44 UTC.** X109 closed with all 1,000 episodes valid. A reporting-precision mismatch stopped the first audit. The corrected verifier matched 96 archived traces without a rerun. The large waiting loss depended on how the wrist was held.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -180,6 +180,8 @@ The study required 588,702 commands plus 18,062 during independent simulation re
 
 A tongs waiting study used 624,951 commands and 3,944.0 CPU seconds over 4,892 reserved core-seconds. A separate numerical bound diagnosis used 158,235 commands and 680.4 CPU seconds over 763 reserved core-seconds. Both used existing motors, no GPU and no new paid API. No solver time is added for these diagnostics. Model service costs remain unknown. [Support opportunity cost](reports/economic_analysis.md) · [Validity](reports/hl_scaling.md)
 
+X109 used 378,142 commands, 1,066.2 measured CPU seconds and 1,170 reserved core seconds including a failed precision check. No GPUs or paid APIs were used. Under one repeated outage scenario, charging one unproductive support moves a [conditional throughput crossing](reports/economic_analysis.md) to 21 subsequent jobs.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

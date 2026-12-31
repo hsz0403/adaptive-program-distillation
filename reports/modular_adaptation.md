@@ -682,3 +682,26 @@ Each cell counts successes out of 24. Under the shorter initial interruption, th
 **Verification and costs.** All 1,440 readouts on 48 settings were valid. We checked 624 prefixes before a pause and exact identities in 240 cases with no pause. A second implementation reproduced 24 archived paths and audited all 144 paired estimates and 300 throughput scenarios. The study used 624,951 commands including 48 charged support episodes, 3,944.0 CPU seconds and 4,892 reserved core-seconds. No GPU time, additional model discovery or paid API service. Existing model inference remains unpriced. How should a source-inspected wait compare with a learned record when a physical device may buffer, duplicate or alter packets in different ways?
 
 [All schedules, signs and milestones](../tables/x24_packet_wait_trials.csv) · [Paired success and time differences](../tables/x24_packet_wait_effects.csv) · [Cost scenarios](economic_analysis.md)
+
+## What did it mean to pause the motor?
+
+A surprising failure in X105 prompted X109. Was stopping on every repeated packet intrinsically damaging, or was the hand still moving? In this development experiment we kept one autonomous tongs program frozen. Supervisors changed only how its commands were issued during an interruption. Two responses detect the same repeated finger data and suspend the motor for the same number of ticks. One holds the old target. The other holds the sensed wrist position. Neither uses a prior episode. The evaluator verified 120 matching action prefixes and 160 comparisons against uninterrupted execution when no pause was taken.
+
+We drew 20 independent layout blocks. Each used a common support and production layout across opposite actuator offsets, uniform magnitudes .08 to .15 radians. We paired six alternatives on intact readings, startup interruptions of 12 or 18 updates, and 12 missing updates later in the sequence. Success requires a valid action sequence and the simulator's task event within 1,000 commands. Every wait counts. Only retention uses a healthy 350-command support. A separate readiness control waits at the initial posture for a changed reading. All detection relies on permitted sensor values.
+
+![Equal pauses and measured motion](../figures/x24_pose.png)
+
+| Negative offsets | Intact | Early 12 | Early 18 | Later 12 |
+|---|---:|---:|---:|---:|
+| Cold start | 20 | 4 | 4 | 20 |
+| Retained calibration | 20 | 20 | 20 | 20 |
+| Repeat prior command | 20 | 2 | 0 | 3 |
+| Wait at calibration | 20 | 20 | 10 | 20 |
+| Hold sensed wrist position | 20 | 20 | 20 | 20 |
+| Wait before moving | 20 | 20 | 20 | 20 |
+
+Each entry is a count out of 20. For positive offsets the old command gave 20, 0, 0 and 2 successes in this order. Every other method achieved 20 in each condition. Under the longer early interruption, both mid-motion alternatives waited exactly 18 ticks. Repeating the old target allowed the wrist to descend 362.0 mm on average. Holding the observed position limited descent to 6.8 mm. For negative offsets, the latter rescued all 20 relative to repeating the target, 16 relative to cold starts and 10 relative to waiting only at calibration. No reverse losses occurred. The latter two gains were +80 [60, 95] and +50 [30, 70] percentage points. These are descriptive pointwise 95% intervals from 50,000 paired block resamples. All-identical outcomes give zero bootstrap width and cannot establish equivalence or reliability.
+
+The physical response during a pause can account for a large apparent cost of waiting. This is a supervisor-designed control on a single discovery. It makes no claim about autonomous discovery of a sensor monitor, real hardware tolerances or safety. Does a fixed delay also suffice when duplicate packets are hard to recognize? That question motivates testing sensor jitter and interruption length independently. The separate multi-program test remains unchanged.
+
+The 960 comparisons and 40 supports used 378,142 commands. The first independent check compared a rounded millimetre value to its raw value at excess precision. It stopped. A second check matched the export precision without changing measurements and verified 96 archived trajectories, 48 pauses, 80 paired effects and 480 throughput cells. Including the failed check, the study used 1,066.2 CPU seconds, zero GPU seconds and no paid API. Inference cost is unknown. [All cells](../tables/x24_pose_trials.csv) · [Paired effects](../tables/x24_pose_effects.csv) · [Costs](economic_analysis.md)

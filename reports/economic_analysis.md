@@ -293,3 +293,11 @@ For one inspected controller on the negative side of the [packet experiment](mod
 When the initial hold lengthened to 18 updates, waiting achieved 17/24 and retention 24/24. Completion rates on one subsequent job per setting were 1.51 [.80, 2.53] and 1.64 [1.64, 1.65] per 1,000 commands with discarded support. The programs have unequal success rates. This does not establish a matched-quality break-even volume.
 
 These are pointwise 95% layout bootstrap intervals for ratios of totals, conditional on a single inspected program. The horizon projections duplicate the empirical rates and omit physical reset costs, downstream harm, variable outage durations and the cost of designing the monitor. The support is assumed to have healthy sensing. No business profitability is inferred. [All deployment scenarios](../tables/x24_packet_wait_cost.csv)
+
+## How many jobs pay for an earlier support?
+
+X109 compared two ways to handle 18 missing readings at startup. Across 20 new negative-offset layout blocks, retention and holding the sensed wrist position both succeeded 20 times. Retention took 256.25 commands per job after a 350-command support. The position hold took 273.55 with no support, an extra 17.30 [16.75, 17.90] commands by paired 95% block bootstrap. Waiting before moving took 275.30.
+
+Assume K repetitions at those mean rates with the same fault and device. If calibration is unproductive, compare K / (350 + 256.25 K) with 1 / 273.55. Retention first exceeds the position hold at K = 21. If the successful support counts as one completed production job, replace the first numerator with K + 1. The crossing is then five subsequent jobs. Against waiting before moving, the two crossings are 19 and four. At one subsequent job, charging the support gives 1.65 completions per thousand commands with no credit, or 3.30 with credit, versus 3.66 for the position hold.
+
+These are conditional throughput scenarios from a reused sample. Actual repeated work, offset persistence, equal future success, support availability and pricing remain uncertain. The experiment provides no financial break-even estimate. A fair comparison should include a supervisor-designed alternative that operates without a support as well as a reset program. [Scenarios](../tables/x24_pose_rates.csv) · [Methods and failure analysis](modular_adaptation.md)

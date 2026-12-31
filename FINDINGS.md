@@ -168,6 +168,8 @@ The same tongs controller initially appeared to benefit from retention and then 
 
 The value of prior calibration depends on the response available at startup. A targeted wait reached 24/24 with a 12-update gap and 17/24 with an 18-update gap. In another study the simulator completed 34/39 jobs for a numerical update that delivered only 14 valid successes. [Tongs timing](reports/modular_adaptation.md) · [Numerical failure](reports/hl_scaling.md)
 
+A suspended decision process can leave the wrist in motion. Holding its observed position changed mean descent from 362.0 to 6.8 mm during the same wait. A [no-support control](reports/modular_adaptation.md) recovered all 20 longer negative-offset jobs on this exploratory sample.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

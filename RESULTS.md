@@ -170,6 +170,8 @@ In 24 paired layouts at 11 tongs actuator offsets, retaining memory rescued 56/7
 
 **New tongs diagnostics.** On the negative side of 24 matched layouts, a one-tick wait equaled the observed success count of retention during the shorter tested startup fault. A targeted wait lost seven starts under a longer interruption. Separately, a numerical candidate could complete 34 of 39 cases after simulator clipping while earning valid credit on 14. [Waiting](reports/modular_adaptation.md) · [Bounds](reports/hl_scaling.md)
 
+**X109.** Equal 18-tick pauses yielded 0/20 and 20/20 tongs successes on 20 negative-offset layouts. Holding sensed wrist position rescued 16 over cold and matched the observed retained success count. [All interventions](reports/modular_adaptation.md) · [Figure](figures/x24_pose.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
