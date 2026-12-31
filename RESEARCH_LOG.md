@@ -178,6 +178,8 @@ Reconciled all 18,263 numerical trials on four development search branches, incl
 
 14:25 UTC. Matched physical starts across 11 offset values, audited 1,584 readouts and isolated the effect of one stale packet on an earlier controller. An initial precision mismatch in the verifier was retained and resolved against the original archive. Began a no-memory waiting comparison. No primary replication program was selected using this diagnostic. [Evidence](reports/modular_adaptation.md)
 
+14:36 UTC. Tested three low-cost alternatives to keeping a calibration. One tick substituted for retention under one outage schedule. Longer faults exposed a residual advantage. A separate numerical search failed after changing a scalar bound. We preserved that failure, reproduced the event and committed to a pre-unmasking sensitivity analysis. Three tongs and four Spin scaling panels have now completed without releasing results.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

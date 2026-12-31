@@ -1,0 +1,11 @@
+variant,stage,support_valid,readout_valid,pair_valid,support_violations,readout_violations,first_support,first_readout,max_violation,physical_success,credited_success
+initial,acceptance,1,1,1,0,0,-1,-1,0,1,1
+initial,next,1,1,1,0,0,-1,-1,0,1,1
+previous,acceptance,1,1,1,0,0,-1,-1,0,0,0
+previous,next,1,1,1,0,0,-1,-1,0,1,1
+calibration,acceptance,1,1,1,0,0,-1,-1,0,1,1
+calibration,next,1,1,1,0,0,-1,-1,0,1,1
+limit,acceptance,1,1,1,0,0,-1,-1,0,0,0
+limit,next,0,0,0,98,129,31,0,0.0105566906,1,0
+joint,acceptance,1,1,1,0,0,-1,-1,0,1,1
+joint,next,0,0,0,98,129,31,0,0.00776153365,1,0

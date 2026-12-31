@@ -259,3 +259,9 @@ The same frozen standalone tongs program lost six successes after reset in the f
 ## Can one observation explain an apparent need for memory?
 
 A large effect can be genuine and narrow. A signed actuator error with a stale reading at a calibration decision caused the same failures as a longer interruption. Restoring that reading reproduced normal command paths in all tested cases. This establishes the mechanism on a specific controller and grid, without demonstrating how often an independent program will have the same dependency. A more practical competitor should wait for a credible measurement and pay for that delay. [Readout intervention](modular_adaptation.md)
+
+## Two practical controls changed the interpretation
+
+A retained record could spare a tongs controller the cost of a missing measurement. Waiting one command at the right time did equally well on a short interruption. Longer outages made this substitution unreliable. A generic rule that reused the previous command could keep the hand moving while pausing the control logic. This calls for a physical comparison of different hold commands. [Evidence](modular_adaptation.md)
+
+In numerical search, the same proportion of jobs could finish successfully in clipped simulation and still merit a different verdict because of the submitted commands. A single unsuccessful branch cannot establish a general advantage of structural reasoning. We will retain the prespecified zero and show results with earlier submissions available as alternatives. Are action validity failures part of algorithm discovery reliability, or should a second benchmark fix an external safety layer across all methods? [Decision and measurement commitment](hl_scaling.md)

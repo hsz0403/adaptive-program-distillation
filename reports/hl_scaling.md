@@ -256,3 +256,31 @@ The last selected tongs versions in these two searches were both submitted aroun
 An automated check rejected the name of a local scalar in three tongs versions. The only uses were assigning a measured value and multiplying by a number. Review was restricted to those three exact file digests. No access to a file, imported function or simulator was involved. All policies were retained byte for byte. No masked outcomes were used in this decision.
 
 The third tongs panel is sealed and submitted. Four Spin panels and two tongs panels have completed simulation. Each task requires five panels plus independent checks before interpretation. These are process counts, so there is no sample estimate of policy quality here. [Full development ledger](../tables/x24_discovery.csv) · [Version counts](../tables/x24_effort.csv) · [Matched numerical branches](../tables/x24_numeric.csv)
+
+## A numerical program lost eligibility after a successful change
+
+**What failed.** On a fourth long tongs module, the fixed-structure numerical alternative accepted a joint update to a calibration value and a lower action limit. The previous program missed the official objective on that comparison. The update succeeded both on the support and the readout. On the very next device it issued commands outside the permitted range, first on command 32 of the support. Under the frozen rule an invalid incumbent ends the search. The failed branch stopped after 50 evaluations in ten rounds, including 13 invalid evaluations. It executed 29,802 commands and was charged for 42,802. Its later filings are unavailable. No new policy can be substituted into the primary comparison.
+
+![Physical completion and valid success after separating two edits](../figures/x24_limits.png)
+
+The automatic search protected explicit array clipping bounds and named limit definitions. A scalar bound expressed differently remained eligible. X107 reproduced the original acceptance and failure, then crossed the two changes independently at fixed motor structure. Each variant had a separate 350-command support and a fresh readout of up to 1,000 commands on each of the 39 original varied development devices with new matched starts. Physical completion was measured after normal simulator clipping, even if a command failed the action contract. Any invalid support or readout disqualified that paired success. No changes reached the original program or evaluation.
+
+| Development variant | Valid pairs | Physical completions | Valid successes |
+|---|---:|---:|---:|
+| First-minute program | 39 | 34 | 34 |
+| Preceding incumbent | 39 | 22 | 22 |
+| Calibration change only | 39 | 34 | 34 |
+| Lower limit change only | 15 | 22 | 0 |
+| Both changes as accepted | 16 | 34 | 14 |
+
+The calibration change alone rescued 14 successes and lost two versus the preceding incumbent, +.308 [.128, .487]. Adding the changed limit caused 20 losses of credit, −.513 [−.667, −.359], with no change in which tasks physically completed. All violations were on a single action coordinate. The first-minute program also achieved 34 valid successes. This case shows how a control constraint can drive reliability and how little can be inferred about the need for structural invention from a failed numerical branch. It cannot estimate the rate of such failures in other searches.
+
+We rechecked 98 stored action traces including the original pair of conditions. Estimates use pointwise 95% paired bootstrap intervals on the 39 development profiles. This diagnostic consumed 410 episodes, 158,235 commands, 680.4 CPU seconds and 763 reserved core-seconds. Zero GPU time or new paid API. Original discovery cost is separate. [Acceptance and failure](../tables/x24_limits_rounds.csv) · [All variants](../tables/x24_limits_profiles.csv) · [Paired differences](../tables/x24_limits_differences.csv)
+
+### Locked sensitivity to missing alternatives
+
+Before opening the aggregate test results, we fixed a supplementary analysis under commitment **707340b8bb3a17cc**. Retain each primary zero. Separately ask what happens when an unavailable numerical outcome falls back to the first minute, to the latest available numerical checkpoint, or when reporting only pairs with two eligible results. A conditional subset can be selective. We will show path-level estimates, empirical whole-path bootstrap intervals and logical bounds that leave the missing counterfactual unspecified. This sensitivity analysis uses no new held-out scores or extra search. It changes no frozen stopping rule. Should a comparison of search methods emphasize delivered programs, quality conditional on delivery or both?
+
+### A proposed test of time and simulation access
+
+Early standalones on Spin used about 1.89 to 2.00 million commands within five minutes, versus roughly 35 to 67 thousand on tongs. This motivates a separate design, **eb43905629dfb6b2**, which independently assigns five or fifteen minutes and a small or large command cap. The proposed complete design has nine four-way blocks per task. All four searches in a block would face the same set of development devices. Only the available time, allowed commands and archive deadlines would differ in the instructions. Randomization and task balance checks passed. No such session has started. The twelve-hour review will decide whether to invest the additional search time. The intervention measures resource availability. It cannot isolate internal model reasoning time.

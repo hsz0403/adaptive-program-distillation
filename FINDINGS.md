@@ -166,6 +166,8 @@ A tongs program that benefited from a prior measurement during an initial packet
 
 The same tongs controller initially appeared to benefit from retention and then failed to repeat that result. Holding the layout constant showed a strong dependence on the sign of the offset. Restoring one current reading was sufficient to reproduce normal sensing on every measured trajectory in the [development grid](reports/modular_adaptation.md).
 
+The value of prior calibration depends on the response available at startup. A targeted wait reached 24/24 with a 12-update gap and 17/24 with an 18-update gap. In another study the simulator completed 34/39 jobs for a numerical update that delivered only 14 valid successes. [Tongs timing](reports/modular_adaptation.md) · [Numerical failure](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

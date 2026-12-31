@@ -176,6 +176,10 @@ The development study and direct replay used 324,767 commands. Together with two
 
 The study required 588,702 commands plus 18,062 during independent simulation replay. A further 54,300 actions were checked against recorded observations without advancing the simulator. Including the initial failed replay check, CPU consumption was 3,912.1 seconds and the reservation was 4,306 core-seconds. No new model discovery, GPU or paid API. [Direct evidence](reports/modular_adaptation.md)
 
+### Timing and numerical validity
+
+A tongs waiting study used 624,951 commands and 3,944.0 CPU seconds over 4,892 reserved core-seconds. A separate numerical bound diagnosis used 158,235 commands and 680.4 CPU seconds over 763 reserved core-seconds. Both used existing motors, no GPU and no new paid API. No solver time is added for these diagnostics. Model service costs remain unknown. [Support opportunity cost](reports/economic_analysis.md) · [Validity](reports/hl_scaling.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

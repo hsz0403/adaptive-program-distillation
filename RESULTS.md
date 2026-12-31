@@ -168,6 +168,8 @@ At 14:07 UTC, 18 one-hour searches had supplied all 90 checkpoints. The held-out
 
 In 24 paired layouts at 11 tongs actuator offsets, retaining memory rescued 56/72 large negative cases and 0/72 matched positive cases during an initial interruption. Restoring one fresh reading reproduced all 264 intact command paths. This source-informed intervention concerned a single program. [Diagnostic](reports/modular_adaptation.md) · [Figure](figures/x24_packet_sign.png)
 
+**New tongs diagnostics.** On the negative side of 24 matched layouts, a one-tick wait equaled the observed success count of retention during the shorter tested startup fault. A targeted wait lost seven starts under a longer interruption. Separately, a numerical candidate could complete 34 of 39 cases after simulator clipping while earning valid credit on 14. [Waiting](reports/modular_adaptation.md) · [Bounds](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

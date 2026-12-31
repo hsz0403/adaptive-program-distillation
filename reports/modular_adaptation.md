@@ -657,3 +657,28 @@ All 1,584 readouts had valid actions. We checked 792 paired prefixes before chan
 The next alternative is a controller that waits briefly for a fresh packet using only its own observations. Every wait command counts under the original deadline. A successful substitute would limit the economic value of an earlier support even when retention wins over an immediate restart. How much of an apparent memory benefit should be attributed to an avoidable dependency on one observation?
 
 [Scores, milestones and residuals](../tables/x24_packet_sign_score.csv) · [Paired signs and effects](../tables/x24_packet_sign_effects.csv) · [Exact trajectory agreements](../tables/x24_packet_sign_timing.csv)
+
+## Can a short pause replace a saved calibration?
+
+The one-packet intervention identified a possible cheaper competitor. Instead of carrying an estimate between episodes, a controller could spend some of its current time waiting for a measurement. X105 tested this idea using the same immutable standalone motor. Researchers added deterministic observation-only controls. The solver had no role in designing these wrappers. This is an exploratory follow-up on the earlier program and is separate from the eight-discovery study.
+
+![Success with and without a delay at the point of calibration](../figures/x24_packet_wait.png)
+
+For each of 24 independent layout blocks we drew a magnitude uniformly between .08 and .15 radians and compared both signs using common support and deployment starts. The first three alternatives used no previous support. One paused on every repeated packet early in the job. One paused only at the calibration decision when a stale initial packet persisted. The third paused once at that decision regardless of sensor values. The latter two benefited from source inspection. We also ran immediate reset and the retained state from 350 healthy support commands. Every repeated command used part of the 1,000-command production budget. No program received an interruption flag or a physical parameter.
+
+| Negative-offset trials | Immediate reset | Pause on repeats | One tick | Targeted pause | Prior record |
+|---|---:|---:|---:|---:|---:|
+| Intact | 24 | 24 | 24 | 24 | 24 |
+| First 12 updates missing | 10 | 4 | 24 | 24 | 24 |
+| First 18 missing | 10 | 0 | 13 | 17 | 24 |
+| Later 12 missing | 24 | 5 | 24 | 24 | 24 |
+| Sustained two-tick lag | 11 | 15 | 14 | 11 | 11 |
+| Single old packet at calibration | 10 | 10 | 24 | 24 | 24 |
+
+Each cell counts successes out of 24. Under the shorter initial interruption, the targeted wait cost one step and rescued 14 starts versus immediate reset, +.583 [.375, .792]. An unconditional one-step pause gave the same result. Under the longer hold the targeted pause cost seven steps, gained eight successes and lost one versus reset, +.292 [.083, .500]. It lost seven versus retention, −.292 [−.500, −.125]. Its advantage over a single tick was .167 [−.042, .375]. The positive-offset side retained 24/24 during both initial outages even from immediate reset. Its generic pause fell to 2/24 and 0/24. These are pointwise 95% bootstrap intervals over 24 paired blocks, with no selection or multiplicity claim. Agreement at 24/24 cannot prove equivalence.
+
+**Failure mechanism.** The generic pause cost six successes beyond the shorter initial hold's reset losses on the negative side. A later interruption alone caused no loss after reset, yet this wrapper reduced success to 5/24. During the longer hold none of the negative jobs progressed to the first closure. In the first recorded example, the wrist continued to descend during a pause. The motion controller had stopped advancing through its decisions, while the earlier command was still active. The next experiment will alter what the robot physically does during the wait.
+
+**Verification and costs.** All 1,440 readouts on 48 settings were valid. We checked 624 prefixes before a pause and exact identities in 240 cases with no pause. A second implementation reproduced 24 archived paths and audited all 144 paired estimates and 300 throughput scenarios. The study used 624,951 commands including 48 charged support episodes, 3,944.0 CPU seconds and 4,892 reserved core-seconds. No GPU time, additional model discovery or paid API service. Existing model inference remains unpriced. How should a source-inspected wait compare with a learned record when a physical device may buffer, duplicate or alter packets in different ways?
+
+[All schedules, signs and milestones](../tables/x24_packet_wait_trials.csv) · [Paired success and time differences](../tables/x24_packet_wait_effects.csv) · [Cost scenarios](economic_analysis.md)
