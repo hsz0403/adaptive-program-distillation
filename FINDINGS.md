@@ -14,6 +14,8 @@ An exploratory intervention suggests calibration can have a second function as p
 
 The [movement control](reports/startup_memory.md) explains one adverse result. Matching wait time gives a 46.96-step movement advantage. The practical rescue over running immediately is 12.48 steps. Neither establishes an advantage over cold operation.
 
+An [operational swap test](figures/x24_comparators.png) reversed the practical conclusion under changing dynamics. Retaining an obsolete calibration still hurt less than using another device's calibration. Starting cold was better than both in each of six programs.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

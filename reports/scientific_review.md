@@ -23,3 +23,7 @@ For review, is a ten-second setup opportunity consistent with deployments that a
 ## Mechanisms to falsify
 
 A perfect offset correction alone failed to rescue the fifth motor. A renewed preparatory movement helped on new development devices, but it changed timing too. A subsequent prospective test found a 46.96-step preparation effect versus equal waiting. Even after preparation the warm program only recovered cold performance. Equal-energy alternative movements remain a useful check. The noisy stream comparison also establishes a difficult alternative to continual learning. A last-sample rule scored .905 on gradual drift, versus .901 for a longer-memory rule. Their dedicated calibration actions incurred substantial cost. The next question is whether an autonomously generated program preserves useful work while refreshing stale memory.
+
+## Reset is a practical comparator
+
+The [online development test](continual_adaptation.md) provides a concrete failure case for using only a swap control. Under switching, matching beat swapping by .280 and lost to reset by .255. The six programs all preserved their original state. New independent synthesis sessions should face variation during development before concluding that continued updating is hard to discover. An observation-triggered reset and the best fixed alternative are especially important competitors.

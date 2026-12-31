@@ -36,3 +36,7 @@ The primary alternative explanations are strong within-episode feedback, a singl
 ## First changing-dynamics evidence
 
 [Repeated identification](continual_adaptation.md) beat freezing at one under drift and change. The latest measurement was highly competitive. The baseline spends almost every support step on calibration. Useful work during adaptation is now central. A [second prospective study](startup_memory.md) found preparation worth 46.96 rewarded steps versus equal waiting, with just 12.48 gained over immediate warm execution. The original cold controller remained competitive.
+
+## Operational follow-up
+
+[Six clean-distribution discoveries](continual_adaptation.md) each lost to reset when dynamics drifted or switched, yet beat their swapped controls. This makes trading off renewal cost and useful work a priority. The study is an exploratory test of previously frozen programs on eight new development streams per setting.

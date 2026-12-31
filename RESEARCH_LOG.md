@@ -16,6 +16,8 @@ X11A compared classical estimators across six schedules. X12A retested an unfavo
 
 **P07 · Preparation versus timing.** Completed a second locked 256-device Spin study with four fresh starts per device. The movement effect replicated, the clock effect missed the meaningful-size criterion. Preserved a separate failed development stream attempt. The evaluation wrapper rejected a fractional motor phase despite the permitted one-call contract. Expanded only its internal numeric type check, left external ticks and policies unchanged and queued the same full development bank again. No partial observations were pooled.
 
+**P08 · The swap contrast reversed the operational conclusion.** All six stationary discoveries froze after one episode. In drift and remount tests every one benefited relative to a peer but lost to its own reset. New development work compares cheap renewal rules. Archived second-wave and independent short-search resource totals. [Full measurement](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

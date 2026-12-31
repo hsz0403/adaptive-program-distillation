@@ -14,6 +14,8 @@ In the first [paired pilots](tables/x24_pilot.csv), keeping state gained .064 fo
 
 [Preparation and timing](tables/x24_preparation_effects.csv) separated in a second prospective experiment. Active motion beat equal waiting by 46.96 [42.53, 51.33] actions. The timer effect of 4.47 [1.18, 7.68] fell short of the prespecified ten. Restoring the motion brought one underperforming warm program back to cold performance. [Design and limitations](reports/startup_memory.md)
 
+[Online Spin work](reports/continual_adaptation.md) over 50 episodes averaged .893 retained versus .856 reset under clean offsets. The advantage reversed to −.172 under drift and −.255 under switching. Both swap contrasts stayed positive. Six programs, eight development streams per condition. [Individual paired controls](tables/x24_online_summary.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

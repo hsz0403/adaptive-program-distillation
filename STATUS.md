@@ -2,6 +2,8 @@
 
 ## [Adaptive HL research campaign](reports/campaign_24h.md) · December 31, 2026
 
+**New operational result.** Six independent clean-task programs all beat swapped memory while losing to reset under both drift and switching. Their states stopped changing after one episode. See [paired controls, costs and limitations](reports/continual_adaptation.md) and [individual results](tables/x24_online_summary.csv).
+
 **Prospective replication passed.** On 256 unseen devices, one support episode added 16.76 rewarded Spin actions in the first 100 [15.86, 17.66]. Both co-primary tests passed. Early actions accounted for 84.3% of the net gain. One of five programs lost reward by the final deadline. A second implementation verified the estimates. [Protocol and outcomes](reports/startup_memory.md) · [Decisions](tables/x24_startup_primary.csv)
 
 ![Paired startup benefit and work rates including setup](figures/x24_startup.png)

@@ -80,3 +80,35 @@ The probe itself earned about .0001 of available support reward. Its deployment 
 X11A used 71,752 episodes and 69,352,000 commands, 944.6 worker CPU seconds and 61.3 seconds of elapsed work. No GPU or paid API was used. [All controls](../tables/x24_stream.csv) · [Readout curves](../tables/x24_stream_windows.csv) · [Change and return](../tables/x24_stream_change.csv)
 
 The recovery diagnostic counts readouts until the second of two consecutive scores of at least .80 over ten opportunities. Unrecovered runs are coded 11. Failure to meet .80 can reflect motor quality as well as adaptation speed. For review, how should a study value returning to an earlier regime when the controller receives no explicit cue that a change has occurred?
+
+## Productive work during adaptation, X13AR
+
+Can a device match still look good when retained memory harms the robot? The first six clean-distribution adaptive discoveries were frozen before this development study. Two were standalone, two augmented the same historical motor and two augmented different newly discovered motors. We expected trouble after a change if a program never updated its initial calibration. No results went back to the solvers.
+
+We ran eight independent 50-episode trajectories in four paired-device blocks per setting, with the same physical draws across programs. Each episode provided 500 scored actions. The program could save a numerical list from observations alone. Its state was also frozen at the end of episode one, reset, or exchanged with its peer's state from the same prior budget. The comparison follows the main program's learning path. The swapped arm receives a peer snapshot at each opportunity. Two independently discovered fixed controls, the historical motor with informed correction and the same motor with an explicit observation-only calibration were included. A separate non-updating readout used a fresh 1,000-action start at 0, 1, 2, 5, 10, 20 and 50 supports and around changes.
+
+![Comparison of retained state with reset and exchanged state](../figures/x24_comparators.png)
+
+| Mean fraction of useful work | Clean | Drift | Switch and return |
+|---|---:|---:|---:|
+| Retained | .893 | .682 | .599 |
+| Frozen after one | .893 | .682 | .599 |
+| Reset | .856 | .854 | .854 |
+| Swapped | .409 | .477 | .320 |
+| Mean of both robust programs | .860 | .836 | .837 |
+| Informed historical motor | .850 | .837 | .835 |
+| Classical, identify once then work | .831 | .562 | .570 |
+| Retained minus reset | .037 [.034, .040] | −.172 [−.201, −.137] | −.255 [−.270, −.241] |
+| Retained minus swapped | .483 [.158, .767] | .205 [.038, .478] | .280 [.126, .402] |
+
+All six retained programs beat their own swapped controls in all three settings. **All six lost to reset under both drift and switching.** None changed its 16-byte numerical state after the first episode. All recorded subsequent actions matched those under freezing, and state-matched deterministic replays were shared. The second robust program alone achieved about .898 in every setting. The informed correction uses a different motor and cannot define an upper bound. Renewing the dedicated calibration every episode spent nearly the entire work budget on the probe.
+
+The swap contrast equals the sum of retained minus reset and reset minus swapped. In the switching case, the latter penalty alone was .534, overwhelming a genuine loss of .255. A swap contrast by itself can therefore give the wrong practical answer. The signs are descriptive. The intervals use 10,000 paired bootstrap draws of only four peer blocks, conditional on this specific set of six discoveries. They are too fragile to establish population-level precision. These data test controllers optimized for constant offsets under distribution shift. They cannot establish what solvers given changing environments would discover.
+
+The completed run used 35,055 distinct rollouts and 20,223,000 commands. Another 9,306 identical state evaluations were cached. The compute allocation recorded 533.4 CPU seconds. An earlier failed run used 3.7 CPU seconds when a wrapper imposed an unrequested integer constraint on a private motor phase. We allowed a finite real phase while preserving the same single motor call and integer environment tick. We replayed the entire original development design, discarding no programs. All policy sources were unchanged. Additional API spend and GPU use were zero. Inference price is unknown.
+
+The next mechanism test compares intermittent and observation-triggered renewal with resetting and two strong fixed programs. A distinct search will allow development on changing conditions. For review, should a successful continual learner have to beat a cheap within-episode reset when it already beats a stale first estimate? We report both.
+
+[All contrasts](../tables/x24_online_controls.csv) · [Programs and curve areas](../tables/x24_online_summary.csv) · [Online work, failures and latency](../tables/x24_online.csv) · [Fresh readouts](../tables/x24_online_readout.csv) · [Changes and recovery](../tables/x24_online_change.csv)
+
+In these tables S, M and T denote standalone, inherited-motor and two-stage discoveries. R denotes fixed, H the historical motor. For H, same means every support is dedicated to calibration, one means only the initial support is spent on it, and known uses the underlying offset and gain. The 20% event-rate failure cutoff is descriptive. It differs from the 80% discovery competence criterion. Recovery requires two consecutive episodes at or above 80% within ten opportunities, with 11 assigned to unresolved trajectories. Curve area uses trapezoids divided by 50 across the stated readout budgets. A blank denotes an inapplicable comparison or an unavailable full timing measurement.
