@@ -2,6 +2,10 @@
 
 [Advisor briefing](../STATUS.md) · [All screened shifts](../tables/ahl_shifts.csv) · 30 December 2026
 
+## Current evidence
+
+**Spin shows a small one-time benefit.** Relative to reset, reward rose by 0.019 after one episode and stayed there. The robust fixed comparison is inconclusive. Swapping states is highly damaging, which explains most of the much larger matched-versus-swapped difference. The effect-size gate for Turn was missed. An exploratory [timing analysis](../figures/ahl_timing.png) locates most of the benefit in the first 100 actions.
+
 ## Question and hypothesis
 
 Can an independent coding agent discover both a controller and a persistent update rule through its own simulator interaction? A useful memory should outperform the same code with reset memory, state from another device and a robust fixed program on new starts. Previous evidence of within-episode feedback does not establish this. The 17 earlier programs and the preceding calibration studies remain frozen.
@@ -265,6 +269,8 @@ An exploratory time split localized most of the small benefit. The first 100 act
 [All ten sessions](../tables/ahl_discovery.csv) · Each row covers two programs produced under a single joint budget. The elapsed column starts at the first simulator request and excludes earlier planning. Each solver classified its own stages. Counting conventions differ, so candidate counts are descriptive. No solver saw another session’s results. A common coding model family and development distribution may induce correlated solutions. Session resampling cannot represent all future model families.
 
 ## Exploratory Spin replay by time window
+
+![Spin time windows](../figures/ahl_timing.png)
 
 After examining the five-session main result, we specified a split between the first 100 commands and the remaining 900. The 2,560 readouts reuse the frozen task, programs, starts and archived memory at budget ten. No additional adaptation was allowed. Each original whole-episode reward reproduced exactly. Each window reports its own fraction of successful steps with the same paired resampling scheme.
 
