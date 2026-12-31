@@ -1,5 +1,9 @@
 # Can a frozen robot program keep learning?
 
+### Reconstructing a failed search
+
+The [record intervention, complete paths and crossed replacements](hl_scaling.md) show where two numerical search trajectories lost work. The more severe failure erased variation in a stored estimate while leaving decisions given a common record unchanged. These tests are exploratory.
+
 ### Calibration within the task horizon
 
 A [fresh development study](modular_adaptation.md) identified a short classical alternative to full-episode preparation for a competent inherited motor. The independent comparison is committed for 128 devices.

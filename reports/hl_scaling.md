@@ -755,3 +755,59 @@ The continued version still completed 120/128 nominal jobs but just 58/128 shift
 All three continuations lost ground on the retained endpoint. These paths were selected for failed validity, so the result cannot estimate the average effect of more optimization. A useful competing explanation is that the numerical comparison rewards the winner on very few starts. We will re-evaluate completed Spin choices with new calibration starts, execution starts and physical settings separately. Should model and numerical search be compared with a validation reserve at both ends, in addition to a common command budget?
 
 [All tongs outcomes](../tables/x24_rescue_d_outcomes.csv) · [Paired tongs differences](../tables/x24_rescue_d_effects.csv) · [Cost accounting](../COSTS.md)
+
+## How repeated local wins lost a useful calibration
+
+Two numerical searches had stopped at command violations. We continued both with the previously described command projection while keeping all historical files unchanged. These are deliberately selected failure cases, AM03 and AM81. The following three exploratory studies ask where the loss occurred, when it arose, and which part of each small development comparison it depended on. We made no new candidate selection.
+
+### Does the program write a bad record or act badly on a good record?
+
+We ran both the first-minute and final calibration procedures on the same 64 new development devices with a common support start on each. Each reader then received each entire record or a record with one of the two coordinates replaced. Two fresh 1,000-command starts were paired within device. The estimated quantities have the same units across versions. The reader saw only its ordinary inputs. Combining coordinates from different episodes requires two 500-command supports and is a diagnostic only. Pointwise 95% intervals use 20,000 resamples of whole devices.
+
+| Path | Absolute offset error, early to late, rad | Final reader with late record | Final reader with early record | Gain in points | Harmed devices |
+|---|---:|---:|---:|---:|---:|
+| AM03 | .00030 to .02883 | .8871 | .9236 | +3.65 [2.09, 5.31] | 14/64 |
+| AM81 | .00065 to .15102 | .2755 | .9268 | +65.13 [57.46, 72.45] | 4/64 |
+
+For AM81 the second coordinate took one value across all 64 devices after continuation, down from 64 distinct values. With the same record, **both readers issued identical commands on all 512 comparisons**. Restoring the second coordinate alone recovered 43.38 points [34.99, 51.80]. Restoring the first alone changed work by −1.65 [−9.36, 5.84]. The joint intervention exceeded the sum of the single effects by 23.40 points [14.52, 32.27]. These components interact. A record that lost device information allowed 20 of 128 readouts to finish without reaching the spin velocity threshold. The older record eliminated those misses.
+
+The result narrows the failure to acquiring a useful record in this example. The same statement would be too strong for AM03. Its two readers changed at least one command in every comparison with a common record. The difference in work with both earlier coordinates was only +0.55 points for the early reader [−0.20, 1.34]. Command differences alone say little about practical importance.
+
+[Record properties](../tables/x24_rescue_record_writers.csv) · [Early performance and misses](../tables/x24_rescue_record_cells.csv) · [All paired interventions](../tables/x24_rescue_record_effects.csv)
+
+### How did the search get there?
+
+![Reward fraction and calibration error for each accepted update on independent development devices](../figures/x24_numerical_path.png)
+
+We reconstructed all 1,686 rounds and all 855 distinct path positions including both initial programs. We evaluated every accepted revision on the same 32 fresh devices with a separate start for each 500-action support and 1,000-action readout. Paid work gives both tasks their actual share of actions. Every change in this panel is paired by device. Endpoint intervals resample the 32 devices 20,000 times. The steps of one path are dependent.
+
+| Search | Rounds | Revisions | Better / worse on common panel | Initial to final work | Change in points |
+|---|---:|---:|---:|---:|---:|
+| AM03 | 94 | 60 | 30 / 30 | .8750 to .8213 | −5.37 [−9.99, −1.54] |
+| AM81 | 1,592 | 793 | 406 / 387 | .8907 to .2936 | −59.71 [−70.05, −48.72] |
+
+AM81 improved on more steps than it deteriorated. The magnitudes mattered. The positive increments summed to 12.158 and negative ones to −12.755 on this fixed scale. These are cumulative changes across a fluctuating path. Their difference equals the endpoint change on each device. At round 188 a local gain of .109 coincided with a .509 drop on the common panel. The first quarter lost .565 overall. Some later recoveries were also large. The final version lost work on 31 of 32 devices. One accepted change tied in integer reward counts despite a floating-point advantage. We retained the actual decision. The large early fall and subsequent oscillations offer little support for a simple monotone relationship between numerical search effort and generalization.
+
+[Paths by round](../tables/x24_update_trajectory.csv) · [Gain and loss accounting](../tables/x24_update_changes.csv) · [Prespecified quarter contrasts](../tables/x24_update_quarters.csv)
+
+### Which part of a local win carried over?
+
+A device, a calibration start and a production start all changed in the fixed-panel comparison. To isolate their roles, we reconstructed every accepted step in order, keeping its losing incumbent and winning candidate frozen. For both we crossed the original device, a different device in the same development bank and a new draw with original or new calibration and production starts. Each job used only its own measurements. This test was specified before examining the common panel or the record intervention.
+
+| Mean change per accepted step in paid work, points | AM03 | AM81 |
+|---|---:|---:|
+| Original contest | +3.26 | +6.38 |
+| Only support start changed | +1.11 | +3.00 |
+| Only production start changed | +2.51 | +3.49 |
+| Both starts changed, original device | −0.19 | +1.85 |
+| Only device changed, same development pool | +2.32 | −0.16 |
+| Only device changed, independent draw | +2.14 | +0.42 |
+| All three changed, independent draw | +1.92 | −0.37 |
+
+For AM81, merely switching to another development device removed the average advantage. Changing both starts on the same device left 1.85 points. Replacing only the support start cost 3.33 points on the subsequent readout even with the original production start. The calibration job therefore matters through what it writes, in addition to its direct one-third weight. AM03 gives a different ordering, and on fully new draws its positive mean coexists with 31 losses, 28 gains and one tie.
+
+Each step received one matched replacement set. These are conditional descriptive means across two search histories. There is no independent replication interval for the replacement draws. We kept two invalid episodes and reproduced 6,824 exact original episode matches. A second driver reran 432 episodes at the first, middle and final accepted steps for both paths. Future search should test whether reserving a second device to veto a proposed revision is worth more than generating another proposal at equal cost.
+
+[Crossed comparisons](../tables/x24_match_comparison.csv) · [Replacement effects](../tables/x24_match_factors.csv) · [Record and command changes](../tables/x24_match_mechanism.csv)
+
+[Resource accounting](../COSTS.md)

@@ -217,6 +217,10 @@ Measure the consequences of substituting the first 150 commands in nine frozen p
 
 Under commitment `f6d8cdae3505e6d4`, compare the 32-command current probe with an immediate prior calibration, a prior calibration after the same probe, a scalar correction and an uncorrected wait. Draw 64 exchange pairs after release. Use two starts on each device under each matched sign structure. No controller search on these data.
 
+### Distinguish the search budget from the quality of the selection test
+
+Quantify the effect of independent time and simulator offers under the predeclared design. A separate future engineering comparison should ask whether paired cross-device checks prevent destructive revisions more effectively than additional proposals under the same simulation budget. The present replay comparisons cannot estimate the path the optimizer would have taken after a veto.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

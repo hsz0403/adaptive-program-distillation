@@ -278,6 +278,12 @@ The 128-layout analysis used 1,267,711 primary commands, 27,837 for a second dri
 
 The completed pilot used 327,688 simulator actions including preparation and a further 46,801 in an independent driver. Including the unsuccessful launch and subsequent checks, scheduler records give 1,257.53 CPU seconds and 1,588 reserved core seconds. Unrecorded partial actions before the first logging exception are unknown. No additional paid inference or GPU use. The next simulation stage projects 2,372 seconds with 20 CPU cores including a reserve for slower execution. This is a planning figure.
 
+### Where the numerical gain disappeared
+
+The three diagnostics used 3,028.13 measured CPU seconds and 3,793 reserved core seconds, including the two failed ledger checks. The record exchange took 2,176,000 simulator actions plus 68,000 in a second driver. Full-path revaluation took 41,040,000 plus 18,000. Crossing calibration start, production start and device took 51,179,012 plus 360,000. The latter includes two invalid episodes, charged for the steps actually reached. These measurements re-evaluate existing proposals and add no coding-agent search time.
+
+The [discovery ledger](tables/x24_discovery.csv) now has 189 finished sessions, all with a final submission. It records 696,820,117 development commands, 9,375,768 resets, 84 failed requests and 144,591.45 summed session seconds. Parallel session time cannot be read as elapsed campaign time. The [revision ledger](tables/x24_effort.csv) separately records active search checkpoints and numerical edits. No measured token bill for individual discoveries. No additional API purchases.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

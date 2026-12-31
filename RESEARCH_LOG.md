@@ -262,6 +262,10 @@ Completed the planned 128-layout sensitivity study, independent command checks a
 
 A 12-device calibration pilot and its two independent checks finished. We retained an initial logging failure and a later precision mismatch. The developmental choice of 32 startup commands is locked for an independent test of measurements under heterogeneous offsets. The separate early command substitution experiment received its own independent release.
 
+### December 31 · Diagnose a failure of numerical tuning
+
+Reconstructed the record intervention, the complete common-device trajectories and the crossed replacement experiment for two selected Spin searches. No tested file was altered. Prior arithmetic checks failed because some zero-count fields were omitted from a sparse ledger. The checks were corrected and rerun, including independent raw-driver verification. The search ledger now covers 189 completed assignments and 84 failed development requests. One late validation completed after a solver signed off. The preceding mark was already sealed, and the request is included in the cost.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

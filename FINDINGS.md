@@ -246,6 +246,10 @@ In the [new contact study](reports/modular_adaptation.md), reducing mean peak ov
 
 After 32 current measurements, separate corrections reached 23 of 24 heterogeneous-offset completions in the [development pilot](reports/modular_adaptation.md). Applying a common estimate on the identical launch gave 9 of 24. At eight measurements the separate correction scored 5 of 24. An insufficiently settled measurement can be worse than the original uncorrected motion.
 
+### More locally successful changes can still damage the final controller
+
+AM81 had 406 favorable and 387 adverse revisions on an independent common panel, but lost 59.71 points between endpoints. A different device in the same development bank removed the average local advantage. Giving the final reader the earlier record largely repaired the result. A second path was less sensitive. These are two [diagnostic histories](reports/hl_scaling.md), too few for a law of search or a causal claim about time.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

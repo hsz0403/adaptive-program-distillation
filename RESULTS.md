@@ -2,6 +2,8 @@
 
 ## Current findings
 
+**Numerical search erased useful calibration in one failure case.** On 64 fresh development devices, giving the final Spin controller its earlier record restored 65.13 points [57.46, 72.45]. Both readers issued identical actions on every same-record comparison. Changing only the device in the original numerical contests erased the average advantage of the selected changes. [Three mechanism tests](reports/hl_scaling.md) · [Search paths](figures/x24_numerical_path.png)
+
 **Pilot evidence on the value of waiting.** With heterogeneous finger offsets, a 32-action measurement completed the same 23/24 cases as an earlier 350-action calibration. Just eight actions gave 5/24 despite first pinch and elevation on every trial. These are six exchange pairs. [Calibration pilot and independent design](reports/modular_adaptation.md)
 
 **Most tongs completions survived a large reduction in simulated overlap.** On 128 fresh starts shared by eight frozen controllers, faster contact response reduced mean peak finger–tool overlap from 7.55 to 2.85 mm. Completion fell from 1,022 to 1,008 of 1,024. Slower response cost 9.08 points [7.13, 11.04]. Two files accounted for 85 of its 95 failures. [Contact study](reports/modular_adaptation.md) · [Figure](figures/x24_compliance.png)

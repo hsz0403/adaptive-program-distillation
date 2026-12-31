@@ -459,3 +459,7 @@ The [physical intervention](modular_adaptation.md) weakened the strongest versio
 ### How short can a calibration be?
 
 The [pilot](modular_adaptation.md) found a large effect from allowing separate estimates on different actuators. The strongest probe was also selected for high development success. A realistic assessment has to count the 350-command support as an alternative use of time, test the selected probe independently and check the cost of a cold probe with no correction. A plateau in completion can conceal value in latency, while faster production can hide a large startup cost.
+
+### Can the loss be blamed on how a later motor reads its history?
+
+In the stronger of two [diagnostic cases](hl_scaling.md), swapping the reader while preserving its record reproduced every tested command. A single stored field had also become constant across devices. Restoring the legacy record gave a large improvement with the current reader. The fixed-panel audit localized large early losses while showing later recoveries. The original small contests often selected gains tied closely to their physical device. This is evidence of a specific mechanism for losing calibration even with a competent inherited motor. It does not identify the typical rate of such a failure. A reviewer should ask for independent optimizers before accepting claims about which numerical strategy performs best.

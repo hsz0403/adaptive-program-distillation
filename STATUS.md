@@ -4,7 +4,9 @@
 
 **[Twelve-hour scientific assessment](reports/scientific_review.md)** · [Main results](RESULTS.md) · [Next experiments](ROADMAP.md) · [Measured cost](COSTS.md)
 
-**Current work.** Independent searches on recurring starts and the 128-device sign-pattern test continue. The paired command intervention has a public protocol. A new 128-device experiment will compare short measurements with prior calibration. The separate 11-task study remains queued for its own window after the adaptive campaign.
+**Current work.** Recurring-start discovery continues. Three independent tongs studies have been submitted, covering mixed offset signs, abbreviated calibration and sensitivity to early actions. A separate development screen tests whether a moving actuator can be identified before settling. The 11-task study is queued for its own window after this campaign.
+
+**Numerical search erased useful calibration in one failure case.** On 64 fresh development devices, giving the final Spin controller its earlier record restored 65.13 points [57.46, 72.45]. Both readers issued identical actions on every same-record comparison. Changing only the device in the original numerical contests erased the average advantage of the selected changes. [Three mechanism tests](reports/hl_scaling.md) · [Search paths](figures/x24_numerical_path.png)
 
 **Pilot evidence on the value of waiting.** With heterogeneous finger offsets, a 32-action measurement completed the same 23/24 cases as an earlier 350-action calibration. Just eight actions gave 5/24 despite first pinch and elevation on every trial. These are six exchange pairs. [Calibration pilot and independent design](reports/modular_adaptation.md)
 
