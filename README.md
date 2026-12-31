@@ -14,3 +14,7 @@ A robot learns about its actuators while spinning a mechanism. Can the same cali
 - **[DexJoCo](reports/study-0010.md)** gave different answers on restored demonstrations and new scenes. Several controls failed to improve on reset.
 
 This public dashboard contains simulation evidence and [scientific limitations](FINDINGS.md). The original study, *Compile Once, Adapt Many?*, remains available in the [initial evaluation](reports/finger.md). This project has no physical deployment evidence or demonstrated economic break-even.
+
+## [Adaptive heuristic learning](reports/adaptive_hl.md)
+
+[Screened shifts](tables/ahl_shifts.csv) · [Current assessment](STATUS.md)
