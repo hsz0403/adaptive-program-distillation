@@ -8,6 +8,8 @@ X05 independently varied table height and lateral placement. The large performan
 
 The first ten discoveries completed. Native parity checks passed on both tasks. X07 evaluated one attempt per method on development devices. X08A found a negative case in which improving calibration RMSE reduced reward. Independent discovery replications are underway.
 
+The independent startup test was specified prospectively for 256 devices, four readouts each and two co-primary outcomes. Its tests and stopping rules are recorded in the [startup protocol](reports/startup_memory.md).
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
