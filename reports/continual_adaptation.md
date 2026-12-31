@@ -527,3 +527,26 @@ These are two-sided 99.375% intervals from 50,000 shared bootstrap resamples of 
 ### Will the effect survive new discoveries?
 
 Before the first deadline-specific solver attempt, we assigned a separate replication to all 60 new discoveries. No return score can affect the original deployment study. Use a separate bank of 256 new triples with only 100-action jobs in the primary comparison. A one-job interruption remains a stress schedule. For standalone and modular programs in each deadline contract, test the familiarity advantage and the two-reset advantage. Both estimates must exceed .02 with a positive 99.375% lower limit to replicate the pattern in that group. Use 50,000 crossed draws of the ten whole discovery blocks and the physical triples. Report all signed block comparisons and Holm-adjusted sign probabilities under symmetry. Include every attempt without performance filtering. Fixed feedback and classical observers remain controls. The key review question is whether training the discovery process on the actual job length removes the loss in the intervening setting.
+
+## Can an earlier recovery trigger prevent long runs of failure?
+
+A missed update can preserve an old setting until it becomes useful again. We expected earlier recovery to reduce this problem on short jobs. We changed a single timing constant in separate copies of the two previously studied programs. We checked that the rest of each executable's syntax stayed unchanged and that early actions matched. This is a researcher intervention. It adds no independent discoveries.
+
+After a four-block verification pass, each of 48 new development blocks contributed three matched 15-job sequences. Jobs lasted 100 commands. The first setting persisted, changed for one job, or changed for five jobs before returning. The change followed five initial jobs. Both settings had independent actuator offsets and gain, with noisy measurements and actions. All seven timing choices and a reset of the original program shared starts and innovations. Each timing choice received equal weight over the three schedules. We selected the most rewarded actions, counting all 1,500 opportunities per sequence. A miss means fewer than 20 rewarded actions in a job.
+
+![Recovery timing and consecutive misses](../figures/x24_trigger.png)
+
+| Outcome | Standalone | Module |
+|---|---:|---:|
+| Original work fraction, all schedules | .4457 | .3955 |
+| Earliest timing | .1889 | .2682 |
+| Best by work, latest timing in both cases | .4472 | .4034 |
+| Change versus original, 95% interval | +.0016 [−.0005, .0044] | +.0079 [.0063, .0095] |
+| Selected minus reset, sustained change | +.0036 [−.0159, .0233] | +.0173 [−.0080, .0421] |
+| Extra misses versus reset over 15 jobs, sustained change | +1.81 [1.21, 2.40] | +1.60 [.79, 2.44] |
+
+**Why the mean hides risk.** Under the sustained change, the original programs had five misses in a row somewhere in 39.6% and 60.4% of blocks. Earlier choices 4 and 5 respectively reduced those rates to 6.25% each. Yet both lost work on average across schedules. The latest triggers left streak rates at 39.6% and 56.3%, compared with 0% and 2.1% for reset. In that regime the selected versions earned less than reset in 52.1% and 35.4% of blocks. A short timeout can also interrupt an effective launch. These summaries do not establish which events caused each change.
+
+The estimates use 20,000 whole-block bootstrap draws with pointwise 95% intervals. Selection on the same development blocks can exaggerate gains. No independent performance claim follows. The verification and development runs used 37,440 logical jobs, 2,828,800 distinct simulation commands and 360,000 replay commands. The original studies remain unchanged. [All settings](../tables/x24_repair_grid.csv) · [Paired contrasts and harm](../tables/x24_repair_effects.csv)
+
+**Next decision.** Compare a failure-sensitive intervention to controls with equal opportunities on new settings. A fixed early trigger failed to dominate. Should the primary criterion charge a run of missed jobs separately from total useful work?

@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**Recovery under a deadline.** In 48 new development blocks, the timing that maximized average work left long runs of misses in 39.6% and 56.3% of sequences under sustained change. We also locked the tongs study of current sensing versus preservation on 256 new devices. [Timing experiment](continual_adaptation.md) · [Precommitment](modular_adaptation.md)
+
 **Eight prospective checks passed.** When we lengthened only the intervening job, two previously selected programs were less likely to keep an old record. Their apparent familiarity advantage fell. Both lost net work versus two resets in the short condition. [Independent results](continual_adaptation.md) · [Work accounting](economic_analysis.md)
 
 **From replay to live observations.** A guided change to movement rescued 13 failures and lost two successes. Saving the measurement gave no net gain over measuring again. [Tongs results](modular_adaptation.md) · [Support costs](economic_analysis.md)

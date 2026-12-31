@@ -76,6 +76,8 @@ Motion choice can matter when a prior estimate adds little over fresh sensing. T
 
 A large familiarity advantage can coexist with a net cost across two jobs. On two selected programs the old record survived almost every short interruption. Longer interruptions reduced both persistence and the familiarity advantage. [Independent test](reports/continual_adaptation.md)
 
+Earlier recovery was an incomplete remedy. In a sustained change, an earlier trigger brought two five-miss streak rates down to 6.25%. Both timing choices lost work across the three development schedules. [All timing choices](tables/x24_repair_grid.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

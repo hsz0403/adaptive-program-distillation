@@ -78,6 +78,8 @@ The observation-only tongs studies and checks used 2,632 CPU seconds and 3,608 a
 
 The independent 256-triple study and checks used 1,336 CPU seconds and 1,876 allocated core-seconds. The constant-motion grid and checks used 1,585 CPU seconds and 1,887 allocated core-seconds. No new paid service or GPU. [Work accounting](reports/economic_analysis.md)
 
+The Spin recovery sweep and pilot used 192 CPU seconds and 343 allocated core-seconds. The tongs calibration integration pilot and both checks used 1,477 CPU seconds and 2,461 allocated core-seconds. The history replication harness used 33 CPU seconds and 58 allocated core-seconds, including a failed statistics invocation. No GPU use or new paid API calls. Inference costs remain unknown.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

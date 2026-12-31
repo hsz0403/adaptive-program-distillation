@@ -80,6 +80,8 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 **December 31, 09:49 UTC.** Verified all eight prospective return contrasts. A follow-up across new discoveries is specified before those searches. The tongs grid yielded two tied candidates and the total-command rule chose the baseline. [Study](reports/continual_adaptation.md) · [Tuning grid](tables/x24_wrist_grid.csv)
 
+**December 31, 10:00 UTC.** Finished the 48-block recovery timing intervention and eight-device calibration pilot. Froze all fifteen tongs conditions and statistical tests before sampling. Development parity for a new history replication passed after correcting an analysis dispatch error. No independent outcome was opened for that replication.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

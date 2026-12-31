@@ -62,6 +62,8 @@ Independently verify the guided motion change against the best globally tuned al
 
 Test the same history pattern on all new discoveries without ranking. The main question is whether explicitly designing for short jobs removes the intervening penalty. Retain the separate real-deployment comparison against fixed control and periodic clearing.
 
+The next independent tongs test fixes both the global and conditional motion rules. It separately asks whether today's measurement suffices. The next Spin discovery wave will randomize the advertised deployment deadline while holding the search budget fixed. [Calibration commitment](reports/modular_adaptation.md) · [Deadline study](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -78,6 +78,8 @@ An observation-only tongs change raised success from 111 to 122 on 128 developme
 
 Both preselected Spin cases passed four prospective return tests each. Over a short intervening job and the next return, two resets gained 4.61 and 5.05 percentage points. [Independent evidence](reports/continual_adaptation.md) · [Eight adjusted intervals](tables/x24_history_tests.csv)
 
+A one-constant intervention on two programs reduced long failure streaks at some earlier timings. The latest timings maximized average work in both. Both selected versions missed more jobs than resetting during sustained changes. [Paired results](reports/continual_adaptation.md) · [Table](tables/x24_repair_effects.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -2,11 +2,13 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Latest development result.** Earlier recovery reduced streaks of misses on Spin but lost total work across three schedules. Both programs selected the latest timing. [Evidence](reports/continual_adaptation.md) · [Figure](figures/x24_trigger.png) · [Independent tongs test commitment](reports/modular_adaptation.md)
+
 **Independent result on 256 triples.** Two selected programs earned much more on familiar returns. They lost even more during the intervening job. Resetting on both short jobs gained 4.61 and 5.05 points. All eight prospective tests passed. [Result and limits](reports/continual_adaptation.md) · [Intervals](tables/x24_history_tests.csv)
 
 ![Familiarity and net work](figures/x24_return_test.png)
 
-**Observation-only tongs control.** Changing the movement after sensing the bias raised development success from 111 to 122 of 128 starts. Saving the estimate also yielded 122. A same-sign peer estimate yielded 37. We are tuning a global movement alternative on separate devices before independent evaluation. [Results](reports/modular_adaptation.md) · [Figure](figures/x24_operational.png)
+**Observation-only tongs control.** Changing the movement after sensing the bias raised development success from 111 to 122 of 128 starts. Saving the estimate also yielded 122. A same-sign peer estimate yielded 37. The independently tuned global movement and the 256-device assessment are now locked. [Results](reports/modular_adaptation.md) · [Figure](figures/x24_operational.png)
 
 **Question for review.** When a robot returns to familiar physics, did it retrieve a useful record or fail to learn the intervening setting? Our [256-triple duration experiment](reports/continual_adaptation.md) tested two programs selected before drawing new cases. The next comparison will use all new discoveries.
 
