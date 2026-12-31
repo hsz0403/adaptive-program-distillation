@@ -178,6 +178,8 @@ In 24 paired layouts at 11 tongs actuator offsets, retaining memory rescued 56/7
 
 **Search availability.** The 20 long adaptive paths supplied 100 deadline versions, and one fixed path supplied five more. The final completed numerical branch had no eligible parameter at its starting point. [Measurements and new history diagnostic](reports/hl_scaling.md) · [Outage cohort commitment](reports/modular_adaptation.md)
 
+**X113 and X114.** Across five final standalone tongs searches and 24 development devices, an earlier support changed 0/120 physical-history prefixes but 120/120 forced-history prefixes relative to the latest support alone at the stated action threshold. All ten Spin programs returned the first record unchanged after a second support. [Report and aggregate results](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

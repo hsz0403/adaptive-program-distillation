@@ -176,6 +176,8 @@ The value of a previously completed calibration depends on fault frequency. With
 
 A valid one-minute program may have no constants that a restricted optimizer can edit. One long tongs branch therefore measures carrying the same program forward, with no optimization cost beyond checking eligibility. [Interpretation](reports/hl_scaling.md)
 
+On all 240 final Spin comparisons the second support left the first record unchanged. In tongs, fixing recent sensor readings despite different commands reversed the apparent prevalence of earlier influence. [Evidence](reports/hl_scaling.md) · [Figure](figures/x24_history_input.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

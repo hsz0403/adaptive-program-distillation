@@ -152,6 +152,8 @@ The original scaling analysis will be accompanied by a separate check for invali
 
 Next, run the tongs outage comparison on 128 fresh devices after verifying the public roster commitment. Finish the fixed Spin discoveries and conditional scaling panels. On separate development histories measure whether the first support can still change a command after a second support delivers identical observations.
 
+Interpret the history diagnostic alongside real physical re-exposure. Use actual changes of the actuator setting to distinguish locking a record from obtaining the same estimate again. Keep the independent interruption cohort masked until deployment and statistical verification are complete.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -188,6 +188,8 @@ The last scheduler snapshot at 14:55 UTC covered 467 closed allocations, 529,704
 
 The latest three hour-budget paths used 7,701 CPU seconds on a shared reservation of 22,254 core seconds. A separate mechanism fixture used 52.4 CPU seconds including a failed tongs start check. The history test fixture had no model calls. No additional paid API or GPU resources were used.
 
+X113 and X114 used 1,710.4 measured CPU seconds, 2,006 reserved core seconds, 1.32 million simulated commands and 1.296 million actions on replayed observations. No GPU or paid API use. These numbers exclude the separate preflight and earlier program discovery.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

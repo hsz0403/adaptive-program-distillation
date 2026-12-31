@@ -285,3 +285,9 @@ A separate [support-validity audit](hl_scaling.md) is fixed before interpreting 
 ### Did numerical search receive a meaningful opportunity?
 
 A matched ceiling can lead to no search when there are no admissible constants. The final tongs module had exactly this property at the early branch point. The fixed procedure includes this case and an earlier invalid-action branch. A favorable result for open search would require a separate interpretation from an equal-budget comparison over tunable parameterizations. The [search report](hl_scaling.md) also outlines a functional check of longer memory. It asks whether the same most recent readings erase the effect of an earlier history. Both action dependence and state dependence can occur without improved performance.
+
+### Can a controlled replay manufacture an apparent learning effect?
+
+Yes, on the five final standalone tongs programs the first support changed subsequent commands above the specified threshold on 0/120 natural comparisons and 120/120 comparisons when the latest sensor stream was fixed. A residual correction that changes the observations it expects can produce this reversal. The stronger claim that the program learned something useful requires a physical execution and an operational alternative. All ten final Spin programs retained the exact first record on the tested stationary starts. This is strong evidence for one-shot calibration in that cohort only.
+
+The [program and sensor interventions](hl_scaling.md) prompted a new exploratory study of an unannounced remount. Should an inherited motor be evaluated first on changing dynamics if the nominal task permits one-shot calibration? The test introduces a shift absent from discovery. Its value lies in identifying a deployment limit, with a separately trained nonstationary group needed for a fair learning claim.
