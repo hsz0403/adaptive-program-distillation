@@ -290,6 +290,10 @@ Independent re-execution and analysis verified the [128-device offset test](repo
 
 Two ways to initialize D4 completed 447 of 512 mixed-offset starts, with ten discordant outcomes. Reusing the measurement saved time when the full setup was already paid. An independent driver and numerical reconstruction verified the production results. A service interruption preceded the final recurring-start assignment. [Calibration comparison](reports/modular_adaptation.md) · [Recovery and analysis rule](reports/hl_scaling.md)
 
+### December 31 · New physical offsets and the value of a prior reading
+
+Closed the independent test of D4 on 128 hands with uncorrelated offsets. All 5,632 production assignments passed checks, as did 192 cost scenarios. A separate eight-hand pilot on the eight autonomous programs failed its 70% screen. A shared response model recovered some identification accuracy only under its assumed gain structure. Retained the failed verifier attempt and separately reconstructed the corrected tables. [Results and limits](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

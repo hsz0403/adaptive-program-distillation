@@ -245,6 +245,10 @@ Separate representation and calibration cost. Inspect whether the stored number 
 
 Estimate the setup and failure sensitivity of reusing a 350-action calibration. Audit the separate independent-offset comparison with one or eight measured responses. Keep unknown actuator response as a competing explanation. The last recurring-start block remains unserved pending the [predeclared recovery decision](reports/hl_scaling.md). The 11-task capability study retains its separate window.
 
+### Test the assumptions behind rapid calibration
+
+The direct first-motion correction stopped below the required competence threshold. Preserve that negative result. Compare individual response estimation with waiting under both shared and independent changes. Then check whether improved estimates change physical task success. The recurring-start study retains the original deadline and the public rule for unserved discovery opportunities.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

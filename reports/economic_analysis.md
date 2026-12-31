@@ -444,3 +444,28 @@ A separate calculation from the public [cell counts](../tables/x24_late_cells.cs
 ### Measuring again at every launch
 
 In the heterogeneous tongs pilot, prior calibration took 350 commands and subsequent production averaged 261.25 commands with failed jobs charged at 1,000. Probing each time cost 292.08 including measurement, with identical outcomes on the 24 paired jobs. If the measured means and a stable device persisted, a previous support would reduce command cost once the number of jobs exceeds 350 divided by 30.83, or 11.35. Twelve jobs is a scenario based on development selection. Differences in success, failure cost, remounts or correction drift could overturn it. The follow-up measures the two costs separately. [Pilot](modular_adaptation.md)
+
+## When does an earlier calibration pay for itself?
+
+An exchange failure establishes that a record must match the device. The economic decision is whether to pay for a setup on this device or measure it during each job. We compared four cases with the same D4 tongs motor. One study used two balanced sign patterns at fixed magnitude per hand. The other randomized each offset independently. Both used 128 new devices, 64 exchange pairs and two starts per hand and law. There are no common subjects across these studies.
+
+The stored option incurs the full 350-command experimental setup, even when only its first measurement is used. Let $c$ be actual commands including 1,000 for an unfinished job, $f$ the failure indicator and $p$ an extra failure charge. For $J$ production jobs and extra setup cost $s$, the expected net saving from retaining calibration is
+
+$$J\left[\mathbb{E}(c_{fresh}-c_{stored})+p\,\mathbb{E}(f_{fresh}-f_{stored})\right]-(350+s).$$
+
+The scenarios assume one stationary mount and future starts distributed like the measured starts. They do not extrapolate a learning curve. With no extra charges the following are point estimates with paired 95% intervals.
+
+| Physical errors and fresh procedure | Prior minus fresh success, points | Commands saved per job | Net saving after 20 jobs | First positive job at the mean |
+|---|---:|---:|---:|---:|
+| Balanced, residual at 32 | 0 [−1.17, 1.17] | 27.85 [18.06, 36.70] | 207 [11, 384] | 13 |
+| Independent, response at 1 | +0.39 [−1.17, 2.34] | 3.91 [−8.25, 18.73] | −272 [−515, 25] | 90 |
+| Independent, response at 8 | +1.56 [0.00, 3.52] | 19.09 [6.80, 33.99] | 32 [−214, 330] | 19 |
+| Independent, residual at 32 | −0.78 [−3.91, 1.95] | 23.61 [0.69, 44.33] | 122 [−336, 537] | 15 |
+
+All four pointwise intervals for quality lay within a prespecified secondary tolerance of five points. That screen permits approximate cost comparisons. It cannot establish formal equivalence. Intervals here are from 50,000 whole-pair draws in each study. They differ from the wider simultaneous intervals for the primary experiments.
+
+The 90-job crossover has **no finite upper assurance** because the savings interval per job crosses zero. Even in the eight-command comparison, only 5 of 64 pairs had positive net savings at 20 jobs. Occasional avoided failures can make the mean positive while most pairs lose. With a 5,000-command additional cost per failure, the independent-offset comparison against 32 commands reverses to a mean loss of 15.46 per job [−141.99, 194.63] before setup. It is driven by two more failures using the prior, with considerable uncertainty.
+
+These calculations use command equivalents. They exclude the cost of building the nominal response model, prior controller discovery, hardware resets common to both procedures and unavailable model charges. A one-command setup might be cheaper than the measured 350-command support. That counterfactual needs a separate operational test. No policy saw an economic label or test score.
+
+[Balanced quality](../tables/x24_balanced_probe_quality.csv) · [Balanced scenarios](../tables/x24_balanced_probe_cost.csv) · [Independent quality](../tables/x24_independent_probe_quality.csv) · [Independent scenarios](../tables/x24_independent_probe_cost.csv) · [Physical results](modular_adaptation.md)

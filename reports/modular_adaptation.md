@@ -1298,3 +1298,76 @@ With 8 actions the same per-axis procedure reached first closure on 486 starts, 
 The matched production comparison excludes the prior setup. With 350 actions charged once and no other setup or failure penalty, the point estimate crosses the setup cost at the thirteenth production job. That arithmetic assumes repeated tasks on the same device with no intervening drift. It does not establish a universal break-even volume. For scientific review, how should we charge for a change of mount or a single failed manipulation? A secondary cost analysis will vary both.
 
 [All 64 cells](../tables/x24_cold_cells.csv) · [96 contrasts](../tables/x24_cold_effects.csv) · [Eight primary decisions](../tables/x24_cold_limits.csv) · [Compute](../COSTS.md)
+
+## How much information is in the first 20 milliseconds?
+
+The earlier completion tie left open a stronger alternative to memory. If the same physical response recurs at every start, a controller may calibrate during its first action. We tested a **classical identification procedure** on the historical D4 motor. We also tested its limits in two separate development studies. None of these procedures was found by the original discovery agents.
+
+### Independent offsets on 128 unseen hands
+
+The previous perturbations shared a magnitude across all fingers. Here each of the sixteen target offsets was drawn independently between −0.15 and +0.15 radians. The marginal range stayed the same. Each hand had one 350-action setup and two new production starts. We kept every one of the 22 prescribed conditions. Every measurement made during production counted toward the 1,000-action limit. Only the evaluator knew the offsets. No warnings about invalid policy outputs were recorded in the 5,632 assignments.
+
+The response model estimates which offset would explain a measured movement, accounting for how far a nominal finger would already have moved. A naive residual instead compares the measured angle with the requested angle. These two calculations differ most while the hand is still moving.
+
+![Completion under different available measurements](../figures/x24_new_hand.png)
+
+| Primary contrast | Gains / losses in 256 starts | Difference in completion, points | Adjusted interval |
+|---|---:|---:|---:|
+| Response at 1 vs no correction at 1 | 183 / 0 | +71.48 | [62.11, 80.47] |
+| Response at 8 vs no correction at 8 | 179 / 0 | +69.92 | [59.77, 79.69] |
+| Response at 8 vs tracking residual at 8 | 141 / 6 | +52.73 | [42.58, 62.89] |
+| Response at 1 vs response at 8 | 4 / 1 | +1.17 | [−1.17, 3.52] |
+| Stored first reading used immediately vs response at 1 | 3 / 2 | +0.39 | [−1.95, 2.73] |
+| Stored first reading vs another hand's reading | 192 / 2 | +74.22 | [64.84, 82.81] |
+| Clean vs noisy at 1 | 56 / 5 | +19.92 | [12.50, 27.34] |
+| Clean vs noisy at 8 | 7 / 6 | +0.39 | [−3.52, 4.69] |
+
+We used 50,000 shared bootstrap draws of 64 complete device pairs. Each primary interval has nominal coverage 99.375% across a family of eight. Five contrasts passed the five-point rule with a directionally consistent interval. In the more conservative bounded sensitivity analysis, the one-command noise contrast spanned zero. The other four large contrasts retained positive lower limits. None of these intervals measures variability across synthesized algorithms.
+
+**A direct mechanism check.** On all 256 starts, prior and fresh first readings produced identical input packets and identical estimates. Applying the prior after the same single action also gave identical action sequences. Thus the observed one-job difference between immediate reuse and measuring again arose entirely from the timing intervention. A large loss from swapping records is compatible with negligible value from carrying the right measurement forward. The experiment uses a repeatable simulated home posture and clean dynamics. It does not establish equivalence on a physical hand.
+
+The response estimate at one command had 0.11 mrad mean per-hand RMS error. With independent 5 mrad error on the estimator’s last reading, completion fell from 228 to 177. Waiting eight commands recovered 224 successes even with that noise. This is a single noisy measurement, with normal motor observations afterward. The noisy eight-command and one-command comparison gained 18.36 points [13.67, 23.44] in a secondary paired analysis. Exact compensation at one command gave 225 successes and the 32-command tracking residual gave 231. Greater accuracy did not guarantee more completions.
+
+[All conditions](../tables/x24_independent_cells.csv) · [All paired differences and conservative bounds](../tables/x24_independent_effects.csv) · [Identity audit](../tables/x24_independent_identity.csv) · [Setup and repeated jobs](economic_analysis.md)
+
+### How much did the first command matter?
+
+On eight new development hands, can the eight one-hour programs use their ordinary first movement to calibrate? An external estimator read the first commanded target and joint response. The controller kept its own actions and feedback from command two onward, with an added offset correction. A guarded version kept the first finger targets 0.15 radians inside the allowed range. This prevented hidden offsets from clipping at the first command. The hand still moved. We measured the two mixed sign patterns together, with 128 assignments per condition across the eight programs. D4 ran separately and had no effect on the stopping rule.
+
+| Intervention | Completed | Reached one pinch | Reached three pinches |
+|---|---:|---:|---:|
+| Original motor | 45 | 80 | 54 |
+| Ordinary motion and estimated correction | 52 | 81 | 56 |
+| Guard alone | 45 | 80 | 54 |
+| Guard and estimated correction | 77 | 100 | 79 |
+| Guard and known correction | 114 | 125 | 117 |
+
+The guarded estimate gained 25.00 points [16.41, 32.81] over the guard alone. It remained 28.91 points [22.66, 35.16] below guarded correction with known offsets. First-step clipping fell from 3.91% of joint commands to zero. The estimate still had 42.60 mrad error. Guarding helped but left the motor far from the conditions in which the response model was fitted. Recentring reduced estimation error a further 8.57 mrad while completion fell 2.34 points [−5.47, 1.56]. Under a common offset the guarded estimate actually reduced success from 64/64 to 38/64. The extra correction can interfere with a competent controller.
+
+We stopped this variant because 60.16% fell short of the 70% screen, despite clearing the 20-point gain threshold. Intervals are descriptive from 20,000 whole-device resamples. Eight devices do not support a broad claim about motors. Both drivers agreed on all 378 assignments selected for replay.
+
+[Stages and clipping](../tables/x24_motion_cells.csv) · [Paired motion effects](../tables/x24_motion_effects.csv)
+
+### Why a shared estimate can fail
+
+On the earlier 128 hands with equal magnitudes, every one of the 3,072 stored records across eight programs and three sign patterns contained one number. All 1,024 common-offset records were within 5 mrad of the true signed bias. We asked what would happen **if** that number were applied equally to every joint. This reading of memory is a diagnostic assumption. A scalar could encode other information.
+
+For physical offsets $v_i$ with average $\bar v$ and shared estimate $m$, the average squared residual is $\mathrm{Var}(v)+(m-\bar v)^2$. With balanced signs the mean is zero. A common subtraction can then only leave the RMS unchanged or increase it. The implied increase over zero correction was 20.52 mrad [18.37, 22.63] with signs grouped by finger and 23.91 [21.33, 26.44] with signs changing within fingers. The increase held in every one of the 64 pairs. Actual retained versus reset performance differed by −0.68 points [−1.56, 0.20] and +0.54 [−0.24, 1.32]. The identity does not establish how those programs used memory.
+
+At magnitudes above 0.10 radians, completion fell to 18.90% and 18.29% on the mixed laws, versus 99.70% under common errors. These are descriptive slices of an existing experiment. The mechanism check was specified after the development screen and before the independent results were opened. It adds no independent devices.
+
+[Stored records and magnitude strata](../tables/x24_scalar_records.csv) · [Paired record and task effects](../tables/x24_scalar_changes.csv)
+
+### What if actuator response is also unknown?
+
+The first reaction depends on both the target offset and the strength of the servo. With 16 readings, 16 offsets and one unknown common gain, a single packet need not identify the 17 unknowns. We tested 24 new simulated devices with nominal gain, one shared gain, or independent gains between 0.8 and 1.2 times nominal. This is a custom stress test. It does not estimate hardware tolerances.
+
+First-command error rose from 0.11 mrad at nominal gain to 33.26 mrad with a shared gain and 42.33 mrad with independent gains. In 21 of 24 shared cases at least two of 41 candidate gains explained the first packet with in-range offsets in the approximate response model. The mean RMS separation of the extreme solutions was 26.86 mrad [18.38, 36.09]. For independent gains the shared model had no feasible solution on 15 hands. The test concerns approximate solutions, without asserting exact physical indistinguishability.
+
+![Effects of fitting one gain under two response laws](../figures/x24_response_shift.png)
+
+With 5 mrad independent noise throughout measurement, fitting one common gain to the history reduced error by 15.37 mrad [8.81, 22.40] at command two and 5.08 [4.11, 6.23] at command eight under shared variation. When the gains varied independently the same fit **increased** error by 6.52 [4.02, 9.34] and 7.33 [6.58, 8.07]. Sixteen paired noise histories per hand remain repeated measurements. Intervals resample 24 hands, 20,000 times. No task completion was scored here.
+
+The screen cleared both the 10 mrad degradation and 5 mrad recovery criteria. Test whether the response history can identify individual gains and whether waiting or changing the measurement motion is cheaper. A fresh physical control test is needed before attributing practical value to an estimator. Reviewers should ask whether motion near joint limits, unknown response, or conflicts with a motor's own calibration explain most failures when using the first movement.
+
+[Estimator errors](../tables/x24_servo_estimates.csv) · [Matched effects](../tables/x24_servo_effects.csv) · [Ambiguity](../tables/x24_servo_ambiguity.csv) · [Measurement costs](../COSTS.md)

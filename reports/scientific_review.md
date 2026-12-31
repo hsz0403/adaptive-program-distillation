@@ -489,3 +489,7 @@ On short Spin jobs, the cost of an erasure and the gain on subsequent jobs nearl
 ### December 31 · The price of a recent estimate
 
 D4 with a previous calibration and the same motor with a fresh measurement both completed 447/512 jobs. A record from another device completed only 98. With equal observed success counts the timing comparison becomes informative, but the number of repeated jobs needed to amortize the measurement depends on the physical setup. A fair alternative may require fewer than 32 actions. The results concern classical calibration on an inherited controller. We cannot attribute them to an autonomously discovered learning rule. [Paired analysis](modular_adaptation.md)
+
+### Evidence about the control comparison
+
+One measurement at startup can match a retained measurement when the hand starts in a repeatable pose. In the independent-offset study the action streams agreed on all 256 timing-matched starts. With no extra charges the estimated advantage of retention over a fresh one-command measurement was 3.91 commands per job [−8.25, 18.73]. A large exchange loss is insufficient for a commercial case. The open question is whether uncertain dynamics create information worth collecting across jobs when informed feedback is also allowed. Compare the costs of collecting the measurement, inferring response and waiting. Keep D4 engineering diagnostics separate from the original eight synthesized programs.

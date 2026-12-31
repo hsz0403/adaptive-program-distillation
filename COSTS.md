@@ -318,6 +318,18 @@ The independent D4 comparison used 24,254.94 CPU seconds and 26,520 allocated co
 
 On the two mixed laws, mean production cost was 327.51 actions with prior calibration and 355.36 with a fresh 32-command estimate. Both had 65 failures in 512 tries. The mean of the within-job median command times was 131.68 microseconds with the prior and 110.62 with fresh measurement, including the evaluation interface. These timings do not measure dedicated hardware. The classical procedure used D4 and a known disturbance channel. No new coding agent, GPU or paid inference service was used in this evaluation. Historical discovery cost still applies. [Results](reports/modular_adaptation.md)
 
+### New tongs devices and response measurements
+
+| Study | CPU seconds | Allocated core-seconds | Scope |
+|---|---:|---:|---|
+| Independent target errors | 9,156.49 | 10,410 | 128 supports, 5,632 production jobs, 2,852,259 commands. Checked 270 trajectories separately using 127,477 commands |
+| First motion of the existing motor | 3,272.28 | 3,887 | 1,512 jobs, 797,421 commands. Checked 378 separately using 220,485 commands |
+| Unknown servo response | 87.81 | 103 | 165 basis trajectories, 72 shifted or nominal measurements, 171 separate replays of 32 commands each |
+| Reading existing records | 4.21 | 11 | 3,072 stored autonomous records, no new physical steps |
+| Deployment cost scenarios | 6.01 | 16 | 192 workloads, four paired quality comparisons and separate verification |
+
+The first check of the servo summaries failed because the verifier reused a path variable. We retained this cost. A corrected verification pass checked all 192 error cells and 174 contrasts without changing trials. The response family in this screen used 348,160 bytes of fitted coefficients. In the independent-offset test the one-command estimate took a mean 10.58 microseconds. The mean within-job median action latency was 101.00 microseconds including the evaluation interface. Historical discovery and model charges are separate. These measurements used CPU simulation and no paid API calls. [Scenario analysis](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

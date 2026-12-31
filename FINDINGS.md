@@ -274,6 +274,10 @@ On 128 unseen tongs devices, changing only offset signs cost 63.09 to 64.06 poin
 
 With D4, completion rose by 68.16 points when we replaced a different device’s calibration with the correct one. A fresh 32-command probe achieved the same success count as the earlier measurement. Five paired cases favored each. The setup saved an average of 27.85 commands per subsequent job, with uncertainty about the value of an extended workload. [Full results](reports/modular_adaptation.md)
 
+### The same observation can be available twice
+
+On 256 production starts, D4's stored first response and its current response agreed exactly when compared at the same time. Reusing a prior measurement offered little incremental completion despite a 74.22-point advantage over exchanging it. Unknown gain and measurement error broke the assumptions behind rapid calibration. The eight autonomous files also remained far below the physical reference when corrected during their own motions. [Diagnostics](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

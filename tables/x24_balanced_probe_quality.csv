@@ -1,0 +1,2 @@
+setting,prior,current,pairs,assignments,prior_fail,current_fail,change,low,high,within_tolerance
+balanced,stored0,quick32,64,512,65,65,0,-0.01171875,0.01171875,1

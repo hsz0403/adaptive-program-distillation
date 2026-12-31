@@ -4,7 +4,9 @@
 
 **[Twelve-hour scientific assessment](reports/scientific_review.md)** · [Main results](RESULTS.md) · [Next experiments](ROADMAP.md) · [Measured cost](COSTS.md)
 
-**Current work.** The 128-device probe comparison has passed its independent checks. Additional contact and record-renewal experiments are in progress. Nine of ten recurring-start discovery blocks finished. The final three sessions encountered a service interruption before starting. No test results have been opened for that study. The separate 11-task campaign remains pending.
+**Current work.** Evaluations of the one-hour tongs programs and historical motor are complete under several target-offset variations. A follow-up will test how estimation changes with actuator response. Nine of ten recurring-start discovery blocks finished. Three sessions were interrupted before starting. No test results have been opened for that study. The separate 11-task campaign remains pending.
+
+**A first reading could replace a stored one on the same hand.** Across 128 unseen hands, D4 completed 228/256 jobs after one measured action versus 45/256 without correction. A prior reading applied at the same time reproduced all 256 action sequences. Measurement noise reduced one-action completion to 177/256. Eight commands recovered 224/256. [Independent test and limits](reports/modular_adaptation.md) · [Figure](figures/x24_new_hand.png) · [Cost of reuse](reports/economic_analysis.md)
 
 **The right calibration mattered. Its age mattered less.** D4 completed 447/512 mixed-offset tongs jobs using a prior estimate and 447/512 using a fresh 32-action probe. A different device's record completed 98. Reuse saved 27.85 production commands on average before the 350-action setup. [Paired results](reports/modular_adaptation.md) · [Costs and completion](figures/x24_cold_hand.png)
 
