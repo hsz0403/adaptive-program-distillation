@@ -62,6 +62,8 @@ A controlled increase in offset distance raised record replacement but did not e
 
 A known setpoint error can leave a physical constraint unresolved. Restoring thumb authority improved success for positive shifts, without changing lift frequency. This signal was absent for negative shifts. [Figure](figures/x24_thumb.png)
 
+Across six hour-budget searches, final selections preceded the last simulator request by 4.0–12.8 minutes. Later trials add cost even when the selected program is unchanged. [Audit](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -66,6 +66,8 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 **December 31, 09:08 UTC.** The joint-limit experiment separated thumb and other finger effects. Vertical motion alone did not recover all gains. The sign-specific result motivates a timing intervention on new devices. [Details](reports/modular_adaptation.md)
 
+**December 31, 09:18 UTC.** Verified six one-hour archives and the first tongs numerical pair. Mark annotations mix cumulative and phase counts. We retained the raw sums under a corrected heading. The first sealed tongs scaling panel is running without interim score access. [Timing figure](figures/x24_search_time.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

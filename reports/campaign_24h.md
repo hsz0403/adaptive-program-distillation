@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**Discovery timing.** Six completed one-hour paths have all five deadline versions. The first numerical tongs pair has a verified search history. The first tongs performance panel remains masked. [Timing and costs](hl_scaling.md)
+
 **Tongs joint limits.** With positive shifts, restoring the thumb alone recovered 10 more third pinches on 64 starts. Lifts were unchanged. [Mechanism](modular_adaptation.md) · [Figure](../figures/x24_thumb.png)
 
 **New evidence.** [Controlled record mismatch](continual_adaptation.md) did not clearly reproduce the earlier distance reversal. [Failure-cost scenarios](economic_analysis.md) expose the sensitivity of short jobs to the value of a miss. The [independent deadline design](startup_memory.md) now contains ten prespecified blocks.

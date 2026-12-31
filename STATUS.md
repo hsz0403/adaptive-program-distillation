@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Scaling audit.** Six independent hour-budget searches reached all five submission checkpoints. Their final choices were archived at 43.1–54.7 minutes. The first paired tongs numerical searches are verified. Blind evaluations have begun. [Timing figure](figures/x24_search_time.png) · [What the clocks measure](reports/hl_scaling.md)
+
 **Tongs follow-up.** With positive bias, restoring thumb authority raised success from 79.7% to 95.3%. Removing only the other finger errors left it at 79.7%. Lift rates stayed high while the third pinch changed. This was a diagnostic simulator intervention. [Figure](figures/x24_thumb.png) · [Paired evidence and limitations](reports/modular_adaptation.md)
 
 **What changed.** A new 48-device intervention found that larger errors triggered more record changes. The proposed extra persistence of small errors remained uncertain. The [failure analysis](reports/economic_analysis.md) also shows why a deployment recommendation depends on the cost of missed jobs. We locked ten independent blocks of six new [deadline-specific discoveries](reports/startup_memory.md) before launching any of them. [Mismatch figure](figures/x24_radius.png)

@@ -48,6 +48,8 @@ The new 30-search horizon experiment now has a second 30-search replication comm
 
 Separate thumb constraints before and after closure. Test an observation-only calibration adjustment on the same frozen motor and charge its setup time. Keep this guided design separate from the independent deadline searches.
 
+Finish the five independent indices for each task before opening any scaling outcomes for that task. Report numerical continuations separately, with actual elapsed time and interaction ceilings.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

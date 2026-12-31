@@ -64,6 +64,8 @@ At 09:03 UTC the accounting snapshot covered 160 closed or terminated allocation
 
 The tongs joint study and pilot consumed 4,318 CPU seconds. These are diagnostic physical interventions, with 1,149,995 simulation commands. [Accounting and limitations](reports/modular_adaptation.md)
 
+At 09:17 UTC, 171 completed or terminated allocations totaled 258,047 CPU seconds and 365,204 allocated core-seconds. The new three-path discovery wave used 4,547 CPU seconds. The first long tongs numerical comparison and verification used 16,927 CPU seconds. No additional API purchases or GPUs. [Cost boundaries](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

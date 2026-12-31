@@ -115,3 +115,5 @@ The device cohorts often estimate conditional effects much more precisely than t
 ## A limit of the informed reference
 
 In tongs, the arithmetic inverse can demand an infeasible command. With positive bias, physically restoring the thumb while keeping all other shifts increased third pinch completions with no change in lift frequency. These observations localize an effect of feasible motion. They leave the contribution of initial contact sensing versus later grip unresolved. A sensing intervention could test whether a deployable estimator can bridge any of the remaining gap. [Experiment](modular_adaptation.md)
+
+**How should we match search effort?** Raw candidate annotations mix cumulative and incremental units. We retained those counts for transparency. All six one-hour searches continued simulator work after selecting their final version. This activity represents a real cost even when it fails to replace the incumbent. Compare the archived programs at fixed deadlines, with the full interaction ledger available. [Reconciliation](hl_scaling.md)
