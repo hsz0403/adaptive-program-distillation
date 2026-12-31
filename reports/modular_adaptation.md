@@ -557,3 +557,15 @@ All three contrasts required a point estimate above three points and a positive 
 **Decision for review.** No general gain was established. Are the costs of an occasional failed first grasp large enough to justify separate operating regimes? First compare a simple fixed motor designed to tolerate the entire range. The supervised choice does not establish autonomous discovery or continued adaptation.
 
 [Rates and all motors](../tables/x24_continuous_arms.csv) · [All 55 contrasts](../tables/x24_continuous_effects.csv) · [Composition sensitivity](../tables/x24_continuous_mixture.csv) · [Support](../tables/x24_continuous_support.csv) · [Economics](economic_analysis.md)
+
+## Does a fixed movement remove low-friction failures?
+
+The contact study motivated a competing explanation. A single change during closure might recover much of the loss before a prior measurement could be useful. We kept the original D4 feedback and tested eight researcher-designed variations of wrist height or ascent timing. There was no memory, device label, task signal or model call. On each of 32 independent development starts, all nine movements ran at nominal friction and at four fresh continuous settings, one per band. We kept all 1,440 trajectories in the analysis, with 160 independent executions of the original motor to verify parity. All actions were in bounds and 1,280 prefix checks passed.
+
+![Grasp movement screen](../figures/x24_closure.png)
+
+D4 won both unrestricted selection and selection requiring at most one additional nominal failure. It succeeded in 109/128 continuous trials and 30/32 nominal trials. None of the eight alternatives improved on 109. The strongest alternative, a later ascent, achieved 108/128. Its paired change of −.78 percentage points had a 99.375% interval of [−3.91, 0.00]. We used 20,000 resamples of entire starts with adjustment over the eight movement comparisons. No candidate reached the development thresholds of three extra points overall and ten in the lowest band. The planned escalation for these variations has stopped.
+
+**Two failure mechanisms.** A later ascent raised the number of starts reaching the height threshold from 112 to 122 and those reaching a third pinch from 110 to 112. Joint success still fell by one. Within the lowest band, it increased lifts from 18/32 to 29/32 with no change in the 18 completions. The largest downward movement reached the height threshold on 114/128 attempts but finished three pinches in only 35. The largest upward movement retained 104 third pinches but reached the height threshold in only 76. Inspection of paired trajectories confirmed both distinct failures. Raising either milestone frequency is an unreliable way to optimize the required simultaneous hold.
+
+This screen tested one bounded family of fixed changes. It leaves more general fixed feedback and a different sequence of closing movements open. Before another synthesis budget, determine whether a missing pinch can be recovered without compromising an already stable grasp. [All measurements and intervals](../tables/x24_closure.csv)

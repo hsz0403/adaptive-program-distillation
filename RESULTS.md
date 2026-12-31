@@ -88,6 +88,8 @@ In 1,024 matched starts on 256 devices, retention gained .29 points [−.78, 1.3
 
 **Charging for failed attempts.** On all 768 starts, both contact policies had the same successes at 350 as at 1,000 actions. Matching the shorter limit gave 3.287 completions per 1,000 commands for fixed D4 and 3.267 for the selector before setup. [Economics](reports/economic_analysis.md) · [Paired differences](tables/x24_cutoff_pairs.csv)
 
+Eight memory-free movement adjustments failed to improve the original tongs controller on 32 new development starts across four continuous settings each. The original achieved 109/128 and the closest alternative achieved 108. A delayed ascent raised lift counts without changing success on the lowest band. [Milestones](figures/x24_closure.png) · [All results](tables/x24_closure.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

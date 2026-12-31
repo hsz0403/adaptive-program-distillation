@@ -86,6 +86,8 @@ On 768 new paired production starts, the tongs selector gained 35 completions in
 
 Ending every observed unsuccessful D4 attempt at 350 actions would save 90,350 commands on the 768 production starts, with no lost measured completions. The matched cutoff changed the throughput comparison with the prior-grasp selector. [Matched rates](figures/x24_cutoff.png)
 
+More third pinches and more lifts can accompany fewer successful holds. By delaying ascent, third pinches increased from 110 to 112 and lifts from 112 to 122, while official completions declined from 109 to 108 across 128 new development trials. [Paired evidence](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

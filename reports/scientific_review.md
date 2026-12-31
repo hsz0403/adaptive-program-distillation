@@ -151,3 +151,7 @@ The next decision should consider operational knowledge. An operator who knows o
 ## A throughput gain can come entirely from terminating failures earlier
 
 No successful production grasp in either contact arm required more than 350 actions. At 1,000 actions for fixed D4 versus 350 for the selector, the apparent gain was 1.034 completions per thousand actions. At 350 for both, the difference was −.020 [−.158, +.112]. We should match deadlines or compare success, failure and duration separately before claiming economic value. The abbreviated deadline used no information from the test outcomes. It was frozen in advance as a secondary sensitivity test. [Measurements and costs](economic_analysis.md)
+
+## When two useful milestones improve and success declines
+
+A later ascent increased the marginal rates of third pinches and lifts, yet the probability of a completed hold did not increase. Joint success requires these events on the same start with sufficient overlap. A development reward that adds separate milestone scores can prefer the wrong motor. In [the fixed-movement comparison](modular_adaptation.md), the unmodified controller won even before imposing a nominal competence requirement. A remaining question is whether an additional controlled attempt can recover a missed pinch without reopening an already stable grip.

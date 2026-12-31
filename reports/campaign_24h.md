@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 11:01 UTC.** A fixed-movement study retained D4 over every alternative. An independent check of forked histories passed before submitting 24 new development pairs. [Movement results](modular_adaptation.md) · [Replacement experiment](continual_adaptation.md)
+
 **December 31, 10:54 UTC.** A fixed control changed from 2.23 to 3.29 successes per 1,000 commands when we shortened the cutoff, without losing any observed successes. We are testing movement adjustments and the risk of replacing a device between short jobs. [Cost and uncertainty](economic_analysis.md) · [New protocol](continual_adaptation.md)
 
 **December 31, 10:42 UTC.** The continuous friction follow-up missed the population criterion. A 960-episode intervention isolated grip formation as a major source of failure. Fifteen of 60 independent deadline sessions have passed review. Scaling scores remain masked. [Independent comparison](modular_adaptation.md) · [Time and cost](economic_analysis.md) · [Review](scientific_review.md)

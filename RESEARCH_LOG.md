@@ -92,6 +92,8 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 **December 31, 10:54 UTC.** We verified all 72 throughput estimates and 90 paired contrasts independently. A two-start pilot of fixed changes to the closing movement passed 80 checks before expansion. A second Spin panel finished 1,664 blocks without execution errors and remains masked. We have reviewed 24 of the 60 independent deadline assignments. A new replacement-frequency pilot has started.
 
+**December 31, 11:01 UTC.** All 1,440 development episodes in the movement study were verified. The original controller retained first place. The replacement pilot verified independent replay, including both histories in the exchange condition. Two analysis checks needed corrections. No policies or trajectories changed. The larger cohort has been submitted.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

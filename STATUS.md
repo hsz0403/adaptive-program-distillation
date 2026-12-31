@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Latest development result.** Eight fixed adjustments failed to improve tongs success. More lifts and more third pinches coexisted with fewer completed holds. The [movement comparison](reports/modular_adaptation.md) is closed. The [changing-device study](reports/continual_adaptation.md) has advanced to 24 new development pairs.
+
 **New cost comparison.** Ending failed grasps sooner raised fixed-control throughput from 2.23 to 3.29 completions per 1,000 actions. With equal deadlines, the prior-grasp selector gave 3.27. [Independent checks and uncertainty](reports/economic_analysis.md) · [Figure](figures/x24_cutoff.png) · [Changing-device pilot](reports/continual_adaptation.md)
 
 **Current evidence.** On 256 new tongs friction settings, a previous grasp improved success from 81.90% to 84.77%. The adjusted interval crossed zero. The benefit was concentrated in the lowest quarter. Matching beat exchange by 8.81 points, most of it attributable to harmful exchanges. [Full comparison](reports/modular_adaptation.md) · [All contrasts](tables/x24_continuous_effects.csv) · [Costs](reports/economic_analysis.md)

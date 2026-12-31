@@ -72,6 +72,8 @@ Test whether charging for shorter failed attempts explains some throughput diffe
 
 Complete the 32-start developmental comparison of nine frozen contact movements, with each start measured on nominal and four continuous settings. Verify forked and uninterrupted histories in the replacement-frequency pilot. Only then expand to 24 new pairs subject to measured cost. Finish the next six deadline sessions before the scheduled next hour-budget paths.
 
+The fixed-height and timing screen has stopped. A small structural follow-up will separate adding one more closure from making time for that extra movement. The replacement-risk experiment has advanced to 24 new development pairs. Finish the first set of 30 deadline discoveries, then resume hour-long searches on both tasks.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

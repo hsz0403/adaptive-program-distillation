@@ -88,6 +88,8 @@ By 10:36 UTC, 235 settled campaign allocations and scheduler records accounted f
 
 The deadline sensitivity analysis and independent accounting check together used 1.29 CPU seconds and four allocated core-seconds. The second masked Spin panel used 882 CPU seconds and 1,078 allocated core-seconds. At 10:52 UTC the combined campaign counter reported 11,793,997 tokens. Separate usage for supervision and synthesis and the monetary cost remain unknown. No additional paid APIs or GPU were used. [Details](reports/economic_analysis.md)
 
+The fixed-movement screen, pilot and checks used 4,647 CPU seconds and 4,818 allocated core-seconds. The random replacement pilot used 1,469 CPU seconds and 1,581 allocated core-seconds including both failed checks. The existing CPU allocation covered both studies. There were no incremental paid API calls. [Pilot and limits](reports/continual_adaptation.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
