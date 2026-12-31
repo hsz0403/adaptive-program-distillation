@@ -112,6 +112,10 @@ The point estimate favors resetting once each additional miss costs more than .7
 
 All 20,000 development resamples selected the same fixed controller and module when ranking by useful work. The winning standalone program changed in about a third of resamples. These are conditional on the five existing discoveries per role. [Protocol](reports/economic_analysis.md)
 
+### Exchanging calibration can exaggerate its economic value
+
+A 37.27-point loss under a peer record coexisted with only +.51 points [−1.66, +2.83] over a motor that could simply remeasure. The preparation motion also helped with exact correction. [Movement and timing](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

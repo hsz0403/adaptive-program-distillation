@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Preparation does more than measure the robot.** Immediate release lost 4.58 points even with exact angular correction. In a 64-device screen, an earlier record beat a peer by 37.27 points but gained only .51 over recalibration. The fixed-timing proposal failed. [Evidence](reports/startup_memory.md) · [Figure](figures/x24_launch.png) · [Open questions](reports/scientific_review.md)
+
 **Can development ranking identify a strong fixed controller?** Five candidates per group ran on a fresh development bank. The best fixed candidate scored .5023. Winners and tests are locked before new evaluation. Twelve extended discovery trajectories are now archived. [Ranking procedure](reports/economic_analysis.md) · [All candidates](tables/x24_ranking.csv) · [Discovery timing](reports/hl_scaling.md)
 
 **Paying for misses can change which program to deploy.** The apparent advantage over reset vanished at an estimated .72 productive jobs per extra miss in the widest mixture. Repeatedly reconsidering the decision failed both development criteria. We are testing whether ranking each group's candidates on fresh development data identifies a stronger fixed alternative. [Failure costs](reports/economic_analysis.md) · [Negative result](reports/continual_adaptation.md) · [Next comparison](ROADMAP.md)

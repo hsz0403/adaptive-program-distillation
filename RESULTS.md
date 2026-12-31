@@ -114,6 +114,10 @@ In the wide mixture, using a donor decision at an unrelated rate lost 1.65 point
 
 The highest development work was .4230 for standalone adaptation, .4354 for a module and .5023 for robust fixed control. These are development numbers on a separate bank. The comparison on 128 fresh pairs is locked. [Full ranking](tables/x24_ranking.csv)
 
+### Preparation as part of the motor skill
+
+The 64-device development comparison found +.51 points [−1.66, +2.83] for earlier release with the previous estimate over feedback on the noisy gain law. A fixed release after 12 actions beat waiting the same time by 15.59 points. The screen did not qualify. [Report](reports/startup_memory.md) · [All estimates](tables/x24_launch.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

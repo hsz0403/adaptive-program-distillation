@@ -100,6 +100,10 @@ Protocol fingerprint `f68d9d5dd1c7f688` was fixed before the new ranking bank. C
 
 The candidate order and evaluation procedure were sealed at fingerprint `817596cb2e2dc5a5`. Draw only after the public commitment. Evaluate the selected winners, every original candidate and every subset size. Keep 12 planned contrasts distinct from descriptive subset averages.
 
+### Separate time saved from control lost
+
+End the fixed-duration preparation experiment at development. Use the reversal of first-contact direction to examine which physical initial conditions make movement valuable. Keep the independently ranked test and the extended discovery panel sealed through verification.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

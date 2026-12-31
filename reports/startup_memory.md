@@ -270,3 +270,32 @@ The digests of the two assignment lists before any solver launch are `ec1ae6b321
 Before the first new search we replayed six frozen development programs and three references on four separate development devices. We exercised two deployment lengths, drift and remount with effectiveness changes, 50 online jobs, and seven non-updating readouts. The six adaptive interventions include a diagnostic using the record produced by the preceding cold episode. This intervention requires an additional shadow run. It tests recency and cannot compete on equal deployment cost.
 
 All 26,448 logical episodes matched a full execution without caching on actions, rewards, event times, input and output state and memory size. The cached run executed 22,958 episodes and reused 3,490. An independent check reconstructed every memory assignment and verified 11,610 matched-prefix reward and event summaries when both lengths had an identical initial record. The two passes used 6,952,200 and 7,934,400 commands respectively, together costing 686 CPU seconds including checks. No new discovery or efficacy estimate enters this implementation check.
+
+## Does earlier calibration free the full preparation interval?
+
+The strongest fixed motor on the new development ranking briefly moves the arm while estimating angular offsets. If identification alone accounts for this delay, a correct record should allow immediate release. We took a separate copy of this motor and varied only the preparation, retaining the original calculations after release. The original program remains frozen. This was an investigator-designed development intervention. It did not inform candidate selection or see the fresh ranked test.
+
+![Motion, timing and value of an earlier angle estimate](../figures/x24_launch.png)
+
+A two-pair pilot preceded 32 new paired blocks. Both devices received a separate 100-action support, then four new 500-action starts without updates. Each block encountered four laws with shared starts. Both angle offsets ranged over ±.35 radians. The noisy condition added .004 reading noise and .008 restart scatter, in radians. The gain condition also varied actuator strength from .94 to 1.06. The stress condition raised scatter to .04. The evaluator-only diagnostic corrected the current offset and restart scatter exactly, leaving white noise and gain unchanged. No deployed student saw a physical label.
+
+We compared the original motor, a previous estimate with the original timing, and a grid of eight preparation lengths from zero to 25 actions. We varied active movement, waiting with zero input, keeping an earlier record, a peer record and a zero record with its presence flag intact. Four-fold selection held out entire device pairs and pooled the first three laws to choose one duration by work through action 100. All four splits selected 12 actions for both retained and exact correction. The original motor took 23.45 actions on average in the noisy gain condition. Paired 95% intervals use 20,000 resamples of whole blocks and are pointwise.
+
+| Noisy gain condition | Work by 100 | Difference from current estimate, points |
+|---|---:|---:|
+| Current measurement and original timing | .5225 | Reference |
+| Retained, original timing | .5212 | −.13 [−.90, +.65] |
+| Retained, immediate release | .4556 | −6.68 [−9.81, −3.43] |
+| Exact, immediate release | .4766 | −4.58 [−7.96, −1.34] |
+| Retained, 12 actions of motion | .5276 | +.51 [−1.66, +2.83] |
+| Exact, 12 actions of motion | .5312 | +.87 [−1.76, +3.51] |
+
+With retained calibration, moving for 12 actions beat waiting equally long by 15.59 points [12.56, 18.46]. At this timing, replacing the record with a peer cost 37.27 points [31.27, 42.87] and zeroing it cost 35.80 [31.59, 39.95]. Both numerical controls lack the original motor’s ability to remeasure. Their large deficits give a misleading impression of the gain available over competent recalibration. Against that alternative, 51.6% of devices lost work and the two-point promotion rule failed. Under high scatter the difference fell to −9.38 points [−11.77, −6.86]. We will not expand the fixed-duration intervention.
+
+**What happened during the first contact?** In the first two blocks we retained complete trajectories for all interventions. On one start, immediate release made early contact but initially rotated the wrong way. Its first rewarded action came at 284. With 12 preparation actions it came at 19, versus 32 under the original timing. On another start the order reversed. The same 12-action intervention first scored at 207, immediate release at 18 and the original motor at 30. Exact correction still did not score until 150 with the 12-action preparation. These are selected examples from the prespecified trace sample. They motivate a check of initial posture and rotor orientation as explanations for the reversals.
+
+In the noisy gain condition, shortening preparation with the earlier record brought the first reward forward by 3.87 actions on average but delayed the first completed run of 20 by 10.42 actions. Both metrics use 501 for no event within 500 actions. The 100-action support itself delivered .5186 work. Counting support plus four 100-action restarts gave .5258, or .4221 if calibration work is discarded. The estimate used two numbers. No autonomous discovery of this intervention is implied.
+
+The 1,280 native paths matched their instrumented cold copies. All 256 supports produced a record. One high-scatter readout failed to release within 100 actions and remains included. An independent check reproduced all 276 rows, 244 differences and ten timing choices. Pilot and full study used 31,606,400 actions, 1,138.4 CPU seconds and 1,366 allocated core-seconds. No GPU or paid API was used. Inference cost remains unknown.
+
+[All laws and intervals](../tables/x24_launch.csv) · [Paired contrasts](../tables/x24_launch_effects.csv) · [Duration choices](../tables/x24_launch_choice.csv) · [Preparation and support](../tables/x24_launch_gate.csv)

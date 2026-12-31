@@ -124,6 +124,10 @@ We sealed the complete order of five programs per group on new development histo
 
 Three more hour-budget trajectories reached all five archival checkpoints. The next three sessions began separately. Numerical continuation is active. One local name required a hash-specific static inspection, with no executable change.
 
+### December 31 · Why the first contact matters
+
+The new 64-device movement intervention passed its checks and failed its expansion rule. With true angular correction, immediate release still lost 4.58 work points versus ordinary feedback. Fixed timing helped some starts and harmed others. The separate deployment ranking test is in progress. [Analysis](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

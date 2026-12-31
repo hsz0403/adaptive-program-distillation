@@ -114,6 +114,10 @@ The secondary utility analysis used 16.7 CPU seconds and 43 allocated core-secon
 
 Each role ranked five candidates on a new development bank. Each candidate used 268,800 commands. Including independent cold controls, a software pilot and verification, this cost 7,560,000 commands, 298.1 CPU seconds and 391 allocated core-seconds. These figures exclude the earlier five-minute coding searches and shared motor development. No paid API or GPU. [Procedure](reports/economic_analysis.md)
 
+### Cost of the preparation experiment
+
+Pilot, screen and independent checks used 31,606,400 commands, 1,138.4 CPU seconds and 1,366 allocated core-seconds. No GPU or additional API charges. The earlier motor is inherited. [Support costs](reports/startup_memory.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

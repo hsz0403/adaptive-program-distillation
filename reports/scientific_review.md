@@ -189,3 +189,7 @@ At the same average turnover as the deployment mixture, a random decision to rem
 ### Which comparison estimates a deployment decision?
 
 A comparison of average programs estimates the output of one random search within an observed roster. With multiple attempts available, a user can rank candidates on a separate development bank. The ranking was more stable in fixed control than standalone adaptation. Its performance is unknown until the fresh comparison finishes. Discovery costs, ranking costs and the additional engineering of the monitor will remain separate.
+
+## Is eliminating identification the right comparison?
+
+A previous angular estimate beat a peer record by 37 points at a shortened release time. Against current feedback its advantage was uncertain, including on clean devices. Even with exact angular correction, deleting all preparation caused losses. The same physical actions may serve acquisition and positioning at once. A useful next control would cross initial posture with rotor orientation and measure the direction of first contact. Does faster first reward matter if uninterrupted work arrives later? [Mechanism experiment](startup_memory.md)
