@@ -70,6 +70,8 @@ Use the approved continuous friction protocol to test whether contact measuremen
 
 Test whether charging for shorter failed attempts explains some throughput differences. Preserve the continuous study's failure against the three-point criterion. Do not select another variant on those settings. Finish the first 30 deadline assignments before resuming paired hour-budget discoveries. Check both mean utility and the added contribution of learned state.
 
+Complete the 32-start developmental comparison of nine frozen contact movements, with each start measured on nominal and four continuous settings. Verify forked and uninterrupted histories in the replacement-frequency pilot. Only then expand to 24 new pairs subject to measured cost. Finish the next six deadline sessions before the scheduled next hour-budget paths.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

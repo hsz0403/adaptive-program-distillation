@@ -150,3 +150,27 @@ Conditional current measurement used 29.02 microseconds per action on average, c
 The measured selector stored one eight-byte motor choice and used a 710,388-byte frozen example bank. The mean measured lookup time was 90.66 microseconds per device when evaluated second, after the early placebo lookup. Selector-guided control averaged 18.00 microseconds per command, compared with 19.07 for fixed D4. These estimates include different motor mixtures and ordering effects.
 
 A dedicated 350-command setup with no credit yields 1.20 expected completions per 1,000 commands at one subsequent job, 1.98 at five and 2.25 at twenty. The fixed choice with no setup gives 2.23. The earlier grid-based crossover at five jobs does not carry over. The productive support itself completed 213 of 256 starts. Crediting it for either policy changes the one-job estimate to 2.37 for the selector and 2.30 for fixed. These are scenarios based on observed means with no physical reset cost. A separate analysis fixed before the results were opened will compare the same production starts at both cutoffs. No price or monetary break-even follows. [All scenarios](../tables/x24_continuous_cost.csv)
+
+## Shorter failures or better selection?
+
+We froze this secondary cost comparison while the continuous-contact results were still masked. The question was whether a shorter cutoff could improve apparent throughput even when the program never changes. We used the official first completion time on each of the same 768 production starts, imposing either 350 or 1,000 actions. The actor received no deadline signal. This is a prefix calculation. It is exact for these programs when an operator aborts at the cutoff. It does not measure the behavior of an agent that knows its deadline in advance.
+
+![Completion rates with matched stopping rules](../figures/x24_cutoff.png)
+
+**All observed successes occurred by action 350.** D4 had 629 completions and 139 failures at either deadline. The prior-grasp selector had 651 completions and 117 failures. Shortening the deadline removed 90,350 wasted commands for D4 and 76,050 for the selector. It changed no observed success label. Unseen late successes remain possible.
+
+| Difference in completions per 1,000 actions | Estimate | Pointwise 95% interval |
+|---|---:|---:|
+| Fixed motor, 350 minus 1,000 | +1.054 | [+.978, +1.103] |
+| Prior grasp, 350 minus 1,000 | +.903 | [+.801, +.978] |
+| Prior grasp minus fixed, both 1,000 | +.132 | [−.059, +.319] |
+| Prior grasp minus fixed, both 350 | −.020 | [−.158, +.112] |
+| Prior grasp at 350 minus fixed at 1,000 | +1.034 | [+.849, +1.194] |
+
+The last row gives the selector a shorter cutoff. Comparing both at 350 removes that apparent throughput advantage. These rates pool completions and total actions, stopping early at success, with no setup or reset charge. The intervals use 20,000 paired resamples of the 64 independent blocks, conditional on these frozen programs. The study does not change the primary success result or the simultaneous intervals in [the friction study](modular_adaptation.md).
+
+**Opportunity cost.** With three subsequent 350-action grasps, a 350-action setup reduced the difference to −1.033 [−1.168, −.899] if no setup completion counted. Crediting all 213 successful supports gave −.296 [−.428, −.169]. The support always ran for 350 actions to obtain its readings. In a separate steady-state scenario, adding 100 or 500 command equivalents of reset time per start moved the matched 350-action difference to +.013 [−.078, +.100] or +.023 [−.015, +.059]. Holding every slot for its full 350 actions instead of ending at success changed the steady-state difference to +.082 [+.011, +.153]. These are operational assumptions with unknown physical costs.
+
+Independent integer counts verified all 72 rate rows and 90 contrasts. The analysis and check together used 1.29 CPU seconds and four allocated core-seconds. There were no additional controller or model calls. The next question is whether shorter stopping deadlines generalize to independent motion programs and surfaces. A matched commercial cost comparison would also need actual prices for resets and failures.
+
+[All rates](../tables/x24_cutoff_rates.csv) · [All paired differences](../tables/x24_cutoff_pairs.csv)

@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 10:54 UTC.** A fixed control changed from 2.23 to 3.29 successes per 1,000 commands when we shortened the cutoff, without losing any observed successes. We are testing movement adjustments and the risk of replacing a device between short jobs. [Cost and uncertainty](economic_analysis.md) · [New protocol](continual_adaptation.md)
+
 **December 31, 10:42 UTC.** The continuous friction follow-up missed the population criterion. A 960-episode intervention isolated grip formation as a major source of failure. Fifteen of 60 independent deadline sessions have passed review. Scaling scores remain masked. [Independent comparison](modular_adaptation.md) · [Time and cost](economic_analysis.md) · [Review](scientific_review.md)
 
 **Independent tongs evidence.** Reusing an offset instead of measuring again gained .29 points [−.78, 1.37]. Both adjusted intervals were within the predeclared two-point margin. The conditional movement missed its practical margin against the tuned global change. We have also locked a separate continuous friction trial. [Three decisions and next test](modular_adaptation.md)

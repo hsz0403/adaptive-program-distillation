@@ -90,6 +90,8 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 **December 31, 10:42 UTC.** All 256 continuous friction settings and 3,072 motor readouts passed independent checks after repairing an overflow in the secondary verification. A separate 960-episode phase intervention completed after preserving an early terminal success. The first 15 deadline assignments passed metering and archive review. One local list indexing operation required manual adjudication. Five modified negative fixtures remained rejected. No policy was modified.
 
+**December 31, 10:54 UTC.** We verified all 72 throughput estimates and 90 paired contrasts independently. A two-start pilot of fixed changes to the closing movement passed 80 checks before expansion. A second Spin panel finished 1,664 blocks without execution errors and remains masked. We have reviewed 24 of the 60 independent deadline assignments. A new replacement-frequency pilot has started.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

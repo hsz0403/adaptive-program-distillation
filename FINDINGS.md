@@ -84,6 +84,8 @@ A stored value changed the actions in every readout, yet its measured success be
 
 On 768 new paired production starts, the tongs selector gained 35 completions in the lowest friction band and lost 13 elsewhere. The overall +2.86-point estimate missed the prespecified criterion. A separate intervention restored 35 of 48 completions by changing traction during closure alone. [Results and limits](reports/modular_adaptation.md)
 
+Ending every observed unsuccessful D4 attempt at 350 actions would save 90,350 commands on the 768 production starts, with no lost measured completions. The matched cutoff changed the throughput comparison with the prior-grasp selector. [Matched rates](figures/x24_cutoff.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

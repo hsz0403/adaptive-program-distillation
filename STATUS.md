@@ -2,11 +2,13 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**New cost comparison.** Ending failed grasps sooner raised fixed-control throughput from 2.23 to 3.29 completions per 1,000 actions. With equal deadlines, the prior-grasp selector gave 3.27. [Independent checks and uncertainty](reports/economic_analysis.md) · [Figure](figures/x24_cutoff.png) · [Changing-device pilot](reports/continual_adaptation.md)
+
 **Current evidence.** On 256 new tongs friction settings, a previous grasp improved success from 81.90% to 84.77%. The adjusted interval crossed zero. The benefit was concentrated in the lowest quarter. Matching beat exchange by 8.81 points, most of it attributable to harmful exchanges. [Full comparison](reports/modular_adaptation.md) · [All contrasts](tables/x24_continuous_effects.csv) · [Costs](reports/economic_analysis.md)
 
 ![Friction results](figures/x24_continuous.png)
 
-**Running.** Deadline-specific discovery is underway. Fifteen of 60 planned sessions have passed the first review. Nine hour-budget searches are archived. The first Spin and tongs scaling panels finished without execution errors. All performance scores remain masked pending five panels per task. Longer searches resume after the first 30 deadline assignments.
+**Running.** Deadline-specific discovery is underway. Twenty-four of 60 planned sessions have passed the first review. Nine hour-budget searches are archived. Two Spin panels and one tongs scaling panel finished without execution errors. All performance scores remain masked pending five panels per task. Longer searches resume after the first 30 deadline assignments.
 
 **What needs review.** Should a controller have to outperform a specialist fixed for an operating range when the operator can identify the range? Does success on a familiar return justify the cost of the intervening failure? [Return test](reports/continual_adaptation.md) · [Friction during closure](figures/x24_traction_phase.png) · [Scheduled comparisons](reports/hl_scaling.md)
 

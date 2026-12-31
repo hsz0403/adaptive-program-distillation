@@ -86,6 +86,8 @@ In 1,024 matched starts on 256 devices, retention gained .29 points [−.78, 1.3
 
 **Continuous contact study.** In 64 independent blocks with 256 friction settings, prior grasp selection achieved 651/768 against fixed 629/768. The adjusted interval on the difference was [−0.26, +5.86] points. The 8.81-point advantage against exchange passed. A separate 48-start intervention found a much larger sensitivity to traction during closure for one of the two motors. [Study](reports/modular_adaptation.md) · [Rates](tables/x24_continuous_arms.csv) · [Timing](tables/x24_phase_effects.csv)
 
+**Charging for failed attempts.** On all 768 starts, both contact policies had the same successes at 350 as at 1,000 actions. Matching the shorter limit gave 3.287 completions per 1,000 commands for fixed D4 and 3.267 for the selector before setup. [Economics](reports/economic_analysis.md) · [Paired differences](tables/x24_cutoff_pairs.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -163,3 +163,7 @@ We will count identical versions, changes in formatting or comments with the sam
 ## Initial deadline assignments
 
 The first 15 of 60 assignments produced submissions at both one and five minutes. They used 28,714,056 simulator commands, 209,117 resets and 327 development requests, including six failed requests. No session exceeded its command limit. A local numerical list lookup triggered a conservative syntax rule. The unchanged archived file was reviewed, with five altered variants rejected. No evaluation data were opened. The current effort tables cover 109 completed discovery sessions across all designs.
+
+## Four completed deadline blocks
+
+All 24 independent searches in the first four blocks submitted versions at both cutoffs. The meter recorded 45,882,394 commands and 319,601 simulator resets in 522 requests, seven of which failed. Every attempt stayed within its ceiling. The [archive tables](../tables/x24_discovery.csv) now span 118 sessions from the full campaign. The second paired Spin panel completed all 1,664 blocks, for two of the intended five comparisons. No scaling outcomes have been inspected.
