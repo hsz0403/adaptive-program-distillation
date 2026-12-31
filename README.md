@@ -1,6 +1,7 @@
 # What Survives Program Distillation?
 
 **Current study**  [Adaptive heuristic learning](reports/adaptive_hl.md)  ·  [Paired evidence](STATUS.md)
+
 ### Measuring adaptation and cross-task transfer in executable robot policies
 
 **[From-scratch heuristic learning](reports/from_scratch_hl.md)**

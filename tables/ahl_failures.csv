@@ -19,3 +19,13 @@ pilot,Tongs,si,1,1,1,1
 pilot,Tongs,si,2,2,2,2
 pilot,Tongs,si,5,5,5,5
 pilot,Tongs,si,10,10,10,10
+full,Spin,adaptive,0,0,0,0
+full,Spin,adaptive,1,0.040625,0,0.13125
+full,Spin,adaptive,2,0.065625,0,0.215625
+full,Spin,adaptive,5,0.171875,0,0.54375
+full,Spin,adaptive,10,0.346875,0,1.078125
+full,Spin,si,0,0,0,0
+full,Spin,si,1,1,1,1
+full,Spin,si,2,2,2,2
+full,Spin,si,5,5,5,5
+full,Spin,si,10,10,10,10
