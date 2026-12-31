@@ -288,6 +288,14 @@ The [discovery ledger](tables/x24_discovery.csv) now has 189 finished sessions, 
 
 The main development screen used 5,472 commands, of which 3,168 recorded or checked nominal calibration and 2,304 sampled shifted devices. A separate driver repeated 3,360 commands across 105 launches. Response estimation and verification together used 51.37 measured CPU seconds and 63 allocated core seconds. The 221,184 noise-perturbed vectors are recomputations on measured data. They consumed no additional simulator jobs. No new paid calls or GPU usage.
 
+### Independent Spin deadline evaluation
+
+Sixty five-minute search opportunities gave 17,302.06 observed session seconds, 1,295 simulator requests including 12 unsuccessful ones, 822,487 resets and 114,491,132 metered actions. The 270 structural and 75 numerical submissions classify saved versions, not all attempts at revision. All sixty filed eligible final programs within the command limit. Model inference expense and token counts remain unknown. The A4 discovery cost is inherited. These searches were reported previously and are counted only once.
+
+The independent study after development selection used 85,592.19 CPU seconds and 89,888 allocated core-seconds across simulation and four review jobs. The main job occupied 24 cores for 3,738 seconds. Of 7,675,392 assigned episodes, 6,472,792 executed and 1,202,600 reused identical deterministic trajectories. Simulation took 1,948,944,000 commands plus 35,978,400 commands for 119,928 independent cache-free repeats. The audit checked 15,616 blocks with no exceptions. A separate reconstruction recalculated the primary scores from 7,680 raw short-job blocks. No additional paid services or GPUs.
+
+Across the ten short-contract programs per role at 100 actions, median file sizes including inherited code were 1,948.5, 4,547 and 1,587 bytes for standalone, modular and fixed. Median peak record sizes were 24, 32 and 0 numeric bytes. Medians of program-average action times were 1.69, 60.84 and 1.30 microseconds. Differences in implementation and wrapper calls are included. These measurements cannot price model reasoning or guarantee real-time operation. [All program outcomes and costs](tables/x24_horizon_programs.csv)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

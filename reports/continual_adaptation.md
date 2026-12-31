@@ -1258,3 +1258,38 @@ All four groups scored worse on return than with the first warm record. The modu
 The new data support a distinction between influence of earlier history and useful handling of a change. A credible next question is whether the program can select the right saved record without being told which device has returned. In deployments where a switch is announced, should a reset or an externally addressed memory bank be the main baseline?
 
 [Primary family](../tables/x24_replica_tests.csv) · [Per-discovery comparisons](../tables/x24_replica_blocks.csv) · [Work and record components](../tables/x24_replica_components.csv) · [All programs](../tables/x24_replica_paths.csv) · [Additional controls](../tables/x24_replica_alternatives.csv) · [Resource accounting](../COSTS.md)
+
+## How many past jobs does a short deadline reward?
+
+A controller that benefits from updating after the first job might need a long history, or it might just need a recent estimate. We asked agents to optimize useful work over a sequence of short tasks on changing Finger Spin devices. Each job starts from rest. A rewarded action turns the spinner in the specified direction at the benchmark speed. Work is the fraction of rewarded actions, counting every action from the first job. A miss is a job with less than 20% useful work.
+
+### Assignment and uncertainty
+
+We evaluated the complete roster of 60 independent five-minute discoveries, organized as ten matched search blocks. Each block crossed two stated job lengths with three independent sessions per length. One agent wrote a full adaptive program from scratch, one received the frozen A4 motor and could add a module, and one wrote fixed feedback from scratch. All had a two-million-command allowance. Shorter jobs could expose more starts within that allowance. Every final file qualified. Frozen sources, development selection and a public sample commitment preceded all 128 new test devices. No evaluator feedback went to a solver. Fresh contexts and sandboxed runtime workers reduce exposure, with account-level file-tool isolation still dependent on instruction compliance.
+
+Every program ran at both lengths on the same 64 exchange pairs. Each device contributes two 50-job sequences weighted equally. In one, angle offsets drift smoothly. In the other, offsets and motor strength switch at two hidden times, returning to their original setting. Both have independent .008 radian restart scatter and .004 radian reading noise. The 100-action discovery and deployment condition is primary. The interaction asks how much the gain over reset changes when the solver is told to optimize for the short deadline instead of 500 actions.
+
+![Continuous updating, interventions and discovery horizon](../figures/x24_horizon.png)
+
+| Continuous updating minus comparator, percentage points | From scratch | With A4 |
+|---|---:|---:|
+| Reset each job | +5.11 [2.23, 8.07] | +1.99 [0.99, 3.21] |
+| Freeze after job 1 | +6.64 [3.04, 9.89] | +1.56 [0.46, 2.89] |
+| Exchange records with a paired device | +17.43 [7.89, 25.69] | +3.29 [1.34, 5.88] |
+| Independent fixed feedback | +8.96 [−0.58, 18.20] | +16.24 [8.05, 25.00] |
+| Clear before each group of five jobs | −0.35 [−1.93, 0.34] | +0.14 [−0.49, 0.63] |
+| Discovery deadline interaction | +0.73 [−5.83, 7.74] | +0.39 [−4.48, 5.84] |
+
+These 12 intervals have 99.5833% individual coverage for a 5% family error rate, using 50,000 joint resamples of whole six-program discovery blocks and paired devices. Each positive decision required more than one point of gain with a lower endpoint above zero. The seven passing comparisons also had Holm-adjusted two-sided sign probabilities .02344 over the 1,024 whole-block sign patterns. That check assumes exchange symmetry. The other five decisions all failed both checks. Treat temporal and model sharing across agents as limitations on independence.
+
+### What the primary comparisons establish
+
+Continuous work averaged .4254 from scratch, .4983 with A4 and .3359 with fixed feedback. The historical A4 alone scored .1272, sequential classical calibration on A4 .2669 and correction using true parameters .3755. The latter corrects a specific disturbance and provides no optimum for this objective. The four planned controls support a short-horizon deployment advantage for modules. The measured 16.24-point margin over independently synthesized fixed feedback includes the inherited motor advantage. Resetting each module while preserving its motor leaves the more specific 1.99-point contribution. The same from-scratch comparison with fixed feedback was inconclusive. Its discovery-block differences fell from +13.38 points in the first five to +4.54 in the next five. Eight of ten comparisons favored the adaptive program. The conditional interval over devices alone, +8.63 to +9.30, misses that source of uncertainty.
+
+All ten standalone gains over reset and the first record were positive. One module did worse with updating than with the first record. Averaged across each roster, 4/128 devices lost work to continued updating versus reset with A4 and 5/128 lost versus the first record. No standalone device mean lost on either comparison. The mean number of missed jobs per 50 fell from 14.88 with the first record to 9.16 with updating from scratch and from 7.39 to 6.60 with A4.
+
+Neither group showed a clear work benefit from retaining history across every five-job boundary. A diagnostic supplying only the record made on the immediately preceding job **run cold on a parallel trajectory** exceeded full history by 1.76 points [0.86, 2.98] from scratch. All ten standalone search blocks had this sign. The analogous module difference was +0.10 [−0.27, 0.60]. These are secondary pointwise 95% intervals. The diagnostic costs an extra trajectory. It cannot be silently credited as a single-robot strategy. Periodic clearing is executable and still permits adaptation within each group. The depth of history required remains open.
+
+For review, should claims of continued learning require an advantage over a resource-matched recent-record strategy? A target for falsification is whether a device change makes the uninterrupted record worse than a stale short history, or whether old information degrades performance even during smooth drift. We preserve the closed transfer decisions.
+
+[Primary tests and conditional intervals](../tables/x24_horizon_primary.csv) · [All discovery blocks](../tables/x24_horizon_paired.csv) · [Work and misses](../tables/x24_horizon_arms.csv) · [Secondary differences](../tables/x24_horizon_effects.csv) · [Full roster](../tables/x24_horizon_programs.csv) · [Fresh readouts](../tables/x24_horizon_fresh.csv) · [Drift and switches](../tables/x24_horizon_laws.csv) · [Recovery](../tables/x24_horizon_changes.csv) · [Costs](../COSTS.md)

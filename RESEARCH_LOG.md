@@ -270,6 +270,10 @@ Reconstructed the record intervention, the complete common-device trajectories a
 
 A nominal-response screen passed on both heterogeneous sign laws pooled across 24 fresh development devices. We repeated the nominal and designated shifted trajectories through a separate driver, verified every estimate using an independent least-squares calculation and rebuilt all 366 aggregate rows. The predeclared next control comparison includes the first and eighth commands.
 
+### December 31, 19:52 UTC | Independent deadline study
+
+Opened the 128-device study only after the full replay and inference checks. Seven of twelve comparisons passed. Updating helped against a frozen first record and against reset in both adaptive roles. No gain over clearing every five jobs met the rule. Discovery variation changed the conclusion against fixed feedback. [Full results](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

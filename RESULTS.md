@@ -2,6 +2,8 @@
 
 ## Current findings
 
+**Short histories improved work on changing devices.** In 60 independent five-minute Spin searches and 128 unseen devices, updating beat freezing after job one by 6.64 points from scratch and 1.56 with a motor. Neither role clearly beat clearing every five jobs. Only the modules cleared all four comparison thresholds including independently synthesized fixed feedback. [Primary results](reports/continual_adaptation.md) · [Program selection](reports/hl_scaling.md) · [Figure](figures/x24_horizon.png)
+
 **The first measured motion already carried calibration information.** On 24 new development devices the classical response estimate had 0.076 milliradian RMS error after one action. Adding 5 milliradians of measurement noise raised it to 16.755. The setup assumes highly repeatable motion and a known disturbance channel. [Identification experiment](reports/modular_adaptation.md) · [Figure](figures/x24_transient.png)
 
 **Numerical search erased useful calibration in one failure case.** On 64 fresh development devices, giving the final Spin controller its earlier record restored 65.13 points [57.46, 72.45]. Both readers issued identical actions on every same-record comparison. Changing only the device in the original numerical contests erased the average advantage of the selected changes. [Three mechanism tests](reports/hl_scaling.md) · [Search paths](figures/x24_numerical_path.png)

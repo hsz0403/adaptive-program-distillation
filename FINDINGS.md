@@ -254,6 +254,10 @@ AM81 had 406 favorable and 387 adverse revisions on an independent common panel,
 
 In a repeatable simulation the hand need not settle for a measured response to be informative. A [classical local model](reports/modular_adaptation.md) recovered the tested offsets from the first measurement with less than 0.1 milliradian error. Early measurements amplified noise. This establishes identification under a specific disturbance law. The value of this information to the task requires a separate control experiment.
 
+### Recency and history
+
+**Short histories improved work on changing devices.** In 60 independent five-minute Spin searches and 128 unseen devices, updating beat freezing after job one by 6.64 points from scratch and 1.56 with a motor. Neither role clearly beat clearing every five jobs. Only the modules cleared all four comparison thresholds including independently synthesized fixed feedback. [Primary results](reports/continual_adaptation.md) · [Program selection](reports/hl_scaling.md) · [Figure](figures/x24_horizon.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

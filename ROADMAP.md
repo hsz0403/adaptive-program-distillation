@@ -225,6 +225,10 @@ Quantify the effect of independent time and simulator offers under the predeclar
 
 On a fresh development panel, compare early response correction with the same wait and no correction, truth after the same prefix, diagonal correction, an earlier record and noise. A follow-up requires at least .65 completion and a .20 advantage over waiting on one of two durations. A high identification score alone cannot trigger independent confirmation.
 
+### Resolve why recent experience is enough
+
+Check whether a short history suffices in a stationary environment with recurring poses. Keep measurement of long-term improvement separate from a controller's ability to replace an obsolete calibration. In parallel, measure the sensitivity of the tongs response estimator to hidden variation in the strength of finger servos.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

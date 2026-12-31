@@ -811,3 +811,24 @@ Each step received one matched replacement set. These are conditional descriptiv
 [Crossed comparisons](../tables/x24_match_comparison.csv) · [Replacement effects](../tables/x24_match_factors.csv) · [Record and command changes](../tables/x24_match_mechanism.csv)
 
 [Resource accounting](../COSTS.md)
+
+## Does the best development choice owe its performance to memory?
+
+The independent [short-deadline study](continual_adaptation.md) tested all 60 assignments from ten development banks on 128 new devices. Work is the share of useful actions over 50 paid Spin jobs, with smooth drift and abrupt return sequences weighted equally. All programs were designed within five minutes, with two cores and two million allowed commands. A module receives an additional inherited motor. The 100-action deadline changes which behaviors pay off.
+
+| Discovery job length | Deployment length | Standalone mean | With A4 mean | Fixed mean |
+|---:|---:|---:|---:|---:|
+| 100 | 100 | .4254 | .4983 | .3359 |
+| 500 | 100 | .3490 | .4235 | .3248 |
+| 100 | 500 | .5998 | .8550 | .5511 |
+| 500 | 500 | .7705 | .8555 | .7802 |
+
+Assignments tailored to 100 actions achieved higher mean work on short deployments. However, the gain **over each program's own reset** changed by just +0.73 points [−5.83, 7.74] from scratch and +0.39 [−4.48, 5.84] with A4. These are two of twelve primary comparisons using jointly resampled discovery blocks and physical pairs, with a 5% family error rate. The short objective may aid quick motor control even when its effect on the value of memory is uncertain. When deployed for 500 steps, standalone short specialists scored .5998 with updating versus .6539 after reset. A stronger short-deadline mean is insufficient to recommend the same program for longer deployments.
+
+### Choosing one program changes the comparison
+
+Before receiving independent outcomes we selected one of the ten programs in each cell for the specified horizon on 16 separate development devices. On short delivery, the two short-contract choices reached .6021 (AS44) and .6015 (AM45). Their own resets reached .5976 and .5897, leaving gains of just .45 and 1.18 points. The fixed choice AR42 reached .4636. The winning standalone file was already effective without a persistent record. A single selected file does not estimate the expected gain from repeating the selection procedure. In particular, each single-file comparison conditions on ten discovery attempts and all ranking work.
+
+[All precommitted choices including each temporal batch](../tables/x24_horizon_selected.csv) · [Roster and runtime](../tables/x24_horizon_programs.csv) · [Primary uncertainty](../tables/x24_horizon_primary.csv) · [Costs](../COSTS.md)
+
+For scientific review, should the paper target the average available discovery, the result of paying for ten and choosing on held-out development starts, or both? Their memory contributions differ even when both show useful overall capability.

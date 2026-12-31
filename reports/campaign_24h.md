@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**Short histories improved work on changing devices.** In 60 independent five-minute Spin searches and 128 unseen devices, updating beat freezing after job one by 6.64 points from scratch and 1.56 with a motor. Neither role clearly beat clearing every five jobs. Only the modules cleared all four comparison thresholds including independently synthesized fixed feedback. [Primary results](continual_adaptation.md) · [Program selection](hl_scaling.md) · [Figure](../figures/x24_horizon.png)
+
 ### Measuring information before the first grasp
 
 An [independent development screen](modular_adaptation.md) isolated error caused by treating a transient as a permanent tracking discrepancy. A control study is measuring whether this difference survives the physical task.
