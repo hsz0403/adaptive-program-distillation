@@ -8,6 +8,8 @@
 
 **Pilot Spin** (1 × 4). Correct memory scored 0.742 after ten episodes. Gains over reset, swapped and robust were 0.055 [0.043, 0.066], 0.710 [0.604, 0.817], 0.055 [0.043, 0.066], respectively.
 
+**Discovery complete.** Five independent Codex sessions per task produced ten adaptive and ten robust programs. Both device banks were drawn after the respective program locks. [Discovery costs](tables/ahl_discovery.csv).
+
 
 ## [From-scratch heuristic learning](reports/from_scratch_hl.md)
 

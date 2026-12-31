@@ -8,6 +8,19 @@
 
 **Pilot Spin** (1 × 4). Correct memory scored 0.742 after ten episodes. Gains over reset, swapped and robust were 0.055 [0.043, 0.066], 0.710 [0.604, 0.817], 0.055 [0.043, 0.066], respectively.
 
+**Discovery complete.** Five independent Codex sessions per task produced ten adaptive and ten robust programs. Both device banks were drawn after the respective program locks. [Discovery costs](tables/ahl_discovery.csv).
+
+## Current sequence through 8 January 2027
+
+- **30–31 December.** Keep the 17 nominal programs and earlier calibration experiments closed. Finish the two matched, observation-only device tests. Report every discovered pair, failures, classical alternatives and replay checks.
+- **1–3 January.** Run zero-shot transfer only on sources meeting the two predeclared memory criteria. Otherwise document the failure of the gate. Check whether matching helps beyond useful within-episode control and whether later episodes add value.
+- **4–6 January.** Audit memory accounting, simulator parity, source sensitivity and costs. Keep the pen reproduction secondary. Frame limitations around large simulated offsets, shared generator family and the small number of independent discoveries.
+- **7–8 January.** Finish the private manuscript and reconcile tables with the frozen archives. Claims about economic benefit require performance comparability and a defensible inference cost.
+
+### Earlier research schedule
+
+The historical timeline below records the original priorities. The sequence above governs the current study.
+
 
 [Advisor briefing](STATUS.md) · [Initial results](RESULTS.md) · [Scientific review](FINDINGS.md)
 

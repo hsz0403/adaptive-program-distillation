@@ -74,7 +74,7 @@ The follow-up has 5 closed CPU jobs, 1,171.5 CPU seconds, 3,108 allocated core s
 |---|---:|---:|---:|---:|---:|
 | screen | 4 | 0 | 833.542 | 1112 | 62 |
 | infrastructure | 6 | 0 | 663.585 | 1057 | 283 |
-| discovery | 3 | 0 | 2166.284 | 12556 | 1151 |
+| discovery | 4 | 0 | 2239.839 | 14988 | 1455 |
 | pilot | 2 | 0 | 393.887 | 668 | 167 |
 
 Completed batch jobs only. Parallel jobs overlap. Discovery includes the simulator workers for both programs. Evaluation includes support, readouts and controls. GPU allocation and extra purchases were zero. Codex inference time, price and token counts are unavailable. Failures are physical outcomes with no assumed dollar penalty. There is no like-for-like break-even estimate.
