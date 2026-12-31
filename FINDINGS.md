@@ -108,6 +108,10 @@ Controllers at the same replacement risk could exchange a binary clearance decis
 
 The point estimate favors resetting once each additional miss costs more than .72 productive jobs in the wide mixture or .11 in the interior mixture. Confidence in a monetary recommendation would require actual failure charges, deployment frequencies and measured acquisition prices. [Sensitivity figure](figures/x24_penalty.png)
 
+### Choosing a single controller may change the comparison
+
+All 20,000 development resamples selected the same fixed controller and module when ranking by useful work. The winning standalone program changed in about a third of resamples. These are conditional on the five existing discoveries per role. [Protocol](reports/economic_analysis.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -96,6 +96,10 @@ Check additional failure charges and the value of reconsidering a decision midst
 
 Protocol fingerprint `f68d9d5dd1c7f688` was fixed before the new ranking bank. Compare five existing searches within each of standalone, module and fixed roles. Their original budgets were five minutes, two CPU cores and two million commands each. Monitor design and inherited control are additional costs. Rank exclusively on 16 fresh development pairs with the widest risk mixture. Rank by work, and separately by work with one extra full-job penalty per miss. Lock each winner before fresh evaluation at three risk mixtures. Every candidate remains in the report. Comparing the selected controller from each adaptive group with selected fixed feedback gives twelve comparisons. Require the entire Bonferroni interval above +1 or below −1 point to support a practical difference. Include uncertainty from development re-ranking separately. This is a test of new settings for a known group of programs.
 
+### New comparison after development selection
+
+The candidate order and evaluation procedure were sealed at fingerprint `817596cb2e2dc5a5`. Draw only after the public commitment. Evaluate the selected winners, every original candidate and every subset size. Keep 12 planned contrasts distinct from descriptive subset averages.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

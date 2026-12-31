@@ -110,6 +110,10 @@ The test used 292,426,100 commands on fresh histories. Pilot and test together u
 
 The secondary utility analysis used 16.7 CPU seconds and 43 allocated core-seconds without new simulation. The repeated-decision screen including the failed launch and pilot used 194.6 CPU seconds, 330 allocated core-seconds and 1,872,000 new commands. Neither used a GPU or paid API. [Scenarios](reports/economic_analysis.md)
 
+### Cost of ranking before deployment
+
+Each role ranked five candidates on a new development bank. Each candidate used 268,800 commands. Including independent cold controls, a software pilot and verification, this cost 7,560,000 commands, 298.1 CPU seconds and 391 allocated core-seconds. These figures exclude the earlier five-minute coding searches and shared motor development. No paid API or GPU. [Procedure](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

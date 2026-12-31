@@ -110,6 +110,10 @@ On 128 fresh pairs, the short-job monitor gained 1.42 points [1.13, 1.70] over r
 
 In the wide mixture, using a donor decision at an unrelated rate lost 1.65 points vs reset. Matching the replacement rate added 2.99. The recipient's own decision added another .08. A separate development test of clearing after slow motion and trying again did not pass. [Decomposition](tables/x24_allocation.csv) · [Negative result](reports/continual_adaptation.md)
 
+### Ranking before deployment
+
+The highest development work was .4230 for standalone adaptation, .4354 for a module and .5023 for robust fixed control. These are development numbers on a separate bank. The comparison on 128 fresh pairs is locked. [Full ranking](tables/x24_ranking.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

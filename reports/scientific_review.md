@@ -185,3 +185,7 @@ Two limitations could overturn a deployment recommendation. Reset avoided .42 mi
 ### A useful distinction for the paper
 
 At the same average turnover as the deployment mixture, a random decision to remember lost work. The positive term was associated mainly with differences in turnover rates between histories. An additional locally informed decision had little value within a rate. These observations support a diagnostic contribution. They do not show discovery of a general solution to continuous learning. A separate cost-sensitive attempt to repeat the decision did not outperform an irrevocable choice reliably. We recommend preserving the missed-deadline analysis alongside all work gains. [Scenarios](economic_analysis.md)
+
+### Which comparison estimates a deployment decision?
+
+A comparison of average programs estimates the output of one random search within an observed roster. With multiple attempts available, a user can rank candidates on a separate development bank. The ranking was more stable in fixed control than standalone adaptation. Its performance is unknown until the fresh comparison finishes. Discovery costs, ranking costs and the additional engineering of the monitor will remain separate.

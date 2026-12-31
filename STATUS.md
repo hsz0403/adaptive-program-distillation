@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Can development ranking identify a strong fixed controller?** Five candidates per group ran on a fresh development bank. The best fixed candidate scored .5023. Winners and tests are locked before new evaluation. Twelve extended discovery trajectories are now archived. [Ranking procedure](reports/economic_analysis.md) · [All candidates](tables/x24_ranking.csv) · [Discovery timing](reports/hl_scaling.md)
+
 **Paying for misses can change which program to deploy.** The apparent advantage over reset vanished at an estimated .72 productive jobs per extra miss in the widest mixture. Repeatedly reconsidering the decision failed both development criteria. We are testing whether ranking each group's candidates on fresh development data identifies a stronger fixed alternative. [Failure costs](reports/economic_analysis.md) · [Negative result](reports/continual_adaptation.md) · [Next comparison](ROADMAP.md)
 
 **Independent result on 128 new pairs.** With 40% mean replacement risk, using early calibration agreement gained 1.42 points over resetting in a highly varied population and lost 2.03 when everyone faced the same risk. A decision borrowed at the same risk met equivalence. Exchanging numerical records cost 8.55 points. The engineered monitor missed more jobs, and its advantage over reset remains uncertain across independent discoveries. [Ten tests](tables/x24_regime_tests.csv) · [Figure](figures/x24_regime.png) · [Explanation and controls](reports/continual_adaptation.md)

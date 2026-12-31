@@ -207,3 +207,20 @@ For 21 jobs, let W be observed work fraction and F the number of jobs earning fe
 The estimated crossing with clearing was .72 jobs per miss for the wide mixture and .11 for the interior mixture. Under uniform risk the point estimates favored clearing at all nonnegative prices. At one job per miss, the wide difference was −.56 [−1.14, +.02] points. The point estimates for the crossings are sensitive to discovery, and extra fees, labor, hardware wear and acquisition costs are absent. A dollar break-even claim is unsupported. Among the tested portfolio averages the highest net score switched from monitoring to clearing. The strongest individual fixed candidate could change this decision.
 
 Analysis including the pilot cost 16.7 CPU seconds and 43 allocated core-seconds. No further simulator, GPU or paid API calls. [Contributions](../tables/x24_allocation.csv) · [Program contributions](../tables/x24_allocation_programs.csv) · [All utility scenarios](../tables/x24_penalty.csv) · [Crossings](../tables/x24_penalty_pairs.csv)
+
+## Five ordinary searches versus one strong incumbent
+
+On separate development histories, we compared five frozen programs from each role. Each original search had five minutes on two CPU cores and up to two million commands. An extra engineer-designed decision rule on the adaptive programs and a historical motor for the modules carry additional development cost. All searches remain in the evidence. We chose one candidate per role by work and separately by work minus the cost of one additional productive job per miss. Matched ranking used 268,800 commands per candidate. The pilot was excluded.
+
+| Ranking objective | Standalone | Module | Robust fixed |
+|---|---:|---:|---:|
+| Work | .4230 | .4354 | .5023 |
+| Value with an extra job lost per miss | .3107 | .2431 | .3587 |
+
+The independent rank reconstruction checked 800,040 pairwise ordering conditions. For work the winning standalone program was selected in 66.3% of 20,000 whole-block resamples. The same fixed program and the same module won all 20,000 times, for both objectives. These are rankings on 16 new pairs. No program was selected using an old test score. The motivation for running this follow-up did come from an unusually high individual score on the preceding study.
+
+The twelve primary contrasts compare each adaptive winner with the fixed winner at each cost and in each of the three fresh risk populations. The selected program stays the same across all three. We chose 128 pairs before evaluation. Planning half-widths derived from wide-mixture development variation range from .55 to 1.59 points. A 95% family uses a two-sided 99.5833% interval for each contrast. The entire adjusted interval must exceed +1 or lie below −1 point before assigning a practically meaningful advantage. Also report the effect of resampling the development histories and repeating selection within the roster.
+
+This study cannot infer the value of independently generating a new set of five. To describe what happens with fewer of these candidates, we average the development winner's test performance over all equally sized subsets. Reusing the same five programs introduces dependence. None of these subsets counts as an independent discovery.
+
+The selection and analysis fingerprint is `817596cb2e2dc5a5`. The two-pair software pilot used the four ranking rates. Its role was to test scoring and calculations, including remapping existing columns to exercise all evaluation shapes. It supplies no evidence about the new conditions. Independent recomputation covered 960,000 bootstrap comparisons and 930 subset contributions. The pilot and ranking, with all checks and both cold controls, used 7,560,000 commands, 298.1 CPU seconds and 391 allocated core-seconds, without a GPU or paid API. [Every candidate](../tables/x24_ranking.csv) · [Sample size planning](../tables/x24_ranking_size.csv)

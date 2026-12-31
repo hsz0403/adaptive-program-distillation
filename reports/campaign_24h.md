@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 12:08 UTC.** Published the new development ranking and committed to testing its winners on 128 new pairs. Twelve extended trajectories are archived and three are running. No scaling performance has been opened for the pending groups. [Ranking](economic_analysis.md) · [Discovery progress](hl_scaling.md)
+
 **December 31, 12:02 UTC.** Separated the work gained by matching turnover risk from the cost of retaining a record at random. A repeated decision did not meet the criteria for independent testing. Fresh candidate ranking is underway. [Utility](economic_analysis.md) · [Control study](continual_adaptation.md)
 
 **December 31, 11:56 UTC.** Matched-risk decisions transferred between independent histories. Incorrect numerical calibration hurt. Gains over reset changed sign between populations with equal mean turnover, and even the favorable setting incurred more missed deadlines. The predeclared analysis and independent review both passed. [Evidence and alternative explanations](continual_adaptation.md) · [Relevant literature](literature_review.md)
