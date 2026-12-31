@@ -705,3 +705,27 @@ Each entry is a count out of 20. For positive offsets the old command gave 20, 0
 The physical response during a pause can account for a large apparent cost of waiting. This is a supervisor-designed control on a single discovery. It makes no claim about autonomous discovery of a sensor monitor, real hardware tolerances or safety. Does a fixed delay also suffice when duplicate packets are hard to recognize? That question motivates testing sensor jitter and interruption length independently. The separate multi-program test remains unchanged.
 
 The 960 comparisons and 40 supports used 378,142 commands. The first independent check compared a rounded millimetre value to its raw value at excess precision. It stopped. A second check matched the export precision without changing measurements and verified 96 archived trajectories, 48 pauses, 80 paired effects and 480 throughput cells. Including the failed check, the study used 1,066.2 CPU seconds, zero GPU seconds and no paid API. Inference cost is unknown. [All cells](../tables/x24_pose_trials.csv) · [Paired effects](../tables/x24_pose_effects.csv) · [Costs](economic_analysis.md)
+
+## Does a tiny amount of jitter eliminate the no-support option?
+
+The wrist hold in X109 relied on recognizing an unchanged reading. X110 tested whether the pause still works when a stale reading differs by a small amount from one tick to the next. We expected the exact check to fail. A fixed startup delay provides a test of whether detection is even required. These are supervisor interventions on the same frozen standalone program and new development layouts. The independent multi-program evaluation remains sealed.
+
+**Setup.** We drew 16 independent layout blocks. Within each block the positive and negative offset magnitudes matched, uniform from .08 to .15 radians. The missing-update count was drawn uniformly from 12 through 24, with a mean of 19 in this sample. We added independent Gaussian error with standard deviation .001 radian per finger channel. In one condition the buffer repeats a noisy packet. In the other it repeats the underlying measurement and the output has fresh jitter each tick. The latter is a synthetic stress condition. We also ran fresh sensing with the same nominal noise. No method observes a fault flag or outage length. Retained and opposite-sign records come from a 350-command healthy support. Waiting is charged inside the 1,000-command task deadline. The opposite sign is a deliberately severe mismatch on the same layout.
+
+![A fixed wait succeeds even with jitter](../figures/x24_jitter.png)
+
+| Response at negative offsets | Fresh | Noise before buffering | Noise after buffering | Mean commands with output jitter |
+|---|---:|---:|---:|---:|
+| Cold | 16 | 2 | 1 | 953.25 |
+| Retained record | 16 | 16 | 16 | 253.00 |
+| Opposite sign | 16 | 4 | 3 | 857.25 |
+| Hold wrist on repeated data | 16 | 16 | 1 | 953.25 |
+| Wait for any change | 16 | 16 | 3 | 857.44 |
+| Wait 25 commands | 16 | 16 | 16 | 278.00 |
+| Wait for a larger change | 16 | 16 | 16 | 273.06 |
+
+Counts give valid full task successes out of 16. In the final row we specified a change tolerance before sampling and capped the wait at 25 commands. Success is measured on a fresh start. The last column excludes support. All methods reached 16/16 on fresh readings. On positive offsets, only the opposite-sign record missed jobs under interruption, with 10/16 in each condition. With output jitter this donor harmed six jobs and improved none over cold, −.375 [−.625, −.125]. Consequently the correct versus opposite difference can entirely reflect a harmful donor even when a cold start needs no help.
+
+**Mechanism and uncertainty.** On negative offsets with output jitter, the wrist hold never triggered. Its command streams matched cold execution in every case. Four jobs achieved one pinch, three reached the third pinch, and only one satisfied the full task. Retention and the two more conservative waits each rescued 15 jobs over cold, +.938 [.813, 1.000], with zero reverse losses. The tolerance wait cost 20.06 [18.19, 21.81] more commands per job than retention and saved 4.94 [3.13, 6.81] against the fixed delay. Intervals are pointwise paired 95% resampling intervals over the 16 layouts with 50,000 draws. A perfect sample cannot establish equivalence. The fixed delay assumes a known bound and incurs 25 ticks even on fresh input.
+
+**Audit and limits.** The 672 readouts and 32 supports used 256,144 commands, all valid. An independent measurement check reconstructed the first 36 ticks of each readout from physical observations and the noise stream. The position intervention matched the cold action sequence on all 64 intact or output-jitter readouts across both signs. The simulation and check used 828.1 CPU seconds and 955 reserved core seconds. Zero GPU time or paid API use. Earlier model inference is unpriced. These synthetic faults say little about a physical hand's failure rate. Should future benchmarks also vary onset after motion begins, and would a real controller observe sensor timestamps? We will examine the already locked multi-discovery test before extending these interventions. [All cells](../tables/x24_jitter_cells.csv) · [Paired effects](../tables/x24_jitter_effects.csv) · [By sampled duration](../tables/x24_jitter_lengths.csv)

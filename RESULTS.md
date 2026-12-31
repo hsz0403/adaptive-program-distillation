@@ -172,6 +172,8 @@ In 24 paired layouts at 11 tongs actuator offsets, retaining memory rescued 56/7
 
 **X109.** Equal 18-tick pauses yielded 0/20 and 20/20 tongs successes on 20 negative-offset layouts. Holding sensed wrist position rescued 16 over cold and matched the observed retained success count. [All interventions](reports/modular_adaptation.md) · [Figure](figures/x24_pose.png)
 
+**X110.** Jitter after buffering changed success of a wrist hold triggered by identical packets from 16/16 to 1/16 at negative offsets. Waiting a fixed 25 commands preserved 16/16. Opposite-sign memories harmed six positive-offset cases with no recovery above cold. [Paired results](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

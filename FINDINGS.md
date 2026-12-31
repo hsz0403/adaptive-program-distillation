@@ -170,6 +170,8 @@ The value of prior calibration depends on the response available at startup. A t
 
 A suspended decision process can leave the wrist in motion. Holding its observed position changed mean descent from 362.0 to 6.8 mm during the same wait. A [no-support control](reports/modular_adaptation.md) recovered all 20 longer negative-offset jobs on this exploratory sample.
 
+A prior record outperformed cold by 15 of 16 under output jitter on the negative side of a paired tongs study. On the positive side all cold jobs succeeded and a mismatched record damaged six. At both signs a fixed delay sufficed within the tested fault envelope. [Figure](figures/x24_jitter.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

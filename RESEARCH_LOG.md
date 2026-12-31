@@ -182,6 +182,8 @@ Reconciled all 18,263 numerical trials on four development search branches, incl
 
 **December 31, 14:44 UTC.** X109 closed with all 1,000 episodes valid. A reporting-precision mismatch stopped the first audit. The corrected verifier matched 96 archived traces without a rerun. The large waiting loss depended on how the wrist was held.
 
+**December 31, 14:49 UTC.** X110 verified all 672 readout prefixes and isolated a failure of exact repeat detection. A separate synthetic check identified the inferential limit of a smaller resource study. [Timing](reports/modular_adaptation.md) · [Search design](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -2,21 +2,11 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
-**A no-support alternative succeeded on all 20 longer interruptions.** With negative actuator offsets the wrist descended 362 mm during a pause that repeated the last command. Holding the observed wrist position cut descent to 7 mm and recovered all 20 jobs. Retention saved 17.3 commands per job after a 350-command support. This exploratory result concerns one tongs program. [Figure](figures/x24_pose.png) · [Results and limitations](reports/modular_adaptation.md) · [Throughput](reports/economic_analysis.md)
+**A simple delay matched the retained program’s success count on one tongs controller.** With startup readings held and fresh jitter added, a cold start achieved 1/16 at negative offsets. A prior record, a 25-tick delay and a tolerance-based wait each gave 16/16. The first used an additional 350-command support. These are development results. [Figure](figures/x24_jitter.png) · [Outages and physical motion](reports/modular_adaptation.md) · [When does a support pay?](reports/economic_analysis.md)
 
-**Two new controls.** At negative offsets, waiting one tick gave 24/24 under a short interruption. A targeted wait dropped to 17/24 under a longer one, versus 24/24 with retention. A numerical search also lost 20 valid successes through an action-limit change. [Wait comparison](figures/x24_packet_wait.png) · [Physical versus valid success](figures/x24_limits.png) · [Costs](reports/economic_analysis.md)
+**What changed.** Exact repeat detection failed under jitter. At positive offsets a wrong-device record harmed six jobs that cold control completed. A separate [numerical failure](figures/x24_limits.png) arose from an invalid action limit. [Earlier progress](reports/campaign_24h.md) · [Related work](reports/literature_review.md)
 
-**One stale reading mattered in a single tongs controller.** On 24 matched layouts, retained memory rescued 56/72 trials at large negative actuator offsets and 0/72 at the same positive magnitudes. Restoring one reading reproduced all 264 intact command sequences. A separate test asks whether waiting can replace a saved record. [Mechanism](reports/modular_adaptation.md) · [Figure](figures/x24_packet_sign.png)
-
-**Earlier tongs pilot.** A startup memory advantage did not repeat on six new devices. The standalone achieved 12/12 with and without retention, then 7/12 under continuous lag in both conditions. A test across eight other adaptive discoveries is committed. [Protocol](reports/modular_adaptation.md) · [Figure](figures/x24_packet_dev.png)
-
-**Return analysis at 13:50 UTC.** Missing practice on the original actuator explains much of the apparent return loss. In a replay of 128 development histories, keeping intervening experience versus resuming the earlier record changed work by −0.09 points [−0.51, +0.33]. Missing practice at the original setting cost 0.61 points [0.22, 1.02]. [Decomposition and numerical audit](reports/continual_adaptation.md) · [Figure](figures/x24_rewind.png)
-
-**Scope of the result.** Researchers added this learning rule to one independently discovered feedback motor. The robot could measure the objective from its velocity sensor. Earlier [source attribution](figures/x24_property.png) fell below the [Turn threshold](reports/transfer_followup.md). [Choice of motor](reports/economic_analysis.md) · [Role of offline information](figures/x24_offline.png)
-
-**New at 13:58 UTC.** A [numerical search audit](reports/hl_scaling.md) found nearly equal simulator budgets supported 708 and 1,170 tongs proposals. Early completion and invalid actions affect the opportunities to improve. [Figure](figures/x24_search_use.png)
-
-**Active at 14:44 UTC.** Eighteen long searches have produced 90 selections. Two more searches and the first long fixed comparison are running. Four Spin panels and three tongs panels have completed under mask. The [first job after a return](reports/continual_adaptation.md) showed no clear loss relative to restoring the old record. [Related work](reports/literature_review.md) The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC on December 31. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Unresolved questions](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**Active at 14:49 UTC.** Eighteen hour-budget searches provided 90 archived selections. Two additional adaptive agents and one fixed-control agent are working. Four Spin panels and three tongs panels have finished under mask. A prospective outage comparison is waiting for the final eligible tongs discovery. The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
 ### Evidence by research question
 

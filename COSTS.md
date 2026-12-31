@@ -182,6 +182,8 @@ A tongs waiting study used 624,951 commands and 3,944.0 CPU seconds over 4,892 r
 
 X109 used 378,142 commands, 1,066.2 measured CPU seconds and 1,170 reserved core seconds including a failed precision check. No GPUs or paid APIs were used. Under one repeated outage scenario, charging one unproductive support moves a [conditional throughput crossing](reports/economic_analysis.md) to 21 subsequent jobs.
 
+X110 used 828.1 measured CPU seconds and 955 reserved core seconds. The separate synthetic resource audit used 7.0 CPU seconds and nine reserved core seconds. Both used no GPU or paid model API. Retained inference costs remain unknown.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

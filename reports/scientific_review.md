@@ -269,3 +269,9 @@ In numerical search, the same proportion of jobs could finish successfully in cl
 ### Did retained state beat a physically appropriate wait?
 
 On a single tongs policy a no-support position hold achieved 20/20 under the same 18 missing readings where repeating a prior command gave 0/20. Retention also gave 20/20. The difference between two ways to wait is large enough to change the interpretation of a reset contrast. Exact repeated readings are an idealized cue. Review should consider how to price reliable sensing, how often a support counts as saleable work and whether a fixed startup delay is sufficient. [Kinematic evidence](modular_adaptation.md)
+
+### Should the baseline know an upper bound on a startup fault?
+
+When output jitter obscured repeated readings, an exact duplicate check did nothing. A 25-tick delay knowing the maximum interruption duration and a less sensitive sensor test both reached the retained success count on 16 negative-offset jobs. With positive offsets retention beat the wrong record while cold execution succeeded on every job. Distinguish a useful prior from protection against an especially poor donor. The broader locked comparison will indicate whether other programs need the same diagnostic. [Evidence](modular_adaptation.md)
+
+The crossed resource study also faces a resolution limit. The six-block alternative cannot pass its family criterion even with unanimous signs. Prefer preserving nine complete blocks or reporting any reduced design explicitly as descriptive. [Analysis](hl_scaling.md)

@@ -146,6 +146,8 @@ The main discovery scores remain masked. After the independent checks, retain th
 
 Test how the no-support wait behaves when data repeat imperfectly and the startup outage has unknown length. Keep the independent eight-program outage study unchanged.
 
+Use the multi-program startup interruption comparison to decide whether further single-program diagnostics are justified. At the twelve-hour review weigh a complete resource study against a smaller descriptive analysis with insufficient sign-test resolution.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
