@@ -38,6 +38,8 @@ X32A and X33A used 12,864,000 simulated actions, 373.9 CPU seconds and 564 alloc
 
 X34A used 168.4 CPU seconds and 216 allocated core-seconds. The stationary discovery series used 51,379,826 commands across 50 five-minute attempts including development after the selected submission. These counts overlap earlier milestones. [Audit and design](reports/modular_adaptation.md)
 
+The stationary Spin test, analysis, history and independent review used 4,641 CPU seconds and 4,970 allocated core-seconds for 100,123,000 simulation actions. Gain diagnostics added 118.3 CPU seconds. When no support work is credited, the mean historical module needed 68 repeated executions for the observed work rate to surpass its own reset. This is an uncertain reuse scenario. [Details](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

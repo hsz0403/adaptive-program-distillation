@@ -40,6 +40,8 @@ X32A challenged within-run robustness on 64 development devices. X33A tested cor
 
 The stationary series is sealed. All 50 attempts and the 20 inherited motor links passed qualification. Both evaluation cohorts were drawn after freezing. X34A measured sensitivity to correlated sensor errors and reduced actuator effectiveness. Two attempts to improve gradual tracking performed poorly on unchanging devices.
 
+X19A and independent recomputation passed. The 15 adaptive programs changed memory after the first support on all 3,840 histories and never after that. X35A closed the Spin transfer route. X37A modeled preparation and production separately. X36A and X36S found much less value from knowing gain over a long horizon than at a short deadline. Independent discovery is underway on changing devices.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

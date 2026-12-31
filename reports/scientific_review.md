@@ -61,3 +61,7 @@ A program can reset perfectly on every new device yet remain vulnerable to chang
 ## Sensor assumptions limit apparent adaptation
 
 On two selected motors, coupling velocity and angle errors reversed most of the recovery from a discrepancy-based correction. The unmodified programs showed only small changes between these measurement models. We should specify how simulated velocity is observed whenever we report a calibration benefit. The next question is whether an actual change in actuator strength can be identified and usefully corrected when bounded control may be saturated. [Matched tests](continual_adaptation.md)
+
+## A replicated failure to update
+
+All 15 stationary adaptive discoveries wrote memory and used it. The ten-support evaluation reproduced the exact behavior of the one-support record across 11,520 readouts. The distinction between once-only identification and continued revision is now observable across three generation contracts. One limitation is fundamental. A noiseless stationary offset can be learned once. Failure to revise a correct estimate provides little evidence of a model's ability to discover a better procedure when the device changes. Prioritize the independent changing-task comparison. Should the paper's main endpoint be continued improvement over a frozen first record, with mismatch effects reported as a separate vulnerability?

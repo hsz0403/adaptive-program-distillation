@@ -38,6 +38,8 @@ A change during movement cut a fixed motor's late rewarded fraction from 1.000 t
 
 On 32 more Spin development devices the reward gain from a sensor correction fell by .347 [.283, .412] and .343 [.301, .387] when velocity inherited angle error. These are paired differences in gains for two motors. [Measurement model test](reports/continual_adaptation.md)
 
+**Independent stationary Spin comparison.** Fifteen adaptive programs across three contracts reused the first calibration on 256 unseen devices. Standalone programs gained .0260 [.0060, .0580] over reset and .7150 [.5566, .8182] over exchange. No method group met the deployment or transfer rules. [Full comparison](reports/modular_adaptation.md) · [State audit](tables/x24_main_a_histories.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

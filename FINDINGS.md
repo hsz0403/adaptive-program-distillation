@@ -36,6 +36,8 @@ A single restart can hurt when a shift reverses. On new development devices both
 
 The strongest abrupt correction depended on the second sensor channel. Giving velocity readings the corresponding rate error removed most of the gain. Accumulating small discrepancies was unsafe even under unchanged settings in simulation. These results apply to researchers' controls and two selected motors.
 
+**What changed with experience?** The 15 new Spin learners improved most through cold-start control. Two-stage modules improved the shifted cold motor by .685 but added only .011 from keeping a record. On all 11,520 paired final readouts, freezing after one produced the same action sequence as continued updating.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

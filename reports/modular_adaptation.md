@@ -239,3 +239,40 @@ We sealed both studies and submitted evaluation and independent recomputation to
 Sessions cross two tasks and five contracts, five per cell. Each paired two-stage method consumes two linked searches. There are no 50 independent repetitions of any single method. Each task remains blinded until it completes both checks. We will report nominal competence first, then outcomes with matching, reset, frozen and exchanged memory and the robust and classical alternatives. [Conditional transfer rule](transfer_followup.md)
 
 [Eligibility, failed requests and counts at selection for all 50 attempts](../tables/x24_eligibility.csv). The original first fixed Spin search was the only total above its ceiling. The eligible archived version is used in this study.
+
+## Independent Spin result · X19A
+
+**All 15 adaptive programs made a one-time calibration. None changed its stored state again on any of 256 devices.** A bad record caused a much larger loss than the gain from keeping the correct record. The strongest average held-out score came from adding a module to a historical motor. Most of that performance was already available on a cold start.
+
+We evaluated all five attempts in each contract on the same 256 new devices with three fresh readouts per condition, ten separate 500-action supports per learner and no updates from evaluation. Score is the fraction of 1,000 actions meeting the official velocity criterion. Starts were matched over interventions, and devices were paired before exchanging records. No success labels were supplied. All fresh outcomes are averaged over the five searches without selecting a winner. One historical motor and its classical controls are individual references.
+
+| Discovery contract or control | Nominal | Shifted, reset | Retain 10 | Freeze at 1 | Exchange at 10 |
+|---|---:|---:|---:|---:|---:|
+| From scratch (S) | .9011 | .8987 | .9248 | .9248 | .2097 |
+| Historical motor plus module (M) | .9398 | .9392 | .9461 | .9461 | .1719 |
+| New nominal motor (N) | .9279 | .2445 | | | |
+| Same new motor plus a second search (T) | .9297 | .9294 | .9404 | .9404 | .2210 |
+| Robust fixed feedback (R) | .9103 | .9077 | | | |
+| Historical motor (H) | .9269 | .1520 | | | |
+| Classical endpoint probe on H | .9269 | .1520 | .9265 | .9273 | .1360 |
+| Classical symmetric probe on H | .9269 | .1520 | .7948 | .8701 | .1476 |
+
+Informed correction on H scored .9268. This is one corrected motor, so it is possible for a different control law to outperform it. The modular versus standalone nominal difference was +.0388 [.0007, .0860] after adjusting for two tasks. This fell below the prespecified .05 practical threshold. All five standalone programs reached the .80 nominal competence criterion. The motors in T are paired with N. Adding their second-stage modules improved shifted cold performance by .685 [.642, .725] while changing nominal performance by just .002 [−.004, .009]. Adding modules to H improved its shifted cold performance by .787 [.756, .817]. These two conditional comparisons are descriptive. A program can solve most of the offset problem before it has any cross-episode record.
+
+![Correct versus exchanged memory decomposed into a reward gain and a mismatch cost](../figures/x24_stationary_spin.png)
+
+| After ten supports | Matched minus reset | Matched minus exchange | Matched minus robust fixed | Matched minus frozen at one |
+|---|---:|---:|---:|---:|
+| S | +.0260 [.0060, .0580] | +.7150 [.5566, .8182] | +.0170 [−.0310, .0635] | .0000 [.0000, .0000] |
+| M | +.0069 [−.0053, .0144] | +.7742 [.6931, .8405] | +.0384 [.0020, .0726] | .0000 [.0000, .0000] |
+| T | +.0110 [.0040, .0207] | +.7194 [.6220, .7996] | +.0327 [−.0266, .0784] | .0000 [.0000, .0000] |
+
+The first three columns use two-sided Bonferroni intervals across 18 tests. The last uses a separate family of six. We crossed 50,000 resamples of the 128 device pairs and five independent searches per contract, preserving N and T links. These are bootstrap intervals with limited resolution for variation across discoveries. The zero-width intervals describe invariance in the observed programs. They do not bound the chance that a new program would update.
+
+Every one of 3,840 program–device histories changed at the first support. None of the 34,560 subsequent state transitions changed the record. Every one of 11,520 matched final action sequences differed from both reset and exchange, and none differed from freezing at one. This directly distinguishes reuse from continued revision. In the standalone group, the .7150 exchange gap consists of a .0260 gain over reset plus .6890 damage from a wrong record. In the three groups the reset benefit accounted for only 3.6%, 0.9% and 1.5% of the respective gaps. Those are ratios of group means.
+
+**Variation and harms.** Standalone gains over reset ranged from .0060 to .0645. One modular program lost .0069 on average, declining on 54.7% of devices. Averaging within each contract before comparing devices, matched memory lost to reset on 10.2% of devices for S, 27.3% for M and 13.3% for T. No group met the .05 rule for advancement to transfer. We will not open a Turn holdout for this series. The next question is whether discovery under changing conditions produces revisions that help relative to both a frozen first estimate and a fresh calibration.
+
+**Audit and resources.** A second implementation verified all 13 primary estimates, accounting for 121,883 physical simulations, 100,123,000 actions and 160,512 cached uses. No invalid rollout was recorded. Evaluation, summaries, verification, history checks and workload analysis together used 4,641 CPU seconds and 4,970 allocated core-seconds. No GPU or extra paid calls. Discovery and inherited costs are separate. [Economic sensitivity](economic_analysis.md) · [Source gate](transfer_followup.md)
+
+[All contrasts](../tables/x24_main_a_contrasts.csv) · [Individual searches](../tables/x24_main_a_programs.csv) · [Curves including area](../tables/x24_main_a_curves.csv) · [Action and state changes](../tables/x24_main_a_changes.csv) · [Full history audit](../tables/x24_main_a_histories.csv) · [Support outcomes](../tables/x24_main_a_exposure.csv) · [Recovery relative to H](../tables/x24_main_a_recovery.csv) · [Size and latency](../tables/x24_main_a_resources.csv)

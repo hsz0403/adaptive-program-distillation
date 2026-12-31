@@ -76,3 +76,7 @@ The [Spin audit](economic_analysis.md) reproduced every previously successful re
 ## Motor comparison and sensor assumption checks
 
 The main stationary evaluations were submitted after all 50 eligible programs and 20 inherited motors passed [preflight](modular_adaptation.md). The [shared sensor error intervention](continual_adaptation.md) found little benefit from live correction when measured speed inherited a change in the angle offset. A 15% loss of motor strength hurt the hour-budget program more than the fixed motor. We will check physical recoverability before spending synthesis effort.
+
+## First stationary main result
+
+The [full Spin comparison](modular_adaptation.md) covered 256 unseen devices and five independent searches per contract. All 15 adaptive programs behaved identically after one and ten supports, despite large losses with exchanged memory. The source gate is closed on Spin. The [workload analysis](economic_analysis.md) shows why support credit matters. In a separate [physical weakening screen](continual_adaptation.md), alternative motor choices helped at short horizons but yielded little additional work over a full episode.

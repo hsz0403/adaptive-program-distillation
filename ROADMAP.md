@@ -22,6 +22,8 @@ Challenge sensor-only correction with actual actuator changes and slower drift. 
 
 Evaluate weaker actuation with precisely matched and known-parameter correction, checking how much of the loss is recoverable with bounded actions. Keep the independent stationary and nonstationary comparisons separate from these new mechanism studies.
 
+Spin did not qualify for transfer. Complete the tongs comparison and test whether exposure to changing dynamics during discovery alters the one-shot pattern. Validate a deployable short-deadline decision against the same motors without a measurement budget advantage.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

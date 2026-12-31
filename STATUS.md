@@ -2,9 +2,11 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
-**Main finding.** Six programs on 128 unseen Spin devices beat swapped memory by .359 [.315, .401] yet lost .290 [.269, .312] to reset after an unannounced remount and return. These simultaneous intervals passed both prespecified criteria. Retaining state never changed the first calibration. [Protocol and independent audit](reports/continual_adaptation.md) · [All four primary tests](tables/x24_timing_effects.csv)
+**New independent result.** On 256 unseen Spin devices, every one of 15 adaptive programs wrote a record after the first support. None changed that record over 34,560 further update opportunities. From-scratch programs gained .026 over reset but .715 over exchange. Wrong-device records account for most of that gap. None of the three method groups cleared the preset transfer threshold. [Results and limitations](reports/modular_adaptation.md) · [All comparisons](tables/x24_main_a_contrasts.csv) · [Economics](reports/economic_analysis.md)
 
-![Reward through a hidden change and return](figures/x24_memory_timing.png)
+![Reward gain and mismatch cost](figures/x24_stationary_spin.png)
+
+**When conditions change.** On 128 different devices, six stationary discoveries beat swapped memory by .359 [.315, .401] yet lost .290 [.269, .312] to reset after remount and return. [Independent test](reports/continual_adaptation.md) · [Time course](figures/x24_memory_timing.png)
 
 **New sensor test.** A correction that gained 35.5 and 34.3 percentage points under an abrupt angle shift gained just 0.8 and approximately 0 when speed readings shared the error. Both new drift corrections harmed unchanging devices. [Results and caveats](reports/continual_adaptation.md) · [Figure](figures/x24_sensor_coupling.png)
 
@@ -12,7 +14,7 @@
 
 **Where motor control fails.** The same tongs program succeeded on 17 of 24 middle-height starts and none at either extreme. The two extremes produced different failures. All 384 earlier precision replays agreed, but small changes in numerical precision flipped outcomes. [Tongs diagnosis](reports/modular_adaptation.md)
 
-**In progress.** All 50 stationary searches passed eligibility checks, including a previously corrected incumbent. The independent evaluations were submitted on 256 Spin and 128 tongs devices. No interim score will determine which methods to keep. New discovery sessions address changing dynamics. [Design and commitments](reports/modular_adaptation.md) · [Search budgets](reports/hl_scaling.md) · [Conditional transfer](reports/transfer_followup.md)
+**In progress.** The 128-device tongs experiment is in the scheduler queue. Independent searches now receive changing development conditions. We will compare their online work with reset and freezing after one episode. An informed two-motor choice helped more at 50 actions than at 1,000 in a new development study. The cost of identifying a motor remains open. [Prospective tests](reports/continual_adaptation.md) · [Search budgets](reports/hl_scaling.md) · [Transfer decision](reports/transfer_followup.md)
 
 **Budget correction.** A replay found that one five-minute fixed Spin search exceeded its command limit. Earlier averages containing that program have unequal search budgets. The four main remount contrasts exclude it. On 64 new devices the eligible version was slightly stronger on average. Replay checks now cover all 988 successful requests across both tasks. Both corrections were on Spin. [Reconciliation and limitations](reports/economic_analysis.md) · [Counts](tables/x24_counter_corrections.csv)
 
