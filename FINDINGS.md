@@ -212,6 +212,8 @@ A saved record can insure against a startup loss but unrelated records are costl
 
 A sensor held just one extra command reversed every paired outcome of the selected tongs motor on eight pilot devices. A separate intervention restored all eight by returning one current measurement.
 
+**On tongs, a fresh hour search succeeded on 636 of 640 shifted jobs, with the same total after clearing memory.** Fixed-structure tuning from the first minute gave zero on those jobs even with validation. With an inherited motor, validation helped less once a missing file was replaced by the last available choice. [Comparison](reports/hl_scaling.md) · [Figure](figures/x24_validation.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

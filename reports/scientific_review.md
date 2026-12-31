@@ -409,3 +409,13 @@ A record can be valuable to an owner of one fixed program and dispensable to an 
 ### Update after the midpoint
 
 The Spin benefit at 50 actions generalized across ten adaptive searches. The abrupt switch at a particular preparation length did not. A cold comparator that failed nowhere on two tongs schedules failed everywhere under one longer pilot schedule. The strongest challenges now are deadline-specific fixed programs and paid waiting under longer interruptions.
+
+### Which alternative must an adaptive discovery beat?
+
+We will distinguish discovery of a capable motor from effective reuse of a record. The new tongs numerical comparison shows that five standalone searches can produce a strong hour endpoint with **no net improvement at all** over resetting between jobs. Last available and validation-reserved numeric controls both failed every retained start in those five paths. The comparison is meaningful only for these fixed early structures, numerical search and scoring choices.
+
+A deadline specialist is the strongest immediate objection to the 50-action Spin conclusion. A matched objective study is locked conditionally on time. Its search budget differs from the hour study, so report it as a separate test. On tongs we now report distribution-free sensitivity to outcomes being identical across the small development sample. An eight-device point interval at one leaves a conservative lower endpoint of only .031. Keep the larger panel masked until independent verification.
+
+### Independent bank check
+
+The audit compared 135 declared start ranges attached to evaluation, development or verification banks. All 32 blind ranges were disjoint from every other declared range in that inventory. For the 31 completed blind draw jobs, the audit checked the draw receipts and extracted 150,272 distinct reserved reset and layout-center identifiers, each inside its assigned range. The live interruption panel contributed only its range. No outcome file was opened by this audit. This result covers registered banks with a machine-readable range, including intended reuse of an existing draw within a paired comparison. Unique identifiers cannot guarantee different physical states or independent discovery, and some reserved starts may never be executed.

@@ -2,12 +2,12 @@
 
 ## Current priorities for January 8
 
-The next fault test will preserve the original development choice. Test both longer interruptions and the effect of restoring one measurement. Keep all program assignments unchanged. Follow this with the committed recurring-start and resource studies.
+The tongs interruption study uses the original development choice and longer faults. It tests whether restoring one reading changes the outcome. Independent recurring-start and resource studies follow.
 
-1. Complete the prospective startup replication and the second group of 30 independent short discovery attempts. Include every assignment and all original failures.
+1. The startup replication has closed. Finish the second wave of short discovery attempts. After the resource studies, run the [deadline specialization challenge](reports/startup_memory.md) only if all 48 assignments plus verification fit.
 2. Run ten independent blocks of recurring Spin discovery. Use standalone, modular and robust roles with 15 minutes per search. Compare to the first record held fixed, resetting, distinct donors and the separately acquired fixed program.
 3. Retain the complete nine-block resource comparison for each task only if all 72 sessions, checks and reporting can finish by the deadline. Begin by 21:40 UTC or defer. Distinguish the effect of offering more time from the effect of permitting more simulated actions.
-4. Assess validation reserves and guarded numerical comparisons on fresh devices. Measure the value of time saved when task completion saturates. Keep original tests closed. Trigger the additional first-visit comparison only on the full preregistered criteria.
+4. Validation reserve tests have closed on both tasks. Finish the guarded numerical comparisons on fresh devices. Measure the value of time saved when task completion saturates. Keep original tests closed. Trigger the additional first-visit comparison only on the full preregistered criteria.
 5. Complete independent checks, advisor assessment and private manuscript revisions. Do not launch a target screen without meeting the separate physical and source requirements. January 8, 2027 remains the manuscript target.
 
 <details>

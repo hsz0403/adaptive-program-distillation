@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+[Tongs numerical challenge](hl_scaling.md) closed on 64 devices. [Deadline specialists](startup_memory.md) are a conditional follow-up. The [verification record](scientific_review.md) covers all declared blind start ranges so far.
+
 [Spin restart replication](startup_memory.md) passed six comparisons in 15 searches. [Later interruption pilot and independent commitment](modular_adaptation.md) test whether a cold tongs success survives one extra missed reading.
 
 **Choosing a different program erased the measured need for a stored calibration during two tongs outages.** On 256 new devices, retention beat ordinary reset by 26.95 points [25.77, 28.06]. A cold motor selected on eight separate development devices completed all 1,024 interrupted jobs. Its own retained version did too. [Study and limitations](modular_adaptation.md) · [All eight discoveries](../figures/x24_pause.png)

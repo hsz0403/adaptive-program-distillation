@@ -650,3 +650,26 @@ All five hour-agent files in each role beat validation. Their advantages were .8
 Intervals use 50,000 paired resamples of discovery indices and device pairs, preserving starts. This was an independent panel for a follow-up prompted by a previous failure. Selection cannot add a motor strategy absent from the candidate pool. It also changes who receives simulation time. Evaluation and verification used 1,171.0 CPU seconds and 1,480 allocated core seconds. No new discovery agent, GPU or paid service. The matched tongs assessment is underway. How much of the advantage over local tuning comes from avoiding a regression rather than finding a new motor?
 
 [Every file](../tables/x24_validation_a_outcomes.csv) · [Contrasts and harm](../tables/x24_validation_a_effects.csv) · [Whole groups](../tables/x24_validation_a_groups.csv)
+
+## Selecting numerical alternatives on tongs
+
+We asked whether the coding-agent advantage over numerical tuning arose because the numerical search sometimes lost its best motor. Each of ten one-hour paths supplied a first-minute file. At a common numerical simulation ceiling we compared unrestricted numerical continuation, its last available fallback and a development validation reserve. The reserve uses fewer search rounds to score alternatives on 39 development devices. New evaluation cases were drawn only after roster and rule commitment. The validation condition combines reduced search with deliberate election. It does not isolate either change.
+
+All methods shared 64 unseen devices with uniform common finger command offset within ±.15 rad. Each device supplied two fresh nominal and two shifted starts after a separate 350-action support. Score official completion within 1,000 actions. Count every assignment, including a missing numerical file as zero. Exchange records within 32 device pairs. Descriptive 95% intervals use 50,000 draws of whole searches and pairs with all starts together. The experimental units are five searches in each role. The 640 jobs per cell repeat both devices and programs.
+
+| Tongs success after support | First minute | Last numerical | Last available | Validation reserve | Hour agent |
+|---|---:|---:|---:|---:|---:|
+| Standalone | 0/640 | 0/640 | 0/640 | 0/640 | 636/640 |
+| Module | 528/640 | 409/640 | 516/640 | 541/640 | 639/640 |
+
+![Differences between numerical alternatives and hour-long search across both tasks](../figures/x24_validation.png)
+
+**Validation could not recover a motor absent from the pool.** All five standalone validation paths failed every nominal and retained job. The full search gained 99.38 points [98.13, 100] over validation and achieved the identical 636/640 after clearing its record. A program can still use state, but the aggregate advantage here is motor competence. This experiment compares particular search procedures. It cannot exclude other numerical representations or optimizers.
+
+**Missing programs change the answer.** For modules, validation beat the final numerical choice by 20.63 points [.94, 53.28]. One missing final file accounted for 107 of the net 132 extra completions. Against last available, the difference fell to 3.91 points [−.31, 9.84]. Three paths improved, two tied. Across jobs, 38 improved and 13 regressed. Conditional on these files alone the 95% interval [1.88, 5.78] excludes zero. The wider crossed interval shows why the number of independent searches matters. Validation beat minute one by 2.03 points [0, 5.78]. All five full searches beat their own validated alternative, averaging +15.31 points [8.59, 22.97].
+
+The validated modules scored 84.53% with correct, 84.22% with reset and 27.19% with exchanged records. A strong reaction to exchange again coexisted with little advantage over reset. The independent audit checked 50 slots, 20 repeated file comparisons, 280 paired estimates and 1,568 uncached readouts. Main and verification used 10,057,028 commands and 33,647.08 CPU seconds on 34,917 reserved core seconds. No new model calls were required to score the frozen files. The inherited motor and original search remain chargeable.
+
+[All 50 assignments](../tables/x24_validation_d_outcomes.csv) · [Individual contrasts](../tables/x24_validation_d_effects.csv) · [Role estimates](../tables/x24_validation_d_groups.csv)
+
+**Review question.** Would a simulator-only baseline with its structure frozen at a later point close more of the gap? The guarded numerical experiment separately considers the cost of recovering from invalid actions.

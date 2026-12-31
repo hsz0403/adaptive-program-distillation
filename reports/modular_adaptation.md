@@ -849,3 +849,9 @@ Giving DM83 just reading 25 back during the 30-command interruption restored 8/8
 [Pilot cells](../tables/x24_late_pilot_cells.csv) · [Paired results](../tables/x24_late_pilot_effects.csv) · [Preparation](../tables/x24_late_pilot_supports.csv)
 
 **Review question.** When outage duration is unknown, what is the relevant comparison against a controller that can choose when to read?
+
+### How much can eight identical reversals tell us?
+
+When all eight devices reverse in the same direction, resampling those devices produces a point interval at +1. That interval cannot account for an unseen failure mode. We added a sensitivity analysis before opening the larger panel (commitment `4f383ffd7a0b0b8c`). For each device let D be the paired success difference averaged over its starts and assigned programs. Transform it to X = (1 + D)/2, bounded by zero and one. The exponential moment of X is bounded by that of a Bernoulli variable with the same mean. The retained set of candidate means satisfies n KL(observed mean ∥ candidate mean) ≤ log(200). Mapping back to D gives at least 95% simultaneous coverage across the five comparisons with independent devices, conditional on the files.
+
+For an observed +1 on eight devices this construction gives [.031, 1]. For the pooled difference between retention and waiting it gives [−.892, .817]. The current pilot provides much stronger evidence of a possible mechanism than of any ordering between service procedures. The original endpoints, resampling, enrollment and stopping rule stay fixed.

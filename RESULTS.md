@@ -2,6 +2,8 @@
 
 ## Current findings
 
+**On tongs, a fresh hour search succeeded on 636 of 640 shifted jobs, with the same total after clearing memory.** Fixed-structure tuning from the first minute gave zero on those jobs even with validation. With an inherited motor, validation helped less once a missing file was replaced by the last available choice. [Comparison](reports/hl_scaling.md) · [Figure](figures/x24_validation.png)
+
 **Spin records help at restart, with a setup cost.** In 15 independent hour-long searches on 128 new devices, retained minus reset over 50 actions was +34.66 points [25.54, 42.67] standalone and +26.08 [14.83, 39.81] modular. All six primary comparisons passed. A single short job could not repay discarded preparation. [Results](reports/startup_memory.md) · [Figure](figures/x24_restart.png)
 
 **Current work.** Short-deadline discoveries continue. A tongs pilot exposed a timing failure in the previously unbeaten cold program. Moving the end of a sensor interruption by one command changed 8/8 to 0/8. A new [paired test](reports/modular_adaptation.md) is locked before sampling.

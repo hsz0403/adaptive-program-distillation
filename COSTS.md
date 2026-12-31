@@ -224,6 +224,12 @@ The current [discovery ledger](tables/x24_discovery.csv) covers 139 concluded se
 
 Spin used 643.51 CPU seconds and 831 allocated core seconds for the study and checks. Its 23,680 executed episodes consumed 18,503,296 commands. The tongs pilot used 2,215.87 CPU seconds and 2,774 allocated core seconds. It executed 64 supports and 1,248 fresh evaluations, with another 224 identical readouts reused. The main job used 557,633 commands and an independent replay used 159,344. Discovery costs were previously incurred. Allocated GPU time was zero. Model charges remain unknown.
 
+### Spending through December 31 at 17:44 UTC
+
+A single accounting pass counted 635 closed allocations. Of these 596 completed, 26 failed and 13 were cancelled. They used 811,708.4 CPU seconds and reserved 1,107,005 core seconds. The 39 unsuccessful or cancelled allocations contributed 697.6 CPU seconds. Sixteen queued or unsettled allocations are excluded. The 54 discovery allocations alone used 71,332.7 CPU seconds against 291,994 core seconds reserved. Their gap includes the time spent writing and diagnosing programs while simulation capacity was available.
+
+The [159 closed search sessions](tables/x24_discovery.csv) had 35.75 offered hours and 34.77 elapsed agent hours including concurrent searches. Their 6,456 development requests included 64 failures, with 570,669,432 measured commands and 7,781,926 resets. These are summed costs of the search process. Calendar time, model calls, and independent evaluation sample sizes have different units. [Archive effort](tables/x24_effort.csv) records checkpoint eligibility and revision counts. Allocated GPU seconds and additional paid API spend are both zero. Attribution of inference cost to individual searches is unavailable.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
