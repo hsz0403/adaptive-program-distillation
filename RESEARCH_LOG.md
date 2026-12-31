@@ -218,6 +218,10 @@ December 31, 15:50 UTC. Confirmed two development interruptions by directly repr
 
 **December 31, after the startup commitment.** X125 closed with a 26.95-point advantage over average reset but no advantage over the development-selected controller. The observed vulnerability changed with interruption length. Locked a longer stress pilot and a separate diagnostic of which past jobs help under recurrence. The startup replication uses newly drawn devices after verification of its public roster.
 
+### December 31 · Replicating startup and challenging the cold comparator
+
+The locked 15-search Spin study passed all six primary comparisons. Its original 66-action discontinuity did not generalize. A later-outage tongs pilot passed the escalation gate. We froze 128 independent devices before drawing them.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

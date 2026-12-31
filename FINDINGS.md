@@ -206,6 +206,12 @@ A saved record can insure against a startup loss but unrelated records are costl
 
 **Mean and selected policies answer different questions.** Under two known startup interruptions, previous calibration protected a randomly drawn member of the eight-program tongs cohort on average. The selected cold version completed every interrupted job. A new failure appeared at the longer delay in a different program. Treat the result as specific to the observed interruption lengths.
 
+### Startup benefits and their limits
+
+**Spin records help at restart, with a setup cost.** In 15 independent hour-long searches on 128 new devices, retained minus reset over 50 actions was +34.66 points [25.54, 42.67] standalone and +26.08 [14.83, 39.81] modular. All six primary comparisons passed. A single short job could not repay discarded preparation. [Results](reports/startup_memory.md) · [Figure](figures/x24_restart.png)
+
+A sensor held just one extra command reversed every paired outcome of the selected tongs motor on eight pilot devices. A separate intervention restored all eight by returning one current measurement.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

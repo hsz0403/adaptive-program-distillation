@@ -189,6 +189,10 @@ Next compare an intact calibration against waits and an independently tested pil
 
 </details>
 
+### Specificity of startup benefits
+
+Test whether calibration remains useful against an independently discovered deadline specialist. Verify the one-reading tongs reversal on new devices while retaining all originally assigned programs.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

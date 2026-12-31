@@ -329,3 +329,26 @@ The last two hour-long searches have closed. Commitment X41L **2c4f61a6111afc28*
 Five independently initialized searches per role had one hour and up to 24 million simulator commands each. The modular searches inherited a motor acquired earlier. Test two independent sensor offsets within ±.35 radian, strength within .94 to 1.06 and reading noise with .004 radian standard deviation. The primary question is whether 50-action work after 500 preparation actions increases by .05 relative to reset, a peer record and separately acquired fixed feedback, for both adaptive roles. Use 128 devices in 64 independent exchange pairs, three fresh starts each, 50,000 crossed bootstrap replicates and six two-sided 99.1667% intervals. Show the development-selected reference separately.
 
 Include windows of 25, 50, 100, 200, 500 and 1,000 commands. Treat 50, 65 and 66 commands of support as separate probes outside the standard contract. Charge the preparation period including work foregone by an uninterrupted fixed policy. Changing state alone is insufficient evidence. A useful result here would still require an application with repeated starts and a stable setting.
+
+### Independent one-hour discoveries replicate the short-job advantage
+
+The question was whether a device record accelerates useful work across independently written motors, and whether the original sharp switch at 66 support actions reappears. We locked assignments before searching and their fingerprints before drawing 128 new devices. Each joint bias was uniform within ±.35 rad, strength uniform from .94 to 1.06, and reading noise had SD .004 rad. Each device shared its hidden parameters across a single 500-action support and three distinct readout starts. No readout updated the stored record. All 15 replication searches count, five per group with an hour and up to 24 million commands each. The modular five inherited A4. Fixed feedback could use the current episode. The earlier selected motor AS81 has its own row outside the replication.
+
+**Primary endpoint.** Fraction of the first 50 actions earning Spin reward. Changes in percentage points and two-sided 99.17% intervals use 50,000 crossed draws over the 64 device pairs and the independent searches within each role. Shared controller comparisons use the same weights. Six Bonferroni tests required a positive lower limit and a gain of at least five points. All six passed. Discovery uncertainty remains imprecise with only five programs per role. These programs overlap the duration study, while the test devices are new.
+
+| Program family | Retained | Gain vs reset | Gain vs exchange | Gain vs fixed |
+|---|---:|---:|---:|---:|
+| Standalone | 49.49% | +34.66 [25.54, 42.67] | +41.33 [32.46, 48.78] | +39.20 [21.61, 51.38] |
+| Modular | 39.29% | +26.08 [14.83, 39.81] | +29.81 [22.74, 37.17] | +29.00 [10.35, 43.26] |
+
+![Paired startup effects and decay across horizons](../figures/x24_restart.png)
+
+Each of the ten adaptive discoveries cleared the practical reset margin individually. Averaged over starts and programs, retention harmed 0/128 devices for standalone and 1/128 for modular. Removing one discovery moved either reset estimate by at most 4.42 points. The fixed group averaged 10.29% with one at 34.02%. Raw A4 scored 7.11%, classical calibration 16.93% and informed A4 15.13%. These references keep their particular motor. The design measures reusable startup information after a single encounter. It cannot establish continued learning. The searches optimized longer jobs, so the fixed comparison could change with a deadline-specific discovery objective.
+
+**Where replication failed.** Extending preparation from 65 to 66 actions raised AS81 from .0015 to .5181, with essentially no change in the two replication groups (.4866 to .4866 and .3754 to .3772). With 500 preparation actions the reset advantage shrank at the 1,000-action horizon to +5.23 [3.60, 6.91] and +2.72 [−.55, 5.89] points. These secondary 95% intervals condition on the discoveries. Respectively 22.7% and 35.2% of devices were worse at that horizon. A longer job gives ordinary feedback time to catch up.
+
+**Opportunity cost.** For K fresh 50-action jobs, divide credited preparation reward plus expected job reward by 500 + 50K. With no credit for preparation, at one job standalone and modular yield .045 and .036 versus .103 for immediate fixed feedback. At ten jobs these rise to .247 and .196. A fixed motor allowed productive continuous setup still leads by .138 and .189 at ten jobs. The ordering reverses by 100. These are workload scenarios. Whether useful work is possible during setup should determine the comparator. Evaluation and audit took 643.51 CPU seconds across 18,503,296 main commands. The check rebuilt all six estimates. Inference price is unavailable.
+
+[Primary effects](../tables/x24_restart_primary.csv) · [All windows](../tables/x24_restart_windows.csv) · [First and stable reward, latency and record use](../tables/x24_restart_profiles.csv) · [Paired effects](../tables/x24_restart_effects.csv) · [Work rates](../tables/x24_restart_rates.csv)
+
+**Review question.** How much of the gain survives a fixed competitor independently designed for the exact short deadline?

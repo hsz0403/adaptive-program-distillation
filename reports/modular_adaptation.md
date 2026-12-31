@@ -832,3 +832,20 @@ We verified 49,152 assigned readouts over all schedules with 8,160 shared execut
 [Complete program results](../tables/x24_pause_cells.csv) · [Paired intervals, rescues and harms](../tables/x24_pause_contrasts.csv) · [Support accounting](../tables/x24_pause_support.csv)
 
 **Next diagnostic.** X133L **2fea271496d546ac** retains all eight files and the same selected program. The development pilot extends interruptions to 30 commands. It tests whether changing one measurement can reproduce or reverse a failure, and whether allowing an informed wait for the full interruption is competitive. The timing hypothesis came from the new failure pattern and a review of these particular programs. Expand only on a ten-point selected loss or a ten-point gap over waiting, with new devices and a public commitment before the draw. Longer holds are stress tests.
+
+### A single late reading can reverse a cold policy’s ranking
+
+The development-selected DM83 previously completed all 1,024 interrupted cold jobs across the two tested outage lengths. We asked whether this extends to a longer hold of the initial joint reading. Wrist readings remained current. The eight original programs received no intervention flag, success or physical truth. On eight new development devices, each program received one 350-action clean support and one fresh paired start per schedule. A fixed comparison spent 31 actions waiting within the original deadline and knew the maximum interruption. The study used the official tongs criterion.
+
+| Initial joint reading repeated for extra commands | 0 | 18 | 24 | 25 | 30 |
+|---|---:|---:|---:|---:|---:|
+| DM83 cold | 8/8 | 8/8 | 8/8 | 0/8 | 0/8 |
+| DM85 cold | 8/8 | 0/8 | 0/8 | 0/8 | 0/8 |
+
+Giving DM83 just reading 25 back during the 30-command interruption restored 8/8. Holding only that reading at its initial value in an otherwise healthy episode produced 0/8. DM85 exhibited both reversals at reading 15 under an 18-command interruption. The initial observation has index zero. At 30, retained DM83 scored 8/8. Four prespecified pilot contrasts were +1 with degenerate device bootstrap intervals. Eight identical outcomes still leave substantial population uncertainty. The all-program comparison ran the other way. Retained scored 53/64 and the paid wait 59/64, a difference of −9.38 points [−18.75, −1.56] at 99% over eight devices. DS83 failed all eight retained starts at 30. The conservative upper limit for gross rescue was .623. An advantage over a poorly timed alternative can reflect the timing of one measurement. This pilot used 2,215.87 CPU seconds including checks.
+
+**Prospective confirmation.** The declared loss threshold of ten points was met. Lock `c77c019081bb46a8` retains the eight programs and DM83 designation, 128 new devices, two fresh starts each, and a shared uniform finger command offset within ±.15 rad. Compare DM83 cold 18 versus 30, retained versus cold at 30, and single-reading repair versus cold at 30. Also compare DM85 repair versus cold at 18 and the eight-program mean retained versus wait at 30. Use 50,000 paired whole-device bootstrap draws and 99% intervals for five contrasts. Require a positive lower bound and ≥.05 improvement. Check whether the last upper bound lies below .05 and separately bound positive contributions. No interim expansion. Recompute three devices without reuse and stop on a discrepancy. Other comparisons are descriptive. The timings follow inspection of the programs. They test mechanisms under synthetic measurement interruptions. Their field frequency is unknown.
+
+[Pilot cells](../tables/x24_late_pilot_cells.csv) · [Paired results](../tables/x24_late_pilot_effects.csv) · [Preparation](../tables/x24_late_pilot_supports.csv)
+
+**Review question.** When outage duration is unknown, what is the relevant comparison against a controller that can choose when to read?

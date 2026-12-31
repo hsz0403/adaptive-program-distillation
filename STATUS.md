@@ -16,7 +16,9 @@ The startup effect replicated on new devices. Short jobs under changing dynamics
 
 **Choosing a different program erased the measured need for a stored calibration during two tongs outages.** On 256 new devices, retention beat ordinary reset by 26.95 points [25.77, 28.06]. A cold motor selected on eight separate development devices completed all 1,024 interrupted jobs. Its own retained version did too. [Study and limitations](reports/modular_adaptation.md) · [All eight discoveries](figures/x24_pause.png)
 
-**Current work.** The 15-program startup replication and the tongs validation assessment have entered independent evaluation. New short-deadline searches are underway. The next tongs pilot tests whether a program chosen on shorter outages remains robust when fresh measurements arrive later.
+**Spin records help at restart, with a setup cost.** In 15 independent hour-long searches on 128 new devices, retained minus reset over 50 actions was +34.66 points [25.54, 42.67] standalone and +26.08 [14.83, 39.81] modular. All six primary comparisons passed. A single short job could not repay discarded preparation. [Results](reports/startup_memory.md) · [Figure](figures/x24_restart.png)
+
+**Current work.** Short-deadline discoveries continue. A tongs pilot exposed a timing failure in the previously unbeaten cold program. Moving the end of a sensor interruption by one command changed 8/8 to 0/8. A new [paired test](reports/modular_adaptation.md) is locked before sampling.
 
 **For advisor review.** Should evidence for learning require an advantage over the first encounter with *each* distinct start? Should we assess a typical search or the outcome of a development tournament? Our proposed tests separate these objectives.
 

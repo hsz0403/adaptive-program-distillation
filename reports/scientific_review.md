@@ -405,3 +405,7 @@ All twenty paths are also frozen for an independent comparison of fixed-structur
 **Choosing a different program erased the measured need for a stored calibration during two tongs outages.** On 256 new devices, retention beat ordinary reset by 26.95 points [25.77, 28.06]. A cold motor selected on eight separate development devices completed all 1,024 interrupted jobs. Its own retained version did too. [Study and limitations](modular_adaptation.md) · [All eight discoveries](../figures/x24_pause.png)
 
 A record can be valuable to an owner of one fixed program and dispensable to an operator who could compare several programs in advance. The second decision benefits from selection on a development fault model. It may fail under a different timing distribution. The next comparison retains the chosen program as an explicit test of that extrapolation. Should practical deployment be represented by one discovery with a calibration budget, or by a larger discovery portfolio selected before installation?
+
+### Update after the midpoint
+
+The Spin benefit at 50 actions generalized across ten adaptive searches. The abrupt switch at a particular preparation length did not. A cold comparator that failed nowhere on two tongs schedules failed everywhere under one longer pilot schedule. The strongest challenges now are deadline-specific fixed programs and paid waiting under longer interruptions.

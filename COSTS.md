@@ -220,6 +220,10 @@ The current [discovery ledger](tables/x24_discovery.csv) covers 139 concluded se
 
 **Comparing sensor protections.** The [256-device intervention](reports/modular_adaptation.md) used 41,482 CPU seconds, 42,801 allocated core seconds and 13,808,504 commands including direct verification. No GPU or paid API. The chosen cold motor required eight prior hour-long opportunities, a development tournament and the inherited motor. A successful cold job has no calibration charge. A retained record costs 350 extra commands per device and program. The measurement does not include a price for model inference.
 
+### Restart replication and later interruption pilot
+
+Spin used 643.51 CPU seconds and 831 allocated core seconds for the study and checks. Its 23,680 executed episodes consumed 18,503,296 commands. The tongs pilot used 2,215.87 CPU seconds and 2,774 allocated core seconds. It executed 64 supports and 1,248 fresh evaluations, with another 224 identical readouts reused. The main job used 557,633 commands and an independent replay used 159,344. Discovery costs were previously incurred. Allocated GPU time was zero. Model charges remain unknown.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
