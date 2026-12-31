@@ -186,6 +186,8 @@ The [matched calibration design](reports/continual_adaptation.md) passed 455 dir
 
 The [discovery audit](reports/hl_scaling.md) found that the final source first appeared after 30 minutes in 20 of 20 hour-budget adaptive sessions. Only 14 of 20 still filed new syntax in the final quarter. The clock alone cannot establish improved held-out performance.
 
+[Numerical Spin development](reports/hl_scaling.md) issued 229,802,654 commands in 15,447 rounds and selected 9,132 proposals. Two of twenty branches stopped on an invalid incumbent. No independent score is inferred from the training criterion.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

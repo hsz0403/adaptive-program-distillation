@@ -388,3 +388,29 @@ Mean request occupancy had descriptive 95% intervals of 14.8–19.0% for Spin an
 The audit itself took 14.7 CPU seconds and 27 reserved core seconds without simulations or model calls. Original discovery costs appear in the [effort table](../tables/x24_discovery.csv). Per-session model cost is unknown.
 
 [All late contributions](../tables/x24_search_late.csv) · [Quarterly accounting](../tables/x24_search_quarters.csv) · [Time-budget literature](literature_review.md)
+
+## What did the Spin numerical control actually get to try?
+
+The numerical branch continued each first-minute program using an allowance matched to the later development commands of its source trajectory. A recently acquired incumbent still had to be retested on fresh development conditions. The question was how much of the allowance reached new, valid proposals.
+
+![How the matched command allowance was used in Spin](../figures/x24_num_a_exposure.png)
+
+An independent reconstruction of 15,447 rounds covered 20 branches, five per scope at both advertised budgets. Out of 256,696,886 offered commands, 183,469,500 evaluated valid new proposals and 46,314,000 reevaluated valid incumbents. Invalid trials consumed 19,154 commands before termination and incurred a further 1,612,846 commands of unused but charged allowance. Another 25,281,386 remained unspent. These quantities sum to the offer. The 229,802,654 physically executed commands include the invalid prefixes. No model generated additional changes during the numerical continuation.
+
+**Search quality.** Of 61,710 attempted proposals, 542 were invalid, 13,126 tied the incumbent and 17,674 strictly improved the development criterion. Only 9,132 proposals were selected because several could improve on the same incumbent. Two incumbents failed on a subsequent device, ending those searches. Four of the five hour-budget module continuations spent almost the entire allowance. The fifth failed in round five. A five-minute module failed in round 22. These stopped paths remain in the original reliability comparison.
+
+At five minutes the mean fraction spent on valid new proposals was 11.7 percentage points higher for standalone than modular paths [−5.1, 40.3]. At one hour the difference was 15.4 [−1.7, 47.9]. These are descriptive paired 95% intervals enumerating the 3,125 whole-index resamples of five matched indices. The chart pools commands and the [ratios table](../tables/x24_num_a_shares.csv) also shows equal-path summaries. The chart uses all attempted proposals for tie and improvement fractions. The table conditions on being scored. Neither comparison isolates an inherent property of a motor interface.
+
+**Cost.** Dedicated numerical search and verification for the ten long Spin branches used 17,182.2 CPU seconds and 19,494 reserved core seconds. Across both tasks the five short numerical allocations and checks used 4,406.1 CPU seconds and 7,912 reserved core seconds. We do not assign their shared overhead to Spin. The new accounting used 9.6 CPU seconds and 42 reserved core seconds. There was no paid API or GPU. The costs of discovering each first-minute file and of subsequent coding-agent work belong to separate entries. Token prices remain unknown.
+
+**Question for review.** A program that passed on one development start could issue an invalid action on another. How much of any agent advantage arises from surviving this rule? We will examine the two failures on development conditions and report the previously locked alternative conventions on the full comparison. No version will be retroactively repaired for that comparison.
+
+[Incremental exposure](../tables/x24_num_a_window.csv) · [Cumulative accounting](../tables/x24_num_a_cumulative.csv) · [Ratios and ranges](../tables/x24_num_a_shares.csv)
+
+## Does a new file change how the robot acts?
+
+Before opening the scaling panels we fixed X119L, commitment a71bf1b47a234328. This is a supplementary description of the same two masked samples. It has no effect on selection, scoring, inclusion or primary comparisons. Our question is whether late source changes alter closed-loop actions, and whether changes to the actions affect the endpoint.
+
+Use all ten one-hour adaptive paths per task. Compare each adjacent pair of submitted versions and each final program with its first-minute and 15-minute versions. Compare nominal starts, fresh shifted starts after reset and fresh shifted starts after a matched support. Within each version also compare retained control with reset and with exchanged memory. Require exactly matched physical starts and current settings for each comparison. Every program executes on its own trajectory with its own support. A different first action is evidence before any within-job feedback arrives. Later differences may include feedback amplification.
+
+For every comparison count exact changes in requested actions, an initial component change above 0.0001, differences in score and in time to first event, gains, losses and tied scores. The threshold is a within-task check because tongs action units differ. Exact byte changes can be tiny. Score ties can hide different completion times. Separate failures in the preceding support and retain missing comparisons as unavailable. Report all five paths per task and role with pointwise intervals over whole paths. Focus on the final half hour. Two independent computations will check the counts. Earlier instrumentation fixtures passed 84 comparisons covering 1,568 paired visits. No additional simulations or model calls are needed.

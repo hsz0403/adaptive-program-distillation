@@ -303,3 +303,7 @@ The [matched history design](continual_adaptation.md) changes only the physical 
 ## What can the time audit support?
 
 A late evaluation could simply repeat the first solution. The [hour-budget audit](hl_scaling.md) found later controller submissions on every path and first appearances of new experiment scripts into the final quarter on all twenty paths. Yet only four tongs discoveries submitted previously unseen controller syntax in that quarter, compared with all ten Spin attempts. The gap in service time was also large. Motor difficulty, simulation time, harness overhead and the controller search itself can all contribute. The relevant follow-up is to vary offered interactions at a fixed advertised time within a task. For any scaling claim, ask whether late work improved retained performance beyond its effect on cold control.
+
+## Could invalid continuation explain an apparent scaling advantage?
+
+The [Spin numerical control](hl_scaling.md) had 20 trajectories. Two stopped when an incumbent failed on later development conditions. Their unused time cannot be recovered by the published primary rule. Compare the all-attempt results against the committed last-valid and first-minute conventions. Keep the failure mechanism separate from the benefit of memory and distinguish a new source file from a different physical action sequence.

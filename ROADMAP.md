@@ -160,6 +160,8 @@ Compare one and five opportunities for tongs recalibration on a new bank. Keep t
 
 Audit how much of any improvement at late checkpoints is already visible on reset, then decide whether independent time and interaction assignments are feasible. Preserve every failed search and score late checkpoints within their own trajectories.
 
+Check both stopped Spin alternatives on their original development conditions. Separate the effect of a changed submission on actions from its effect on task credit. Keep the original missing-program rule and the earlier fallback analysis.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -184,6 +184,8 @@ A stationary test cannot distinguish a program that refuses to revise its record
 
 Simulation requests occupied 16.8% of observed Spin time and 80.1% of tongs time on average in the twenty one-hour searches. This is one reason the [interaction and time budgets](reports/hl_scaling.md) deserve separate controls.
 
+A matched command offer does not ensure equal exposure to useful alternatives. Testing valid new proposals accounted for 183.47 million of 256.70 million commands in the Spin numerical control. [Where the allowance went](figures/x24_num_a_exposure.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -196,6 +196,8 @@ At 15:33 UTC, 498 closed scheduler allocations accounted for 543,597.7 CPU secon
 
 The audit of 2,916 simulator requests required 14.7 CPU seconds and 27 reserved core seconds. It used stored receipts, with no additional simulation or inference. The 101,571,950 commands returned in the second half of the twenty searches were previously charged to the original sessions.
 
+The Spin numerical accounting and its independent validation used 9.55 CPU seconds and 42 reserved core seconds. The separate behavioral fixture used 0.51 CPU seconds and three reserved core seconds. The long Spin numerical continuations with their checks used 17,182.2 CPU seconds. See [the breakdown](reports/hl_scaling.md) before adding any shared short allocations. No GPU or paid API.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
