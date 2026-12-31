@@ -1,5 +1,5 @@
 phase,jobs,failed,cpu_s,core_s,summed_wall_s
 screen,4,0,833.542,1112,62
-infrastructure,4,0,14.16,25,25
-discovery,1,0,509.757,2512,314
+infrastructure,5,0,16.959,45,30
+discovery,2,0,1514.328,7348,717
 pilot,2,0,393.887,668,167

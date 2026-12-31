@@ -84,6 +84,9 @@ Before the main device draws, we specified the same transfer test for every qual
 
 Freeze the mapping before drawing another 64 devices with shared hidden offsets. After ten source episodes, pair target readouts across correct, swapped, uninitialized and development-average memory. Also measure no correction, a classical source probe, direct calibration on ten target episodes and privileged correction. Only the direct arm gets target adaptation. Use two new starts per Turn device or one per mouse device. This tests accessible information with an engineered interface and a previously frozen nominal target policy. It cannot establish autonomous discovery of that interface.
 
+![Pilot adaptation curves and ten-episode contrasts](../figures/ahl_pilot.png)
+
+
 ## Pilot · Spin
 
 1 synthesis session, 4 unseen devices. Brackets show paired 95% bootstrap intervals.
@@ -138,7 +141,7 @@ Reset minus swapped was 0.000 [0.000, 0.000]. Recovery fraction was 0.000. Mean 
 
 This pilot has two independent swap pairs. A collapsed interval reflects no observed variability across those pairs. It does not establish equivalence.
 
-[Curves and intervals](../tables/ahl_curves.csv) · [Synthesis sessions](../tables/ahl_sessions.csv) · [Runtime](../tables/ahl_runtime.csv) · [Job totals](../tables/ahl_costs.csv)
+[Curves and intervals](../tables/ahl_curves.csv) · [Synthesis sessions](../tables/ahl_sessions.csv) · [Runtime](../tables/ahl_runtime.csv) · [Job totals](../tables/ahl_costs.csv) · [Cumulative failures](../tables/ahl_failures.csv)
 
 Session numbers are local to this study. Pilot session 1 reappears unchanged on new devices in the main study. Candidate and command counts come from solver logs and can differ in granularity. Requests count simulator submissions. Program size uses file bytes and syntax tree nodes. Memory counts eight bytes per saved scalar, excluding container overhead. Action times are medians of episode means in microseconds, excluding message passing. Updates use the median time at episode end. Limit excursions count commands flagged before clipping.
 
@@ -149,8 +152,8 @@ The runtime table measures physically executed calls. It omits repeated, cached 
 | Component | Jobs | Failed | CPU s | Allocated core s | Sum of job durations (s) |
 |---|---:|---:|---:|---:|---:|
 | screen | 4 | 0 | 833.542 | 1112 | 62 |
-| infrastructure | 4 | 0 | 14.16 | 25 | 25 |
-| discovery | 1 | 0 | 509.757 | 2512 | 314 |
+| infrastructure | 5 | 0 | 16.959 | 45 | 30 |
+| discovery | 2 | 0 | 1514.328 | 7348 | 717 |
 | pilot | 2 | 0 | 393.887 | 668 | 167 |
 
 Completed batch jobs only. Parallel jobs overlap. Discovery includes the simulator workers for both programs. Evaluation includes support, readouts and controls. GPU allocation and extra purchases were zero. Codex inference time, price and token counts are unavailable. Failures are physical outcomes with no assumed dollar penalty. There is no like-for-like break-even estimate.
@@ -163,3 +166,9 @@ On Spin, the first program’s reward changed by about 0.055 relative to reset. 
 The first tongs program failed on all four readout starts, even with correct memory. The robust entry also failed. Observation-only classical calibration paired with the historical controller succeeded on all four. A possible explanation is inadequate manipulation skill in the new controllers. This is a separate bottleneck from recovering the hidden offset. The classical comparison combines a different controller with an active calibration procedure.
 
 Both pilots ran to completion. We are retaining these programs and expanding both samples under the locked rule, including the unsuccessful session. The next check is variation across independent discoveries. A research advisor should examine how often a non-adaptive program solves the shift within one episode and how much of the swap gap represents harm.
+
+## Replication and resource limits
+
+The first five independent coding sessions froze both entries. The second and third tongs sessions reported 4 versus 5 and 0 versus 2 successes in separate 12-device development checks, comparing adaptive with robust. Different solver-defined protocols preclude pooling these numbers. The second tongs session uses upper bounds for its first three command counts. All are Codex coding contexts, with no externally billed model service. Exact model variants and per-session usage were unavailable.
+
+Re-executing the Spin pilot with the same frozen inputs reproduced all score, length and memory records exactly. Runtime measurements are excluded from equality checks. The remaining sessions receive no evaluation feedback. The manuscript checkpoint remains 8 January 2027.
