@@ -30,6 +30,8 @@ The six-law instrumentation study and separate checks used 10,230,000 commands, 
 
 One development counter under-recorded 295,061 Spin commands. An independent replay confirmed a corrected total of 1,969,475 for that session. Earlier counter-based usage remains provisional pending the rest of the audit. The separate tongs observation study added 754 CPU seconds. [Accounting correction](reports/economic_analysis.md)
 
+A second reproducible counter discrepancy added 297,182 commands to fixed Spin discovery one. The session total exceeded the cap. The prior eligible incumbent will enter the prospective comparison. [Both corrections](tables/x24_counter_corrections.csv)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

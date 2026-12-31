@@ -32,6 +32,8 @@ X11A compared classical estimators across six schedules. X12A retested an unfavo
 
 **06:57 UTC.** The six-law instrumentation study reproduced every result without trajectory reuse. Specified the eight planned comparisons in each of two independent families, continual adaptation and compute scaling. Launched a tongs observation intervention to distinguish rapid reacquisition from robust control. [Changing environments](reports/continual_adaptation.md) · [Scaling protocol](reports/hl_scaling.md)
 
+**07:10 UTC.** A byte-identical simulator replay identified excess interaction in one fixed Spin discovery. Its last budget-compliant candidate was preserved separately before the stationary holdout was drawn. Earlier fixed means remain visible with a qualification. [Audit status](reports/economic_analysis.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -43,3 +43,7 @@ Each of two long standalone searches found a competent controller by minute 15. 
 ## Sample size and units of inference
 
 Five searches each assessed on dozens of devices improve estimation of performance for fixed programs. Only five search clusters inform the variability of discovery. We will publish both sets of intervals and enumerate sign patterns for scaling. We will label these descriptive. An external advisor should assess whether the January manuscript should focus on precise conditional causal effects, treating discovery reliability as a second experimental question that needs more independent contexts. [New scaling design](hl_scaling.md)
+
+## Accounting integrity
+
+A closed fixed-feedback pilot result came from a discovery that exceeds its interaction ceiling when reconstructed from a deterministic replay. The four remount tests compare the six adaptive programs with their own controls. Their arithmetic does not use this program. The next independent comparison must use the earlier eligible archive and explicitly report the sensitivity on new devices. [Affected comparisons](economic_analysis.md)

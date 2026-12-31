@@ -30,6 +30,8 @@ In the first [paired pilots](tables/x24_pilot.csv), keeping state gained .064 fo
 
 **Current sensing and stored knowledge.** One frozen tongs program succeeded on 48/48 starts with intact sensing under all three memory assignments. With selected observations suppressed, it scored 48/48 retained, 16/48 reset and 13/48 swapped. Providing the relevant readings only during the first 13 observations restored the observed ceiling. [Paired experiment](reports/modular_adaptation.md)
 
+**Budget correction.** One fixed Spin discovery exceeded the cap. Comparisons using that campaign fixed-program mean have unequal search budgets. The four primary remount contrasts and the earlier startup replication use other programs. [Affected results and correction](reports/economic_analysis.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

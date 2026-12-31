@@ -12,7 +12,9 @@
 
 **In progress.** Replicating the five-minute searches on both tasks. The first [three hour-budget paths](reports/hl_scaling.md) reached high reset scores. Both standalone discoveries crossed competence by minute 15 on a separate development bank. A classical approach now fits measurement and work in the same episode. New solvers will face changing conditions during discovery. The transfer gate remains closed. [Compute comparison](reports/hl_scaling.md) · [Transfer](reports/transfer_followup.md)
 
-**New result and audit.** [Tongs interventions](reports/modular_adaptation.md) show that early readings let one program replace prior calibration. A separate [meter correction](reports/economic_analysis.md) keeps one discovery within budget. Other command counts and matched-budget comparisons remain provisional until replay checks finish.
+**Budget correction.** A replay found that one five-minute fixed Spin search exceeded its command limit. Earlier averages containing that program have unequal search budgets. The four main remount contrasts exclude it. [Correction and remaining checks](reports/economic_analysis.md) · [Counts](tables/x24_counter_corrections.csv)
+
+**Tongs mechanism.** [Observation interventions](reports/modular_adaptation.md) show that early readings let one program replace its prior calibration. A whole-packet delay test is underway.
 
 **For review.** Does a memory method need to beat both per-episode reset and a strong fixed feedback controller to justify deployment? How representative is a sudden remount? [Scientific review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
 

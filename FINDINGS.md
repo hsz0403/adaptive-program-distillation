@@ -28,6 +28,8 @@ The first longer searches reached high reset performance by minute 15. The stand
 
 Live observations can substitute for a stored estimate. [Targeted suppression](reports/modular_adaptation.md) revealed a large conditional memory benefit, while the intact program recovered from an exchanged record within an episode. This artificial diagnostic leaves real-world failure prevalence unresolved.
 
+One five-minute fixed Spin comparator exceeded the search cap. Comparisons involving its average are provisional. This does not change the primary evidence of a sign reversal between device specificity and incremental value. [Audit scope](reports/economic_analysis.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
