@@ -2,7 +2,7 @@
 
 ## Current priorities for January 8
 
-Test measurement origin and interruption length on tongs. Separately check contact response across 128 fresh starts. Keep the latter custom simulations separate from native scores.
+The interruption length study has closed. Finish the separate test of measurement origin, check contact response across 128 fresh starts and quantify which changed motor requests matter. Keep the latter custom simulations separate from native scores.
 
 1. The startup replication has closed. All sixty deadline discovery attempts are frozen. Evaluate work on 128 new devices and return after a switch on 256 fresh physical triples. After the resource studies, run the [deadline specialization challenge](reports/startup_memory.md) only if all 48 assignments plus verification fit.
 2. Run ten independent blocks of recurring Spin discovery. Use standalone, modular and robust roles with 15 minutes per search. Compare to the first record held fixed, resetting, distinct donors and the separately acquired fixed program.

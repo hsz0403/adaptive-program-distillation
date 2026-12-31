@@ -224,6 +224,10 @@ In both five-block batches, assigning the shorter objective reduced long-job wor
 
 All eight one-hour tongs discoveries finished on all eight native development starts without stored support. A custom change to finger contact response reduced peak overlap by 2.91 mm [2.52, 3.24] without observed loss. Making the response slower exposed failure in two programs. Success after the change cannot establish equivalence or physical validity on a real hand. [Diagnostic results](reports/modular_adaptation.md)
 
+### A fault can matter through a single reading
+
+Two tongs controllers reproduced the complete healthy motor sequence on every one of 256 starts when one current measurement was restored. A single stale reading amid healthy data reproduced the full interrupted sequence just as often. The selected controller's earlier perfect cold score did not extend to the new duration. Waiting with a known bound beat retention for this eight-file mixture, driven by two programs. Conservative intervals include a reversal for that pooled comparison. [New measurements](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

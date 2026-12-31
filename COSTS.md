@@ -246,6 +246,14 @@ The sixty-file development comparison and its references required 959,424 logica
 
 The three resumed numerical searches added 26,405,131 commands in 9,626 trials. Preparation, continuations and checks together consumed 9,616.78 CPU seconds and 9,764 reserved core seconds. The contact screen took 81,230 commands, with a full second pass at integration resolution and 9,671 additional commands for a separate compiled-model check. The entire screen used 606.15 CPU seconds and 820 reserved core seconds including one failed check. One dependent cancellation used no cores. No additional API payments or GPU allocations. Agent inference price remains unknown.
 
+### Channel-specific replay and recurring discovery
+
+Replaying the contact screen to separate sensor and motor traces consumed 81,230 more commands, 266.94 CPU seconds and 342 allocated core seconds. The first six recurring-start discoveries incurred 2,258.74 CPU seconds in 12,546 core seconds. The [session register](tables/x24_discovery.csv) through those six now includes 177 concluded searches with 38.25 offered hours, 37.21 recorded hours, 625,416,521 commands, 8,385,573 resets and 72 failed requests among 7,029. Checkpoints within a session share the same bill. No GPU or paid API use. Model inference costs and session-specific token counts remain unavailable.
+
+### Longer tongs interruptions
+
+The 128-device study used 1,024 supports and 47,104 assigned readouts. Exact repeated waiting branches saved 8,128 rollouts, leaving 40,000 physical runs including supports and 17,036,709 commands. A separate uncached check replayed 1,104 readouts and 24 supports with 479,000 commands. Evaluation, check, aggregation and independent reconstruction consumed 61,083.04 CPU seconds and 63,259 allocated core seconds. No further synthesis, GPU or paid API. Attributing one support per record, rather than one per paired comparison, matters for deployment economics. [Scenario](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

@@ -921,10 +921,60 @@ These exploratory intervals use 50,000 matched resamples of eight starts with al
 
 ### Timing check and independent confirmation
 
-We initially assumed that the first contact visible at a 20 ms boundary preceded any divergence. The analysis stopped when this check failed. Replaying all 288 jobs at 2 ms resolution located a constraint at integration step 605 in the affected case, before differing commands after 61 steps. The next visible boundary contacts came later. All recorded control samples and commands reproduced. An independent compiled-model replay also matched 36/36 jobs. We kept the failed check and its dependent cancellation. We still define the primary peak by the maximum sampled negative contact distance at control boundaries. That peak can underestimate the integration-step maximum.
+We initially assumed that the first contact visible at a 20 ms boundary preceded any divergence. The analysis stopped when this check failed. Replaying all 288 jobs at 2 ms resolution located a constraint at integration step 605 in the affected case, before the first changed observation after 61 steps. A separate replay identified the first changed command after 71 steps. The next visible boundary contacts came later. All recorded control samples and commands reproduced. An independent compiled-model replay also matched 36/36 jobs. We kept the failed check and its dependent cancellation. We still define the primary peak by the maximum sampled negative contact distance at control boundaries. That peak can underestimate the integration-step maximum.
 
 The five-point success or one-millimetre overlap screen passed. Commitment **9080d9b27d40f6ca** fixes all nine programs and 128 fresh matched starts before sampling, 4,608 jobs. Repeat the six comparisons above, each over whole starts and the same eight files. Require a sign-consistent adjusted interval and an absolute change of five points or one millimetre respectively for practical importance. Check every trajectory against the physical sequence, independently rerun three fixed starts for each version and setting, and inspect integration steps on those starts and every apparent timing discrepancy. No interim selection. The study tests sensitivity within a simulator. It cannot demonstrate real grasp safety or continued learning.
 
 [All 48 cells](../tables/x24_compliance_pilot_cells.csv) · [All 72 contrasts](../tables/x24_compliance_pilot_effects.csv) · [Measured costs](../COSTS.md)
 
 **For review.** Would a real-world interpretation require calibrated contact materials or force measurements even if official success survives lower overlap?
+
+## Correcting the timing of the first changed command
+
+**Correction to the contact pilot.** The earlier report treated a combined sensor and command check as a command check. Separate replay showed that for the cited tongs module a finger constraint appeared on the 605th integration step, the input first differed after 61 controls, and the output first differed after 71. With 20 ms control periods that is a 200 ms delay between the two differences. The sample counts, physical comparison, effective contact parameters and success rates are unchanged.
+
+We asked which requested coordinates responded. We separated the 23 sensor values and 23 motor targets on every control step of the original 288 trials. A matched comparison stops at the earlier termination. We used differences above 0.00001 in metres, joint radians or normalized quaternion components after sign alignment. Those are numerical tolerances, with different physical meanings. Each comparison pairs a native episode and a custom one on an identical layout.
+
+| Group | Comparisons | Wrist translation changed | Orientation changed | Finger request changed | Median input to response lag |
+|---|---|---|---|---|---|
+| Four standalone files | 96 | 96 | 47 | 35 | 8 actions |
+| Four inherited motors with modules | 96 | 96 | 0 | 0 | 6 actions |
+| Historical D4 | 24 | 24 | 0 | 0 | 14.5 actions |
+
+All 81,230 input and output pairs reproduced their original joint fingerprints. Every changed command followed or coincided with a changed measurement. Exactly 15 of 216 matched comparisons showed an immediate bytewise command change. Across samples, a changed observation typically preceded the first above-tolerance action change by eight controls. The common component across the programs is a change in requested wrist position. A sensitivity test of the motor under physical perturbation cannot tell us whether those changes improve success.
+
+These are descriptive comparisons across eight independent starts with nine fixed controllers, three custom settings and a shared native trace. Even 8/8 starts with unanimous translation changes give a one-sided exact 95% lower limit of only 68.8% for another such layout. There is no inference about discovery frequencies. The fixed first, middle and last layouts of the independent physical panel will serve as a limited second check after that panel closes.
+
+[Per-program channel counts](../tables/x24_feedback_contact_pilot.csv) · [Resources](../COSTS.md)
+
+**For review.** Can a sensor-dependent change be credited with effective feedback if replacing that portion of the action with an unperturbed command does just as well? We propose an independent development intervention on the first 150 commands.
+
+## A 20 ms change breaks a previously perfect cold start
+
+**Question.** Did the earlier development choice make stored calibration unnecessary across interruption lengths, or was its decisive measurement simply late enough to survive the faults we had tested? We kept the selected program DM83, the other seven one-hour discoveries and all prior results fixed. We predicted that a particular reading would account for an abrupt loss, and that a long enough pause would provide a competing solution without support.
+
+**Design.** We drew 128 fresh devices with a common finger target offset uniform within ±0.15 radians. Each had two independent production starts shared by every program, one separate healthy 350-action support, and no updates during readout. The first joint vector had index zero. We repeated it for another 0, 18, 24, 25 or 30 commands while preserving wrist measurements. Interventions restored one current reading during an interruption or made that reading stale in an otherwise healthy trial. The cold 31-action wait knew the maximum duration, used the measured initial posture and paid for every command within the same 1,000-action budget. No controller received a timing flag, offset or outcome. These are deliberate stress cases.
+
+![Two tongs programs with distinct measurement windows](../figures/x24_late_timing.png)
+
+**Five registered comparisons.** Differences are percentage points of official completions. We resampled 128 whole devices 50,000 times, keeping starts, programs and interventions together. Column four uses the prespecified 99% component intervals. The final column inverts a finite-sample bound on the same device averages. Both address five comparisons conditional on the frozen files. We required at least five points with a positive bootstrap lower limit for an advantage. The competing wait passed its criterion when the upper limit on retention was below five.
+
+| Comparison | Completions | Difference | Paired interval | Conservative interval |
+|---|---|---|---|---|
+| DM83 cold, 18 versus 30 held readings | 256 vs 18 of 256 | +92.97 | [87.50, 97.27] | [77.07, 99.08] |
+| DM83 retained versus cold at 30 | 256 vs 18 of 256 | +92.97 | [87.50, 97.27] | [77.07, 99.08] |
+| DM83 restore reading 25 versus uninterrupted fault at 30 | 256 vs 18 of 256 | +92.97 | [87.50, 97.27] | [77.07, 99.08] |
+| DM85 restore reading 15 versus uninterrupted fault at 18 | 256 vs 49 of 256 | +80.86 | [72.66, 88.67] | [59.66, 93.41] |
+| All eight retained versus waiting at 30 | 1,575 vs 1,965 of 2,048 | −19.04 | [−20.61, −17.43] | [−45.70, 9.66] |
+
+The first three effects share their reference and have identical win sets. They are correlated interventions. For each device difference D between −1 and 1, set X = (1 + D)/2. Our conservative interval contains candidate means whose binary relative entropy from the observed average of X is at most log(200)/128, then maps them back to the signed scale. The exponential bound for a mean of independent bounded variables prevents zero-width intervals from turning a ceiling into a guarantee. The large packet effects survive this check. The pooled wait result meets the registered bootstrap criterion, but the more conservative interval cannot rule out a five-point retention benefit.
+
+### What actually failed?
+
+DM83 completed 256/256 after 24 extra repeats and 18/256 after 25. With 30 repeats, restoring reading 25 alone reproduced the healthy command trace on all 256 starts. Making just that reading stale reproduced the 30-repeat trace on all 256. DM85 showed the corresponding exact pairing on 256/256 starts at reading 15 for an 18-repeat fault. In each case every command difference first appeared at the intervention. The first archived DM83 case still lifted at action 196 but achieved only one pinch. With the reading restored it reached the third pinch at 183, lifted at 195 and completed at 224. DM85 lifted in 255 of 256 cold interrupted trials, yet achieved three closures on only 49. These are functional failures even when transport looks successful.
+
+The 31-command wait helped some programs and hurt others. The 473 jobs where waiting rescued a retention failure came from just two standalone files. One fell from 256/256 with retention at 18 repeats to 0/256 at 24, without a single lift or third pinch. The other completed only 39/256 at 30. Both reached 256/256 after waiting. Retention won 83 other jobs, 80 in one module. In 126 of 128 devices the average favored waiting. The simultaneous upper bound on the gross frequency of retention wins is 12.32%, compared with 4.05% observed. No trial failed an action validity check.
+
+This result limits the earlier selection claim to the tested faults. It establishes a causal timing dependency in two fixed files, conditional on the affected sensors. It does not establish continuing improvement across support episodes. An informed pause changes physical posture, consumes time and assumes a known fault bound. The independent reading-origin study asks how much device information a timely reading must contain. Should a deployment comparison include a readiness detector that has to work without a known duration? How much should we value success during the support job?
+
+[184 program conditions](../tables/x24_late_cells.csv) · [239 comparisons](../tables/x24_late_effects.csv) · [Conservative bounds](../tables/x24_late_bounds.csv) · [Support costs](../tables/x24_late_supports.csv) · [Economic scenarios](economic_analysis.md)

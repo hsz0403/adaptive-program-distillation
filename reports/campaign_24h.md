@@ -1,5 +1,13 @@
 # Can a frozen robot program keep learning?
 
+## December 31, 18:39 UTC
+
+The long interruption study has passed replay and statistical checks. The development-selected motor failed abruptly when one critical encoder reading was held. A single current measurement restored the entire healthy command sequence on all 256 fresh starts. The corresponding intervention on a different program also restored every sequence. The broader result is less uniform. An informed wait rescued 473 jobs and lost 83 relative to retaining one episode. Two standalone programs accounted for every rescue by waiting.
+
+[Full analysis](modular_adaptation.md) · [Paired intervals](../tables/x24_late_effects.csv) · [Conservative check](../tables/x24_late_bounds.csv) · [Support cost](economic_analysis.md)
+
+The separate contact audit corrects the timing of an input and output change. All 288 original traces were replayed. No primary result changes. Program discovery on recurring starts continues with six additional closed sessions now in the [search register](../tables/x24_discovery.csv).
+
 ## December 31, 18:24 UTC
 
 The deadline study has moved from discovery to evaluation. All sixty eligible versions were assessed on separate development devices. Shorter assignments improved short-job means in every role, with substantial uncertainty. On long jobs, fixed feedback and standalone controls developed for shorter jobs lost over 17 points each. [Ranking, uncertainty and commitments](hl_scaling.md)

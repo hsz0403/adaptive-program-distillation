@@ -2,6 +2,8 @@
 
 ## Current findings
 
+**A single 20 ms step exposed a limit of the previously perfect cold tongs controller.** On 128 fresh devices, extending a sensor interruption from 24 to 25 extra readings cut success from 256/256 to 18/256. Restoring one reading in a longer fault recovered 256/256. Across eight programs an informed wait beat retention by 19.04 points, with wide conservative bounds. [Interventions and failures](reports/modular_adaptation.md) · [Figure](figures/x24_late_timing.png) · [Costs](reports/economic_analysis.md)
+
 **Tongs often completed with less overlap.** On eight paired development starts, eight cold programs completed 64/64 jobs at native settings and 64/64 with a faster contact response. Mean peak collision overlap fell from 7.56 to 4.65 mm. A slower response gave 56/64. Two programs accounted for all eight losses. [Physical checks and new test](reports/modular_adaptation.md) · [Pilot estimates](tables/x24_compliance_pilot_effects.csv)
 
 **What does one measurement carry?** In a four-pair tongs pilot, two interrupted motors completed 2/16 and 6/16 jobs. Providing a reading from earlier in the same trajectory at the decision time restored 16/16 each. Measurements from another device gave 0/16 and 4/16. Conservative bounds still include zero. [Interventions and physical audit](reports/modular_adaptation.md) · [Paired uncertainty](tables/x24_reading_pilot_effects.csv)
