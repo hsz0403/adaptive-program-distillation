@@ -304,6 +304,14 @@ The independent study used 10,871.76 CPU seconds and 11,317 allocated core-secon
 
 The 12-device tongs pilot cost 1,967.96 CPU seconds and 2,415 allocated core-seconds. We observed 426,528 actions across 36 calibration and 792 production jobs, plus 63,613 for an independent replay of six and 132 jobs respectively. No additional model services or GPUs. The earlier 99 nominal probes are reused. The mean estimator time was about 14 microseconds for the full one-command correction on the two mixed sign patterns, excluding sensor acquisition and simulator time. The 350-action support takes seven simulated seconds. The mixed-condition savings of 0.96 production commands per job with the prior first reading is a descriptive pilot estimate. Equal success counts on six pairs do not establish comparable quality or a break-even volume. [Timing by condition](tables/x24_transient_control_pilot_cells.csv)
 
+### Sign patterns, record age and contact order
+
+The independent offset study cost 49,161.25 CPU seconds and 51,105 reserved core-seconds. The main job took 2,027 seconds on 24 cores for 23,808 production starts and 3,456 supports, or 14,784,422 actions. The independent driver repeated 1,116 production starts and 162 supports, or 697,674 actions. Every support cost 350 commands, seven seconds of simulated motion. Across the eight adaptive files and three laws, mean action times per file and law during support ranged from 29.9 to 53.3 microseconds and mean terminal updates from 1.29 to 2.85 microseconds. The separate D4 support timer covers the scalar calculation. Extracting the additional joint estimates happened outside that timer. No complete vector deployment timing is inferred from it.
+
+The Spin record-age analysis added 35.00 CPU seconds and 58 reserved core-seconds. It reconstructed the possible two-job schedules from previously measured actions, without simulating any new job. The fine-resolution contact audit replayed 90 paths and 25,463 actions using 221.02 CPU seconds and 231 reserved core-seconds. All three analyses used no GPU or paid service. Institutional costs and earlier model effort are distinct from the zero incremental API bill.
+
+The [discovery ledger](tables/x24_discovery.csv) now includes 195 closed opportunities, with 732,595,511 metered development actions, 9,812,026 resets and 89 failed requests. The 149,881.92 session seconds sum parallel durations. A failed request can occur inside an otherwise completed discovery. [Saved revisions](tables/x24_effort.csv) count only recorded checkpoints. Agent inference prices and total tokens remain unknown.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

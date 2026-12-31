@@ -1224,3 +1224,48 @@ Under commitment `06f2f52d634da5ab` we will use 128 new devices in 64 pairs. Eac
 Eight primary success differences compare each response duration with its uncorrected preamble, eight with its recent residual, one with eight, immediate prior with current one, immediate prior with exchanged prior, and both clean estimators with their noisy counterparts. Require at least five points absolute and a sign-consistent 99.375% interval from 50,000 synchronized whole-pair draws. Also report conservative bounded limits. Separate the gain from an earlier launch from the gain from a different record by inserting the prior estimate after the same one-command preamble. We will check action identity when supplied estimates agree. No scores before the independent checks.
 
 For review, should we evaluate the memory of a controller against the best available short measurement when this requires extra knowledge of a nominal model? We retain its nominal acquisition and storage costs separately.
+
+## Independent test of equal-magnitude errors with different signs
+
+**The eight programs lost more than 60 percentage points when only the relationship between errors changed.** Much of the loss was recoverable on the historical motor. Retention failed to improve reliably over clearing the record in either stress condition.
+
+We ran the frozen design on 128 new devices, each with one 350-action support per shifted law and two separate production starts. Each coordinate had the same marginal uniform offset within ±.15 radians. Within a device the absolute offset was matched across all 16 channels and all three laws. The by-finger condition assigned opposite signs to two of four fingers. The within-finger condition assigned two signs of each kind inside every finger. Equal norms refer to the requested perturbation before actuator limits. Each program had originally been discovered under a common offset. Production used ordinary robot measurements and the native 1,000-command deadline with no score feedback. The evaluator alone used the true offsets for the informed reference.
+
+![Completion falls as the sign pattern changes](../figures/x24_offset_laws.png)
+
+| Production completions | Common | By finger | Within finger |
+|---|---:|---:|---:|
+| Own record, 8 files | 2,043/2,048 | 751/2,048 | 731/2,048 |
+| Reset, same files | 2,043/2,048 | 765/2,048 | 720/2,048 |
+| Exchanged record | 1,227/2,048 | 668/2,048 | 580/2,048 |
+| D4 with no correction | 32/256 | 64/256 | 66/256 |
+| D4 with one estimate | 202/256 | 61/256 | 60/256 |
+| D4 with 16 estimates | 213/256 | 210/256 | 235/256 |
+| D4 with exact offsets | 203/256 | 202/256 | 230/256 |
+
+Unshifted success was 2,044/2,048 across discoveries and 236/256 for D4. The two classical estimates use the same measured support trajectory. D4's informed comparison has no measurement cost. The estimate can outperform the informed correction on a finite sample. Legal target limits and contact outcomes complicate the relation between parameter accuracy and task success.
+
+### All eight primary contrasts
+
+| Difference in completion points | By finger | Within finger |
+|---|---:|---:|
+| Loss from common to mixed, own record | +63.09 [56.35, 69.53] | +64.06 [57.91, 69.82] |
+| Own minus reset | −0.68 [−1.86, 0.49] | +0.54 [−0.54, 1.66] |
+| Own minus exchanged | +4.05 [0.83, 7.47] | +7.37 [3.71, 11.04] |
+| D4 per axis minus scalar | +58.20 [47.66, 68.36] | +68.36 [58.20, 78.13] |
+
+The registered rule required a gain of at least five points with a positive lower endpoint. Five contrasts passed. The by-finger exchange comparison fell short on size. We used 50,000 paired resamples of the 64 complete exchange pairs, retaining layouts, laws and files, with Bonferroni intervals of 99.375% each. Conservative bounds using bounded outcomes also exclude zero for both losses and both D4 improvements, with lower limits of 24.00, 25.18, 18.23 and 30.45 points respectively. They include zero for all four memory comparisons. The sample measures physical variation for these files. It cannot establish a probability of rediscovering a particular strategy.
+
+### Failure analysis
+
+Under within-finger changes, 1,296 retained jobs reached a first pinch, 813 reached three and 731 finished. Elevation alone occurred in 1,278. Across the eight programs the retained success range was 7.03% to 79.69%. Relative to reset, the record rescued 45 jobs but broke 34. The corresponding counts under by-finger changes were 42 and 56. No invalid job or support explains these losses. Whether a stored number is informative depends on the error pattern the motor needs to correct. A destructive exchange under one law is weak evidence that the correct record adds operational value there.
+
+For review, should joint-level perturbations enter future discovery contracts? These are custom stress cases. We have no estimate of their hardware prevalence. The data establish extrapolation failure under a changed correlation pattern. A fresh agent could learn an appropriate representation if exposed to that variation. The classical solution uses prior knowledge of the affected channel and an inherited motor. [Conditions and physical stages](../tables/x24_offset_cells.csv) · [All paired effects and conservative intervals](../tables/x24_offset_effects.csv) · [Support work and timing](../tables/x24_offset_support.csv) · [Costs](../COSTS.md)
+
+## Did the hand react before touching the tool?
+
+We replayed the 90 archived paths from the first audited layout at the 2 ms physics resolution, checking every controller input, command sequence, task event and official outcome. The key timing comparison uses live control in the eight hour-budget files. We included D4 as a separate physical check. A contact counts only when it activates a solver constraint. Command onset here requires a change exceeding 0.00001 in at least one physical coordinate, allowing equivalent quaternion signs.
+
+Under both altered contact settings, all four standalone controllers first touched part of the surrounding scene with their fingers. All four then changed a command before any finger contacted the tool. The four modules and D4 first touched the tool, and no module changed its command before that contact. Under the slow condition the median first finger-to-tool time was 2.299 s for the four standalone programs and 1.476 s for the four modules. This single layout cannot support an uncertainty estimate across layouts. The intervention changed contact with multiple surfaces. The evidence rules out a solely digit-to-tool explanation of those four early responses. It leaves the influence of support surfaces on later success unresolved.
+
+The two opposite outcomes in the previous audit illustrate why grasp length is inconclusive. On the file helped by live control, simultaneous contact by at least two digits lasted up to 844 ms live and 164 ms with the nominal prefix. On the file hurt by live control, that contact lasted 16.486 s uninterrupted despite failure. We will vary early contact physics and early action replacement separately on 16 fresh development layouts. Can the approach determine failure before the first pinch? [Aggregate timing and contact statistics](../tables/x24_contact_onset.csv) · [Cost](../COSTS.md)

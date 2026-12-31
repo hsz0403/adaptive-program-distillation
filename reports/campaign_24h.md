@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 20:20 UTC.** Independent tongs testing found a greater than 60-point loss after changing offset correlations. A secondary Spin analysis separated the immediate loss from erasing memory and the gains on subsequent jobs. [Tongs confirmation and contact audit](modular_adaptation.md) · [When erasure pays](continual_adaptation.md) · [Resources](../COSTS.md)
+
 **One action sometimes replaced a prior tongs calibration.** In a six-pair development pilot, using the first 20 ms response restored 21/24 jobs versus 3/24 after the same uncorrected wait. Current and prior estimates were identical. Adding 5 mrad noise reduced completion to 16/24. A less accurate 32-action alternative completed 24/24. [Pilot and independent test commitment](modular_adaptation.md)
 
 **A tongs pilot reversed on 128 fresh layouts.** With slower contact response, standalone live feedback completed 410/512 jobs versus 375/512 with a substituted nominal prefix. Live commands gained 6.84 points [0.39, 13.28] and saved 47.62 actions. Conservative bounds include zero. One of four programs did worse. [Paired results](modular_adaptation.md) · [Failure cases](../figures/x24_action_rescue.png)

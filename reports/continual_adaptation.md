@@ -1293,3 +1293,23 @@ Neither group showed a clear work benefit from retaining history across every fi
 For review, should claims of continued learning require an advantage over a resource-matched recent-record strategy? A target for falsification is whether a device change makes the uninterrupted record worse than a stale short history, or whether old information degrades performance even during smooth drift. We preserve the closed transfer decisions.
 
 [Primary tests and conditional intervals](../tables/x24_horizon_primary.csv) · [All discovery blocks](../tables/x24_horizon_paired.csv) · [Work and misses](../tables/x24_horizon_arms.csv) · [Secondary differences](../tables/x24_horizon_effects.csv) · [Full roster](../tables/x24_horizon_programs.csv) · [Fresh readouts](../tables/x24_horizon_fresh.csv) · [Drift and switches](../tables/x24_horizon_laws.csv) · [Recovery](../tables/x24_horizon_changes.csv) · [Costs](../COSTS.md)
+
+## The immediate cost and later return of clearing a record
+
+An uninterrupted controller can look similar to one that clears its record every five jobs even when their experiences differ substantially. We reanalyzed the deadline experiment, checking 1,024,000 paid job positions against the recorded actions and assignments. No additional interaction was supplied. All 40 adaptive files, both discovery objectives, both deployment lengths, both change laws and all 128 devices remain in the tables. The focus below is the ten programs per role designed and deployed for 100 actions per job. These secondary intervals are descriptive, with no correction across the new breakdowns.
+
+![Work by position after erasing memory](../figures/x24_paid_history.png)
+
+### Where the mean hides opposing effects
+
+In the drift condition, keeping the uninterrupted record gave the standalone programs 5.03 points more useful work [3.02, 7.10] on the nine jobs where the alternative erased it. On the next job the sign reversed to −2.63 [−4.18, −1.40]. The next three differences were −2.49, −2.66 and −1.95. Reacquisition therefore cost work immediately but often paid back over the next four jobs. The total contrast was −0.85 points [−1.98, −0.01] over all 50 jobs. Six of ten discoveries and 103 of 128 devices lost work on average with uninterrupted updating. The first five jobs coincide by construction. The overall drift effect with A4 was +0.07 points [−0.57, 0.54].
+
+On sequences with abrupt changes, standalone uninterrupted memory lost 3.35 points [1.78, 5.18] on the two change jobs, lost 2.12 [0.28, 4.44] on the eight subsequent recovery jobs, and gained 0.78 [−0.03, 1.47] across the other forty. All ten programs lost on the two changes on average. The total was +0.15 [−0.83, 0.91]. Job-phase contrasts here are normalized by the number of jobs in each phase. The tables also report contributions to the full workload. In all intervals we resampled ten matched discovery blocks and 64 complete device pairs independently 20,000 times, retaining each history.
+
+### What does it cost to obtain a recent estimate?
+
+An executable two-job rule alternates one reset job with one job reading what the reset wrote. We reconstructed both possible starting phases and verified every memory link. Their average is exactly halfway between continuous reset and the diagnostic that reads a separate robot's previous reset record. This follows because each job uses one value of each kind across phases. It needs no additional simulation to establish. The two-phase mean lost to uninterrupted standalone control by 1.27 points [0.13, 2.43] during drift and 2.09 [0.78, 3.40] across abrupt changes. A free extra reset trajectory had made the recent estimate look better. The alternating rule pays to collect it.
+
+A competing explanation is that a single robot could compute a replacement estimate from its own actual sensor history using a second copy of its frozen program. We will test that separately and charge both executions. The extra copy would exceed the one-motor-call condition for modules. Should the paper treat that computation as a practical alternative to physical recalibration? No new transfer eligibility follows from a secondary decomposition.
+
+[Effects and phase weights](../tables/x24_age_effects.csv) · [Each discovery block](../tables/x24_age_blocks.csv) · [Action disagreement](../tables/x24_age_actions.csv) · [Cost](../COSTS.md)

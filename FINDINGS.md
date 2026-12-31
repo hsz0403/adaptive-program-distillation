@@ -266,6 +266,10 @@ In a repeatable simulation the hand need not settle for a measured response to b
 
 **One action sometimes replaced a prior tongs calibration.** In a six-pair development pilot, using the first 20 ms response restored 21/24 jobs versus 3/24 after the same uncorrected wait. Current and prior estimates were identical. Adding 5 mrad noise reduced completion to 16/24. A less accurate 32-action alternative completed 24/24. [Pilot and independent test commitment](reports/modular_adaptation.md)
 
+### Matching error size did not preserve the task
+
+On 128 unseen tongs devices, changing only offset signs cost 63.09 to 64.06 points of retained success. The decline survived conservative bounds. The 16-dimensional estimate on D4 recovered over 58 points compared with a common estimate. Persistent state gave little over reset. On Spin, clearing history every fifth job could hurt immediately and help over the next four. Both examples require comparing the full cost of acquiring information against what a strong controller can do on its own. [Tongs](reports/modular_adaptation.md) · [Spin](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

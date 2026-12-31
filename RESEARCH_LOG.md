@@ -282,6 +282,10 @@ Verified all 11,520 assignments and 270 independently driven replays. The larger
 
 D4 passed both response-duration screens on six new exchange pairs. Prior calibration and fresh measurement reproduced the same actions after equal waiting. The shorter, more accurate estimator did worse than a 32-command residual. The next test breaks common magnitude and sign restrictions. [Design](reports/modular_adaptation.md)
 
+### December 31, 20:20 UTC · Error structure, recent history and physical timing
+
+Independent re-execution and analysis verified the [128-device offset test](reports/modular_adaptation.md). Five of eight primary effects passed. Neither retained-record comparison with reset did. The same report includes a single-layout timing audit of 90 contact trajectories. A [secondary Spin analysis](reports/continual_adaptation.md) verified 1,024,000 paid positions. All 195 completed discovery opportunities through the eighth recurring-start block are in the effort ledger.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

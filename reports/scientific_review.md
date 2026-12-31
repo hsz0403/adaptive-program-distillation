@@ -479,3 +479,9 @@ Substituting a nominal tongs command sequence appeared to help one role under sl
 ### Price a replacement measurement
 
 The same observation acquired in an earlier layout or at the beginning of a new job gave identical corrections on 36 initializations in a highly repeatable model. Exchanging records with other devices strongly reduced success. Prior information already obtainable in 20 ms may have little economic value despite its causal importance. The exact identity check is stronger than matching success rates. Test more heterogeneous offsets and modest uncertainty in the nominal actuator response before attributing this behavior to all contact-rich tasks. [Methods and caveats](modular_adaptation.md)
+
+### December 31 · The disturbance model matters
+
+The new matched-sign test strengthens the competence claim in the original tongs distribution and qualifies its scope. The absolute offset did not change. Altering error correlation cost over 60 points on eight fixed discoveries, while a classical estimate with one coordinate per target worked much better than its scalar control. This motivates testing whether the observations contain usable information that the stored record omits. A comparison between a newly synthesized motor and D4 alone cannot establish that causal mechanism. The cleanest next tests hold the motor constant.
+
+On short Spin jobs, the cost of an erasure and the gain on subsequent jobs nearly canceled. Results against a single frozen measurement or a free parallel trajectory do not establish the operational value of an indefinitely growing history. The [age analysis](continual_adaptation.md) is exploratory, with multiple pointwise comparisons. The contact audit in [tongs](modular_adaptation.md) also warns that an early command response could precede any tool contact.

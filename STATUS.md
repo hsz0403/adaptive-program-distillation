@@ -4,7 +4,11 @@
 
 **[Twelve-hour scientific assessment](reports/scientific_review.md)** · [Main results](RESULTS.md) · [Next experiments](ROADMAP.md) · [Measured cost](COSTS.md)
 
-**Current work.** The one-measurement tongs comparison passed the development gate. We have fixed the independent test design. Recurring-start Spin searches continue. The separate 11-task campaign remains pending with its own 24-hour window.
+**Current work.** The structured-offset test and the Spin record-age analysis have passed independent review. We are checking whether calibration can occur during a motor's first motion. Recurring-start discovery continues. The separate 11-task campaign is pending and keeps its own 24-hour window.
+
+**Sign changes exposed a limit of tongs calibration.** Across eight frozen programs and 128 unseen devices, success fell from 99.76% to 36.67% or 35.69% when offsets of unchanged magnitude differed in sign. Per-joint calibration on D4 recovered 82.03% and 91.80%. Correct memory offered no clear gain over reset. [All eight tests](reports/modular_adaptation.md) · [Figure](figures/x24_offset_laws.png)
+
+**Clearing a Spin record could pay back its initial cost.** Under drift, ten short-job standalone discoveries lost 5.03 work points on each scheduled reset and recovered 1.95 to 2.66 points on each of the next four jobs. The ranking depended on how often the robot paid for a new measurement. [Secondary analysis](reports/continual_adaptation.md) · [Figure](figures/x24_paid_history.png)
 
 **One action sometimes replaced a prior tongs calibration.** In a six-pair development pilot, using the first 20 ms response restored 21/24 jobs versus 3/24 after the same uncorrected wait. Current and prior estimates were identical. Adding 5 mrad noise reduced completion to 16/24. A less accurate 32-action alternative completed 24/24. [Pilot and independent test commitment](reports/modular_adaptation.md)
 

@@ -237,6 +237,10 @@ Audit every 2 ms contact on the saved layout. An inherited wrist movement can af
 
 Commitment `06f2f52d634da5ab` freezes all 22 alternatives, 128 fresh devices with independently perturbed fingers, two new jobs each, and an eight-comparison family. Require verification before a new draw. Separately, a development-only study varies the proportional gain of the finger actuators to test the dependence of launch measurement on known response dynamics.
 
+### After testing heterogeneous offsets
+
+Separate representation and calibration cost. Inspect whether the stored number from the eight frozen discoveries tracks the shared component, whether a single physical response identifies individual corrections, and how an unknown actuator response changes that inference. In Spin, test a second executable copy receiving the moving robot’s observations. That intervention pays additional computation and may produce a misleading estimate when it would have acted differently. For tongs, isolate early surface interaction in a separate developmental test. Preserve recurring starts, the joint search-resource decision and the existing transfer stops.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
