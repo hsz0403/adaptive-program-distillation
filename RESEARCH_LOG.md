@@ -30,6 +30,8 @@ X11A compared classical estimators across six schedules. X12A retested an unfavo
 
 **06:47 UTC.** The first three hour-budget paths and both developmental checks closed. Each retained all five submissions. One preflight stopped on a benign local variable. An exact-source review resolved it before drawing the Spin development bank. Independent numerical reconstructions now cover eight earlier five-minute paths. [Methods and limitations](reports/hl_scaling.md)
 
+**06:57 UTC.** The six-law instrumentation study reproduced every result without trajectory reuse. Specified the eight planned comparisons in each of two independent families, continual adaptation and compute scaling. Launched a tongs observation intervention to distinguish rapid reacquisition from robust control. [Changing environments](reports/continual_adaptation.md) · [Scaling protocol](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

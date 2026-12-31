@@ -14,6 +14,8 @@ Next milestones are five independent realizations per stationary discovery metho
 
 Continue replicating long-budget paths and distinguish motor competence thresholds from persistent memory gains at every checkpoint. Reconstruct fixed-structure controls under the observed simulator budgets. [First curves](reports/hl_scaling.md)
 
+The [continual-learning design](reports/continual_adaptation.md) now includes explicit renewal and first-only alternatives. The [scaling protocol](reports/hl_scaling.md) separates uncertainty across independent searches from conditional uncertainty over devices. A separate tongs sensor interruption test examines how much current observation can substitute for a stored estimate.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

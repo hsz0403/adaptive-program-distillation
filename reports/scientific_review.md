@@ -39,3 +39,7 @@ Retain two separate estimands. Matching versus a peer measures device specificit
 ## Early scaling interpretation
 
 Each of two long standalone searches found a competent controller by minute 15. Their final development advantage over reset was .0073 on Spin and zero on tongs. We cannot estimate reliability or separate discovery time from interaction budget from a single path. The immediate priority is multiple independent trajectories with unselected attempts preserved. Even a perfect reset score is evidence about motor competence only. The role of memory needs a population with recoverable loss. [Development data](hl_scaling.md)
+
+## Sample size and units of inference
+
+Five searches each assessed on dozens of devices improve estimation of performance for fixed programs. Only five search clusters inform the variability of discovery. We will publish both sets of intervals and enumerate sign patterns for scaling. We will label these descriptive. An external advisor should assess whether the January manuscript should focus on precise conditional causal effects, treating discovery reliability as a second experimental question that needs more independent contexts. [New scaling design](hl_scaling.md)

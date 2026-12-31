@@ -60,3 +60,7 @@ A new [command-precision audit](modular_adaptation.md) exactly reproduced all 38
 ## First hour-budget searches
 
 All three initial hour-budget paths closed near their command ceilings. Both standalone discoveries crossed competence by minute 15 on a separate development bank. At final selection both tongs policies achieved 16/16 at reset. Keeping or swapping memory distinguished the two controllers, while retaining memory had no observed advantage over reset. [Effort and first learning curves](hl_scaling.md)
+
+## Protocol decisions before further independent draws
+
+Full and cached rollout paths agreed on 10,260 episode outcomes in a [six-law validation](continual_adaptation.md). The [replicated search comparison](hl_scaling.md) now specifies devices, uncertainty and exact checks. A [new tongs diagnostic](modular_adaptation.md) found a strong interaction between access to current observations and the value of memory. The closed transfer study remains unchanged.

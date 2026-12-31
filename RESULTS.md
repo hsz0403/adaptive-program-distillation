@@ -28,6 +28,8 @@ In the first [paired pilots](tables/x24_pilot.csv), keeping state gained .064 fo
 
 **First hour-budget searches.** On separate development starts, both standalone programs crossed competence by minute 15. At the last checkpoint Spin gained .0073 [.0052, .0101] over reset. Both tongs programs scored 16/16 with or without memory. These are three independent trajectories, not fifteen independent searches. [Search evidence](reports/hl_scaling.md)
 
+**Current sensing and stored knowledge.** One frozen tongs program succeeded on 48/48 starts with intact sensing under all three memory assignments. With selected observations suppressed, it scored 48/48 retained, 16/48 reset and 13/48 swapped. Providing the relevant readings only during the first 13 observations restored the observed ceiling. [Paired experiment](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

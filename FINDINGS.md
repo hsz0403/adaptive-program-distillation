@@ -26,6 +26,8 @@ Better numerical estimation did not ensure better manipulation in the [24-device
 
 The first longer searches reached high reset performance by minute 15. The standalone tongs search even succeeded on every development start after swapping memory. This raises a ceiling concern for absolute gains. [Development curves](reports/hl_scaling.md)
 
+Live observations can substitute for a stored estimate. [Targeted suppression](reports/modular_adaptation.md) revealed a large conditional memory benefit, while the intact program recovered from an exchanged record within an episode. This artificial diagnostic leaves real-world failure prevalence unresolved.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

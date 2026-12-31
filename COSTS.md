@@ -26,6 +26,10 @@ The 128-device timing study and its audits used 7,588 CPU seconds in 7,928 alloc
 
 The first three hour-budget contexts used 26,397,297 commands and 10,700 CPU seconds in 22,830 allocated core-seconds. Their separate development checks used 798,384 commands and 1,108 CPU seconds. Later numerical controls are additional. [Measured search effort](tables/x24_effort.csv)
 
+The six-law instrumentation study and separate checks used 10,230,000 commands, 454 CPU seconds and 613 allocated core-seconds. The extra pass deliberately disabled reuse for all 10,260 logical episodes. [Validation](reports/continual_adaptation.md)
+
+One development counter under-recorded 295,061 Spin commands. An independent replay confirmed a corrected total of 1,969,475 for that session. Earlier counter-based usage remains provisional pending the rest of the audit. The separate tongs observation study added 754 CPU seconds. [Accounting correction](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

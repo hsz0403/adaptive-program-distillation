@@ -35,3 +35,9 @@ For a deadline of 100 actions we observed R = 43.41 and F = 29.35. The mean-rate
 ## The cost of retaining a stale estimate
 
 On the 128-device prospective remount stream, an average episode had 500 actions. Across 50 episodes, clearing state gained 7,260 rewarded actions per simulated device over keeping it, with a familywise interval of about 6,713 to 7,806. The mean number of episodes below .20 work fell from 16.98 to .34. These outcomes already charge reacquisition time. Combining this work loss with a separately monetized failure penalty would double count unless the penalty represents an additional expense. Under equal non-task costs, retaining these programs is dominated by reset on this schedule. The conclusion depends on how frequently hardware changes. [All methods](../tables/x24_timing_work.csv)
+
+## Discovery accounting correction
+
+One five-minute second-stage Spin search flagged a discrepancy. Its archived sweep has 60 combinations, 22 starts and 250 actions per start, or 330,000 commands. The original counter logged 34,939. We replayed the exact request in a separate simulator process on local storage. It produced byte-identical output and counted 1,320 starts and 330,000 commands. An independent exit tally agreed. This revises that session's total from 1,674,414 to 1,969,475. It remains under its two-million limit. The selected program is unchanged. This role has no associated numerical branch. The anomaly concerns development accounting. Held-out scoring counts actions directly within each episode.
+
+The original counters are preserved. We have begun an audit of the other archived sessions, including the numerical branches' parent budgets. Until it closes, treat the original usage and matched-command comparisons as provisional. Earlier releases remain available. Future discovery uses local counters and a separate exit tally when the worker exits normally. A complete explanation of the earlier discrepancy is unresolved.
