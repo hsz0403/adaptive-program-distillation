@@ -66,6 +66,8 @@ Across six hour-budget searches, final selections preceded the last simulator re
 
 A guided observation change advanced the approach signal and raised the third-pinch count on positive tongs shifts. It also lost nine lifts in aggregate. The practical success gain remains uncertain. [Failure analysis](reports/modular_adaptation.md)
 
+Vertical motion and early finger actuation each affected tongs success after matching the other. Replay requires a second simulation of the same start. It gives a testable design direction, with no deployed adaptation claim. [Figure](figures/x24_wrist.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

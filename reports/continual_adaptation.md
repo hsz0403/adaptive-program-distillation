@@ -451,3 +451,11 @@ The larger discrepancy elicited more writes in the changing cohorts. For S the i
 **Audit and next question.** All 16,400 pilot episodes were repeated. The main run checked 196,800 episodes and 240 saved trajectory segments, with 98.4 million commands plus 2.05 million replay commands. Main simulation and analysis used 2,875 CPU seconds. Pilot and checks added 459 CPU seconds. No GPU or paid model call. Is restoration needed at all when different actions produce equivalent work? A future intervention could test changed sensor reliability independently of device mismatch.
 
 [Radius response](../tables/x24_radius_response.csv) · [Every program](../tables/x24_radius_programs.csv) · [Matched differences](../tables/x24_radius_contrast.csv)
+
+## Can a program retrieve an earlier setting?
+
+When a device returns to earlier dynamics, a controller might retrieve an older calibration or simply identify the new conditions again. The comparison requires matching the intervening experience. On separate development data we are crossing two initial regimes with two possible destinations. After five jobs in either regime, both histories encounter identical intervening physics, restarts and noise for 1, 5 or 15 jobs. We then evaluate the two programs on exactly the same returning conditions, in both directions. Equal physical inputs can still produce different actions.
+
+The ten original stream programs will run at 100 and 500 actions. We measure work through the intervening period, on the first return, over five returning jobs and in an additional fresh readout. Controls include a single frozen record, a history begun cold in the intervening setting, reset, once-only clearing, fixed feedback and classical calibration. A diagnostic with externally identified old records tests whether a saved record could help if it were accessible. A stale record that impairs work during the intervening period is an alternative explanation for a return advantage.
+
+On four pilot blocks, all 31,344 logical episodes matched a separate uncached run on actions, records and work. The two passes cost 17,060,800 simulated commands. The next 24 blocks are developmental. These trials cannot unlock the transfer endpoint.

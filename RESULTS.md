@@ -68,6 +68,8 @@ The [search audit](reports/hl_scaling.md) now covers six hour-budget paths. Betw
 
 On 48 new tongs offset magnitudes, restoring the thumb before closing gained 9.4 points [1.0, 18.8] for positive shifts. An observation-only change gave 2.1 [−8.3, 12.5]. [Paired failure transitions](tables/x24_thumb_transitions.csv) · [Report](reports/modular_adaptation.md)
 
+On 128 positive-shift starts, replaying a different vertical path rescued 20 failures and lost two successes. The change was +14.1 points [7.0, 21.9]. Negative shifts gave −1.6 [−4.7, 1.6]. [Paired interventions](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

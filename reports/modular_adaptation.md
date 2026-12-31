@@ -376,3 +376,22 @@ This is a failure of a specific observation transformation. Other feedback or mo
 **Verification and cost.** The main study used 96 calibration episodes plus 1,728 measurements, totaling 595,554 simulator commands. An independent reconstruction of the three-pinch and sustained-height criterion agreed throughout. All 192 baseline replays matched the original commands, and pre-switch prefixes agreed. A four-magnitude interface pilot used 44,295 commands. A pilot analysis dispatch failed before scoring and was corrected on those same outputs. All checks, the pilot and the main study used 2,019 CPU seconds and 2,671 allocated core-seconds. No GPU or additional paid API use. A hardware intervention cannot be credited to the executable program.
 
 [Arm estimates](../tables/x24_thumb_arms.csv) · [Effects, declines and uncertainty](../tables/x24_thumb_effects.csv) · [Disjoint failure classes](../tables/x24_thumb_failures.csv) · [Paired transitions](../tables/x24_thumb_transitions.csv)
+
+## Why does the early thumb intervention help?
+
+A change in finger actuation also changes the trajectory chosen by the motor. We used a fresh development experiment to separate the two effects. In each of 64 independent blocks, we drew one bias magnitude uniformly between 0 and .15 rad and used both signs and two matched starts. On each start we recorded the vertical commands with normal bias and with thumb bias removed before closing. We then crossed the two trajectories with both physical conditions. The bounded correction knew the offset in every arm. All other commands matched the parent for that physical condition. We verified this at every step.
+
+![Success in the crossed intervention](../figures/x24_wrist.png)
+
+| Early physical restoration | Vertical path | Positive success | Negative success |
+|---|---|---:|---:|
+| No | Original | 101/128 | 121/128 |
+| No | Restored | 119/128 | 119/128 |
+| Yes | Original | 109/128 | 122/128 |
+| Yes | Restored | 122/128 | 119/128 |
+
+**On positive shifts**, replaying the restored trajectory alone rescued 20 failures and lost two successes, a gain of 14.1 points [7.0, 21.9]. Restoring physical thumb authority alone rescued ten and lost two, a gain of 6.3 points [0.8, 12.5]. Combining both gained 16.4 points [8.6, 25.0]. Their interaction was −3.9 [−9.4, 1.6] points. The two gains need not be additive. With replay alone, the maximum horizontal displacement fell by 3.92 mm on average [2.51, 5.43]. The third-pinch count rose from 101 to 120, yet the lift count fell from 125 to 124. On negative shifts replay alone changed success by −1.6 points [−4.7, 1.6]. All intervals are pointwise 95% intervals from 20,000 resamples of whole blocks.
+
+**What this establishes.** A substantial part of the failure is recoverable by changing vertical motion on the original hardware. There is a separate mechanical contribution. The other simulation supplies a path that is unavailable at deployment. We cannot attribute its performance to a real student. In an exploratory breakdown, the replay gain was concentrated above +.09 rad, with typical increases in the commanded wrist height near 8 mm. We will test an observation-only rule on fresh starts, including same-episode calibration, a retained estimate, a peer estimate, uniform adjustments and a reversal. Does the record improve anything that cannot be identified during the approach?
+
+**Audit and resource use.** A four-block pilot and the subsequent 64 blocks used 31,902 and 459,444 simulated commands. The latter included 1,536 physical trials and 14,692 additional controller calls to check or extend the terminal wrist targets after a successful stop. No physics ran after the stop. All 512 same-condition replays matched their original trajectories, and a second event counter matched the native score. We preserved detailed traces for every changed outcome. The pilot, study and checks used 1,594 CPU seconds and 2,154 allocated core-seconds. No GPU or additional paid API use. [Component outcomes](../tables/x24_path_arms.csv) · [Paired effects and harms](../tables/x24_path_effects.csv)

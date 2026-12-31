@@ -68,6 +68,8 @@ At 09:17 UTC, 171 completed or terminated allocations totaled 258,047 CPU second
 
 The phase-specific tongs intervention and verification used 2,019 CPU seconds and 2,671 allocated core-seconds. Independent checks on the matched-horizon evaluator used 686 CPU seconds and 812 allocated core-seconds, including replay. These costs are cumulative components. No additional paid API use.
 
+The crossed tongs replay, including its pilot, used 491,346 simulated commands and 1,594 CPU seconds across 2,154 allocated core-seconds. A separate Spin history pilot used 17,060,800 commands including verification. No GPU or new paid services.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

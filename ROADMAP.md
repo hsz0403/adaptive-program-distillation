@@ -52,6 +52,8 @@ Finish the five independent indices for each task before opening any scaling out
 
 Cross the commanded vertical path with physical thumb authority on identical starts. Keep sensor correction and simulator interventions separate. New deadline searches will use the verified paired evaluator.
 
+Test a deployable wrist adjustment using a current-start estimate, an estimate retained from a previous job and fixed alternatives. Determine whether familiarity with old dynamics helps after identical intervening conditions.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

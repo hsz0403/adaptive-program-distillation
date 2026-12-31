@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**Motion and memory.** A crossed replay on tongs separated wrist commands from thumb actuation. On Spin, a common intervening regime will test whether past experience survives a change. [Tongs](modular_adaptation.md) · [Spin](continual_adaptation.md)
+
 **Before closing.** Physical thumb restoration improved positive-shift tongs results, while the practical change traded more third pinches for fewer lifts. [Study and failure counts](modular_adaptation.md) · [Independent deadline checks](startup_memory.md)
 
 **Discovery timing.** Six completed one-hour paths have all five deadline versions. The first numerical tongs pair has a verified search history. The first tongs performance panel remains masked. [Timing and costs](hl_scaling.md)

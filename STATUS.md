@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Tongs mechanism.** On 128 positive-shift starts, changing only vertical motion lifted success from 101 to 119. Restoring only early thumb authority lifted it to 109. We are testing a practical substitute for the simulated replay. [Study](reports/modular_adaptation.md) · [Figure](figures/x24_wrist.png) · [New Spin return experiment](reports/continual_adaptation.md)
+
 **Tongs failure analysis.** Restoring the thumb before closing gained 9.4 points [1.0, 18.8] under positive shifts. A deployable observation change rescued ten failures but lost eight successes. The next test separates wrist motion from contact mechanics. [Figure](figures/x24_phase.png) · [Paired results](reports/modular_adaptation.md) · [Deadline evaluator verification](reports/startup_memory.md)
 
 **Scaling audit.** Six independent hour-budget searches reached all five submission checkpoints. Their final choices were archived at 43.1–54.7 minutes. The first paired tongs numerical searches are verified. Blind evaluations have begun. [Timing figure](figures/x24_search_time.png) · [What the clocks measure](reports/hl_scaling.md)
