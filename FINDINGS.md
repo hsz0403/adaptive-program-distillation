@@ -58,6 +58,8 @@ Updating a stale record and starting over are different interventions. In the 50
 
 At 100 actions per job, correct memory improved average work against reset and freezing in both adaptive roles. It also increased the mean number of missed jobs. A simple reset every five jobs had slightly higher point estimates for work. [Results and uncertainty](reports/startup_memory.md)
 
+A controlled increase in offset distance raised record replacement but did not establish that small mismatches have a larger persistent cost. Separately, the mean short-job failure increase is imprecise across searches. A deployment decision based only on total reward misses this uncertainty. [Failure costs](reports/economic_analysis.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**What changed.** A new 48-device intervention found that larger errors triggered more record changes. The proposed extra persistence of small errors remained uncertain. The [failure analysis](reports/economic_analysis.md) also shows why a deployment recommendation depends on the cost of missed jobs. We locked ten independent blocks of six new [deadline-specific discoveries](reports/startup_memory.md) before launching any of them. [Mismatch figure](figures/x24_radius.png)
+
 **Short deadlines changed the answer.** Across 50 jobs of 100 actions on 128 new devices, persistent state raised work over reset by 5.03 points from scratch and 2.86 points with a module. Both gains passed adjustment. The programs missed more jobs, and neither beat the robust fixed group with confidence. Clearing every five jobs remained competitive. [Results and intervals](reports/startup_memory.md) · [All controls](tables/x24_short_effects.csv)
 
 ![Work and missed jobs](figures/x24_deadlines.png)

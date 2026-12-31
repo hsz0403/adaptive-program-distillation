@@ -430,3 +430,24 @@ Only B2–B4 enter the primary average. B1–B5 have .008 rad between-start scat
 ## Shorter opportunities changed the result
 
 In a separate [100-action trial](startup_memory.md) both families exceeded their reset and one-record controls on independent devices. Their deployment claim still failed against the robust family. A five-job clearing schedule was competitive. Because the same programs were designed for longer episodes, we propose a new independent comparison between explicit 100-action and 500-action discovery contracts. The shorter experiment also has more restarts per simulated second and different primary schedules. Comparing the sizes of its effects to the earlier 500-action effects is descriptive.
+
+## Controlling the size of a mismatch
+
+The single-handoff study suggested that a small offset discrepancy might persist longer because it fails to trigger correction. Distance in that study was observational. A larger displacement could involve entirely different receivers. We tested this explanation on 48 new development devices in a controlled experiment.
+
+![Write frequency and later reward deficit](../figures/x24_radius.png)
+
+**Design.** Fix the recipient, physical starts and sensor noise. The recipient lies within ±.05 rad on each axis. Create a different five-job history using offsets displaced along a random direction and its opposite at .025, .05, .10, .15, .20 and .30 rad. Transfer its last record once, then give the recipient ten 500-action jobs with normal writes. Include an undisplaced record and a one-time clear. The same 20 adaptive programs cover two roles and two discovery environments. Both directions were averaged within each device. Pointwise 95% intervals use 10,000 crossed resamples of recipients and five whole discoveries per cell. These are exploratory checks.
+
+| Discovery conditions | Role | Difference in first-job write probability, .10 minus .30 | Difference in loss over jobs 2–10, .10 minus .30 |
+|---|---|---:|---:|
+| Stationary | S | .000 | −.411 [−.518, −.305] |
+| Stationary | M | .000 | −.472 [−.537, −.405] |
+| Changing | S | −.335 [−.521, −.150] | −.001 [−.029, .020] |
+| Changing | M | −.154 [−.290, −.029] | +.003 [−.001, .008] |
+
+The larger discrepancy elicited more writes in the changing cohorts. For S the initial deficit was .085 at .10 rad and .168 at .30 rad. Their later losses were nearly equal at .021 and .022. In M, the smaller mismatch had a slightly larger later loss in all five programs, but the interval includes zero. The proposed reversal in persistent damage did not reproduce clearly. Different responses across programs and the narrow central range limit interpretation. Exact action agreement with the undisturbed trajectory on job ten remained about 20% for changing S and 14% for changing M at .30 rad. Performance alone cannot establish that the original state was restored.
+
+**Audit and next question.** All 16,400 pilot episodes were repeated. The main run checked 196,800 episodes and 240 saved trajectory segments, with 98.4 million commands plus 2.05 million replay commands. Main simulation and analysis used 2,875 CPU seconds. Pilot and checks added 459 CPU seconds. No GPU or paid model call. Is restoration needed at all when different actions produce equivalent work? A future intervention could test changed sensor reliability independently of device mismatch.
+
+[Radius response](../tables/x24_radius_response.csv) · [Every program](../tables/x24_radius_programs.csv) · [Matched differences](../tables/x24_radius_contrast.csv)

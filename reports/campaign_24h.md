@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**New evidence.** [Controlled record mismatch](continual_adaptation.md) did not clearly reproduce the earlier distance reversal. [Failure-cost scenarios](economic_analysis.md) expose the sensitivity of short jobs to the value of a miss. The [independent deadline design](startup_memory.md) now contains ten prespecified blocks.
+
 **Repeated short jobs.** Both families beat reset, freeze and exchange on average work in a new 128-device trial. Neither cleared the fixed control. Shorter memory remained competitive, and total work and missed jobs moved in opposite directions. [Full study](startup_memory.md) · [Costs](economic_analysis.md)
 
 **Fifty-job study.** With drift and remounts, continuous updates outperformed a frozen first record. Neither role cleared all four alternatives. [Results and uncertainty](continual_adaptation.md) · [Early versus late actions](startup_memory.md) · [Adjusted estimates](../figures/x24_continual.png)

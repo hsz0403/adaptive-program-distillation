@@ -101,3 +101,16 @@ In the three changing regimes, the adaptive programs took 1.52–3.21 microsecon
 On the [100-action study](startup_memory.md), every hard-deadline program spent 5,000 actions per 50 jobs. Giving extra time to jobs below .20 reward used 5,478 actions for standalone programs and 5,522 for modules, versus 7,000 when every job received extra time. The timing control consumed exactly the same number of extra actions per device and program. Its average reward per action exceeded that of the triggered rule in both roles. A deadline extension changes the resource contract. The trigger cost cannot be absorbed into the ordinary short-job comparison.
 
 At the hard limit, retained state increased both total reward and mean number of missed jobs relative to resetting. A separate sensitivity analysis will account for an additional loss per failure. The observed difference in missed jobs alone is not a safety guarantee.
+
+## How much would a missed job have to cost?
+
+We reanalyzed the [100-action study](startup_memory.md) after observing its primary results. Let net value be total rewarded actions minus an additional charge per job below 20 rewarded actions. The charge is in action equivalents. The simulation does not measure a monetary price. We used the same 128 devices and all five searches per role with 20,000 crossed bootstrap resamples, verifying the original work differences first.
+
+| Full memory minus reset over 50 jobs | Additional rewarded actions | Additional failures | Crossover charge per failure |
+|---|---:|---:|---:|
+| From scratch | +251.5 [45.6, 491.5] | +1.66 [−.84, 4.00] | 152 |
+| Module | +143.2 [41.0, 251.9] | +1.08 [−1.47, 3.37] | 132 |
+
+Intervals are pointwise 95%. The mean number of failed jobs increased on 82.0% and 70.3% of devices respectively after averaging over programs. The intervals on failures include zero, so the point crossovers are unstable. Only 89.7% and 80.9% of resamples respectively had both positive additional work and positive additional failures. At an illustrative charge of 100 per missed job, the net benefits were +86 [−289, 540] and +35 [−230, 376]. At 200 the point estimates turned negative. Neither is a measured deployment saving. Five-job clearing had higher mean work and fewer mean failures than full retention in both roles, with substantial uncertainty. This calculation consumed 2.67 CPU seconds, no new simulation or model inference.
+
+[All failure contrasts](../tables/x24_deadline_failure.csv) · [Forty scenarios](../tables/x24_deadline_equivalent.csv)

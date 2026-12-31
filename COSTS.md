@@ -60,6 +60,8 @@ The 50-job main study used 37,357 CPU seconds including analyses and 39,080 allo
 
 A 100-action evaluation and its two independent analyses used 5,708 CPU seconds, 6,145 allocated core-seconds and 171,487,320 physical commands including audits. Triggered extensions used roughly 10% more actions per deployment than fixed deadlines. [Rates and limitations](reports/economic_analysis.md)
 
+At 09:03 UTC the accounting snapshot covered 160 closed or terminated allocations totaling 230,692 CPU seconds, 318,272 allocated core-seconds and no GPU. Ongoing allocations are excluded. A combined usage counter read 7,774,568 tokens at 08:56 UTC. It cannot isolate search reasoning, supervision, context or caching, and does not supply an inference price. Additional paid API spending remains zero. [Failure scenarios](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

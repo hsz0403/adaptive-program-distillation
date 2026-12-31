@@ -60,6 +60,8 @@ With a matched remount, giving two selected programs 140 instead of 100 actions 
 
 **Repeated 100-action tasks.** The adjusted gain over reset was .0503 [.0024, .1220] for standalone programs and .0286 [.0019, .0598] for modules. Both also beat freezing after one job. The robust control was unresolved, and the number of failed jobs increased. [All 16 tests](reports/startup_memory.md)
 
+**Controlled mismatch.** Larger discrepancies increased first-job writes in changing-development programs. Later deficits at .10 versus .30 radians differed by −.001 [−.029, .020] and +.003 [−.001, .008]. The proposed reversal in damage remains uncertain. [Analysis](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

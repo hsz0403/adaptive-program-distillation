@@ -44,6 +44,8 @@ Test actual 100-action repeated deadlines separately from prefix accounting. Che
 
 Add 30 fresh five-minute discoveries across 100 and 500 action contracts and three roles. Match development banks across horizons, randomize deadline order within each role and retain every attempted search. Assess a development-selected fixed controller on new devices. Continue the hour-budget trajectories.
 
+The new 30-search horizon experiment now has a second 30-search replication committed in advance. Ten independent banks support a more informative whole-block comparison than five. Keep assignment order, competition and sample sizes fixed before testing. [Design](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -107,3 +107,7 @@ Across 128 new devices in changing conditions, continued updating beat the first
 ## Short deadlines as a possible boundary condition
 
 The first positive reset and frozen-record comparisons in the new changing-task series occur under a 100-action deadline. The underlying searches were trained on longer episodes, the fixed comparison remains unresolved and a simple five-job erasure did at least as well on the point estimates. Failures increased with retention. Two interpretations are plausible. Prior experience may save repeated setup work, or early terminations may systematically handicap programs that did not anticipate them. The next independent discovery experiment varies the task horizon and includes fixed control in each condition. A strong claim about continued memory requires a stronger comparison than keeping an obsolete record. [Evidence](startup_memory.md)
+
+## Why repeat independent discovery?
+
+The device cohorts often estimate conditional effects much more precisely than the distribution of new programs. We increased the planned deadline experiment from five to ten independent six-program blocks before any attempt. Whether time-constrained discovery finds a strong fixed feedback policy is central. A new controlled intervention did not clearly reproduce the apparent persistence of smaller errors, despite an observable response in record writes. [Mechanism](continual_adaptation.md) · [Discovery replication](startup_memory.md)
