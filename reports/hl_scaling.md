@@ -673,3 +673,19 @@ The validated modules scored 84.53% with correct, 84.22% with reset and 27.19% w
 [All 50 assignments](../tables/x24_validation_d_outcomes.csv) · [Individual contrasts](../tables/x24_validation_d_effects.csv) · [Role estimates](../tables/x24_validation_d_groups.csv)
 
 **Review question.** Would a simulator-only baseline with its structure frozen at a later point close more of the gap? The guarded numerical experiment separately considers the cost of recovering from invalid actions.
+
+## Which part of the tongs task was missing?
+
+Did the unsuccessful numerical searches ever operate the tool? X140 decomposes the already scored X126 tongs cohort. This question arose after seeing aggregate completion. We froze the stage definitions before counting them. No candidate changed and no new test episodes were drawn.
+
+![First closure, repeated closure, height and full completion by program choice](../figures/x24_numeric_stages.png)
+
+**A zero can conceal useful movement.** Standalone searches restricted to the first-minute structure made one or two pinches on 71/640 retained starts with the last available parameters. They reached the height threshold on 252, including 214 with no pinch. No start reached a third pinch. The validation choice preserved zero finishes but reduced the height rate by 39.22 percentage points [−67.34, −11.25] and removed all 71 partial closures. Brief elevation alone cannot establish a stable grasp. In one paired motion record the last available program registered one pinch and a peak rise of 47 mm. Its hour counterpart registered three and rose 164 mm. The validation choice had no closure and almost no vertical movement. These are illustrations from one common start.
+
+**With the inherited motor, repetition was the more prominent difference.** Among 99 failed validated starts, 78 reached height and registered one or two pinches. Three more reached both criteria but missed the official sustained finish. Relative to validation, the hour agent gained 1.25 points [0, 3.13] in first pinch, 1.56 [.16, 3.44] in height, 13.75 [7.03, 21.41] in third pinch and 15.31 [8.59, 22.81] in completion. It recovered 98 starts with no reverse losses. Whether better timing, object retention or another change enabled repeated closure remains open.
+
+All rates count five searches per role, 32 device pairs and two retained starts per device. The terminal numerical column in the linked tables includes 128 unavailable modular starts. Last available and validation have no missing files. Intervals here are exploratory pointwise 95% crossed bootstraps over searches and pairs, with 50,000 fresh resamples. They may differ slightly from the initial success analysis. A second calculation reconstructed the 50 slots, ten grouped rows and 20 contrasts. Hinge crossings agreed on all 49 prespecified available examples. Independent absolute elevation checks need table height, absent from the saved motion samples.
+
+[Failure categories by search](../tables/x24_stage_numeric_files.csv) · [Totals](../tables/x24_stage_numeric_group.csv) · [Paired changes](../tables/x24_stage_numeric_effects.csv)
+
+**Review question.** Should a future development objective credit partial closure when no complete success occurs? Counting lift by itself could instead reward accidental movement. A fair test needs a fresh development choice and fresh devices.

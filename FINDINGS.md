@@ -214,6 +214,8 @@ A sensor held just one extra command reversed every paired outcome of the select
 
 **On tongs, a fresh hour search succeeded on 636 of 640 shifted jobs, with the same total after clearing memory.** Fixed-structure tuning from the first minute gave zero on those jobs even with validation. With an inherited motor, validation helped less once a missing file was replaced by the last available choice. [Comparison](reports/hl_scaling.md) · [Figure](figures/x24_validation.png)
 
+**Zero tongs successes hid different motor skills.** Across 640 shifted starts the last available standalone numerical versions pinched at least once on 71 starts. Validation selected versions that never pinched. Neither completed three pinches. With the inherited motor, 78 of 99 validation failures reached height but fell short of a third pinch. [Exploratory analysis](reports/hl_scaling.md) · [Event counts](figures/x24_numeric_stages.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

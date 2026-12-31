@@ -230,6 +230,12 @@ A single accounting pass counted 635 closed allocations. Of these 596 completed,
 
 The [159 closed search sessions](tables/x24_discovery.csv) had 35.75 offered hours and 34.77 elapsed agent hours including concurrent searches. Their 6,456 development requests included 64 failures, with 570,669,432 measured commands and 7,781,926 resets. These are summed costs of the search process. Calendar time, model calls, and independent evaluation sample sizes have different units. [Archive effort](tables/x24_effort.csv) records checkpoint eligibility and revision counts. Allocated GPU seconds and additional paid API spend are both zero. Attribution of inference cost to individual searches is unavailable.
 
+### Deadline discovery through December 31 at 18:02 UTC
+
+The sixty five-minute deadline assignments supplied 114,491,132 simulator commands and 822,487 resets in 1,295 requests, 12 of which failed. The 20 hosting allocations used 5,348.6 CPU seconds and reserved 48,102 core seconds, including time while agents examined results. The 100-action group used 55,714,374 commands and 566,533 resets. The 500-action group used 58,776,758 commands and 255,954 resets. Equal interaction ceilings allow different amounts of experience with restarting. These costs exclude ranking, blind tests and the inherited controller. The tongs stage analysis added 2.083 CPU seconds and seven core seconds with no new physics.
+
+The [cumulative ledger](tables/x24_discovery.csv) now covers 171 concluded searches with 36.75 offered hours, 35.73 observed agent hours, 592,108,168 commands and 7,950,231 resets. Of 6,699 requests, 66 failed. Only the final row per session enters these totals. [Archive counts](tables/x24_effort.csv) include correlated revisions. The first recurring sessions are outside the cutoff. No GPUs or additional paid APIs were used. Individual inference costs and token counts remain unavailable.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

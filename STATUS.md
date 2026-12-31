@@ -20,7 +20,9 @@ The startup effect replicated on new devices. Short jobs under changing dynamics
 
 **On tongs, a fresh hour search succeeded on 636 of 640 shifted jobs, with the same total after clearing memory.** Fixed-structure tuning from the first minute gave zero on those jobs even with validation. With an inherited motor, validation helped less once a missing file was replaced by the last available choice. [Comparison](reports/hl_scaling.md) · [Figure](figures/x24_validation.png)
 
-**Current work.** The last short-deadline searches and the 128-device tongs interruption test are underway. Independent checks precede unmasking. The next discovery study asks what an agent can learn when starts recur.
+**Zero tongs successes hid different motor skills.** Across 640 shifted starts the last available standalone numerical versions pinched at least once on 71 starts. Validation selected versions that never pinched. Neither completed three pinches. With the inherited motor, 78 of 99 validation failures reached height but fell short of a third pinch. [Exploratory analysis](reports/hl_scaling.md) · [Event counts](figures/x24_numeric_stages.png)
+
+**Current work.** All sixty deadline searches are frozen. Development ranking is underway. The first three recurring-start sessions have begun. A separate tongs pilot changes where a single sensor reading comes from. The 128-device interruption test remains masked.
 
 **For advisor review.** Should evidence for learning require an advantage over the first encounter with *each* distinct start? Should we assess a typical search or the outcome of a development tournament? Our proposed tests separate these objectives.
 

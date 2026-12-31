@@ -419,3 +419,7 @@ A deadline specialist is the strongest immediate objection to the 50-action Spin
 ### Independent bank check
 
 The audit compared 135 declared start ranges attached to evaluation, development or verification banks. All 32 blind ranges were disjoint from every other declared range in that inventory. For the 31 completed blind draw jobs, the audit checked the draw receipts and extracted 150,272 distinct reserved reset and layout-center identifiers, each inside its assigned range. The live interruption panel contributed only its range. No outcome file was opened by this audit. This result covers registered banks with a machine-readable range, including intended reuse of an existing draw within a paired comparison. Unique identifiers cannot guarantee different physical states or independent discovery, and some reserved starts may never be executed.
+
+### What part of the motor was missing?
+
+A complete failure of numerical search on tongs concealed partial closure in 71 jobs. More than four fifths of the 252 elevations under that choice occurred without a single pinch. The [stage counts](hl_scaling.md) show why scoring height as independent evidence of grasp would be questionable. With a competent inherited motor, a better test of improvement may be whether a policy can repeat a closure through the full three-cycle sequence. The present evidence is descriptive. A new development comparison would need to hold the underlying policy class and simulation budget fixed.

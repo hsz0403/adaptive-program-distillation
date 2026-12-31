@@ -1,5 +1,11 @@
 # Can a frozen robot program keep learning?
 
+### December 31, 18:02 UTC
+
+All 60 short and long deadline assignments filed at both checkpoints. We froze the eligibility ledger before development ranking (7a7003ec4abdd2ee). Three static checks flagged harmless literal, import or local operations. Independent exact-file reviews cleared each before ranking, with no changes to submitted code or access to independent feedback. No deadline or action-count adjustment was needed in this set. There were 270 marks labeled structural and 75 labeled tuning. These labels need not correspond to distinct algorithms.
+
+A stage audit of the tongs numerical alternatives located different failures before and after access to a working motor. A new four-pair development study probes the origin of an isolated encoder observation. The first independent searches on recurrent starts began with three distinct roles. The new eleven-task campaign remains queued separately until this study closes.
+
 [Tongs numerical challenge](hl_scaling.md) closed on 64 devices. [Deadline specialists](startup_memory.md) are a conditional follow-up. The [verification record](scientific_review.md) covers all declared blind start ranges so far.
 
 [Spin restart replication](startup_memory.md) passed six comparisons in 15 searches. [Later interruption pilot and independent commitment](modular_adaptation.md) test whether a cold tongs success survives one extra missed reading.
