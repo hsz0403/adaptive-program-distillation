@@ -50,6 +50,8 @@ Fifteen separate five-minute searches had access to development streams with dri
 
 All 20 explicit one-minute solvers produced an eligible archive. We compared their timing with 20 distinct five-minute searches. One late file was excluded. The startup replication passed its interface pilot. The main continual study was drawn after remote verification of its three commitments.
 
+All histories in the 24-device development comparison passed verification. Two persistent failure patterns motivated a study of interrupted reacquisition. We also specified a one-time handoff comparison before sampling. A literature update documents earlier neural state transplants and autonomous robot discovery scaling.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

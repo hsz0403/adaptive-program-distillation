@@ -32,6 +32,8 @@ Run all 15 programs developed on changing devices through the prospective contin
 
 Check how much of the online difference comes from the first 100 actions. On separate development devices compare history carried across the full deployment with a five-episode reset schedule and a last-episode diagnostic. Complete the time-budget panel without treating checkpoints as new searches.
 
+Test the consequences of a one-time wrong record on 256 new devices. Check whether the timing of reacquisition explains repeated failures at short deadlines. Report the independently specified 128-device continual estimates before making deployment claims.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

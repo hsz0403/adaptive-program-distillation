@@ -307,3 +307,42 @@ After locking sample size and the main decisions, we inspected the four developm
 On the combined condition, one program rewrote memory on every opportunity after its first record, yet only 1.04% of subsequent action sequences differed from the frozen record. This motivates two additional descriptive tests. The first separates the first 100 actions from the remaining 400 in each paid support episode. The second intervenes on new development trajectories. It clears the state every five episodes or replaces it with the calibration produced by a matched cold rollout of the preceding episode. The latter costs an extra trajectory and is a mechanism check. All 15 programs remain in the comparison, with separate arms for 500-action supports and a shortened 100-action deadline outside the original contract. We do not assume a solver can write a useful record early.
 
 All 15 programs executed under both lengths in the four-device development check. We simulated 67,474 episodes and repeated 39,000 more with reuse disabled. Every repeated action sequence, score and memory fingerprint agreed. The pilot used 32,119,000 commands, 1,109 CPU seconds and 1,184 allocated core-seconds. No additional paid service or GPU was used.
+
+## Does a longer history earn more work?
+
+**Development study X43.** We tested all 15 stream discoveries on 24 new development devices in 12 pairs. On each device we ran 50 successive jobs under stationary noise, gradual drift and a change and return in both angle offsets and common actuator strength. Every command counted, including exploration. Job length was 500 as contracted or 100 as a separate stress test. The short arm actually ended the job and called the program's update after 100 actions. Its subsequent starts can therefore differ from the first 100 actions of a longer deployment.
+
+![Effect of shortened deployments on memory comparisons](../figures/x24_depth.png)
+
+| Full history minus comparator under combined changes | Standalone, 100 | Standalone, 500 | Module, 100 | Module, 500 |
+|---|---:|---:|---:|---:|
+| Reset every time | +.051 | +.011 | +.026 | −.003 |
+| Freeze after one job | +.071 | +.046 | +.074 | +.037 |
+| Exchange at every job | +.220 | +.131 | +.181 | +.078 |
+| Clear at each five-job boundary | −.007 | ≈0 | −.004 | ≈0 |
+| Latest cold estimate | −.023 | −.003 | −.018 | −.001 |
+| Five independent fixed programs | +.094 | +.107 | +.073 | +.127 |
+
+Against reset the deadline interaction, defined as the 100-action difference minus the 500-action difference, was +.040 [.005, .078] for standalone and +.029 [.011, .050] for modules. These are pointwise 95% intervals from 5,000 crossed resamples of pairs and entire search sessions. The observed unit is a device trajectory. Fifty starts are not fifty discoveries. Neither series demonstrates that much older experience is necessary. The latest cold estimate is the record from a matched reset rollout of the preceding job. It requires an extra simulated trajectory and is ineligible as a matched-cost deployment alternative.
+
+The implementable five-job reset shows why this distinction matters. On short combined jobs, the standalone group gained .052 on the boundary where the rival had to start cold, then lost .022 on average across the other four positions. Net gain was −.007 [−.042, .018]. The short standalone group earned .405 overall and the modules .384. Positive differences against the mean fixed controls were uncertain at this deadline.
+
+**Persistent failures.** We inspected 48 change or return windows per program. In two programs, AS32 and AM34, all ten jobs from the event fell below .20 in 7 and 9 windows respectively. The record remained unchanged throughout 6 of those 7 and 8 of those 9 windows. Neither program had such a run at 500 actions. Some other programs failed repeatedly while continuing to update. The events on a single device are related. These post hoc counts suggest that a deadline can interrupt reacquisition. A follow-up must hold the arriving state fixed and experimentally vary the opportunity to finish the update.
+
+The full development run used 122,726,700 simulated commands plus 3,900,000 replay commands. The run, analysis and preceding pilot analysis used 4,333 CPU seconds and 4,537 allocated core-seconds. No GPU or additional paid API service was used. Model cost remains unknown. An auxiliary early-window analysis initially stopped on a missing dependency and then reproduced all eight full-window contrasts on the unchanged pilot. Its two processing jobs together used 1.4 CPU seconds.
+
+[All comparisons](../tables/x24_depth_effects.csv) · [Individual policies](../tables/x24_depth_profiles.csv) · [Online totals](../tables/x24_depth_totals.csv) · [Recovery](../tables/x24_depth_change.csv) · [Deadline interactions](../tables/x24_depth_duration.csv) · [Failure windows](../tables/x24_depth_stalls.csv)
+
+## X45 prospective single-handoff test
+
+The previous exchange control repeatedly replaces the state with its peer's record. A single wrong record could have a shorter-lived cost. At an unannounced boundary after five 500-action jobs we will exchange records **once**, allow independent subsequent updates and measure ten further jobs. Compare correct retention, one-time clearing, repeated exchange, repeated clearing, freezing the first wrong record and a serialization control. Independent fixed programs receive the same starts. The 30 archived attempts span five searches per contract for standalone, inherited module and fixed, separately for stationary and changing development. All use the original five-minute discovery budgets. This comparison changes several aspects of development together and cannot identify the effect of a single instruction.
+
+The test uses **256 new devices in 128 pairs**, with matched clean and noisy stationary conditions. The four-device pilot reproduced all 13,200 logical episodes with reuse disabled. The largest estimated simultaneous device-only half-width at 128 was .0262, exceeding .02. The conservative projection for 256 was 19.7 minutes on 16 cores. The pilot and checks used 12,028,500 commands, 419 CPU seconds and 453 allocated core-seconds. Two pilot pairs are insufficient for a power claim.
+
+The primary outcome is the mean fraction of rewarded actions in the nine jobs after the initial handoff job. Within each adaptive contract compare the two discovery cohorts on the reduction in loss relative to their own undisturbed trajectory and on absolute post-handoff work. Require both gains above .05 and both simultaneous lower bounds above zero. Four tests use two-sided 98.75% intervals and 50,000 crossed resamples of device pairs and whole search paths. The initial disruption, later recovery, effects by donor distance and comparisons with fixed feedback are secondary. An agent can avoid loss by ignoring memory, so a recovery result alone cannot establish learning. No transfer rule is affected.
+
+| SHA-256 commitment before device sampling | Digest |
+|---|---|
+| All 30 archives | `931b4aa93452bdca7ee9bc387e1a1ea2c3aeb6a79f4ad4a26a12908b7fa8e326` |
+| Evaluation | `d2a65f50a6b3dda46b77afeaaa330dbde8dc1355520df248882148f8d5777841` |
+| Analysis | `871780aee612f68fe7043693f86b2cd97d751f7f55993b6c6195280389af3e2d` |

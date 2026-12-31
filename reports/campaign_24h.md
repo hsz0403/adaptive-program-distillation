@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**Latest development result.** Shorter jobs increased the mean benefit of memory over reset on 24 new devices. Clearing memory every five jobs performed similarly to keeping all history. Two programs sometimes stayed below 20% reward for ten jobs after a change. [Results and next test](continual_adaptation.md) · [Closest precedents](literature_review.md)
+
 **New evidence.** The first-minute audit covers 40 independent searches. In 13, most simulator commands completed after the selected submission. The continual comparison has been submitted and the two new history checks are separate diagnostics. [Discovery timing](hl_scaling.md) · [Online controls](continual_adaptation.md)
 
 **Current milestone.** Fifteen five-minute searches on changing devices produced eligible programs. The [continual test](continual_adaptation.md) is locked for 128 independent devices before sampling. The tongs evaluation is in progress and the Spin transfer route is closed.

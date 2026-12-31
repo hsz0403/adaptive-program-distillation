@@ -81,3 +81,9 @@ The difficult comparator is a motor that measures the current device again on ea
 ## What information could have informed a submission?
 
 For 13 of 40 independent short searches, most completed first-minute work happened after the selected submission. Those calls can still test a policy and help an agent decide to retain it. They cannot change that version's executable behavior. Report both clocks and treat search effort, model reasoning and simulator work as distinct. A second emerging concern is how often a program can rewrite a record without altering its decisions. We will measure dependence on the latest calibration separately from dependence on a longer history.
+
+## A narrower claim and a harder recovery check
+
+RAX is a close precedent for robot discovery and exploration scaling. Recurrent Summary Memory already uses memory replacement in a frozen neural policy. The defensible question here concerns improved task work from a robot program's own updates after accounting for an opportunity to recalibrate. See the [closer novelty check](literature_review.md).
+
+The shortened deployment study suggests a benefit over resetting each time and little clear benefit over keeping just a few recent episodes. It also exposes a failure mode that the original long interface could obscure. Would a deadline-aware reset preserve the startup benefit while removing long failure runs? A second question is whether a wrong record has lasting consequences if the recipient is allowed to repair it. We have committed to an independent single-event study. All of the shortened deployment effects are exploratory.

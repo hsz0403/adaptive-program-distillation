@@ -48,6 +48,8 @@ The changing-device discovery stage produced 15 eligible programs in 15 attempts
 
 Twenty dedicated one-minute sessions submitted on time. For short tongs searches inheriting a motor, the median command count was 184 at submission and 4,234 at the deadline. The main performance panel is sealed until all search paths finish. [Timing evidence](reports/hl_scaling.md)
 
+With a change and return in offsets and motor strength, shortening jobs from 500 to 100 actions increased the full-history advantage over reset by .040 [.005, .078] for standalone and .029 [.011, .050] for inherited modules. This development study used 24 devices, five independent searches per group and pointwise intervals. [All comparisons](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

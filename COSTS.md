@@ -48,6 +48,8 @@ The changing-device searches used 1,056 CPU seconds and 11,262 allocated core-se
 
 Six further allocations for 16 short attempts used 236.5 CPU seconds and 3,626 allocated core-seconds. The new startup measurement check used 19.8 CPU seconds and 49 allocated core-seconds. A short search timed out on a request with 3,788 charged commands. [Discovery accounting](reports/hl_scaling.md)
 
+The history intervention on 24 development devices used 126,626,700 commands including independent replays. Its worker and both development analyses used 4,333 CPU seconds. A separate single-handoff pilot cost 419 CPU seconds. [Accounting](reports/continual_adaptation.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

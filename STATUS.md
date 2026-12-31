@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Latest development result.** Shorter jobs increased the mean benefit of memory over reset on 24 new devices. Clearing memory every five jobs performed similarly to keeping all history. Two programs sometimes stayed below 20% reward for ten jobs after a change. [Chart](figures/x24_depth.png) · [Evidence and new handoff protocol](reports/continual_adaptation.md) · [Updated novelty review](reports/literature_review.md)
+
 **Latest discovery audit.** The first-minute audit covers 40 independent searches. In 13, most simulator commands completed after the selected submission. The continual comparison has been submitted and the two new history checks are separate diagnostics. [Timing figure](figures/x24_first_minute.png) · [Evidence and caveats](reports/hl_scaling.md)
 
 **Continual adaptation.** The 128-device evaluation was submitted after public verification of the protocol. The first review of independent support-length checks passed. [Sample size, resource estimates and commitments](reports/continual_adaptation.md)

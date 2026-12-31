@@ -46,6 +46,8 @@ The stationary Spin study and a one-program support-length intervention show two
 
 Completed work and information available when selecting a program differ. In 13 of 40 searches more than half of first-minute commands completed after the selected submission for that minute. [Timing audit](reports/hl_scaling.md)
 
+Keeping records improved short-horizon work over restarting cold, but clearing every five jobs gave similar average scores. A missed deadline can also leave a stale record in place. [Evidence and failure counts](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
