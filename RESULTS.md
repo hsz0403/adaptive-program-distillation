@@ -54,6 +54,8 @@ With a matched remount, giving two selected programs 140 instead of 100 actions 
 
 **Tongs primary study.** Modules on the historical motor achieved .938 nominal versus .263 from scratch. The adjusted paired difference was +.676 [.509, .842]. Under shifted conditions, retaining memory gave −.002 [−.017, .012] over reset and +.709 [.574, .826] over exchange. [Results and control comparisons](reports/modular_adaptation.md)
 
+**Single exchange on 256 Spin devices.** Programs developed under changing conditions gained .667 [.516, .771] from scratch and .722 [.657, .774] as modules over their stationary-development counterparts in the next nine jobs. Both loss-reduction checks also passed. [Adjusted results](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

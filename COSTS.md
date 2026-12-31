@@ -54,6 +54,8 @@ The later numerical branch with paired review used 1,532 CPU seconds. The interr
 
 The primary tongs evaluation consumed 86,820 CPU seconds for 27.70 million simulator commands. A module from reset delivered 3.035 successes per thousand commands versus 2.650 counting all productive work across ten supports plus one readout. [Rates and assumptions](reports/economic_analysis.md)
 
+The single-handoff study used 9,864 CPU seconds including verification and 10,823 allocated core-seconds. It ran 346.369 million main and 3.30 million audit commands. [Intervention costs](reports/continual_adaptation.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

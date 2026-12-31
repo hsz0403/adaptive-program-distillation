@@ -95,3 +95,7 @@ Longer jobs allowed some programs to replace an obsolete calibration on new phys
 ## Motor competence passed a test that retention failed
 
 Across five searches per role, tongs modules beat from-scratch control by 67.6 points on nominal physics. Their shifted success with memory was 0.16 points lower than after reset, even though exchanging records lost over 70 points. The data reject an interpretation of the full exchange gap as useful retention. Historical D4 is a strong selected starting point. The comparison does not identify a pure effect of architectural decomposition. A prospective test could randomize availability of a base motor across several motors of matched nominal skill. Would a deployment claim require a gain over a memory-free wrapper of the same motor?
+
+## Recovery is a separate estimand
+
+A one-time exchange of stored state induced lasting losses in every five-minute stationary Spin discovery tested in the two adaptive roles. Programs developed under changing conditions recovered most of their performance. This intervention is closely related to prior memory-swapping experiments. What matters here is the comparison to a one-time clear, a frozen wrong state, repeated substitution and uninterrupted operation. Do the smaller discrepancies trigger less repair? A randomized distance intervention should test that hypothesis. [Controls and uncertainty](continual_adaptation.md)

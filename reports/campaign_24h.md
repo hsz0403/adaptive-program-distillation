@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**Single handoff.** On 256 unseen devices, the opportunity to replace an incorrect record mattered much more for programs developed on changing conditions. Clearing that record once was competitive with unperturbed operation. [Full results](continual_adaptation.md) · [Response curves](../figures/x24_handoff.png)
+
 **Stationary main results.** D4 modules nearly recovered nominal tongs success under shifted conditions from the first episode. None of the six groups across tongs and Spin cleared the source rule for transfer. [Study and figure](modular_adaptation.md) · [Costs](economic_analysis.md) · [Stopping decision](transfer_followup.md)
 
 Started December 31, 2026 at 04:58:18 UTC. Review at 16:58:18 UTC. Stop by January 1, 2027 at 04:58:18 UTC. Manuscript target January 8. This is a new campaign. Historical evaluation cohorts remain closed.

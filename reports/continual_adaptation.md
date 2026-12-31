@@ -346,3 +346,39 @@ The primary outcome is the mean fraction of rewarded actions in the nine jobs af
 | All 30 archives | `931b4aa93452bdca7ee9bc387e1a1ea2c3aeb6a79f4ad4a26a12908b7fa8e326` |
 | Evaluation | `d2a65f50a6b3dda46b77afeaaa330dbde8dc1355520df248882148f8d5777841` |
 | Analysis | `871780aee612f68fe7043693f86b2cd97d751f7f55993b6c6195280389af3e2d` |
+
+## After a single wrong record
+
+We assigned the wrong device record once, then let each controller write its own record for every remaining job. Spin programs developed on stationary devices continued to lose over two thirds of the available reward for nine more jobs. Programs developed with changing devices recovered much more of their unperturbed score. This design tests the ability to recover from a wrong record. A separate within-program comparison is needed to establish a benefit of retaining a good one.
+
+![Response to one or repeated wrong records](../figures/x24_handoff.png)
+
+**Population.** All 30 five-minute programs were included, five per role and development regime. Each pair encountered the same starts under clean readings and under .008 rad start scatter with .004 rad sample noise. We averaged laws within devices. Support and subsequent jobs each cost 500 actions. The exchange took place at job six without an indicator or outcome bit. The four primary outcomes exclude that first disrupted job. Below, each entry averages the following nine jobs. S indicates a standalone program. M inherits a frozen motor.
+
+| Development | Role | Uninterrupted | Exchange once | Exchange every job | Clear once | Reset every job |
+|---|---|---:|---:|---:|---:|---:|
+| Stationary | S | .8413 | .1656 | .1656 | .8410 | .8021 |
+| Changing | S | .8483 | .8325 | .6933 | .8485 | .8265 |
+| Stationary | M | .8906 | .1348 | .1348 | .8907 | .8807 |
+| Changing | M | .8577 | .8571 | .7671 | .8576 | .8531 |
+
+**Registered contrasts.** The loss is the difference between the uninterrupted and single-exchange columns. A high score after exchange matters because a controller with little competence can have little left to lose. Both requirements passed for both roles, with 50,000 crossed bootstrap draws over the 128 device pairs and whole discoveries, and 98.75% simultaneous-family component intervals.
+
+| Advantage of changing-device discovery | Reduced loss | Absolute score after exchange |
+|---|---:|---:|
+| S | +.660 [.563, .741] | +.667 [.516, .771] |
+| M | +.755 [.704, .797] | +.722 [.657, .774] |
+
+No device was worse on mean loss reduction in either role. Mean absolute score declined on 0% of devices for S and 0.8% for M. Omitting a single discovery changed the four estimates by at most .052. The two fixed-feedback families scored .8031 and .7807 on the same jobs for stationary and changing development respectively. They do not receive records.
+
+**Recovery and its limits.** Leaving the original wrong record frozen yielded .692 and .767 for changing S and M, near the repeated-exchange results. The initially disturbed programs therefore gained from the opportunity to replace the record. In contrast, clearing once yielded .849 and .858. The available evidence favors discarding an untrusted record over exchanging it. Even after ten jobs, action sequences differed from the undisturbed replay in 80.6% and 89.1% of changing S and M trials. Functional recovery can occur without exact return to the original action sequence.
+
+The actual cost including the handoff was 3,375 and 3,780 lost rewarded actions out of 5,000 for stationary S and M. For changing S and M it was 147 and 47. Two consecutive jobs above 80% reward were never achieved within these ten jobs in 92.9% and 92.7% of stationary cases after the exchange, versus 7.7% and 1.4% in the changing groups. The five changing standalone paths varied from −.001 to .061 in residual loss. The apparent recovery of the average hides meaningful exceptions.
+
+**A distance check.** At offset distances below .2, .2–.4, .4–.6 and .6–1 radian, the persistent loss for stationary S was .394, .692, .777 and .822. Corresponding losses for changing S were .026, .021, .005 and approximately zero. The 21, 63, 34 and 10 pairs were assigned to these bins by physical distance. A smaller discrepancy may evade correction. This secondary pattern requires a new intervention controlling direction and size.
+
+**Checks and cost.** The evaluator checked 844,800 logical episodes. It ran 692,738 episodes for 346,369,000 commands plus 3.30 million commands of uncached verification. A separate pass verified state lineage, sham identity, all four primary contrasts and bootstrap limits to within .0026. The simulation used 9,855 CPU seconds and 10,800 allocated core-seconds. Analyses added 8.8 CPU seconds and 23 allocated core-seconds. No additional model calls during deployment, paid API purchase or GPU. Discovery inference costs remain unknown.
+
+**Limits for review.** Development regimes differed in environment access and task descriptions, and programs share a coding platform. We cannot isolate a single training ingredient or generalize five searches to all model families. A transient wrong record simulates an information error. A physical device replacement can also change control difficulty. Would a low-cost consistency check outperform a deliberate reset when actual changes are infrequent?
+
+[Registered results](../tables/x24_pulse_primary.csv) · [Controls](../tables/x24_pulse_summary.csv) · [Individual programs](../tables/x24_pulse_programs.csv) · [Time courses](../tables/x24_pulse_responses.csv) · [Mismatch distance](../tables/x24_pulse_distance.csv)

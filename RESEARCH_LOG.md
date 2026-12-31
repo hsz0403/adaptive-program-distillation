@@ -56,6 +56,8 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 **December 31, 08:47 UTC.** The tongs evaluation and independent checks closed. All 25 submissions are retained. No new target test qualified. The independent short-job study was submitted after publication of its protocol. [Full comparisons](reports/modular_adaptation.md) · [Transfer decision](reports/transfer_followup.md)
 
+**December 31, 08:51 UTC.** Independent reconstruction passed for 844,800 logical episodes of the single-handoff experiment. Four prespecified comparisons cleared their thresholds. [Results and caveats](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

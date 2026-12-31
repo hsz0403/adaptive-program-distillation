@@ -38,6 +38,8 @@ Run the separate short-deadline test on 128 new devices. Distinguish the value o
 
 The two stationary source routes are closed. Next isolate the effect of joint limits and movement corrections on new development devices. Review the 50-episode Spin comparison, the record replacement test and the short-job test separately.
 
+Investigate the small-mismatch exception with a randomized direction and distance intervention. Preserve the separation between recovery from a bad record and incremental gain from routine updating.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

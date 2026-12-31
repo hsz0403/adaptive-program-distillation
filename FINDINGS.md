@@ -52,6 +52,8 @@ Extending a job by 40 actions helped two selected controllers repair their recor
 
 A D4 module can succeed under shifted conditions without retaining any prior record. On 128 devices the exchange gap was entirely explained by harm from the wrong record. Only three of five standalone programs changed actions between one and ten supports, despite four updating their stored state. [Evidence](reports/modular_adaptation.md)
 
+A single memorized mistake persisted for ten jobs in many stationary programs. Changing-development programs recovered most of their undisturbed score. Clearing once was at least as effective on group point estimates. The experiment identifies recovery from corruption and leaves the value of routine retention open. [Response curves](figures/x24_handoff.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
