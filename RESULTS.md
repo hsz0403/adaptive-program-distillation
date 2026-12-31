@@ -40,6 +40,8 @@ On 32 more Spin development devices the reward gain from a sensor correction fel
 
 **Independent stationary Spin comparison.** Fifteen adaptive programs across three contracts reused the first calibration on 256 unseen devices. Standalone programs gained .0260 [.0060, .0580] over reset and .7150 [.5566, .8182] over exchange. No method group met the deployment or transfer rules. [Full comparison](reports/modular_adaptation.md) · [State audit](tables/x24_main_a_histories.csv)
 
+A selector that retries a motor after poor rotation gained .0328 over freezing on discrete changes and lost .0278 on continuous changes. A separate experiment traced the short-deadline sensitivity to delayed calibration in one motor. [Choice study](reports/continual_adaptation.md) · [Numerical stress test](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

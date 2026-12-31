@@ -65,3 +65,7 @@ On two selected motors, coupling velocity and angle errors reversed most of the 
 ## A replicated failure to update
 
 All 15 stationary adaptive discoveries wrote memory and used it. The ten-support evaluation reproduced the exact behavior of the one-support record across 11,520 readouts. The distinction between once-only identification and continued revision is now observable across three generation contracts. One limitation is fundamental. A noiseless stationary offset can be learned once. Failure to revise a correct estimate provides little evidence of a model's ability to discover a better procedure when the device changes. Prioritize the independent changing-task comparison. Should the paper's main endpoint be continued improvement over a frozen first record, with mismatch effects reported as a separate vulnerability?
+
+## Is a gain distribution with an atom at nominal scientifically appropriate?
+
+The same retry policy that beat a frozen decision under discrete strength changes lost under continuous changes. A separate perturbation of one motor suggests a numerical check delayed its calibration and made early rotation rare outside nominal conditions. Exact nominal settings may stand for a factory-calibrated device, but assigning substantial probability to exact analytical dynamics needs justification. Report both distributions and avoid extrapolating from the two selected controllers. The next falsification should vary support duration and test additional independent programs.

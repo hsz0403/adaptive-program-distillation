@@ -265,3 +265,21 @@ For a 15% mid-run weakening, switching from the standalone to the fixed motor ga
 ### A short deadline changes the decision
 
 X36S reanalyzed these same development trajectories. We split devices in two and selected either one motor for the entire population or one for each true gain on the other half. We reversed the folds and averaged. For an equally weighted five-gain mixture, informed choice improved on a global choice by only .0045 [.0033, .0056] over 1,000 actions. At a deadline of 50 actions, this increased to .0616 [.0512, .1126]. For the inner three gain levels, the gains at 1,000 and 50 actions were .0075 [.0055, .0093] and .1095 [.0727, .1285]. Both selection rules were refit in each of 10,000 device bootstraps stratified by fold. These are exploratory comparisons among two available motors. A robot would have to learn which one to use and pay for the measurement. That cost could erase the advantage. A fresh test of that possibility is more informative than larger synthesis on severe weakness alone. [All deadlines and mismatched assignment](../tables/x24_choice.csv)
+
+## A controller selector helps on a discrete benchmark and loses under continuous variation
+
+We tested whether a program could choose between the same two motors from the last few starts. The researcher-designed selector received only the measured rotor velocity from the motor it chose. The deployment was deliberately brief, 50 new starts of 50 actions each. Every attempt, including exploration, counts. We compared both fixed choices, a single decision after the first start, periodic retries after poor rotation, and two confidence-based selectors with or without forgetting. We exchanged records within 16 pairs of devices and ran a separate fixed rule that knew the gain. The motors themselves always started cold. This is a test of choosing an existing program using experience. The selector was designed by the research team.
+
+All laws used the same 32 development devices and initially fixed angle offsets. The discrete strength levels were 94%, 100% and 106%. The continuous laws sampled uniformly between the extremes or within 1.5% of nominal. In the two return conditions the gain changed after 12 to 18 starts and returned after 32 to 38. A new execution cannot depend on the previous physical state. We could therefore record both possible motor trajectories separately, apply each selector using only its chosen observations, then check 2,280 direct online replays on two prespecified devices. Every compared action sequence matched. Each readout used a fresh start and could not update the record.
+
+| Mean online reward | Standalone | Fixed 2 | Decide once | Periodic retry | Discounted confidence | Confidence without forgetting |
+|---|---:|---:|---:|---:|---:|---:|
+| Discrete | .152 | .142 | .239 | .217 | .226 | .235 |
+| Uniform | .002 | .152 | .149 | .122 | .136 | .146 |
+| Narrow uniform | .002 | .153 | .151 | .123 | .137 | .148 |
+| Discrete change and return | .158 | .146 | .183 | .216 | .191 | .178 |
+| Continuous change and return | .003 | .151 | .148 | .120 | .133 | .145 |
+
+Under discrete changes the periodic retry rule gained .0328 [.0166, .0485] over freezing its first decision and .0694 [.0428, .0952] over fixed motor 2. Its advantage over exchange was .0649 [.0395, .0923]. With continuous changes it lost .0278 [.0240, .0316] against freezing and .0303 [.0264, .0342] against fixed motor 2. Exchanging its record made no difference. The same controller that succeeded on nominal devices rarely achieved any work within 50 steps off nominal. This is an exploratory sensitivity test with 95% pointwise intervals over device pairs. The discrete benchmark can make repeated learning look attractive by placing substantial probability exactly at nominal strength.
+
+X38 used 20,520 simulated episodes, 3,420,000 actions, 101.0 CPU seconds and 149 allocated core-seconds. No GPU or extra paid API use. [All methods](../tables/x24_switch.csv) · [Effects](../tables/x24_switch_effects.csv) · [Fresh windows](../tables/x24_switch_readout.csv) · [Transitions](../tables/x24_switch_change.csv) · [Update cost](../tables/x24_switch_cost.csv)

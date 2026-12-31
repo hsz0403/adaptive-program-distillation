@@ -80,3 +80,7 @@ The main stationary evaluations were submitted after all 50 eligible programs an
 ## First stationary main result
 
 The [full Spin comparison](modular_adaptation.md) covered 256 unseen devices and five independent searches per contract. All 15 adaptive programs behaved identically after one and ten supports, despite large losses with exchanged memory. The source gate is closed on Spin. The [workload analysis](economic_analysis.md) shows why support credit matters. In a separate [physical weakening screen](continual_adaptation.md), alternative motor choices helped at short horizons but yielded little additional work over a full episode.
+
+## Discovery can exploit a precise measurement model
+
+[Online motor selection](continual_adaptation.md) helped for discrete changes with a nominal setting and lost over continuous gains. A [fine-grained gain sweep](startup_memory.md) separated delayed estimation from loss of physical control in one hour-budget program. These are development studies, separate from the independent discovery comparisons.

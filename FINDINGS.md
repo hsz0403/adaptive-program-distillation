@@ -38,6 +38,8 @@ The strongest abrupt correction depended on the second sensor channel. Giving ve
 
 **What changed with experience?** The 15 new Spin learners improved most through cold-start control. Two-stage modules improved the shifted cold motor by .685 but added only .011 from keeping a record. On all 11,520 paired final readouts, freezing after one produced the same action sequence as continued updating.
 
+The strength distribution matters beyond its range. When switching between three discrete strengths, periodic retries helped. Replacing the same range by a continuous distribution removed the gain. This finding is conditional on two selected motors and a 50-step work window.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

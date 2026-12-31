@@ -24,6 +24,8 @@ Evaluate weaker actuation with precisely matched and known-parameter correction,
 
 Spin did not qualify for transfer. Complete the tongs comparison and test whether exposure to changing dynamics during discovery alters the one-shot pattern. Validate a deployable short-deadline decision against the same motors without a measurement budget advantage.
 
+Test shorter preparation windows on fresh devices to separate calibration delay from task difficulty. The 128-device tongs comparison is in progress. Keep the next changing-device validation and scale choices blinded to held-out outcomes.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

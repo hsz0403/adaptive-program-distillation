@@ -14,13 +14,16 @@
 
 **Where motor control fails.** The same tongs program succeeded on 17 of 24 middle-height starts and none at either extreme. The two extremes produced different failures. All 384 earlier precision replays agreed, but small changes in numerical precision flipped outcomes. [Tongs diagnosis](reports/modular_adaptation.md)
 
-**In progress.** The 128-device tongs experiment is in the scheduler queue. Independent searches now receive changing development conditions. We will compare their online work with reset and freezing after one episode. An informed two-motor choice helped more at 50 actions than at 1,000 in a new development study. The cost of identifying a motor remains open. [Prospective tests](reports/continual_adaptation.md) · [Search budgets](reports/hl_scaling.md) · [Transfer decision](reports/transfer_followup.md)
+**In progress.** The 128-device tongs experiment is running. Independent searches now receive changing development conditions. We will compare their online work with reset and freezing after one episode. An informed two-motor choice helped more at 50 actions than at 1,000 in a new development study. The cost of identifying a motor remains open. [Prospective tests](reports/continual_adaptation.md) · [Search budgets](reports/hl_scaling.md) · [Transfer decision](reports/transfer_followup.md)
 
 **Budget correction.** A replay found that one five-minute fixed Spin search exceeded its command limit. Earlier averages containing that program have unequal search budgets. The four main remount contrasts exclude it. On 64 new devices the eligible version was slightly stronger on average. Replay checks now cover all 988 successful requests across both tasks. Both corrections were on Spin. [Reconciliation and limitations](reports/economic_analysis.md) · [Counts](tables/x24_counter_corrections.csv)
 
 **Tongs mechanism.** [Observation interventions](reports/modular_adaptation.md) show that early readings let one program replace its prior calibration. At a sustained 40 ms packet delay this program succeeded on 7 of 16 starts both with and without memory. The startup hold yielded a larger difference with substantial uncertainty.
 
 **For review.** Does a memory method need to beat both per-episode reset and a strong fixed feedback controller to justify deployment? How representative is a sudden remount? [Scientific review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
+
+
+**Latest stress test.** A memory-based motor selector helped when devices could be exactly nominal. With continuously varying gain it lost to a single fixed motor. In a separate 32-device check, a gain shift of ten parts per million reduced the number of devices with an estimate after 50 actions from 32 to zero for one frozen program. A longer support restored coverage. [Diagnostic figure](figures/x24_gain_resolution.png) · [Controls](reports/startup_memory.md)
 
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)

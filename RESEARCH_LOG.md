@@ -42,6 +42,8 @@ The stationary series is sealed. All 50 attempts and the 20 inherited motor link
 
 X19A and independent recomputation passed. The 15 adaptive programs changed memory after the first support on all 3,840 histories and never after that. X35A closed the Spin transfer route. X37A modeled preparation and production separately. X36A and X36S found much less value from knowing gain over a long horizon than at a short deadline. Independent discovery is underway on changing devices.
 
+X38V and X38S compared online motor selection on five distributions. X39A varied gain around the nominal setting over six orders of magnitude. Delayed estimation and impaired physical control contributed differently at short and long horizons.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
