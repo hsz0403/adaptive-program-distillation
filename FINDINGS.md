@@ -278,6 +278,10 @@ With D4, completion rose by 68.16 points when we replaced a different device’s
 
 On 256 production starts, D4's stored first response and its current response agreed exactly when compared at the same time. Reusing a prior measurement offered little incremental completion despite a 74.22-point advantage over exchanging it. Unknown gain and measurement error broke the assumptions behind rapid calibration. The eight autonomous files also remained far below the physical reference when corrected during their own motions. [Diagnostics](reports/modular_adaptation.md)
 
+### A second policy call is a weak substitute for another interaction
+
+Across ten standalone Spin files, replacing a measured reset trajectory with a cold observer cost 10.74 points of useful work in development. The inherited files had a smaller and uncertain loss. A separate contact pilot on tongs suggested that a late physical change could be more disruptive than the same change lasting the entire episode. Both findings are preliminary. [Observer diagnostic](reports/continual_adaptation.md) · [Contact timing](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

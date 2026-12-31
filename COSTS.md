@@ -330,6 +330,14 @@ On the two mixed laws, mean production cost was 327.51 actions with prior calibr
 
 The first check of the servo summaries failed because the verifier reused a path variable. We retained this cost. A corrected verification pass checked all 192 error cells and 174 contrasts without changing trials. The response family in this screen used 348,160 bytes of fitted coefficients. In the independent-offset test the one-command estimate took a mean 10.58 microseconds. The mean within-job median action latency was 101.00 microseconds including the evaluation interface. Historical discovery and model charges are separate. These measurements used CPU simulation and no paid API calls. [Scenario analysis](reports/economic_analysis.md)
 
+### Additional movement versus additional program calls
+
+The passive-copy development experiment used 1,321.96 CPU seconds and 1,521 allocated core-seconds including the failed verifier. It ran 144,000 100-action episodes plus 12,000 independent replays. The passive strategy used 2.4 million additional policy calls and no second physical trajectory. The other diagnostic draws on an additional reset trajectory per job, shared with the measured reset control. The nominal work reported for that arm counts the production path only. Actual movement for maintaining its records doubles when the extra path runs each time.
+
+Mean measured policy computation per job rose from 675 to 1,326 microseconds for standalone programs and 5,909 to 12,698 with the inherited motor. The extra pass was slower and gave no evident gain. These are interface-specific observations. The physically more informative comparison has a different deployment budget.
+
+The tongs timing pilot used 971.28 CPU seconds and 1,135 allocated core-seconds for 448 jobs with 167,447 commands and 84 independent replays with 31,653. Synthetic or repeated-development checks for both proposed analyses used 15.80 CPU seconds and 26 core-seconds. No new synthesis, paid API or GPU was used for these comparisons. The updated discovery ledger contains 198 completed sessions across the campaign, 750,509,958 metered commands, 10,055,719 resets and 94 failed requests. Missing service opportunities are reported separately. Model usage and institutional prices remain incomplete.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

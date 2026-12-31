@@ -2,6 +2,8 @@
 
 ## Current findings
 
+**A passive copy could lose much of a controller’s useful work.** On 12 development devices the loss averaged 9.20 points for standalone Spin programs and 0.18 with inherited motors. In a separate tongs pilot, changing contact response only late in a job hurt more than changing it throughout. Both findings need new data. [Spin](reports/continual_adaptation.md) · [Tongs](reports/modular_adaptation.md) · [Individual programs](figures/x24_observed.png)
+
 **A first reading could replace a stored one on the same hand.** Across 128 unseen hands, D4 completed 228/256 jobs after one measured action versus 45/256 without correction. A prior reading applied at the same time reproduced all 256 action sequences. Measurement noise reduced one-action completion to 177/256. Eight commands recovered 224/256. [Independent test and limits](reports/modular_adaptation.md) · [Figure](figures/x24_new_hand.png) · [Cost of reuse](reports/economic_analysis.md)
 
 **The right calibration mattered. Its age mattered less.** D4 completed 447/512 mixed-offset tongs jobs using a prior estimate and 447/512 using a fresh 32-action probe. A different device's record completed 98. Reuse saved 27.85 production commands on average before the 350-action setup. [Paired results](reports/modular_adaptation.md) · [Costs and completion](figures/x24_cold_hand.png)

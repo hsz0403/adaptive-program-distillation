@@ -1313,3 +1313,36 @@ An executable two-job rule alternates one reset job with one job reading what th
 A competing explanation is that a single robot could compute a replacement estimate from its own actual sensor history using a second copy of its frozen program. We will test that separately and charge both executions. The extra copy would exceed the one-motor-call condition for modules. Should the paper treat that computation as a practical alternative to physical recalibration? No new transfer eligibility follows from a secondary decomposition.
 
 [Effects and phase weights](../tables/x24_age_effects.csv) · [Each discovery block](../tables/x24_age_blocks.csv) · [Action disagreement](../tables/x24_age_actions.csv) · [Cost](../COSTS.md)
+
+## Can another copy of the program learn by watching?
+
+A prior Spin comparison used a fresh record from an extra robot trajectory before each new job. That option buys physical information. We asked whether running a second instance on the current robot's observations would recover the benefit without extra movement. The second instance always began with its memory cleared. It proposed actions, but only the main program moved the robot. Its terminal record initialized the main program on the next job. The copy saw no outcomes or simulator information. This is a researcher-designed use of two copies and requires extra policy calls.
+
+### Development evidence
+
+We kept all twenty 100-action adaptive programs from the short-deadline comparison. Ten paired discovery blocks each contain one standalone and one inherited-motor program. Twelve new simulated devices each experienced a 50-job drift history and a 50-job switch with return. Starts and observations were paired across interventions where physically possible. Useful work is the share of commands earning Spin reward, including the first job. Fewer than 20 rewarded commands counts as a miss.
+
+| Procedure | Standalone work | Standalone misses | Inherited work | Inherited misses |
+|---|---:|---:|---:|---:|
+| Clear every job | 36.68% | 21.02% | 45.87% | 16.70% |
+| Hold the first record | 35.02% | 30.89% | 46.38% | 16.74% |
+| Keep updating | 41.71% | 18.44% | 48.19% | 14.90% |
+| Clear every fifth job | 42.16% | 17.19% | 47.97% | 14.66% |
+| Record from extra reset trajectory | 43.25% | 17.10% | 48.27% | 14.68% |
+| Record from passive copy | 32.51% | 35.02% | 48.01% | 15.11% |
+
+![Differences across independent programs on twelve development devices](../figures/x24_observed.png)
+
+The passive copy lost **9.20 points** [2.85, 16.88] relative to normal updates in standalone files. Nine of ten files and all twelve devices lost work. Against a record from an extra physical trajectory, all ten files lost work, averaging 10.74 points [4.44, 18.38]. Inherited-motor files lost 0.18 points [−0.35, 0.75] relative to ordinary updates. These are descriptive paired 95% intervals using 20,000 crossed draws over discovery blocks and devices. The two roles differ in both motor and writer. The comparison cannot isolate the benefit of inheriting code.
+
+**A failure case.** In the fifth standalone discovery, useful work fell from 38.90% to 2.67%. On the first drift history the observer and the extra-trajectory condition initially agreed. In the second job the passive copy proposed a different command on 81 of 100 actions. The immediately following job earned zero useful commands with its record, versus 58 with ordinary updates and 48 with the extra trajectory. A record built on actions that were never applied may contradict the physical response. Changed trajectories and unstable memory are competing explanations. No invalid proposed action was detected. Losses concentrated outside the two switch jobs.
+
+A separate driver reproduced 12,000 episodes. A new policy process reconstructed all 2.4 million passive proposals and the associated updates. The first summary check expected an explicit zero in an event counter. Its replacement verified every local counter and checked that the aggregation omitted only zero entries. No job was replaced.
+
+[All conditions](../tables/x24_observer_cells.csv) · [Individual discovery blocks](../tables/x24_observer_blocks.csv) · [Paired differences](../tables/x24_observer_differences.csv) · [Computation](../COSTS.md)
+
+### Prospective replication on new devices
+
+Commitment fd7003a3ed7239a2 precedes sampling. Repeat all six procedures on 128 fresh devices with the same 20 immutable programs, two laws, 50 jobs and 100 commands. No selection. The six primary effects are passive minus ordinary updating and passive minus extra trajectory in each role, and the standalone minus inherited difference for each contrast. Resample all ten paired discovery blocks crossed with all 128 devices, retaining the two laws, 50,000 times. Require an absolute point effect of at least one percentage point and a two-sided 99.1667% interval excluding zero. Show conditional intervals across devices, the 1,024 discovery sign patterns under sign symmetry, omission tests and individual programs. A sign change upon omission or sign probability above .05 flags instability.
+
+This repeats the environment sample. It cannot turn the ten existing discovery blocks into new discoveries. Check every observer on the executed observations, repeat every physical procedure on the first device, and reconstruct the entire comparison twice before viewing results. Defer if the projected primary run exceeds 45 minutes on 12 CPU cores or under four hours remain before the campaign stop. Review whether a future experiment should vary how many early commands the cold copy gets to execute.

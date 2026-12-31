@@ -1371,3 +1371,31 @@ With 5 mrad independent noise throughout measurement, fitting one common gain to
 The screen cleared both the 10 mrad degradation and 5 mrad recovery criteria. Test whether the response history can identify individual gains and whether waiting or changing the measurement motion is cheaper. A fresh physical control test is needed before attributing practical value to an estimator. Reviewers should ask whether motion near joint limits, unknown response, or conflicts with a motor's own calibration explain most failures when using the first movement.
 
 [Estimator errors](../tables/x24_servo_estimates.csv) · [Matched effects](../tables/x24_servo_effects.csv) · [Ambiguity](../tables/x24_servo_ambiguity.csv) · [Measurement costs](../COSTS.md)
+
+## When does a change in finger contact matter?
+
+We altered the contact response of the twenty finger collision geometries on 16 new tongs layouts for all four one-hour standalone programs. The change from 20 to 30 ms refers to the finger setting. Effective contacts depend on the other colliding surface. At the end of command 70 we either switched settings or continued with the original one. A second intervention on persistently slower physics substituted the same controller's nominal commands during the first 70 actions, the next 80, or both. The controller still received its actual measurements. These are causal diagnostics under a custom simulator intervention. No frozen file or task criterion changed.
+
+| Intervention | Completions out of 64 | Three pinches | Lift |
+|---|---:|---:|---:|
+| Native | 64 | 64 | 64 |
+| Slower through 70 only | 63 | 63 | 64 |
+| Slower after 70 only | 48 | 50 | 57 |
+| Slower throughout | 55 | 55 | 62 |
+| Slower throughout, replace commands 1 to 70 | 49 | 52 | 55 |
+| Slower throughout, replace commands 71 to 150 | 53 | 55 | 60 |
+| Slower throughout, replace commands 1 to 150 | 51 | 52 | 56 |
+
+Compared with slowing only after 70, slowing throughout gained 10.94 points [−3.12, 25.00]. Compared with slowing only through 70, it lost 12.50 points [3.12, 21.88]. The interaction was +12.50 [−1.56, 26.56]. These directions suggest that an earlier physical change could sometimes mitigate a later one. The estimates vary substantially across programs. For the first of the four files, continuously slower response beat the late change by seven completions. In the other three combined the difference was zero.
+
+Under slower physics, keeping live commands in the first 70 actions gained six completions over replacing just those actions. Nine jobs improved and three worsened. The mean difference was 9.38 points [1.56, 18.75]. Replacing only commands 71 to 150 lost two completions, with a difference of 3.12 points [−9.38, 15.62]. All intervals use 20,000 whole-layout resamples and are descriptive.
+
+Every program touched the table first. In all 64 comparisons the first materially changed command occurred after table contact and before tool contact. But in **two cases** the finger had already reached the tool by action 70. Those cases stay in the denominator. We cannot describe the entire first interval as tool-free. The separate replay recovered all 84 selected trajectories, including the collision partners and timing. No command was invalid.
+
+[Individual motor outcomes](../tables/x24_approach_cells.csv) · [Signed timing effects](../tables/x24_approach_effects.csv) · [Resources](../COSTS.md)
+
+### Independent contact replication
+
+Commitment c46678bd0f44b3af fixes 256 new layouts and all 7,168 physical assignments before sampling. Use the same four frozen files and all seven interventions. Six primary completion contrasts compare continuously slower with each singly changed interval and their interaction, then all live with each single nominal command substitution and the corresponding interaction. Each interaction is the sum at the two opposite extremes minus the two single changes. Preserve every crossing of tool contact and the time cutoff. Inspect phases and leave-one-program-out sensitivity. Failures incur the 1,000-command limit.
+
+For each effect resample whole layouts with all files together 50,000 times. Require at least five percentage points in magnitude and two-sided 99.1667% limits excluding zero. All claims condition on these four files. Reconstruct the first, 128th and last layouts independently and recompute the aggregate tables by a second method. Defer if the main workload projects above 50 minutes on 12 cores or fewer than four hours remain. A question for review is whether a sudden material change during an established contact introduces a separate transient that limits physical interpretation.

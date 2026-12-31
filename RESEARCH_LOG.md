@@ -294,6 +294,10 @@ Two ways to initialize D4 completed 447 of 512 mixed-offset starts, with ten dis
 
 Closed the independent test of D4 on 128 hands with uncorrelated offsets. All 5,632 production assignments passed checks, as did 192 cost scenarios. A separate eight-hand pilot on the eight autonomous programs failed its 70% screen. A shared response model recovered some identification accuracy only under its assumed gain structure. Retained the failed verifier attempt and separately reconstructed the corrected tables. [Results and limits](reports/modular_adaptation.md)
 
+### December 31 · Testing information from action and observation
+
+Two development pilots cleared their follow-up gates. The passive-copy Spin intervention lost work in nine of ten standalone programs against normal updates. In tongs, 48/64 completed with later-only contact change and 55/64 with slower response throughout. Published two independent test specifications before any new draws. Updated the [session ledger](tables/x24_discovery.csv) through nine completed recurring-start blocks.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

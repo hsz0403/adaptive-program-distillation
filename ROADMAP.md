@@ -249,6 +249,10 @@ Estimate the setup and failure sensitivity of reusing a 350-action calibration. 
 
 The direct first-motion correction stopped below the required competence threshold. Preserve that negative result. Compare individual response estimation with waiting under both shared and independent changes. Then check whether improved estimates change physical task success. The recurring-start study retains the original deadline and the public rule for unserved discovery opportunities.
 
+### Two independent checks with unchanged controllers
+
+Run the [passive-copy comparison](reports/continual_adaptation.md) on 128 new simulated devices and the [contact-timing study](reports/modular_adaptation.md) on 256 new layouts. The same discovery files remain paired. No synthesis or policy ranking follows from their new scores. For mechanism development, vary the movements that a second copy is allowed to make and measure the price of obtaining a consistent record.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

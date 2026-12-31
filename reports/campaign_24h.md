@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**Before new sampling.** The passive-copy Spin study and the tongs contact-timing study cleared their pilot screens. Protocols for [128 devices](continual_adaptation.md) and [256 layouts](modular_adaptation.md) preserve every original file and use simultaneous uncertainty for six effects each.
+
 **Measurement at startup.** The prior and current first readings produced the same action sequence in 256/256 timing-matched jobs. Waiting improved tolerance to estimator noise. A new development screen found that unknown actuator gains complicate inference. [Physical evidence](modular_adaptation.md) · [Cost sensitivity](economic_analysis.md)
 
 **December 31, 20:31 UTC.** A fresh 32-command measurement and a previous calibration each produced 447 completions on 512 matched jobs. Each won five discordant jobs. Independent evaluations continue. Three planned discovery sessions encountered an interruption before beginning. [D4 calibration](modular_adaptation.md) · [Missing-assignment rule](hl_scaling.md)

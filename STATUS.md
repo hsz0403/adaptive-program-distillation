@@ -4,7 +4,9 @@
 
 **[Twelve-hour scientific assessment](reports/scientific_review.md)** · [Main results](RESULTS.md) · [Next experiments](ROADMAP.md) · [Measured cost](COSTS.md)
 
-**Current work.** Evaluations of the one-hour tongs programs and historical motor are complete under several target-offset variations. A follow-up will test how estimation changes with actuator response. Nine of ten recurring-start discovery blocks finished. Three sessions were interrupted before starting. No test results have been opened for that study. The separate 11-task campaign remains pending.
+**Current work.** Two independent evaluations are ready for fresh sampling after publication of the protocols below. Nine recurring-start discovery blocks finished, with all three remaining sessions interrupted before starting. The service deadline and ten-block reporting rule remain in force. The separate 11-task study is pending.
+
+**A passive copy could lose much of a controller’s useful work.** On 12 development devices the loss averaged 9.20 points for standalone Spin programs and 0.18 with inherited motors. In a separate tongs pilot, changing contact response only late in a job hurt more than changing it throughout. Both findings need new data. [Spin](reports/continual_adaptation.md) · [Tongs](reports/modular_adaptation.md) · [Individual programs](figures/x24_observed.png)
 
 **A first reading could replace a stored one on the same hand.** Across 128 unseen hands, D4 completed 228/256 jobs after one measured action versus 45/256 without correction. A prior reading applied at the same time reproduced all 256 action sequences. Measurement noise reduced one-action completion to 177/256. Eight commands recovered 224/256. [Independent test and limits](reports/modular_adaptation.md) · [Figure](figures/x24_new_hand.png) · [Cost of reuse](reports/economic_analysis.md)
 
