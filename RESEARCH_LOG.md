@@ -286,6 +286,10 @@ D4 passed both response-duration screens on six new exchange pairs. Prior calibr
 
 Independent re-execution and analysis verified the [128-device offset test](reports/modular_adaptation.md). Five of eight primary effects passed. Neither retained-record comparison with reset did. The same report includes a single-layout timing audit of 90 contact trajectories. A [secondary Spin analysis](reports/continual_adaptation.md) verified 1,024,000 paid positions. All 195 completed discovery opportunities through the eighth recurring-start block are in the effort ledger.
 
+### December 31, 20:31 UTC · Calibration value at matched completion
+
+Two ways to initialize D4 completed 447 of 512 mixed-offset starts, with ten discordant outcomes. Reusing the measurement saved time when the full setup was already paid. An independent driver and numerical reconstruction verified the production results. A service interruption preceded the final recurring-start assignment. [Calibration comparison](reports/modular_adaptation.md) · [Recovery and analysis rule](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

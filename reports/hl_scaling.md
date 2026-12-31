@@ -832,3 +832,9 @@ Before receiving independent outcomes we selected one of the ten programs in eac
 [All precommitted choices including each temporal batch](../tables/x24_horizon_selected.csv) · [Roster and runtime](../tables/x24_horizon_programs.csv) · [Primary uncertainty](../tables/x24_horizon_primary.csv) · [Costs](../COSTS.md)
 
 For scientific review, should the paper target the average available discovery, the result of paying for ten and choosing on held-out development starts, or both? Their memory contributions differ even when both show useful overall capability.
+
+### Interruption before the tenth recurring-start block
+
+Twenty-seven of the thirty offered 15-minute sessions have finished. The three sessions in the last block were unavailable before their clocks started. We verified that no actions, requests or policy files were produced and that the original task and simulator assignments remain unchanged. The interruption occurred before deployment scoring. It gives no information about algorithm quality.
+
+Recovery rule 51a0eda9b7307369 preserves those exact three assignments and their full budgets. If the service is unavailable by 21:40 UTC on December 31 we will close the roster and apply the previously specified unavailable-file rule. The service-level analysis assigns zero work to unserved opportunities. Any such cases will remain visibly missing for controller-quality claims. We will report results for the nine fully served blocks separately and show worst-case sensitivity to the missing block. The independent study still requires all time, deployment, eligibility and reproducibility checks. A later discovery would require fresh testing. We will not compress the planned 72-session resource experiment to meet the deadline.

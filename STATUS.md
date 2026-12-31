@@ -4,7 +4,9 @@
 
 **[Twelve-hour scientific assessment](reports/scientific_review.md)** · [Main results](RESULTS.md) · [Next experiments](ROADMAP.md) · [Measured cost](COSTS.md)
 
-**Current work.** The structured-offset test and the Spin record-age analysis have passed independent review. We are checking whether calibration can occur during a motor's first motion. Recurring-start discovery continues. The separate 11-task campaign is pending and keeps its own 24-hour window.
+**Current work.** The 128-device probe comparison has passed its independent checks. Additional contact and record-renewal experiments are in progress. Nine of ten recurring-start discovery blocks finished. The final three sessions encountered a service interruption before starting. No test results have been opened for that study. The separate 11-task campaign remains pending.
+
+**The right calibration mattered. Its age mattered less.** D4 completed 447/512 mixed-offset tongs jobs using a prior estimate and 447/512 using a fresh 32-action probe. A different device's record completed 98. Reuse saved 27.85 production commands on average before the 350-action setup. [Paired results](reports/modular_adaptation.md) · [Costs and completion](figures/x24_cold_hand.png)
 
 **Sign changes exposed a limit of tongs calibration.** Across eight frozen programs and 128 unseen devices, success fell from 99.76% to 36.67% or 35.69% when offsets of unchanged magnitude differed in sign. Per-joint calibration on D4 recovered 82.03% and 91.80%. Correct memory offered no clear gain over reset. [All eight tests](reports/modular_adaptation.md) · [Figure](figures/x24_offset_laws.png)
 

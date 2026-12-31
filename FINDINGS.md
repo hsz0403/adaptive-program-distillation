@@ -270,6 +270,10 @@ In a repeatable simulation the hand need not settle for a measured response to b
 
 On 128 unseen tongs devices, changing only offset signs cost 63.09 to 64.06 points of retained success. The decline survived conservative bounds. The 16-dimensional estimate on D4 recovered over 58 points compared with a common estimate. Persistent state gave little over reset. On Spin, clearing history every fifth job could hurt immediately and help over the next four. Both examples require comparing the full cost of acquiring information against what a strong controller can do on its own. [Tongs](reports/modular_adaptation.md) · [Spin](reports/continual_adaptation.md)
 
+### A matching record could save time without increasing completion
+
+With D4, completion rose by 68.16 points when we replaced a different device’s calibration with the correct one. A fresh 32-command probe achieved the same success count as the earlier measurement. Five paired cases favored each. The setup saved an average of 27.85 commands per subsequent job, with uncertainty about the value of an extended workload. [Full results](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

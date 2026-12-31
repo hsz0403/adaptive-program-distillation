@@ -312,6 +312,12 @@ The Spin record-age analysis added 35.00 CPU seconds and 58 reserved core-second
 
 The [discovery ledger](tables/x24_discovery.csv) now includes 195 closed opportunities, with 732,595,511 metered development actions, 9,812,026 resets and 89 failed requests. The 149,881.92 session seconds sum parallel durations. A failed request can occur inside an otherwise completed discovery. [Saved revisions](tables/x24_effort.csv) count only recorded checkpoints. Agent inference prices and total tokens remain unknown.
 
+### Measuring at startup or reusing a prior record
+
+The independent D4 comparison used 24,254.94 CPU seconds and 26,520 allocated core-seconds. The main job occupied 20 CPU cores for 1,213 seconds. It executed 12,288 production jobs and 384 setup trajectories for 7,359,321 actions. A separate implementation repeated 576 production jobs and 18 setups for 371,620 actions, checking estimates, task events, target limits and movement.
+
+On the two mixed laws, mean production cost was 327.51 actions with prior calibration and 355.36 with a fresh 32-command estimate. Both had 65 failures in 512 tries. The mean of the within-job median command times was 131.68 microseconds with the prior and 110.62 with fresh measurement, including the evaluation interface. These timings do not measure dedicated hardware. The classical procedure used D4 and a known disturbance channel. No new coding agent, GPU or paid inference service was used in this evaluation. Historical discovery cost still applies. [Results](reports/modular_adaptation.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

@@ -1269,3 +1269,32 @@ We replayed the 90 archived paths from the first audited layout at the 2 ms phys
 Under both altered contact settings, all four standalone controllers first touched part of the surrounding scene with their fingers. All four then changed a command before any finger contacted the tool. The four modules and D4 first touched the tool, and no module changed its command before that contact. Under the slow condition the median first finger-to-tool time was 2.299 s for the four standalone programs and 1.476 s for the four modules. This single layout cannot support an uncertainty estimate across layouts. The intervention changed contact with multiple surfaces. The evidence rules out a solely digit-to-tool explanation of those four early responses. It leaves the influence of support surfaces on later success unresolved.
 
 The two opposite outcomes in the previous audit illustrate why grasp length is inconclusive. On the file helped by live control, simultaneous contact by at least two digits lasted up to 844 ms live and 164 ms with the nominal prefix. On the file hurt by live control, that contact lasted 16.486 s uninterrupted despite failure. We will vary early contact physics and early action replacement separately on 16 fresh development layouts. Can the approach determine failure before the first pinch? [Aggregate timing and contact statistics](../tables/x24_contact_onset.csv) · [Cost](../COSTS.md)
+
+## How much did prior calibration save on new devices?
+
+A controller can lose many jobs with the wrong record and still need no earlier experience to complete them. To separate dependence on the right calibration from the value of saving it, we compared a stored estimate with one made during the start of the current job. Both drove the **same historical tongs motor D4**. The device offsets remained fixed. No learning program was generated in this experiment.
+
+### Design
+
+We charged one 350-action setup to the stored alternative. The other spent 32 of the 1,000 production commands on measurement each time. That duration was selected on a separate six-pair pilot. We used 128 new devices in 64 independent pairs, two fresh starts on each, and both mixed sign patterns for 512 matched outcomes per condition. We retained the common-offset condition and the other durations as secondary checks. The single and per-axis estimators received the same joint readings. The motor always started from the actual pose after measurement, without restoring consumed time or state. True offsets were available only in the diagnostic reference. All sixteen setups were evaluated and no output was invalid.
+
+![D4 success and production actions by procedure](../figures/x24_cold_hand.png)
+
+The stored and fresh estimates each completed **447 of 512** production jobs. They agreed on 442 successes and 60 failures. Each helped on five of the remaining ten. A record from the paired device completed just 98 jobs. The 349 additional completions over the wrong record measure the importance of matching the calibration. They do not establish a completion advantage over measuring again.
+
+| First treatment minus second | Completion difference, points | Production commands |
+|---|---:|---:|
+| Prior immediately vs current 32 | 0.00 [−1.76, 1.56] | −27.85 [−40.00, −13.67] |
+| Prior after the same 32 vs current 32 | +0.59 [−0.98, 2.15] | −4.45 [−16.06, 7.11] |
+| Current 32 vs waiting 32 without correction | +62.30 [52.54, 71.48] | −459.55 [−527.49, −387.35] |
+| Current 32 vs scalar estimate at 32 | +61.72 [51.95, 71.09] | −455.19 [−524.28, −383.11] |
+
+We used 50,000 joint resamples of complete device pairs with 99.375% intervals for each of eight primary outcomes. Positive completion favors the first condition. Negative cost means fewer commands, counting failures at the limit. A material difference required a sign-consistent interval and at least five completion points or 20 actions. Five outcomes passed. Four also passed the conservative bounded-outcome check. The 27.85-command saving from using the previous estimate immediately was the exception. Its conservative interval for prior minus fresh was −430.66 to +381.31. A null completion difference cannot establish exact equivalence.
+
+### What broke when the probe was shorter?
+
+With 8 actions the same per-axis procedure reached first closure on 486 starts, lift on 471, three closures on 189 and success on 175. Giving that same preamble the saved estimates instead restored 454 successes. The mean RMS correction error with fresh measurements fell from 36.17 mrad after 8 commands to 6.47 after 16 and 6.78 after 32. The 16-command procedure completed 446 starts and averaged 342.78 actions per job. The descriptive 16-action result suggests a strong shorter alternative. It did not replace the registered 32-action comparator. Timing and estimator quality both matter. An estimate that models the initial motion more accurately may require even fewer observations.
+
+The matched production comparison excludes the prior setup. With 350 actions charged once and no other setup or failure penalty, the point estimate crosses the setup cost at the thirteenth production job. That arithmetic assumes repeated tasks on the same device with no intervening drift. It does not establish a universal break-even volume. For scientific review, how should we charge for a change of mount or a single failed manipulation? A secondary cost analysis will vary both.
+
+[All 64 cells](../tables/x24_cold_cells.csv) · [96 contrasts](../tables/x24_cold_effects.csv) · [Eight primary decisions](../tables/x24_cold_limits.csv) · [Compute](../COSTS.md)

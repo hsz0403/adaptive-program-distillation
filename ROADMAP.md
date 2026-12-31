@@ -241,6 +241,10 @@ Commitment `06f2f52d634da5ab` freezes all 22 alternatives, 128 fresh devices wit
 
 Separate representation and calibration cost. Inspect whether the stored number from the eight frozen discoveries tracks the shared component, whether a single physical response identifies individual corrections, and how an unknown actuator response changes that inference. In Spin, test a second executable copy receiving the moving robot’s observations. That intervention pays additional computation and may produce a misleading estimate when it would have acted differently. For tongs, isolate early surface interaction in a separate developmental test. Preserve recurring starts, the joint search-resource decision and the existing transfer stops.
 
+### Test the timing explanation for matched completion
+
+Estimate the setup and failure sensitivity of reusing a 350-action calibration. Audit the separate independent-offset comparison with one or eight measured responses. Keep unknown actuator response as a competing explanation. The last recurring-start block remains unserved pending the [predeclared recovery decision](reports/hl_scaling.md). The 11-task capability study retains its separate window.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
