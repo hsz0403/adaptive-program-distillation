@@ -44,6 +44,8 @@ A selector that retries a motor after poor rotation gained .0328 over freezing o
 
 The first-50 reward fraction increased from .003 after 65 support actions to .515 after 66 on 64 new devices with varying actuator strength. All 64 produced a record at 66 and none at 65. This mechanism test concerns one particular program. [Full results and replication protocol](reports/startup_memory.md)
 
+The changing-device discovery stage produced 15 eligible programs in 15 attempts. This is an availability result. The held-out outcome compares actual work over 50 episodes with four controls per adaptive group. [Protocol](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

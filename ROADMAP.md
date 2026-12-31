@@ -28,6 +28,8 @@ Test shorter preparation windows on fresh devices to separate calibration delay 
 
 Assign five new one-hour standalone searches, five modules and five equally budgeted fixed controls to the prospective startup comparison. Keep the original demonstration case separate. Report startup yield, sustained work and preparation cost under the same time allocation.
 
+Run all 15 programs developed on changing devices through the prospective continual test. Keep a fixed-after-one control on the identical stream. Review error timing before proposing new discovery tasks. The hour-budget comparison continues independently.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

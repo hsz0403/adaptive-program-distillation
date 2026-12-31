@@ -283,3 +283,19 @@ All laws used the same 32 development devices and initially fixed angle offsets.
 Under discrete changes the periodic retry rule gained .0328 [.0166, .0485] over freezing its first decision and .0694 [.0428, .0952] over fixed motor 2. Its advantage over exchange was .0649 [.0395, .0923]. With continuous changes it lost .0278 [.0240, .0316] against freezing and .0303 [.0264, .0342] against fixed motor 2. Exchanging its record made no difference. The same controller that succeeded on nominal devices rarely achieved any work within 50 steps off nominal. This is an exploratory sensitivity test with 95% pointwise intervals over device pairs. The discrete benchmark can make repeated learning look attractive by placing substantial probability exactly at nominal strength.
 
 X38 used 20,520 simulated episodes, 3,420,000 actions, 101.0 CPU seconds and 149 allocated core-seconds. No GPU or extra paid API use. [All methods](../tables/x24_switch.csv) · [Effects](../tables/x24_switch_effects.csv) · [Fresh windows](../tables/x24_switch_readout.csv) · [Transitions](../tables/x24_switch_change.csv) · [Update cost](../tables/x24_switch_cost.csv)
+
+## X25 sample-size decision before any test draw
+
+We fixed **128 new devices in 64 exchange pairs**. All 15 attempts produced eligible submissions. An additional pilot on four development devices ran 69,768 logical episodes across six laws and the full set of controls. It simulated 65,865 trajectories, reused 3,903 identical conditions and separately repeated 5,814 trajectories without the cache. Independent verification of the eight contrast estimates and action checks passed. No new held-out devices had been drawn at this decision.
+
+The screening quantity was the estimated half-width of each adjusted interval at 64 pairs from device sampling alone. We used the standard deviation across the two pilot pair averages times the normal critical value divided by eight. The maximum across the eight contrasts was .00715, below the .02 expansion threshold. The allocation projections were 50.1 minutes for 128 and 100.1 for 256 on 24 CPU cores, including a 25% contingency. Two pilot pairs give a noisy variance estimate. Between-search variation can dominate the achieved precision. This decision cannot imply adequate power.
+
+The three commitments below use SHA-256. They bind the selected executable archives, evaluation materials and analysis rules before the new draw. These identifiers permit a later audit against the private records.
+
+| Commitment | Digest |
+|---|---|
+| Selected archives | `2fbe8b2caa3c2c0abd60bbadfa95ce9e0429154c1db311d84f30b41c21a08ab7` |
+| Evaluation | `f4754b4a2405250d79e158efd42c91d426a058a01ff3dd1d49f823b2ec2dc35d` |
+| Analysis | `00e961745054f8cd6ea1220a2f706396a7a9052b3a0e1d7e1a731646caa4b6d3` |
+
+Discovery consumed 29,588,088 simulator commands and 1,056 CPU seconds across five allocations. One request failed. The pilot and verification took 39,784,500 commands and 1,731 CPU seconds, including the uncached pass. No new paid API services or GPUs. Agent-level price and token consumption remain unknown.

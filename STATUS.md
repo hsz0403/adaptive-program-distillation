@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**New prospective decision.** The continual comparison is locked for 128 new devices after a four-device pilot and independent analysis check. All 15 discoveries remain in the study. [Sample size, resource estimates and commitments](reports/continual_adaptation.md)
+
 **New independent result.** On 256 unseen Spin devices, every one of 15 adaptive programs wrote a record after the first support. None changed that record over 34,560 further update opportunities. From-scratch programs gained .026 over reset but .715 over exchange. Wrong-device records account for most of that gap. None of the three method groups cleared the preset transfer threshold. [Results and limitations](reports/modular_adaptation.md) · [All comparisons](tables/x24_main_a_contrasts.csv) · [Economics](reports/economic_analysis.md)
 
 ![Reward gain and mismatch cost](figures/x24_stationary_spin.png)
@@ -14,7 +16,7 @@
 
 **Where motor control fails.** The same tongs program succeeded on 17 of 24 middle-height starts and none at either extreme. The two extremes produced different failures. All 384 earlier precision replays agreed, but small changes in numerical precision flipped outcomes. [Tongs diagnosis](reports/modular_adaptation.md)
 
-**In progress.** The 128-device tongs experiment is running. Independent searches now receive changing development conditions. We will compare their online work with reset and freezing after one episode. An informed two-motor choice helped more at 50 actions than at 1,000 in a new development study. The cost of identifying a motor remains open. [Prospective tests](reports/continual_adaptation.md) · [Search budgets](reports/hl_scaling.md) · [Transfer decision](reports/transfer_followup.md)
+**In progress.** The 128-device tongs experiment is running. All 15 changing-device searches have submitted programs. We will compare their online work with reset and freezing after one episode. An informed two-motor choice helped more at 50 actions than at 1,000 in a new development study. The cost of identifying a motor remains open. [Prospective tests](reports/continual_adaptation.md) · [Search budgets](reports/hl_scaling.md) · [Transfer decision](reports/transfer_followup.md)
 
 **Budget correction.** A replay found that one five-minute fixed Spin search exceeded its command limit. Earlier averages containing that program have unequal search budgets. The four main remount contrasts exclude it. On 64 new devices the eligible version was slightly stronger on average. Replay checks now cover all 988 successful requests across both tasks. Both corrections were on Spin. [Reconciliation and limitations](reports/economic_analysis.md) · [Counts](tables/x24_counter_corrections.csv)
 

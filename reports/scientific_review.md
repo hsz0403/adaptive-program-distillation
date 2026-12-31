@@ -73,3 +73,7 @@ The same retry policy that beat a frozen decision under discrete strength change
 ## When is a restart effect worth paying for?
 
 A 66-action setup rescued short starts for one motor, but did not make that motor the strongest on the full episode. A deployment with a strict 50-action cap cannot collect that record in the first place. Compare an explicit setup period with a fixed controller that can use the same uninterrupted time for production. Replication must use fresh discoveries, because we chose this program after observing its sensitivity.
+
+## Before opening the changing-device study
+
+The difficult comparator is a motor that measures the current device again on each restart. A discovery that beats its own stale initial estimate can still lose to that comparator. The next test counts the measurement cost in every real episode. Exchanged state is an additional check for specificity. The primary decision requires an improvement over reset and the mean of independent fixed controllers too. With five independent searches in each role, uncertainty across searches will remain even if we can afford many devices. A scientific question for review is whether the same policy should have to satisfy a separate no-harm rule on stationary devices before being recommended for mixed use.

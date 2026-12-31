@@ -42,6 +42,8 @@ The strength distribution matters beyond its range. When switching between three
 
 In the selected standalone motor, actuator variation or a noisy encoder delayed usable calibration from the opening steps to a fixed fallback. Its record was identical after 66 and 500 actions on every one of the 64 new devices across four settings.
 
+The stationary Spin study and a one-program support-length intervention show two different reasons an update can be misleading. A persistent record can remain unchanged after the first support. A short support can also end before a controller writes its record. We will measure record changes, effects on future actions and work separately.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

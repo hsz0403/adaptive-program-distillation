@@ -44,6 +44,8 @@ The selector and precision studies cost another 11,364,000 simulation commands, 
 
 The preparation-window intervention required 172.2 CPU seconds and 276 allocated core-seconds. Its short-deadline advantage depends on whether an uninterrupted setup window exists. [Workload assumptions](reports/startup_memory.md)
 
+The changing-device searches used 1,056 CPU seconds and 11,262 allocated core-seconds. The four-device pilot with verification used 1,731 CPU seconds and 1,847 allocated core-seconds. These figures exclude model reasoning and the original historical motor. [Decision and costs](reports/continual_adaptation.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

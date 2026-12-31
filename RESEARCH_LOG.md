@@ -46,6 +46,8 @@ X38V and X38S compared online motor selection on five distributions. X39A varied
 
 X40V located the support-length discontinuity on 64 development devices. Angular noise alone was enough to delay formation of the first record. The prospective hourly replication excludes this selected case from the primary comparison.
 
+Fifteen separate five-minute searches had access to development streams with drift and abrupt changes. All made eligible selections. The sample-size pilot uses only four development devices. Independent one-minute searches are running for both tasks.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
