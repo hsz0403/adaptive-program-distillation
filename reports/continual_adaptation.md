@@ -1106,3 +1106,36 @@ These are descriptive paired device intervals on the same development cohort, wi
 ## Past influence and continued updating give different answers
 
 On fresh stationary development starts, all ten final hour-budget Spin programs returned exactly the first stored state after another full support. The record still affected actions when compared to a history with only the most recent job. A different diagnostic on tongs showed that forcing observations from an incompatible control history could create apparent longer-term dependence. Both results motivate pairing a frozen-first condition with actual physical changes. [Methods, paired intervals and sensor intervention](hl_scaling.md) · [Figure](../figures/x24_history_input.png)
+
+## A correct record can become a liability after a change
+
+The stationary histories in [the replay diagnostic](hl_scaling.md) did not distinguish retaining an old calibration from acquiring the same value again. In development study X115 we physically changed the finger target bias between supports to separate these explanations. We expected a controller that remeasures the setting to outperform its first record. The effect on success was small for standalone programs. In all five modules the initial state survived the change unchanged.
+
+![Post-change task success by record and discovery condition](../figures/x24_remount.png)
+
+Each of 12 independent simulated devices received two independent settings drawn uniformly within ±0.15 radians. The change was unannounced. It deliberately violated the stationary discovery contract. The ten hour-budget programs used only allowed observations. We ran 350 commands at the original setting followed by another 350 at the new setting. A parallel control started the second support cold. Two new starts then measured official success through 1,000 commands each without updating memory. Exchanging states used the other device in each of six independent pairs. The forced history used readings recorded under a different action stream and serves only as a diagnostic.
+
+| Observation | Five standalone programs | Five modules |
+|---|---:|---:|
+| Initial support successes | 55/60 | 60/60 |
+| First changed support carrying memory | 57/60 | 7/60 |
+| Same changed support from reset | 58/60 | 60/60 |
+| Fresh starts with the live record | 120/120 | 15/120 |
+| Keep the very first record | 119/120 | 15/120 |
+| Reset at evaluation | 120/120 | 120/120 |
+| Keep only the new calibration | 120/120 | 120/120 |
+| Use a peer's live record | 120/120 | 13/120 |
+
+On fresh starts, the live advantage over the first record was 0.8 percentage points for standalone programs [0, 5.0] and zero for modules. Against reset, it was zero and **−87.5 points** [−100, −68.3]. The gap between these two contrasts was 87.5 points [68.3, 100]. Each interval uses 50,000 crossed bootstrap draws of whole pairs and complete discovery paths. These are pointwise exploratory intervals with only six pairs and five discoveries per role. A constant observed difference produces a collapsed empirical interval. It gives no guarantee of exact equality elsewhere.
+
+Eleven of twelve histories were worse for modules on average. No history improved. Across the 120 modular starts, 105 successes were lost and none gained. The live advantage over a peer was just 1.7 points [−2.5, 6.7]. Two wrong settings can both fail. Counting the changed support and both probes together, the live branch lost 2.63 successes out of three [2.10, 3.00] for modules versus starting that support cold. Standalone programs lost 0.017 [0, 0.10]. The initial support is common to both branches.
+
+**What failed physically?** On both archived changes, all ten programs issued different first commands when the inherited record was cleared. Sensor differences followed one tick later. On the first change all five modules missed even the first pinch with retained state. On the second, two completed three pinches without reaching the lift threshold. Across all 120 fresh modular starts only 50 reached one pinch, 25 reached three and 40 reached lift. Milestones need not occur together. Every action passed the original validity check.
+
+**What changed in memory?** All 60 standalone records changed materially. Mean absolute error against the new setting fell from 0.12280 to 0.00009 radians. Forcing a cold observation stream on a warm controller produced 0.06135 radians of error, within 0.00001 radians on average of the clipped additive prediction for the resulting state. This large artificial estimation error cost only one additional readout failure. All 60 modular states remained exactly fixed, with 0.12281 radians of error. Truth entered only these diagnostics.
+
+**Limits and next experiment.** This is an exploratory challenge to ten frozen programs. The groups differ in motor, discovery history and use of memory. There was no randomized architecture assignment. Cold success reached the ceiling, leaving no room for improved success through persistence. The experiment motivates a prospective test with a stationary control and repeated post-change opportunities. Does a module repair itself after more experience, and does clearing memory sacrifice useful work when there is no change?
+
+Simulation and verification used 1,748.1 CPU seconds, 2,051 reserved core seconds, 599,646 physical commands and 84,000 replayed actions. Exact reuse saved 242 of 1,440 logical readouts. The module discovery cost also includes the earlier motor. No new paid API or GPU resources were used. Model inference costs are unknown.
+
+[All ten programs and milestones](../tables/x24_remount_paths.csv) · [Success](../tables/x24_remount_arms.csv) · [Paired contrasts](../tables/x24_remount_effects.csv) · [State diagnoses](../tables/x24_remount_states.csv)

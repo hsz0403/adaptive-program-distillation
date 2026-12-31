@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**An obsolete calibration caused 105 additional failures in 120 tongs starts.** After an unannounced change, all five modules retained the initial record. All five standalone programs revised it. Both groups achieved 120/120 after reset. The 12 development histories deliberately violated the stationary discovery contract. [Results and physical failures](reports/continual_adaptation.md) · [Figure](figures/x24_remount.png)
+
 **A second experience left the first record unchanged in all ten long Spin discoveries.** That held across 24 stationary development devices. With tongs, replaying readings from a controller that had issued different commands created an apparent memory effect. [History intervention](reports/hl_scaling.md) · [Figure](figures/x24_history_input.png)
 
 **All 20 one-hour adaptive searches have finished.** They supplied 100 correlated versions at five deadlines. The newest numerical control has no adjustable parameters and carries the original early file forward. The four Spin and three tongs evaluation panels completed so far remain masked. [Search accounting and memory diagnostic](reports/hl_scaling.md)
@@ -12,7 +14,7 @@
 
 **What changed.** Exact repeat detection failed under jitter. At positive offsets a wrong-device record harmed six jobs that cold control completed. A separate [numerical failure](figures/x24_limits.png) arose from an invalid action limit. [Earlier progress](reports/campaign_24h.md) · [Related work](reports/literature_review.md)
 
-**Active at 15:14 UTC.** Three more fixed-control agents are working. An unannounced actuator change is being tested on development devices. Four Spin panels and three tongs panels have finished under mask. The independent [tongs outage comparison](reports/modular_adaptation.md) is running on 128 new devices. The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**Active at 15:22 UTC.** Three more fixed-control agents are working. A prospective calibration-change comparison is being prepared. Four Spin panels and three tongs panels have finished under mask. The independent [tongs outage comparison](reports/modular_adaptation.md) is running on 128 new devices. The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
 ### Evidence by research question
 

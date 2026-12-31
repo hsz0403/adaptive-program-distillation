@@ -178,6 +178,8 @@ A valid one-minute program may have no constants that a restricted optimizer can
 
 On all 240 final Spin comparisons the second support left the first record unchanged. In tongs, fixing recent sensor readings despite different commands reversed the apparent prevalence of earlier influence. [Evidence](reports/hl_scaling.md) · [Figure](figures/x24_history_input.png)
 
+A good calibration can outlive its usefulness. After the setting changed, every tongs module kept the old value on development histories. Only 15/120 fresh starts succeeded. The record and its removal must both be tested after a change. [Study](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

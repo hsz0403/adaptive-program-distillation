@@ -180,6 +180,8 @@ In 24 paired layouts at 11 tongs actuator offsets, retaining memory rescued 56/7
 
 **X113 and X114.** Across five final standalone tongs searches and 24 development devices, an earlier support changed 0/120 physical-history prefixes but 120/120 forced-history prefixes relative to the latest support alone at the stated action threshold. All ten Spin programs returned the first record unchanged after a second support. [Report and aggregate results](reports/hl_scaling.md)
 
+In the [tongs remount pilot](reports/continual_adaptation.md), live modular memory lost 87.5 points [68.3, 100] versus reset on 12 new development histories. Live standalone control and reset both achieved 120/120.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

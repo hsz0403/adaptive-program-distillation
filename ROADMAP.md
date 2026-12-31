@@ -154,6 +154,8 @@ Next, run the tongs outage comparison on 128 fresh devices after verifying the p
 
 Interpret the history diagnostic alongside real physical re-exposure. Use actual changes of the actuator setting to distinguish locking a record from obtaining the same estimate again. Keep the independent interruption cohort masked until deployment and statistical verification are complete.
 
+Carry the development remount failure forward to a new cohort with repeated supports, unchanged dynamics as a control and explicit tests of recovery. Keep the outage comparison and the stationary scaling panels separate.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

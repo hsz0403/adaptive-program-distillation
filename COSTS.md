@@ -190,6 +190,8 @@ The latest three hour-budget paths used 7,701 CPU seconds on a shared reservatio
 
 X113 and X114 used 1,710.4 measured CPU seconds, 2,006 reserved core seconds, 1.32 million simulated commands and 1.296 million actions on replayed observations. No GPU or paid API use. These numbers exclude the separate preflight and earlier program discovery.
 
+The development remount challenge used 1,748.1 CPU seconds and 2,051 reserved core seconds. It issued 599,646 simulated commands plus 84,000 actions on archived observations. No new paid API or GPU. These costs exclude the original discovery effort.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
