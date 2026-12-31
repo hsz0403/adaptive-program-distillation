@@ -27,3 +27,22 @@ The first two Spin branches evaluated 442 and 501 new proposals. They used 1,654
 All four first branches reached their interaction ceilings within the cost of a last paired comparison. The first tongs branch used 64,800 of 64,931 commands, testing 38 new numerical proposals. Its module counterpart used 85,131 of 87,501 commands, testing 94. The two tongs searches took 434 and 594 seconds of elapsed compute, respectively. They do not represent additional agent reasoning. Across both tasks a second analysis reconstructed the candidate ancestry, choices, normalized structure and logged commands. No proposal was invalid in this batch. The four branches used 1,343.3 measured CPU seconds and 2,400 reserved core seconds. The audit used 2.5 CPU seconds and five reserved core seconds. [Numerical resource table](../tables/x24_numeric.csv)
 
 Observe the unmatched granularity. In this experiment tongs used one development device per comparison because of rollout cost. Spin used two for a full comparison. A large candidate count alone cannot establish search quality. A held-out comparison will also need to include the initial unchanged program.
+
+## What changed between minute one and minute five?
+
+X21V is an operational pilot with **one** clean-task search path per cell and a separate one-minute search. The restricted alternative starts from the corresponding path's first-minute choice. We expected the opportunity to change structure to matter more when no competent motor was inherited. None of these results were given to the solvers. The table reports shifted performance after one support, with fresh readouts on eight Spin or six tongs development devices and two paired starts each.
+
+| Task and discovery | Independent one minute | First minute of five | Numerical branch | Agent at five | Agent minus numerical [95%] |
+|---|---:|---:|---:|---:|---:|
+| Spin, standalone | .055 | .468 | .534 | .882 | .349 [.341, .356] |
+| Spin, module | .915 | .919 | .930 | .941 | .011 [.006, .015] |
+| Tongs, standalone | .000 | .000 | .000 | .750 | .750 [.500, 1.000] |
+| Tongs, module | 1.000 | 1.000 | 1.000 | 1.000 | .000 [.000, .000] |
+
+Each interval conditions on the particular search path. It uses 10,000 bootstrap resamples of only four or three peer blocks. Even a narrow interval cannot establish reliable discovery. A perfect cell leaves no headroom. The two module searches started with the cost of an earlier motor. A separate agent given a one-minute deadline is confounded with a different discovery. No effect of knowing the deadline is identified here.
+
+The large standalone tongs difference needs particular caution. Its five-minute program scored only 3/12 on nominal starts, 8/12 at reset, 9/12 after one support **and 9/12 when the stored state was exchanged**. The module achieved 12/12 even at reset. These results give little evidence of useful persistent adaptation. Standalone Spin at five minutes averaged .856 nominal, .795 at reset, .882 with its own memory and .053 with exchanged memory. Only the separate larger tests can answer whether this pattern repeats.
+
+The agent and numerical comparator had different development objectives and proposal mechanisms. Restricted search retained all integer structure. Some useful changes cannot be expressed as floating-point tuning alone. A stronger comparison should allow fixed-structure integer search and explicitly assess sensitivity to the scoring procedure. This pilot cannot identify the causal effect of structural reasoning or any universal scaling relation.
+
+X21V used 1,020 distinct evaluation episodes, 822,440 simulated actions, 1,689.1 CPU seconds and 2,104 reserved core seconds. No invalid actions, GPU or paid API usage were recorded. The follow-up compares repeated independent paths with all five nested deadlines. The cost of model reasoning remains unknown. [All program outcomes, state sizes and latencies](../tables/x24_scaling_pilot.csv) · [Within-path comparisons](../tables/x24_scaling_contrasts.csv)

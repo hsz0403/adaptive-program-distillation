@@ -24,6 +24,8 @@ X11A compared classical estimators across six schedules. X12A retested an unfavo
 
 **P11 · Tongs calibration and precision.** A second-support gain in the early pilot reversed in 48 new starts. Both directions of several small state perturbations and all unsuccessful outcomes are retained. The first numerical continuation batch was checked against its per-candidate records. Submitted the prospective timing study after the P10 protocol and successful pilot checks.
 
+**P12 · Independent arithmetic and command-precision checks.** A separate allocation reproduced all 384 intended command histories and outcomes. The rounding variant changed the reference as well. Compared short sessions, nested choices and fixed-structure continuations in a development-only scoring pilot. Added primary sources on contact simulation and task-dependent model error.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

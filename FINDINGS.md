@@ -20,6 +20,8 @@ A program can [recover on return](tables/x24_renewal_event.csv) by never having 
 
 Better numerical estimation did not ensure better manipulation in the [24-device tongs check](figures/x24_calibration.png). Small action differences caused changes in both directions. The initially promising second-support result did not repeat.
 
+[Repeated execution](tables/x24_precision.csv) matched exactly. Slightly different commands still produced divergent outcomes. Quantizing the command eliminated most differences at the smallest perturbation scale, while changing the reference outcome itself on 20 of 96 starts across the two programs.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

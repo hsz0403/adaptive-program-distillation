@@ -20,6 +20,10 @@ In the first [paired pilots](tables/x24_pilot.csv), keeping state gained .064 fo
 
 [Paired tongs study](tables/x24_tongs_stability.csv) on 24 new devices. The two standalone programs changed from 28 to 22 and 10 to 8 successes out of 48 after a second support. Errors decreased in both. A symmetric one-microradian state perturbation changed 11.5% and 12.5% of outcomes respectively.
 
+[Precision audit](reports/modular_adaptation.md) reproduced 384/384 original command digests, durations and outcomes. The signed one-microradian perturbations changed 23/192 outcomes under the original interface and 2/192 after rounding. The rounding intervention also affected unperturbed outcomes.
+
+[Initial scaling controls](reports/hl_scaling.md) favored the five-minute standalone agents over restricted tuning on both tasks in one path each. A tongs module already saturated this small panel at one minute. The standalone tongs result survived memory exchange.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

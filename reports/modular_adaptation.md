@@ -153,3 +153,22 @@ All 42 identity replays matched including the selected reversals. Exchanging the
 The run used 1,866 episodes, 1,194,996 commands, 9,032 CPU seconds and 13,312 reserved core seconds. Aggregation added .53 CPU seconds. No paid service or GPU. The next audit runs the same open development cases on another allocation and varies the precision of actuator commands. For review, how much robustness to command discretization is necessary before calling a small success gain transferable information?
 
 [All scores and milestones](../tables/x24_tongs_stability.csv) · [Estimator accuracy](../tables/x24_tongs_accuracy.csv) · [Signed and unsigned changes](../tables/x24_tongs_jitter.csv)
+
+## Precision audit, X22D
+
+Does the apparent sensitivity come from inconsistent replay? On a separate allocation we re-executed the **same open development cases**, using a new evaluation loop. All **384 of 384** unaltered runs reproduced the complete command digest, termination step and outcome. These included one and two supports and both signs of the smallest perturbation for every program and start. The audit independently counted hinge crossings and the subsequent hold. Replay repeatability appears strong on this setup. This is not a new sample of devices.
+
+Next we rounded the sixteen requested finger angles to a 0.0001-radian grid in the evaluator, before the hidden actuator error. The wrist pose was unchanged. This diagnostic changes the plant interface. We compared the two signs of a one-microradian state perturbation with the unperturbed state under each interface. Each row has two signs on 48 starts.
+
+| Program | Command interface | Distinct command sequences | Changed outcomes [95%] |
+|---|---|---:|---:|
+| 1 | Standard | 96/96 | 11/96, 11.5% [7.3%, 15.6%] |
+| 1 | Rounded | 16/96 | 2/96, 2.1% [0%, 5.2%] |
+| 2 | Standard | 96/96 | 12/96, 12.5% [8.3%, 16.7%] |
+| 2 | Rounded | 2/96 | 0/96, 0% [0%, 0%] |
+
+The intervals keep all starts and both signs together within 12 paired-device blocks. The degenerate empirical bootstrap for zero flips gives no population guarantee. Rounding **itself** changed 12/48 and 8/48 outcomes when applied to each program's original one-support state. The rates were 25.0% [16.7%, 33.3%] and 16.7% [8.3%, 25.0%]. Rounding suppressed many input differences, but also changed the reference behavior. No hardware conclusion follows. The [literature note](literature_review.md) distinguishes contact sensitivity from reproducibility.
+
+The audit consumed 672 rollouts, 510,875 commands, 1,973.3 CPU seconds and 2,618 reserved core seconds. Additional paid API and GPU use were zero. A key review question is whether success effects survive realistic, individually specified sensor and actuator precision. A new hardware-informed distribution would require evidence about the device before testing. Keep the original benchmark intact.
+
+[Replay checks](../tables/x24_precision.csv) · [Perturbation sensitivity](../tables/x24_precision_events.csv) · [Direct cost of rounding](../tables/x24_precision_change.csv)

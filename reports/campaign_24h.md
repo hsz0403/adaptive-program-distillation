@@ -48,3 +48,7 @@ Frequent recalibration recovered most of the lost work. The gain relative to eac
 ## Measurement counterexample
 
 The [tongs sensitivity experiment](modular_adaptation.md) failed to repeat the earlier second-support gain despite better estimation. A command-resolution check is underway. The [numerical comparison](hl_scaling.md) has initial compute records, with policy quality still to be measured independently.
+
+## Reproducibility and search controls
+
+A new [command-precision audit](modular_adaptation.md) exactly reproduced all 384 repeated trials, even though small changes in state can reverse outcomes. The [short-budget pilot](hl_scaling.md) found substantial progress from additional standalone search, with little headroom in an inherited-motor comparison. Each result concerns one search path per role and task.

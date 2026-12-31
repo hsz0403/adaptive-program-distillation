@@ -22,6 +22,8 @@ The one Spin program with a net loss remained worse even with perfect sensor cor
 
 **Tongs counterexample.** In [a new development study](reports/modular_adaptation.md), one program more than halved its calibration error but dropped from 28/48 to 22/48 successes. Both programs were sensitive to a one-microradian memory change. A separate precision audit is underway. The 128-device prospective switch test has been submitted. The first four [numerical branches](tables/x24_numeric.csv) have been independently reconstructed.
 
+**Reproduction and search.** All 384 tongs replays matched. Rounding changed outcomes on its own. [Precision evidence](reports/modular_adaptation.md) · [First compute comparison](reports/hl_scaling.md). The one-path pilots favored unrestricted standalone continuation, but the tongs success advantage persisted after swapping memory. No scaling law or independent adaptation conclusion is warranted.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

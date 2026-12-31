@@ -20,6 +20,8 @@ The renewal test and its trajectory audit used 1,483.1 CPU seconds, plus 4.2 sec
 
 The tongs sensitivity allocation used 9,032 CPU seconds over 1,194,996 commands. Four numerical branches cost 1,343.3 CPU seconds plus 2.5 for verification. Wall times and interactions were unequal even when ceilings for commands were matched. [Branch costs](tables/x24_numeric.csv)
 
+Precision checks and the short-budget instrumentation panel used another 3,662.4 measured CPU seconds, 4,722 reserved core seconds and 1,333,315 simulator commands. These are evaluation costs. They are excluded from all discovery budgets.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
