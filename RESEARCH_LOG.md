@@ -86,6 +86,10 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 **December 31, 10:25 UTC.** Independently verified the full tongs motion study and its three primary decisions. Saved and current calibration met both interval requirements for practical equivalence. The improvement over the independently tuned movement missed its practical margin. A separate friction study now has a frozen selector.
 
+**December 31, 10:33 UTC.** The 256-device wrist study was synchronized before the 256-setting contact study started. A predeclared follow-up inspected all 144 disagreement records from two wrist comparisons. A separate prediction check for longer search curves was locked before masked panels were opened. No test scores were returned to discovery sessions.
+
+**December 31, 10:42 UTC.** All 256 continuous friction settings and 3,072 motor readouts passed independent checks after repairing an overflow in the secondary verification. A separate 960-episode phase intervention completed after preserving an early terminal success. The first 15 deadline assignments passed metering and archive review. One local list indexing operation required manual adjudication. Five modified negative fixtures remained rejected. No policy was modified.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

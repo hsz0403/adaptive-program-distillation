@@ -141,3 +141,9 @@ One prior grasp contained information that could change which of four frozen mot
 ## An explicit equivalence result
 
 The saved measurement improved success by .29 points over a current reading and by 50.68 points over the wrong reading. Both corrected uncertainty procedures met the two-point equivalence margin against current sensing. This result establishes a narrow limit on persistence in a sensor-rich setting where one can afford to measure again. It says little about tool properties hidden until grasping. The global movement alternative absorbed much of the improvement over plain calibration. A claim of at least two additional points over that stronger alternative did not pass. [Controls and results](modular_adaptation.md)
+
+## A new failure to meet the population criterion
+
+The development friction grid suggested that a previous grasp could guide motor choice. On unseen continuous settings the overall gain was 2.86 points [−0.26, 5.86] with multiplicity adjustment. It missed both parts of the criterion against fixed control. A wrong prior choice was harmful enough that matching still beat exchange by 8.81 points. A separate mechanical intervention localized most of D4's fragility to the squeeze. The two motors differed little in their sensitivity to an isolated tool-surface change because the contact coefficient was dominated by the other surface.
+
+The next decision should consider operational knowledge. An operator who knows only that the surface is in the lowest band could commit to one fixed specialist. Its point estimate exceeded the measured selector there. Neither example demonstrates a generally better persistent controller. [Contact findings and controls](modular_adaptation.md)

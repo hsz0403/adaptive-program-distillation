@@ -84,6 +84,8 @@ The tongs friction pilot, 48-block development study and checks took 3,634 CPU s
 
 The independent tongs calibration study used 16,669 CPU seconds, 18,270 allocated core-seconds and 5,642,293 commands including repeat verification. No GPU or additional paid API use. [Calibration overhead](reports/economic_analysis.md)
 
+By 10:36 UTC, 235 settled campaign allocations and scheduler records accounted for 334,584 CPU seconds and 480,396 allocated core-seconds, with ongoing work excluded. The continuous contact study including the pilot and both verification attempts used 6,720 CPU seconds and 7,573 allocated core-seconds. The phase study including the interrupted attempt used 2,071 CPU seconds and 2,253 allocated core-seconds. These are overlapping snapshots and should not be added. No GPU allocation or additional paid API service. [Throughput](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

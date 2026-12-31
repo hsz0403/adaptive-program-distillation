@@ -82,6 +82,8 @@ The observation-based grasp choice produced 25 more completions in 336 developme
 
 A stored value changed the actions in every readout, yet its measured success benefit over remeasurement was equivalent to zero within the prespecified two points. The success loss from using a different device's reading was about 50 points. Most of that contrast reflects harm from a wrong reading. [Study](reports/modular_adaptation.md)
 
+On 768 new paired production starts, the tongs selector gained 35 completions in the lowest friction band and lost 13 elsewhere. The overall +2.86-point estimate missed the prespecified criterion. A separate intervention restored 35 of 48 completions by changing traction during closure alone. [Results and limits](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

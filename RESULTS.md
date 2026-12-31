@@ -84,6 +84,8 @@ Contact measurements raised development success by 7.44 points [2.08, 13.69] ove
 
 In 1,024 matched starts on 256 devices, retention gained .29 points [−.78, 1.37] over current sensing and met the ±2 point equivalence rule. It gained 50.68 points over a same-sign peer. [Three primary decisions](reports/modular_adaptation.md) · [Intervals](tables/x24_wrist_effects.csv)
 
+**Continuous contact study.** In 64 independent blocks with 256 friction settings, prior grasp selection achieved 651/768 against fixed 629/768. The adjusted interval on the difference was [−0.26, +5.86] points. The 8.81-point advantage against exchange passed. A separate 48-start intervention found a much larger sensitivity to traction during closure for one of the two motors. [Study](reports/modular_adaptation.md) · [Rates](tables/x24_continuous_arms.csv) · [Timing](tables/x24_phase_effects.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

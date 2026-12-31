@@ -68,6 +68,8 @@ Freeze a contact-based grasp selector using only development examples. Compare i
 
 Use the approved continuous friction protocol to test whether contact measurements help on unseen coefficients. Investigate how the phase of a grasp contributes to friction sensitivity. The earlier command-offset cohort remains closed for selection.
 
+Test whether charging for shorter failed attempts explains some throughput differences. Preserve the continuous study's failure against the three-point criterion. Do not select another variant on those settings. Finish the first 30 deadline assignments before resuming paired hour-budget discoveries. Check both mean utility and the added contribution of learned state.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

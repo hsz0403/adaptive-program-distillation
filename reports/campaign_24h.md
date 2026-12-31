@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 10:42 UTC.** The continuous friction follow-up missed the population criterion. A 960-episode intervention isolated grip formation as a major source of failure. Fifteen of 60 independent deadline sessions have passed review. Scaling scores remain masked. [Independent comparison](modular_adaptation.md) · [Time and cost](economic_analysis.md) · [Review](scientific_review.md)
+
 **Independent tongs evidence.** Reusing an offset instead of measuring again gained .29 points [−.78, 1.37]. Both adjusted intervals were within the predeclared two-point margin. The conditional movement missed its practical margin against the tuned global change. We have also locked a separate continuous friction trial. [Three decisions and next test](modular_adaptation.md)
 
 **A decision that depended on friction.** A supervised selector using one 350-action grasp gained 7.44 points over a fixed choice in development. The entire net gain depended on one extreme level. A continuous follow-up is planned. [Evidence](modular_adaptation.md) · [Nine extended discovery paths](hl_scaling.md)

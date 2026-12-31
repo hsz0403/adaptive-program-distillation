@@ -501,3 +501,59 @@ A 350-action support is charged whether or not it succeeds. A separate frozen pr
 **Primary decision.** The later reading must beat global, donor and early choices by more than three percentage points each, with all three lower confidence limits positive. Use 50,000 whole-block bootstrap draws and two-sided 98.333% intervals. Include the exact distribution obtained by flipping entire block signs under a symmetry assumption. Report rescues, losses, frequency of worse blocks, sensitivity to lower-range prevalence, and calibration costs with productive or discarded support. No retuning on any independent outcome. This is a single measurement with a frozen motor bank. There is no discovery-level inference or repeated online updating in this experiment.
 
 The four-block pilot used 208 episodes and reproduced all 48 selected production trajectories from fresh process starts. The late reading achieved 40 successes in 48 trials versus 37 with the global choice. Four blocks only test feasibility. We independently checked all 32 decision inputs, 192 motor readouts and three primary contrasts. Total pilot use was 139,642 commands including reruns, 907 CPU seconds and 1,260 allocated core-seconds. The SHA-256 commitments begin with **1058674dad86c121** for the selector and motor manifests and **597e8832283d79c1** for the protocol, simulator and analysis. No independent coefficient has been sampled at this commitment.
+
+## Which physical event changed when the wrist adjustment helped?
+
+We examined every success disagreement in the two specified contrasts from the locked 256-device tongs comparison. There were 1,024 paired starts. The same start can enter both contrasts. The simulator supplied milestone labels only to the evaluator. The retained traces use single precision. First differences are visible command indices starting at zero. They can follow smaller changes below that precision. The comparison describes the changed outcomes and cannot estimate mediation from the subset alone.
+
+| Comparison | Successes gained | Successes lost | Median first changed action on gains / losses | Median first changed vertical action |
+|---|---:|---:|---:|---:|
+| Conditional wrist motion against plain calibration | 122 | 3 | 80 / 75 | 80 / 75 |
+| Saved calibration against a new reading | 11 | 8 | 0 / 0 | 73 / 77 |
+
+All **122 rescues** with conditional motion were failures to finish the third pinch despite raising the tool high enough. The fixed movement also succeeded on 87 of these starts. In the three losses, two reached neither milestone and one reached both without satisfying the joint hold. All 125 disagreements occurred on the side of the shift that activated the adjustment. The first hand reading changed one action after the first visible command difference at the respective medians.
+
+Saving the calibration changed the action sequence on all 1,024 starts. Only **19** success labels changed. Seven pickups gained the missing pinch and four gained the missing lift. In the eight losses, two missed the pinch, five missed the lift and one failed to hold. This explains how widespread action dependence can coexist with a narrow population effect. The experiment does not establish that one particular finger or contact caused all rescues. The next mechanical check separates phases with scheduled changes in traction.
+
+[All four discordance groups](../tables/x24_wrist_events.csv) · [Full-sample outcomes](../tables/x24_wrist_arms.csv) · [Simultaneous paired intervals](../tables/x24_wrist_effects.csv)
+
+## Which part of the grasp needs traction?
+
+We expected loss of traction to prevent lifting an already closed tool. A competing explanation was that it disrupts the earlier pinch sequence. In 48 new development starts we crossed nominal and low sliding friction in three periods, on two unmodified historical controllers. Each motor ran all eight combinations and two single-surface controls. We used the official three pinches and 30-command elevated hold. The scheduled boundaries followed each controller's movements. The last period for D4 includes a final closing motion. The abrupt switches are evaluator interventions and cannot be triggered by a deployed policy.
+
+![Paired friction interventions](../figures/x24_traction_phase.png)
+
+**D4 needed traction during closure.** Restoring nominal traction only during the squeeze raised completions from 0/48 to 35/48. Restoring it only in the final phase yielded 0/48. With nominal traction throughout, 46/48 succeeded. Restoring traction during the squeeze reduced mean lateral displacement at the start of ascent from 57.6 to 37.7 mm, and increased mean completed pinches there from 1.19 to 1.94. Across the four matched settings of the other phases, the gain from restoring squeeze traction was 86.98 percentage points [79.69, 93.23]. The corresponding effects were 5.73 [2.60, 9.38] at approach and 7.81 [3.65, 11.98] in ascent. These intervals resample the 48 whole starts and are pointwise.
+
+**D1 had a different failure pattern.** It finished 30/48 at low traction and 29/48 at nominal traction. Each average phase estimate was −.52 points. Even a roughly 50 mm change in lateral displacement during grasp formation produced little mean change in completions. Restoring a physical condition can help one motor far more than another.
+
+**Checks and limitations.** Reducing only the tool coefficient left the mixed contact at its nominal value. Both motors reproduced every nominal action digest and outcome over 96 comparisons. The initial development pass stopped when success came earlier than a scheduled snapshot. The corrected pass reused 236 completed records unchanged, kept the terminal state for that snapshot and took no further actions. Ten D1 trajectories across the factorial arms ended by the later boundary. All 960 shared-prefix checks and four independent constant-setting replays passed. The four-start pilot had another 16 replays. Exact zero intervals at the observed floor cannot exclude rare successes elsewhere.
+
+**Question for review.** Can feedback correct the closing movement on the first attempt, eliminating the need to store a choice? Compare that possibility with prior-grasp selection and a robust motor before assigning the gain to persistent learning.
+
+[Every condition and milestone](../tables/x24_phase_controllers.csv) · [Paired effects](../tables/x24_phase_effects.csv)
+
+## Independent contact test on 256 continuous settings
+
+**The prior grasp did not pass the population criterion.** A seven-level development result motivated a fresh comparison across a continuous friction distribution. We froze the selector and sample plan publicly before creating 64 blocks. Each block contributed one uniform draw from each of four equal-width strata between .4 and 1.6. Within a block, all settings shared the same support pose and the same three distinct production starts. The 768 production comparisons therefore represent 64 independent units. The stress distribution has no known hardware prevalence.
+
+One 350-action D4 grasp supplied joint readings to a supervised engineering selector trained on 336 earlier development examples. It chose one of four unchanged programs before any production outcome. Three subsequent starts reused the choice with no updates, outcomes or physical parameters. The exchange control averaged choices from the three other coefficients on the identical support pose. Earlier readings preceded contact and always selected the global motor. The informed reference had the true coefficient, used only by the evaluator.
+
+![Continuous friction comparison](../figures/x24_continuous.png)
+
+| Production comparison | Success | Difference favoring prior grasp | 98.333% paired interval | Passed |
+|---|---:|---:|---:|---|
+| Previous grasp | 651/768 | | | |
+| Fixed D4 | 629/768 | +2.86 points | [−0.26, +5.86] | No |
+| Exchanged choice | 75.95% | +8.81 points | [+6.08, +11.76] | Yes |
+| Early readings | 629/768 | +2.86 points | [−0.26, +5.86] | No |
+
+All three contrasts required a point estimate above three points and a positive adjusted lower limit. We resampled complete blocks 50,000 times. The sign-reversal sensitivity gave unadjusted probabilities .0380 against fixed and early and approximately 1.00 × 10⁻¹¹ against exchange under symmetry. Measured choice rescued 51 starts and lost 29 versus fixed, improving 22 blocks, tying 31 and worsening 11. Exchanging the choice lost 5.95 points relative to fixed. That loss accounts for most of the matching advantage.
+
+**Where the effect came from.** The lowest interval gained 35 successes out of 192 versus D4, or 18.23 points [10.42, 26.56]. A specialist fixed on development data for that band still beat the selector by 5.21 points [−0.52, 11.46]. In the three higher intervals the net changes were −8, −4 and −1 successes. Averaging those three gives −2.26 points [−3.99, −0.87]. A privileged coefficient-based choice reached 88.15% overall. The stratum and mixture intervals are descriptive 95% intervals. No case was removed or reweighted for the primary decision.
+
+**Verification and costs.** Independent checks covered 512 observation views, 3,072 fresh motor readouts and 48 uncached replays. All commands were valid. The first secondary verification failed because summing counts of 2⁶⁴ sign assignments overflowed a machine integer. We preserved the error, tested the arbitrary-precision replacement on 18 full-size fixtures and ten exhaustive small cases, and verified all original decisions without changing samples, scores or estimators. The main simulation used 1,844,513 commands including replays. The deployment amortization depends on whether a grasp made for calibration would have been performed anyway.
+
+**Decision for review.** No general gain was established. Are the costs of an occasional failed first grasp large enough to justify separate operating regimes? First compare a simple fixed motor designed to tolerate the entire range. The supervised choice does not establish autonomous discovery or continued adaptation.
+
+[Rates and all motors](../tables/x24_continuous_arms.csv) · [All 55 contrasts](../tables/x24_continuous_effects.csv) · [Composition sensitivity](../tables/x24_continuous_mixture.csv) · [Support](../tables/x24_continuous_support.csv) · [Economics](economic_analysis.md)

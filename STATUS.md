@@ -2,29 +2,13 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
-**Independent result on 256 tongs devices.** Saved calibration and a new reading on every start were equivalent within two points. The very same saved calibration beat a same-sign donor by 50.68 points. [Primary tests](reports/modular_adaptation.md) · [Paired outcomes](tables/x24_wrist_effects.csv) · [Cost](reports/economic_analysis.md)
+**Current evidence.** On 256 new tongs friction settings, a previous grasp improved success from 81.90% to 84.77%. The adjusted interval crossed zero. The benefit was concentrated in the lowest quarter. Matching beat exchange by 8.81 points, most of it attributable to harmful exchanges. [Full comparison](reports/modular_adaptation.md) · [All contrasts](tables/x24_continuous_effects.csv) · [Costs](reports/economic_analysis.md)
 
-![Stored versus current calibration](figures/x24_wrist_test.png)
+![Friction results](figures/x24_continuous.png)
 
-**New contact experiment.** Measuring the earlier grasp raised out-of-fold success from 72.9% to 80.4% on a seven-level friction grid. At the lowest friction the measurement gained 28 completions. Elsewhere it lost three in aggregate. [Findings](reports/modular_adaptation.md) · [Setup costs](reports/economic_analysis.md) · [New literature](reports/literature_review.md)
+**Running.** Deadline-specific discovery is underway. Fifteen of 60 planned sessions have passed the first review. Nine hour-budget searches are archived. The first Spin and tongs scaling panels finished without execution errors. All performance scores remain masked pending five panels per task. Longer searches resume after the first 30 deadline assignments.
 
-![Grasp outcomes by friction](figures/x24_contact.png)
-
-**Recovery timing.** Earlier recovery reduced streaks of misses on Spin but lost total work across three schedules. Both programs selected the latest timing. [Evidence](reports/continual_adaptation.md) · [Figure](figures/x24_trigger.png) · [Independent tongs test commitment](reports/modular_adaptation.md)
-
-**Independent result on 256 triples.** Two selected programs earned much more on familiar returns. They lost even more during the intervening job. Resetting on both short jobs gained 4.61 and 5.05 points. All eight prospective tests passed. [Result and limits](reports/continual_adaptation.md) · [Intervals](tables/x24_history_tests.csv)
-
-![Familiarity and net work](figures/x24_return_test.png)
-
-**Observation-only tongs control.** Changing the movement after sensing the bias raised development success from 111 to 122 of 128 starts. Saving the estimate also yielded 122. A same-sign peer estimate yielded 37. The independently tuned global movement and the 256-device assessment are now locked. [Results](reports/modular_adaptation.md) · [Figure](figures/x24_operational.png)
-
-**Question for review.** When a robot returns to familiar physics, did it retrieve a useful record or fail to learn the intervening setting? Our [256-triple duration experiment](reports/continual_adaptation.md) tested two programs selected before drawing new cases. The next comparison will use all new discoveries.
-
-**Earlier development evidence.** On 24 development triples, familiar histories gained 12.1 and 10.1 points against other histories after a short intervening job. Most of this difference occurred with unchanged records. Counting the intervening job as well, every adaptive discovery lost mean work compared with two resets. [Study](reports/continual_adaptation.md) · [Individual programs](tables/x24_return_burden.csv)
-
-![History and intervening costs](figures/x24_history.png)
-
-**Running and masked.** Nine hour-budget searches have closed. The first randomized deadline block is underway. The first tongs and Spin scaling panels completed all 832 and 1,664 blocks respectively. Scores remain masked until all five panels for each task finish. The separate tongs measurement study is complete, and the continuous friction follow-up is locked. An independent [deadline comparison](reports/startup_memory.md) will use 60 fresh coding sessions across ten development blocks.
+**What needs review.** Should a controller have to outperform a specialist fixed for an operating range when the operator can identify the range? Does success on a familiar return justify the cost of the intervening failure? [Return test](reports/continual_adaptation.md) · [Friction during closure](figures/x24_traction_phase.png) · [Scheduled comparisons](reports/hl_scaling.md)
 
 ### Evidence by research question
 
