@@ -1,0 +1,81 @@
+phase,task,arm,episodes,mean,low,high,area,area_low,area_high
+pilot,Spin,Correct,0,0.6875,0.5845,0.7905,0.7395125,0.62535,0.853675
+pilot,Spin,Correct,1,0.74225,0.6275,0.857,0.7395125,0.62535,0.853675
+pilot,Spin,Correct,2,0.74225,0.6275,0.857,0.7395125,0.62535,0.853675
+pilot,Spin,Correct,5,0.74225,0.6275,0.857,0.7395125,0.62535,0.853675
+pilot,Spin,Correct,10,0.74225,0.6275,0.857,0.7395125,0.62535,0.853675
+pilot,Spin,Reset,0,0.6875,0.5845,0.7905,0.6875,0.5845,0.7905
+pilot,Spin,Reset,1,0.6875,0.5845,0.7905,0.6875,0.5845,0.7905
+pilot,Spin,Reset,2,0.6875,0.5845,0.7905,0.6875,0.5845,0.7905
+pilot,Spin,Reset,5,0.6875,0.5845,0.7905,0.6875,0.5845,0.7905
+pilot,Spin,Reset,10,0.6875,0.5845,0.7905,0.6875,0.5845,0.7905
+pilot,Spin,Swapped,0,0.6875,0.5845,0.7905,0.0645375,0.05155,0.077525
+pilot,Spin,Swapped,1,0.03175,0.0235,0.04,0.0645375,0.05155,0.077525
+pilot,Spin,Swapped,2,0.03175,0.0235,0.04,0.0645375,0.05155,0.077525
+pilot,Spin,Swapped,5,0.03175,0.0235,0.04,0.0645375,0.05155,0.077525
+pilot,Spin,Swapped,10,0.03175,0.0235,0.04,0.0645375,0.05155,0.077525
+pilot,Spin,Robust fixed,0,0.6875,0.5845,0.7905,0.6875,0.5845,0.7905
+pilot,Spin,Robust fixed,1,0.6875,0.5845,0.7905,0.6875,0.5845,0.7905
+pilot,Spin,Robust fixed,2,0.6875,0.5845,0.7905,0.6875,0.5845,0.7905
+pilot,Spin,Robust fixed,5,0.6875,0.5845,0.7905,0.6875,0.5845,0.7905
+pilot,Spin,Robust fixed,10,0.6875,0.5845,0.7905,0.6875,0.5845,0.7905
+pilot,Spin,Frozen shifted,0,0.6135,0.42,0.807,0.6135,0.42,0.807
+pilot,Spin,Frozen shifted,1,0.6135,0.42,0.807,0.6135,0.42,0.807
+pilot,Spin,Frozen shifted,2,0.6135,0.42,0.807,0.6135,0.42,0.807
+pilot,Spin,Frozen shifted,5,0.6135,0.42,0.807,0.6135,0.42,0.807
+pilot,Spin,Frozen shifted,10,0.6135,0.42,0.807,0.6135,0.42,0.807
+pilot,Spin,Frozen nominal,0,0.9395,0.9145,0.9645,0.9395,0.9145,0.9645
+pilot,Spin,Frozen nominal,1,0.9395,0.9145,0.9645,0.9395,0.9145,0.9645
+pilot,Spin,Frozen nominal,2,0.9395,0.9145,0.9645,0.9395,0.9145,0.9645
+pilot,Spin,Frozen nominal,5,0.9395,0.9145,0.9645,0.9395,0.9145,0.9645
+pilot,Spin,Frozen nominal,10,0.9395,0.9145,0.9645,0.9395,0.9145,0.9645
+pilot,Spin,Classical,0,0.6135,0.42,0.807,0.8872625,0.871875,0.90265
+pilot,Spin,Classical,1,0.94,0.916,0.964,0.8872625,0.871875,0.90265
+pilot,Spin,Classical,2,0.937,0.91,0.964,0.8872625,0.871875,0.90265
+pilot,Spin,Classical,5,0.93125,0.898,0.9645,0.8872625,0.871875,0.90265
+pilot,Spin,Classical,10,0.81075,0.7035,0.918,0.8872625,0.871875,0.90265
+pilot,Spin,Privileged,0,0.9395,0.9145,0.9645,0.9395,0.9145,0.9645
+pilot,Spin,Privileged,1,0.9395,0.9145,0.9645,0.9395,0.9145,0.9645
+pilot,Spin,Privileged,2,0.9395,0.9145,0.9645,0.9395,0.9145,0.9645
+pilot,Spin,Privileged,5,0.9395,0.9145,0.9645,0.9395,0.9145,0.9645
+pilot,Spin,Privileged,10,0.9395,0.9145,0.9645,0.9395,0.9145,0.9645
+pilot,Tongs,Correct,0,0,0,0,0,0,0
+pilot,Tongs,Correct,1,0,0,0,0,0,0
+pilot,Tongs,Correct,2,0,0,0,0,0,0
+pilot,Tongs,Correct,5,0,0,0,0,0,0
+pilot,Tongs,Correct,10,0,0,0,0,0,0
+pilot,Tongs,Reset,0,0,0,0,0,0,0
+pilot,Tongs,Reset,1,0,0,0,0,0,0
+pilot,Tongs,Reset,2,0,0,0,0,0,0
+pilot,Tongs,Reset,5,0,0,0,0,0,0
+pilot,Tongs,Reset,10,0,0,0,0,0,0
+pilot,Tongs,Swapped,0,0,0,0,0,0,0
+pilot,Tongs,Swapped,1,0,0,0,0,0,0
+pilot,Tongs,Swapped,2,0,0,0,0,0,0
+pilot,Tongs,Swapped,5,0,0,0,0,0,0
+pilot,Tongs,Swapped,10,0,0,0,0,0,0
+pilot,Tongs,Robust fixed,0,0,0,0,0,0,0
+pilot,Tongs,Robust fixed,1,0,0,0,0,0,0
+pilot,Tongs,Robust fixed,2,0,0,0,0,0,0
+pilot,Tongs,Robust fixed,5,0,0,0,0,0,0
+pilot,Tongs,Robust fixed,10,0,0,0,0,0,0
+pilot,Tongs,Frozen shifted,0,0,0,0,0,0,0
+pilot,Tongs,Frozen shifted,1,0,0,0,0,0,0
+pilot,Tongs,Frozen shifted,2,0,0,0,0,0,0
+pilot,Tongs,Frozen shifted,5,0,0,0,0,0,0
+pilot,Tongs,Frozen shifted,10,0,0,0,0,0,0
+pilot,Tongs,Frozen nominal,0,1,1,1,1,1,1
+pilot,Tongs,Frozen nominal,1,1,1,1,1,1,1
+pilot,Tongs,Frozen nominal,2,1,1,1,1,1,1
+pilot,Tongs,Frozen nominal,5,1,1,1,1,1,1
+pilot,Tongs,Frozen nominal,10,1,1,1,1,1,1
+pilot,Tongs,Classical,0,0,0,0,0.95,0.95,0.95
+pilot,Tongs,Classical,1,1,1,1,0.95,0.95,0.95
+pilot,Tongs,Classical,2,1,1,1,0.95,0.95,0.95
+pilot,Tongs,Classical,5,1,1,1,0.95,0.95,0.95
+pilot,Tongs,Classical,10,1,1,1,0.95,0.95,0.95
+pilot,Tongs,Privileged,0,1,1,1,1,1,1
+pilot,Tongs,Privileged,1,1,1,1,1,1,1
+pilot,Tongs,Privileged,2,1,1,1,1,1,1
+pilot,Tongs,Privileged,5,1,1,1,1,1,1
+pilot,Tongs,Privileged,10,1,1,1,1,1,1

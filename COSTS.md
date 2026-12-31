@@ -67,3 +67,14 @@ Completed jobs consumed 3,134.5 CPU seconds and 1,483 allocated GPU seconds. Thi
 ### Independent follow-up
 
 The follow-up has 5 closed CPU jobs, 1,171.5 CPU seconds, 3,108 allocated core seconds and 0 failed jobs. This includes the CPU pen check. Additional GPU, paid API and cloud spending were zero. Exact token counts are unavailable.
+
+## Adaptive HL cost ledger
+
+| Component | Jobs | Failed | CPU s | Allocated core s | Sum of job durations (s) |
+|---|---:|---:|---:|---:|---:|
+| screen | 4 | 0 | 833.542 | 1112 | 62 |
+| infrastructure | 4 | 0 | 14.16 | 25 | 25 |
+| discovery | 1 | 0 | 509.757 | 2512 | 314 |
+| pilot | 2 | 0 | 393.887 | 668 | 167 |
+
+Completed batch jobs only. Parallel jobs overlap. Discovery includes the simulator workers for both programs. Evaluation includes support, readouts and controls. GPU allocation and extra purchases were zero. Codex inference time, price and token counts are unavailable. Failures are physical outcomes with no assumed dollar penalty. There is no like-for-like break-even estimate.

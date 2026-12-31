@@ -2,7 +2,11 @@
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
-**New primary study.** All 17 earlier controllers remain frozen. We screened 28 physical settings on development starts. On 16 new development devices, mean Spin reward fell from 0.937 to 0.132 with encoder shifts and returned to 0.937 with informed correction. Tongs success fell from 87.5% to 15.6% with shifted joint targets and recovered to 84.4%. These are feasibility checks. Persistent adaptation remains untested. [Full screen](tables/ahl_shifts.csv).
+**New primary study.** All 17 earlier controllers remain frozen. We screened 28 physical settings on development starts. On 16 new development devices, mean Spin reward fell from 0.937 to 0.132 with encoder shifts and returned to 0.937 with informed correction. Tongs success fell from 87.5% to 15.6% with shifted joint targets and recovered to 84.4%. These are feasibility checks. [Full screen](tables/ahl_shifts.csv).
+
+**Pilot Tongs** (1 × 4). Correct memory scored 0.000 after ten episodes. Gains over reset, swapped and robust were 0.000 [0.000, 0.000], 0.000 [0.000, 0.000], 0.000 [0.000, 0.000], respectively.
+
+**Pilot Spin** (1 × 4). Correct memory scored 0.742 after ten episodes. Gains over reset, swapped and robust were 0.055 [0.043, 0.066], 0.710 [0.604, 0.817], 0.055 [0.043, 0.066], respectively.
 
 
 [Advisor briefing](STATUS.md) · [Initial results](RESULTS.md) · [Scientific review](FINDINGS.md)

@@ -77,3 +77,83 @@ Support runs for exactly 500 Spin or 350 tongs commands, including after any suc
 Primary contrasts are the ten-episode score with correct memory minus reset, exchanged memory and robust fixed control. Compute area under the curve by trapezoidal integration divided by ten. Recovery divides improvement over reset by informed minus shifted performance of the historical controller when this gap exceeds 0.05. Different base programs make this a descriptive ratio. Bootstrap device pairs and independent sessions separately, preserving all repeated measures. Four-device pilot intervals condition on one program and only two pairs. Interpret them as diagnostics.
 
 To advance to transfer, require both reset and exchange contrasts above 0.05 with 95% intervals above zero on the main sample. Report the robust comparison separately. Do not pool the pilot with later testing. No session selection by evaluation outcomes.
+
+## Pilot · Spin
+
+1 synthesis session, 4 unseen devices. Brackets show paired 95% bootstrap intervals.
+
+| Group | 0 | 1 | 2 | 5 | 10 [95%] | Normalized area [95%] |
+|---|---:|---:|---:|---:|---:|---:|
+| Correct | 0.688 | 0.742 | 0.742 | 0.742 | 0.742 [0.627, 0.857] | 0.740 [0.625, 0.854] |
+| Reset | 0.688 | 0.688 | 0.688 | 0.688 | 0.688 [0.585, 0.790] | 0.688 [0.585, 0.790] |
+| Swapped | 0.688 | 0.032 | 0.032 | 0.032 | 0.032 [0.024, 0.040] | 0.065 [0.052, 0.078] |
+| Robust fixed | 0.688 | 0.688 | 0.688 | 0.688 | 0.688 [0.585, 0.790] | 0.688 [0.585, 0.790] |
+| Frozen shifted | 0.613 | 0.613 | 0.613 | 0.613 | 0.613 [0.420, 0.807] | 0.614 [0.420, 0.807] |
+| Frozen nominal | 0.940 | 0.940 | 0.940 | 0.940 | 0.940 [0.915, 0.964] | 0.940 [0.915, 0.964] |
+| Classical | 0.613 | 0.940 | 0.937 | 0.931 | 0.811 [0.704, 0.918] | 0.887 [0.872, 0.903] |
+| Privileged | 0.940 | 0.940 | 0.940 | 0.940 | 0.940 [0.915, 0.964] | 0.940 [0.915, 0.964] |
+
+| Correct minus comparator | Final [95%] | Area difference [95%] | Worse session–devices |
+|---|---:|---:|---:|
+| Reset | 0.055 [0.043, 0.066] | 0.052 [0.041, 0.063] | 2/4 |
+| Swapped | 0.710 [0.604, 0.817] | 0.675 [0.574, 0.776] | 0/4 |
+| Robust fixed | 0.055 [0.043, 0.066] | 0.052 [0.041, 0.063] | 2/4 |
+| Classical | -0.069 [-0.291, 0.153] | -0.148 [-0.277, -0.018] | 3/4 |
+| Frozen shifted | 0.129 [-0.179, 0.437] | 0.126 [-0.182, 0.434] | 2/4 |
+
+Reset minus swapped was 0.656 [0.561, 0.751]. Recovery fraction was 0.168. Mean failures in ten support episodes were 1.250 [1.000, 1.500] for adaptive programs and 10.000 [10.000, 10.000] for active classical probes.
+
+This pilot has two independent swap pairs. A collapsed interval reflects no observed variability across those pairs. It does not establish equivalence.
+
+## Pilot · Tongs
+
+1 synthesis session, 4 unseen devices. Brackets show paired 95% bootstrap intervals.
+
+| Group | 0 | 1 | 2 | 5 | 10 [95%] | Normalized area [95%] |
+|---|---:|---:|---:|---:|---:|---:|
+| Correct | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 0.000 [0.000, 0.000] |
+| Reset | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 0.000 [0.000, 0.000] |
+| Swapped | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 0.000 [0.000, 0.000] |
+| Robust fixed | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 0.000 [0.000, 0.000] |
+| Frozen shifted | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 0.000 [0.000, 0.000] |
+| Frozen nominal | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 [1.000, 1.000] | 1.000 [1.000, 1.000] |
+| Classical | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 [1.000, 1.000] | 0.950 [0.950, 0.950] |
+| Privileged | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 [1.000, 1.000] | 1.000 [1.000, 1.000] |
+
+| Correct minus comparator | Final [95%] | Area difference [95%] | Worse session–devices |
+|---|---:|---:|---:|
+| Reset | 0.000 [0.000, 0.000] | 0.000 [0.000, 0.000] | 0/4 |
+| Swapped | 0.000 [0.000, 0.000] | 0.000 [0.000, 0.000] | 0/4 |
+| Robust fixed | 0.000 [0.000, 0.000] | 0.000 [0.000, 0.000] | 0/4 |
+| Classical | -1.000 [-1.000, -1.000] | -0.950 [-0.950, -0.950] | 4/4 |
+| Frozen shifted | 0.000 [0.000, 0.000] | 0.000 [0.000, 0.000] | 0/4 |
+
+Reset minus swapped was 0.000 [0.000, 0.000]. Recovery fraction was 0.000. Mean failures in ten support episodes were 9.250 [9.000, 9.500] for adaptive programs and 10.000 [10.000, 10.000] for active classical probes.
+
+This pilot has two independent swap pairs. A collapsed interval reflects no observed variability across those pairs. It does not establish equivalence.
+
+[Curves and intervals](../tables/ahl_curves.csv) · [Synthesis sessions](../tables/ahl_sessions.csv) · [Runtime](../tables/ahl_runtime.csv) · [Job totals](../tables/ahl_costs.csv)
+
+Session numbers are local to this study. Pilot session 1 reappears unchanged on new devices in the main study. Candidate and command counts come from solver logs and can differ in granularity. Requests count simulator submissions. Program size uses file bytes and syntax tree nodes. Memory counts eight bytes per saved scalar, excluding container overhead. Action times are medians of episode means in microseconds, excluding message passing. Updates use the median time at episode end. Limit excursions count commands flagged before clipping.
+
+The runtime table measures physically executed calls. It omits repeated, cached readouts. Session zero covers the classical probes and historical reference controls. Simulation process CPU includes communication overhead. Program wall time is measured inside the worker. These clocks overlap. Discovery is accounted at job level in the ledger.
+
+## Adaptive HL cost ledger
+
+| Component | Jobs | Failed | CPU s | Allocated core s | Sum of job durations (s) |
+|---|---:|---:|---:|---:|---:|
+| screen | 4 | 0 | 833.542 | 1112 | 62 |
+| infrastructure | 4 | 0 | 14.16 | 25 | 25 |
+| discovery | 1 | 0 | 509.757 | 2512 | 314 |
+| pilot | 2 | 0 | 393.887 | 668 | 167 |
+
+Completed batch jobs only. Parallel jobs overlap. Discovery includes the simulator workers for both programs. Evaluation includes support, readouts and controls. GPU allocation and extra purchases were zero. Codex inference time, price and token counts are unavailable. Failures are physical outcomes with no assumed dollar penalty. There is no like-for-like break-even estimate.
+
+
+## What the pilot shows
+
+On Spin, the first program’s reward changed by about 0.055 relative to reset. The much larger gap against exchanged memory mostly reflects damage from the wrong state. All observed improvement appeared by one support episode. This case is compatible with rapid calibration. It does not show continued improvement with additional experience.
+
+The first tongs program failed on all four readout starts, even with correct memory. The robust entry also failed. Observation-only classical calibration paired with the historical controller succeeded on all four. A possible explanation is inadequate manipulation skill in the new controllers. This is a separate bottleneck from recovering the hidden offset. The classical comparison combines a different controller with an active calibration procedure.
+
+Both pilots ran to completion. We are retaining these programs and expanding both samples under the locked rule, including the unsuccessful session. The next check is variation across independent discoveries. A research advisor should examine how often a non-adaptive program solves the shift within one episode and how much of the swap gap represents harm.

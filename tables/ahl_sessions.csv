@@ -1,0 +1,3 @@
+phase,task,session,reported_commands,rollouts,candidates,stages,requests,request_failures,adaptive_bytes,robust_bytes,adaptive_nodes,robust_nodes,memory_bytes,limit_excursions,reported_s,worker_wall_s,action_us,robust_us,update_us,matched,reset,swap,robust,frozen,nominal,classical,ideal,correct0,correct1,correct2,correct5,correct10
+pilot,Spin,1,1989071,8373,5435,19,19,0,1878,1809,687,671,16,0,275,24.6348178,2.543947,2.458239,9.9565,0.74225,0.6875,0.03175,0.6875,0.6135,0.9395,0.81075,0.9395,0.6875,0.74225,0.74225,0.74225,0.74225
+pilot,Tongs,1,66242,331,89,12,12,0,1452,1208,505,433,16,0,286,128.107653,43.357002,44.5984295,17.8425,0,0,0,0,0,1,1,1,0,0,0,0,0
