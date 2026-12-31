@@ -200,6 +200,8 @@ A saved record can insure against a startup loss but unrelated records are costl
 
 **A short search concealed motor competence.** Among five hour-budget tongs searches starting from scratch, none completed a task with the one-minute file. All exceeded 95% by minute fifteen. With a motor, all already exceeded 50% in the first minute. Correct history rarely added a final success in either role. [Individual discoveries](tables/x24_scale_d_individual.csv)
 
+**Memory can be sensitive and dispensable at once.** Three of four hour-long groups lost over 75 points when receiving a peer record. None gained one point from retaining a correct record over starting fresh. The memory increment from the first to last minute changed by −.16 points in each tongs group. [Review and limitations](reports/scientific_review.md).
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

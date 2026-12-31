@@ -599,3 +599,15 @@ Every delivered file passed these new development trials. A path with no tunable
 **Costs.** Validation, both validation pilots and checks added 6,265.0 CPU seconds and 7,427 reserved core seconds. Both guarded assessment fixtures used a further 439.2 CPU seconds and 754 reserved core seconds. Reused numerical search effort is counted once. No paid API or GPU, inference cost unavailable.
 
 [Spin validation](../tables/x24_validation_a_pilot_outcomes.csv) · [Tongs validation](../tables/x24_validation_d_pilot_outcomes.csv) · [Spin guard](../tables/x24_rescue_a_pilot_outcomes.csv) · [Tongs guard](../tables/x24_rescue_d_pilot_outcomes.csv)
+
+## How tongs searches improved
+
+From minute one to sixty, post-support standalone success increased by 99.69 percentage points. Nominal success accounted for +99.53, the change in reset minus nominal for +.31, and the change in retention minus reset for −.16 [−.47, .00]. With a motor, +17.97 points separated into +7.19 nominal, +10.94 in shifted performance relative to nominal, and −.16 [−2.03, +1.41] in the retention increment. The corresponding changes in shifted performance with no record were +99.84 and +18.13. This identity separates score differences, without identifying a causal effect of a particular program edit.
+
+The same five development paths per role and 320 devices from the original hourly comparison enter these estimates. Pointwise intervals enumerate all 3,125 resamples of five whole paths. No new test or selection. The arithmetic audit consumed 2.4 CPU seconds and 6 reserved core seconds. This result strengthens the case for measuring search progress with memory disabled. Should deployment time saved by a new motor count as the main benefit once success saturates?
+
+[Decomposition](../tables/x24_components_d_parts.csv) · [Every pairing](../tables/x24_components_d_versions.csv)
+
+## Halfway decision on independent resource offers
+
+Proceed conditionally with X106L **e9be50b3c538becc**, three balanced rounds with nine development blocks per task. Compare 300 versus 900 seconds and two independent command limits per task. All 72 assignments get fresh standalone contexts. The independent variable is the offered resource, including the deadline announcement. Actual command counts and model reasoning are distinct. Earlier design and inference rules remain unchanged. No block may be dropped after inspection. We will defer the entire study if the full design and verification cannot fit before the stop or first activation would be at or after 21:40 UTC. Analyze shared timing rounds in addition to the nine blocks. All comparisons stay masked until the final receipts pass. The two roles in the preceding recurring-start study that can use memory are separate assignments from this time comparison.

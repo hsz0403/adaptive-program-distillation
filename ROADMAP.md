@@ -2,7 +2,16 @@
 
 ## Current priorities for January 8
 
-**Current decision at 13:58 UTC.** Report valid proposals, incumbent checks and failed trials separately across all numerical branches. Keep the original scaling comparison masked through final panels and verification. Review additional autonomous discovery at 16:58 UTC on December 31. The target remains January 8. [Search pilot](reports/hl_scaling.md)
+1. Complete the prospective startup replication and the second group of 30 independent short discovery attempts. Include every assignment and all original failures.
+2. Run ten independent blocks of recurring Spin discovery. Use standalone, modular and robust roles with 15 minutes per search. Compare to the first record held fixed, resetting, distinct donors and the separately acquired fixed program.
+3. Retain the complete nine-block resource comparison for each task only if all 72 sessions, checks and reporting can finish by the deadline. Begin by 21:40 UTC or defer. Distinguish the effect of offering more time from the effect of permitting more simulated actions.
+4. Assess validation reserves and guarded numerical comparisons on fresh devices. Measure the value of time saved when task completion saturates. Keep original tests closed. Trigger the additional first-visit comparison only on the full preregistered criteria.
+5. Complete independent checks, advisor assessment and private manuscript revisions. Do not launch a target screen without meeting the separate physical and source requirements. January 8, 2027 remains the manuscript target.
+
+<details>
+<summary>Earlier allocation decisions</summary>
+
+**Decision at 13:58 UTC.** Report valid proposals, incumbent checks and failed trials separately across all numerical branches. Keep the original scaling comparison masked through final panels and verification. Review additional autonomous discovery at 16:58 UTC on December 31. The target remains January 8. [Search pilot](reports/hl_scaling.md)
 
 **Decision at 13:50 UTC.** Include a restore-and-resume comparison when interpreting any loss on return. Keep the original development screen closed, complete both tasks' masked scaling panels and review the prospective autonomous discovery allocation at 16:58 UTC. [Methodological assessment](reports/scientific_review.md)
 
@@ -175,6 +184,8 @@ Next compare an intact calibration against waits and an independently tested pil
 **December 31, 16:43 UTC.** Compare the cost of retaining a record with fresh identification under sensor interruptions. Keep the [remount result](reports/continual_adaptation.md) separate from continual discovery under explicit change exposure. Resolve eligibility and time-limit handling before the next independent sessions.
 
 **December 31, 16:49 UTC.** Compare the final numerical controller against a version selected with a protected command reserve on fresh devices. Retain the failed branches. Quantify completion speed and charged work after success saturates. Consider the crossed interaction and time budget experiment at the interim review. [Design](reports/hl_scaling.md)
+
+</details>
 
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)

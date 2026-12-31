@@ -212,6 +212,10 @@ X116 used 69,837.6 CPU seconds and 72,524 reserved core seconds, with 20,337,305
 
 Tongs discovery evaluation and checks consumed 130,003.1 CPU seconds, 135,349 reserved core seconds and 42,470,262 measurement commands. X126 validation and preflights cost 6,265.0 CPU seconds and 7,427 reserved core seconds. Guarded assessment fixtures used 439.2 and 754 respectively. No paid API or GPU, model cost unknown. [Accounting](reports/economic_analysis.md)
 
+**Measured use through 16:54:04 UTC.** The scheduler had closed 604 allocations, with 566 completed, 25 failed and 13 cancelled. They used 737,090.2 CPU seconds (204.75 hours) and reserved 1,003,031 core seconds (278.62 hours) with zero GPU seconds. Active allocations were excluded. Failures include checks, infrastructure and replaced measurement attempts. These are scheduler states, not a count of failed robot discoveries.
+
+The current [discovery ledger](tables/x24_discovery.csv) covers 139 concluded sessions. They were offered 32.25 agent hours in parallel and used 31.34 hours between activation and closure, including experiment time. They issued 5,645 requests with 52 failures. Sum each session only once for 487,068,113 recorded commands. Counts include realized requests. The previously corrected budget overrun remains in the [audit](reports/hl_scaling.md). Receipt before activation, aggregate supervisor work and the service's own scheduling are outside each search clock. Token attribution, model cost by discovery, hardware depreciation and institutional prices are unavailable. No new paid service was used.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

@@ -1,6 +1,14 @@
 # Results
 
-## New development evidence
+## Twelve-hour evidence summary
+
+[The twelve-hour review](reports/scientific_review.md) separates initial competence, reusable calibration and the value of continuing to update. The programs run without model calls. Under a stationary device, replacing a correct record can be disastrous even when clearing it is harmless.
+
+![Retaining versus clearing or swapping a record on four matched cohorts](figures/x24_interim_memory.png)
+
+The early advantage in Spin replicated on 256 independent devices. A distinct 128-device short-deadline study found gains over reset and freezing at one, with no conclusive advantage over separately discovered robust feedback. On 128 tongs histories the modular penalty from earlier calibration was 71.48 points [63.13, 79.38] after a hidden change. Longer searches brought standalone tongs to 99.69% after support and 99.84% without it. [Current estimates](tables/x24_interim_memory.csv) · [Ongoing and completed work](STATUS.md)
+
+## Research record in chronological order
 
 [Paired motor interventions](reports/modular_adaptation.md) show an advantage of .531 for live feedback over exchanged vertical motion across 32 pairs of starts. [Spin screens](reports/continual_adaptation.md) show that simple informed corrections can underperform robust feedback. No new held-out learning claim follows.
 

@@ -1,5 +1,9 @@
 # Can a frozen robot program keep learning?
 
+## Twelve-hour review · 16:58:20 UTC on December 31
+
+The campaign started at 04:58:18 UTC. We will use the remaining time through January 1 at 04:58:18 UTC to test learning on recurring starts and separate the value of discovery time from the simulator allowance. The first 139 closed sessions include 24 hour-long searches. Two more are in progress. Feedback can substitute for saved calibration on both tasks. A new target campaign has lower priority because the required source and sensitivity tests have not passed together. [Scientific review](scientific_review.md) · [Allocation](../ROADMAP.md) · [Discovery record](../tables/x24_discovery.csv)
+
 **With an hour for discovery, both tongs groups reached near-perfect success.** Standalone rose from zero at one minute to 97.7% at fifteen and 99.7% at sixty. Resetting the final program achieved 99.8%. The modules remained highly vulnerable to a peer record. [Full comparison](hl_scaling.md) · [Figure](../figures/x24_scale_d_curves.png)
 
 **An obsolete calibration survived five opportunities to replace it.** On 128 new tongs histories, modules fell from 100% to 28.5% when only the prior setting changed. Clearing the record every job achieved 99.9%. Standalone discoveries stayed near 99.6%. This stress test used controllers developed on stationary devices. [Independent evidence](continual_adaptation.md) · [Figure](../figures/x24_switch.png)

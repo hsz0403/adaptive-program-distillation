@@ -1,5 +1,65 @@
 # Scientific review log
 
+## Twelve-hour review · 16:58:20 UTC on December 31
+
+The campaign started at 04:58:18 UTC. We will use the remaining time through January 1 at 04:58:18 UTC to test learning on recurring starts and separate the value of discovery time from the simulator allowance. The first 139 closed sessions include 24 hour-long searches. Two more are in progress. Feedback can substitute for saved calibration on both tasks. A new target campaign has lower priority because the required source and sensitivity tests have not passed together. [Allocation](../ROADMAP.md) · [Discovery record](../tables/x24_discovery.csv)
+
+![Correct, reset and peer data on independent devices](../figures/x24_interim_memory.png)
+
+## What the first twelve hours established
+
+### A. Competent motion and valuable memory are different requirements
+
+With five minutes per search, tongs modules completed 93.8% of nominal trials and standalone agents completed 26.3%. Lifts overstated competence. Among 1,280 standalone starts, only 375 completed a third pinch despite 1,056 lifts. In a separate hour-budget study, 30-minute and 60-minute standalone files both reached 99.69% after one support. Clearing the final state still yielded 99.84%. There was little remaining room for memory to raise success. These are [paired motor comparisons](modular_adaptation.md) and separate [search trajectories](hl_scaling.md), with different cohorts.
+
+The apparently similar final controllers failed differently. Transplanting a record cost the modules 75.31 points, versus a change of less than one point for standalone policies. Under a matched physical remount, modules preserved the old calibration across five jobs, costing 71.48 points [63.13, 79.38] at the same current setting. In 399 of 640 histories they missed all five intervening jobs. This comparison rules out the new setting's inherent difficulty as the sole explanation. The controller design and exposure to changing devices still matter. No role was randomized to a particular update algorithm.
+
+A clean earlier measurement can be valuable when current sensing fails. Two of eight tongs discoveries account for 464 of 466 net rescues under one early outage. If measurement during support also fails, the apparent insurance vanishes. A wait or selection of a robust cold program might provide comparable service more cheaply. The [independent protection test](modular_adaptation.md) is the relevant next control.
+
+### B. A new measurement can help without sustained refinement
+
+On stationary Spin, 34,560 post-first transitions left the record unchanged. A separate [prospective startup replication](startup_memory.md) found 84.3% of the gain in the first 100 actions on 256 new devices. The probability of a first event by that point stayed at 87.3%. A 20-action run rose from 40.5% to 60.4%. Startup affects stabilization, and one failed program showed that even accurate earlier calibration can skip useful positioning.
+
+In the changing-device study the 500-action standalone cohort gained 5.97 work points over freezing the first record and .96 over resetting. For modules these effects were 4.27 and −.15. In a different 128-device comparison that charged every action across 50 short jobs, standalone discoveries gained 6.62 points over freezing and 5.03 over reset. Modules gained 6.96 and 2.86. Both sets had more low-work jobs on average. Neither established superiority to separate robust feedback. The short deployment also changed the schedule mix. Do not compare the two studies as a randomized effect of horizon.
+
+[Development-based selection](continual_adaptation.md) reversed one ranking. A selected fixed motor reached .501 versus .419 and .435 for the selected alternatives under a wide turnover mixture. One exceptional discovery drove this reversal. On tightly repeated starts a researcher-designed learner improved by 3.26 work points relative to its first record, with little difference on independent starts. It was given a strong motor. Only the fully independent recurring-start discovery can establish whether agents discover this use of history on their own. Recurring layouts may enable a single measurement per position.
+
+### C. Search time bought motor competence
+
+Twenty independent adaptive hour-budget trajectories first submitted their eventual terminal files after minute 30. Their five checkpoints are repeated observations. All five standalone trajectories in each task met their task threshold by 15 minutes. Most of the large Spin improvement was already present with memory cleared. Task completion on tongs saturated, even as the last half hour changed every standalone action sequence. Missing numerical submissions and a severe regression without a validity error help explain some gains over local tuning. New protected controls test these explanations separately.
+
+The first search study offered time and simulation capacity together. The [planned crossed design](hl_scaling.md) independently varies those offers. It does not manipulate model reasoning directly. With only five paired discovery indices in the first study, the smallest two-sided exact sign probability is .0625. More tests on the same motor would not repair this limitation.
+
+### Claims to withhold
+
+* There is no general result that storing any calibration beats fresh identification. Strong feedback can identify a setting within a job. A damaging swap can dominate the difference between the matched and swapped conditions.
+* A gain over a frozen first estimate can measure recovery from an obsolete value. Avoid claiming that continued learning requires long-term storage. Every-five clearing remains competitive.
+* The earlier [transfer criteria](transfer_followup.md) remain unsatisfied. A measure of gain-only matching fell below the practical threshold. Neither the remount loss nor the new record effects reopen a closed cohort.
+* No measured dollar break-even follows from the [economic scenarios](economic_analysis.md). Offline search effort, institutional capacity, setup and latency are measured in different units. Current model prices by session are unknown.
+* The [literature review](literature_review.md) places code generation, adaptive manipulation, episodic recall and state substitution among established methods. The paper's strongest contribution is the joint experimental separation of motor improvement, calibration, mismatch damage, deadlines and the value of later updates on fixed executable policies.
+
+### Independent methods review
+
+A second reviewer inspected prospective methods and code with no access to raw outcomes. The reviewer found no reversed primary contrast or donor assignment. The review identified risk from code rejection during eligibility checks, a missing check of paired outcome order, shared service conditions and incomplete accounting for downstream audit time. A new per-pair reconstruction matched all 42,688 individual work measurements in the recurring-task software trial. A separate procedure tested zero-credit records, rejection of three deliberately wrong identities and 800,000 synthetic resampling statistics. Clock checks now cover queue admission, processing and final review. A warning involving reconstructed sensor residuals stopped the first sparse-write preflight. The rerun kept exactly the same starts. It required identical initial conditions, used a tolerance of 10⁻¹² for residuals after subtracting different endpoints and passed 21,216 uncached job replays. These are measurement checks only. The combined checks and both preflight attempts used 256.1 CPU seconds and 353 reserved core seconds.
+
+The main scientific question for external review is how much evidence should qualify as continued learning when an agent may store one initially useful response per recurring pose. Another is whether to compare the expected discovery or the separately selected best deployable policy. The manuscript should report both whenever feasible.
+
+## Decision at the halfway review
+
+**Recurring-start discovery.** Proceed with ten development banks and three independently initialized searches per bank. Each has 900 seconds, two cores and up to six million commands. Scope includes standalone adaptation, augmentation of a previously selected and frozen motor, and independent memoryless control. The previous researcher-designed positive example motivated this distribution. We withhold the example and earlier conclusions from the solvers. This is a capacity test on deliberately recurring starts. All 51 jobs count. Existing sample size and inference rules apply, with a separate feasibility check for the entire verification chain before testing. Assignment commitment X95L **e7731ed82b763293**.
+
+**Does a first visit suffice?** A conditional follow-up, X127I **bc836d9051cd54c1**, requires at least one role to pass both the active versus reset and active versus frozen criteria in the full recurring-start comparison. Use 32 new independent physical groups and all 20 adaptive assignments only if there is time to verify them. Keep the whole returned record at every job, only at the initial job, on first visits, on an equal number of early visits, on alternating visits or on the first two visits per layout. Include an independent placebo schedule on fresh starts. Each branch evolves separately. The controller sees no layout or write labels. Compare full versus first and first two visits, and the recurrence interactions, separately for both roles. Require a one-point effect and a positive family-adjusted lower bound across eight contrasts. Use 50,000 crossed draws of complete discovery blocks and physical groups with exact block sign checks. Label and timing interventions are experimental controls. The conditional roster limits extrapolation. A later write can contain a counter, a refined estimate or a response to a pose. These mechanisms need separate evidence.
+
+**Reliability.** X129L **45267311b7a49237** specifies handling of failed filings, code review and budget overruns before assignments. Preserve unavailable versions as zero, verify recorded eligibility and keep every attempt. Independently check any administrative exception before reading results. The discovery contexts share infrastructure and an account. Their instructions prohibit outside access. Deployed execution has additional restrictions. No claim of complete host isolation follows.
+
+## Halfway decision on independent resource offers
+
+Proceed conditionally with X106L **e9be50b3c538becc**, three balanced rounds with nine development blocks per task. Compare 300 versus 900 seconds and two independent command limits per task. All 72 assignments get fresh standalone contexts. The independent variable is the offered resource, including the deadline announcement. Actual command counts and model reasoning are distinct. Earlier design and inference rules remain unchanged. No block may be dropped after inspection. We will defer the entire study if the full design and verification cannot fit before the stop or first activation would be at or after 21:40 UTC. Analyze shared timing rounds in addition to the nine blocks. All comparisons stay masked until the final receipts pass. The two roles in the preceding recurring-start study that can use memory are separate assignments from this time comparison.
+
+**Measured use through 16:54:04 UTC.** The scheduler had closed 604 allocations, with 566 completed, 25 failed and 13 cancelled. They used 737,090.2 CPU seconds (204.75 hours) and reserved 1,003,031 core seconds (278.62 hours) with zero GPU seconds. Active allocations were excluded. Failures include checks, infrastructure and replaced measurement attempts. These are scheduler states, not a count of failed robot discoveries.
+
+The current [discovery ledger](../tables/x24_discovery.csv) covers 139 concluded sessions. They were offered 32.25 agent hours in parallel and used 31.34 hours between activation and closure, including experiment time. They issued 5,645 requests with 52 failures. Sum each session only once for 487,068,113 recorded commands. Counts include realized requests. The previously corrected budget overrun remains in the [audit](hl_scaling.md). Receipt before activation, aggregate supervisor work and the service's own scheduling are outside each search clock. Token attribution, model cost by discovery, hardware depreciation and institutional prices are unavailable. No new paid service was used.
+
 ## Opening review · December 31
 
 The most useful early result is a specific failure mechanism. A frozen tongs motor reached 63 successes on 64 new nominal starts. Exchanging only its vertical trajectory across starts reduced this to 29. The own-trajectory control reproduced every milestone. A second intervention preserved lift but failed to complete three pinches. These observations support current-start feedback as a source of motor competence. They do not establish persistent learning or generalize across independently discovered motors.

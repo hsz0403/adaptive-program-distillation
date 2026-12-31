@@ -212,6 +212,8 @@ December 31, 15:50 UTC. Confirmed two development interruptions by directly repr
 
 **December 31, 16:49 UTC.** Tongs discovery scores opened following all verification passes, including 35,840 paired action comparisons. A separate development reserve test checked 81 numerical alternatives across 3,159 cases. Frozen X126L commits to all 100 evaluation slots before a new draw. The two primary discovery panels remain unchanged. [Results and negative controls](reports/hl_scaling.md)
 
+**December 31, 16:58:20 UTC.** [Interim review](reports/scientific_review.md). Locked the assignment of ten recurring-start blocks and a conditional nine-block resource comparison on both tasks. No new test outcomes informed these assignments. The tongs decomposition attributes nearly all standalone improvement to nominal competence. Additional device testing remains conditional on verification capacity.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
