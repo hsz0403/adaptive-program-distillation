@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**A short wait recovered most of the outage loss in a pilot.** On eight development devices, saved calibration won 128/128 interrupted jobs. Reset won 89 and each waiting strategy won 122. A cold program chosen on those data won all 24 of its own jobs. [Fresh test commitment](modular_adaptation.md) · [Cost scenarios](economic_analysis.md)
+
 **A numerical search lost a working Spin controller.** On 39 development settings the same program structure fell from .932 to .001 after the last half hour of local optimization. Changing just the estimator reproduced nearly all the loss. [Trajectory and paired interventions](hl_scaling.md) · [Figure](../figures/x24_drift.png)
 
 **A good calibration rescued two tongs programs during a sensor outage.** Across eight controllers, early interruption made a saved record worth 22.75 percentage points over reset. Two programs supplied 464 of 466 net rescues. When the support had the same fault, the advantage vanished. [Study](modular_adaptation.md) · [Figure](../figures/x24_outage.png)

@@ -1,5 +1,30 @@
 # What does an executable controller cost?
 
+## A good record can have a short useful life
+
+![Break-even record mismatch rates against cold starts](../figures/x24_risk.png)
+
+**Question.** How reliable must record identity be to justify reusing one calibration? X117 is a prespecified secondary calculation on the [128-device tongs interruption study](modular_adaptation.md). It uses only published aggregate successes and command counts from the eight frozen programs. This is a sensitivity analysis. Neither incident rate was measured.
+
+Let p be the probability of losing the first twelve updated finger packets and q the probability of receiving an independent device's record. A wrong record and a change on the original device may have different consequences. Let dᵢⱼ denote the observed success advantage of loading over resetting for each outage and record combination. With independent incidents, the four weights are (1−p)(1−q), p(1−q), (1−p)q and pq. The crossing is the q at which the weighted advantage reaches zero.
+
+| Assumed early outage rate | Maximum wrong-record rate before losing success, standalone | With D4 | Equal mixture | Jobs to repay a perfect match in the mixture |
+|---|---:|---:|---:|---:|
+| Never | 33.33% | 0.13% | 0.26% | 344 |
+| 1% | 63.27% | 0.42% | 0.87% | 107 |
+| 10% | 92.14% | 2.98% | 6.15% | 15 |
+| Always | 98.42% | 28.59% | 46.05% | 2 |
+
+The high standalone crossing at zero outages comes from dividing small effects. The actual matched benefit there was just 0.098 percentage points. Module behavior dominates the mixture's sensitivity to unrelated records. There is substantial variation within both groups.
+
+**Worked scenario.** If outages affect 10% of jobs and 5% of records are unrelated, the estimated mixture benefit is +.44 percentage points. With those same rates, allowing the joint event to vary between its probability limits moves the effect between −.11 and +.50 points. The sign depends on incident dependence. At 1% for both incidents, the independent-case estimate is already negative, −.049 points.
+
+**Cost.** Let s, h be expected successes and command count per job with the supplied record, and s₀, h₀ with reset. Charge 350 commands for healthy support, with no support output credited. Only if s ≥ s₀ and s h₀ − s₀ h > 0 can reuse improve this measure of throughput. The first qualifying integer J satisfies J(s h₀ − s₀ h) > 350 s₀. At the 10% outage and 5% wrong-record example it is 89 jobs. This calculation assumes no retries, one preparation, the measured termination rule and a stationary mix. It omits model costs, evolving risk, recovery, alternative controllers, latency outside simulation and monetary valuations.
+
+**Limits.** The four empirical corners share 64 device pairs. With only cell means, simultaneous distribution-free uncertainty across 12 differences has a radius of 43.92 percentage points. The narrower paired intervals in the original study answer questions about the experimentally measured corners. Scenario thresholds are illustrative and inadequate for deployment guidance. Across 168 mixture settings, 101 passed the point-estimate quality and throughput criteria. This count gives no probability of economic benefit. Independent arithmetic checks cost less than one CPU second. No new simulations, model calls, GPU or paid service. Which incident rates can actually be measured on a robot, and what is a missed job worth?
+
+[Input corners](../tables/x24_risk_cells.csv) · [Thresholds](../tables/x24_risk_threshold.csv) · [All rates and opportunity costs](../tables/x24_risk_grid.csv)
+
 The comparison separates one-time motor discovery, additional module discovery, calibration on a new device, runtime, and failures. The first four simulation studies were CPU-only. These figures describe work inside the experiment workers. Queue time, idle reserved capacity, model reasoning and program construction are separate.
 
 | Development study | Trials | Commands | Worker CPU seconds | Elapsed seconds |

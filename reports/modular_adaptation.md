@@ -1,5 +1,28 @@
 # Separating a motor skill from the ability to calibrate it
 
+## Can a short wait or better cold controller replace the saved record?
+
+**Development study X124.** The timing experiment showed that two programs dominated the benefit of stored calibration. We kept all eight programs frozen. Advisors should ask whether waiting for better readings can achieve similar performance and whether just choosing a feedback controller by development results is sufficient. Every wait was charged against the original 1,000-command tongs deadline. No intervention received an interruption flag.
+
+We tested a fixed pause of 19 commands before starting the controller, and a monitor that holds the current wrist pose and keeps the previous finger target when the finger packet repeats early in a job. The fixed delay was given a bound on the outage duration. The monitor assumes exact duplicates, which may fail with sensor noise. These are researcher-designed execution controls, outside the autonomous policy. All alternatives use the same frozen motor for each comparison. Retention pays one 350-command support with healthy sensing. Cold alternatives have no support.
+
+| Eight programs on eight development devices | Intact | First 12 updates missing | First 18 updates missing |
+|---|---:|---:|---:|
+| Correct retained record | 64 | 64 | 64 |
+| Cold start | 64 | 48 | 41 |
+| Fixed pause | 61 | 61 | 61 |
+| Repeat monitor | 64 | 61 | 61 |
+
+Each column uses the same 64 starts. Retention exceeded cold performance under the two interruptions by 30.47 points [28.13, 31.25] and both pause controls by 4.69 points [0, 9.38]. The 98.75% intervals use 50,000 paired device resamples and condition on these eight programs. These pilot limits are unstable. The six remaining failures under each pause all involved module 84. Cold module 85 succeeded once in eight with the longer interruption, down from eight with the shorter one. Healthy supports themselves achieved 59/64.
+
+We ranked the eight unmodified cold programs by successes on all three schedules, then lower time charged through completion or deadline, then identifier. Five achieved 24/24. The selected program, DM83, required 5,463 commands. It receives no new tuning. Counting these same 24 trials as independent validation would be optimistic. Its repeated appearances in the aggregate comparisons do not add devices or discoveries.
+
+**Audit.** The primary run used 229,022 commands, with 720 executions and 112 deterministic reuses. An initial independent checker added a physical offset to a held command before converting to the platform's double precision. It failed the action comparison. After matching the original conversion order and retaining every original case, independent replay verified 16 supports and 192 readouts with another 66,337 commands. A second calculation verified all 768 assignments, 144 contrasts and the selected program. The pilot and checks including the failed check cost 962.8 CPU seconds and 1,215 reserved core seconds. Failed replay commands were not fully metered. No GPU, new paid service or runtime model.
+
+**Prospective test X125.** Commitment df04a488078d9342 precedes sampling. Run the same eight frozen programs on 256 new devices, one support and two fresh starts each. Independent offsets are uniform within ±.15 radians. The largest pilot device SD of .0647 suggests a 1.01-point half-width at this sample size. Primary effects subtract unmodified cold, fixed delay, repeat monitor and the pilot-selected cold controller from correct retention. Average the two interruptions within each device. Hold all starts, schedules and programs together during 50,000 bootstrap draws of devices. Use 98.75% two-sided limits for four primary comparisons. Require a retention advantage of at least five points and a lower bound above zero. For a competitive alternative require the upper limit below five points and inspect clean performance separately. Also show a conservative simultaneous bound for the frequency of rescues to guard against zero-width empirical intervals at ceiling. The selected controller represents the cost of searching all eight. Do not update policies, replace devices or stop for interim outcomes. The test applies to these programs and fault schedules only.
+
+[Development cells](../tables/x24_pause_dev_cells.csv) · [Paired outcomes](../tables/x24_pause_dev_contrasts.csv) · [Support](../tables/x24_pause_dev_support.csv)
+
 ## When a saved calibration prevents a startup failure
 
 ![Tongs success differences and paired uncertainty by sensor timing](../figures/x24_outage.png)

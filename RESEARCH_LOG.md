@@ -206,6 +206,8 @@ December 31, 15:50 UTC. Confirmed two development interruptions by directly repr
 
 **December 31, 16:12 UTC.** Added the Spin score decomposition and legal numerical regression study, and audited the full tongs numerical search budget. Reconciled all three new fixed Spin searches and seven unsuccessful development requests. Split the short-deadline and startup samples following an independent public-data review.
 
+**December 31, 16:19 UTC.** Verified the 168 service scenarios, the eight-device waiting pilot and all 144 contrasts. Committed the selected cold baseline and a fresh 256-device roster design. A separate development study will reserve validation resources for the fixed-structure comparator.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

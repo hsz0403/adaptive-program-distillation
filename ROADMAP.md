@@ -170,6 +170,8 @@ Test a uniform startup delay, repeat detection and pilot-selected cold programs 
 
 Examine numerical safeguards using only development validation within the same command ceilings. Prioritize discovering repeated-start adaptation with new agents, and protect enough time to finish the audit of each proposed comparison.
 
+Next compare an intact calibration against waits and an independently tested pilot-selected cold controller. Use a separate set of development starts to choose among saved numerical versions before any new independent test. Preserve the earlier failures.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

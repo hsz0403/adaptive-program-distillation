@@ -196,6 +196,8 @@ A single coefficient change caused illegal actions in 12/39 and 17/39 Spin devel
 
 **A numerical search lost a working Spin controller.** On 39 development settings the same program structure fell from .932 to .001 after the last half hour of local optimization. Changing just the estimator reproduced nearly all the loss. [Trajectory and paired interventions](reports/hl_scaling.md) · [Figure](figures/x24_drift.png)
 
+**A short wait recovered most of the outage loss in a pilot.** On eight development devices, saved calibration won 128/128 interrupted jobs. Reset won 89 and each waiting strategy won 122. A cold program chosen on those data won all 24 of its own jobs. [Fresh test commitment](reports/modular_adaptation.md) · [Cost scenarios](reports/economic_analysis.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

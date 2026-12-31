@@ -206,6 +206,8 @@ Tongs outage study including its independent checks used 55,177.9 CPU seconds an
 
 The three recent fixed Spin attempts used 71,999,257 commands, 1,483.1 CPU seconds and 22,560 reserved core seconds. The final numerical pair on tongs plus review used 7,466.7 CPU seconds and 14,626 reserved. Numerical opportunity and score decomposition checks used another 5.1 CPU seconds. The separate development regression study used 23.5 CPU seconds. At 16:07 UTC, 541 settled allocations accounted for 602,349.3 CPU seconds and 833,529 reserved core seconds. That snapshot excluded the last fixed group and numerical pair. No additional paid API or GPU use. Inference costs remain unknown.
 
+Eight-device tongs pilot and checks, including a failed direct replay, used 962.8 CPU seconds and 1,215 reserved core seconds. The risk calculation reused published aggregates and consumed .75 CPU seconds. A 10% outage and 5% unrelated records assume independent incidents in the 89-job repayment scenario. These are conditional job counts. Real prices, inference costs and event frequencies are unknown. [Scenario estimates](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

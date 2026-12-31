@@ -194,6 +194,8 @@ A startup interruption materially changed calibration value for two of eight fro
 
 A numerical branch lost working calibration despite strict local acceptance. All five hour-budget Spin modules improved their retained score while reducing their advantage over reset. [Breakdown](reports/hl_scaling.md)
 
+A saved record can insure against a startup loss but unrelated records are costly. With an assumed 10% early interruption rate, the estimated benefit in the mixed tongs cohort vanishes at 6.15% unrelated records under independent incidents. These are scenario assumptions. [Analysis](reports/economic_analysis.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
