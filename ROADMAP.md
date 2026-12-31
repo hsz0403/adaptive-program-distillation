@@ -120,6 +120,10 @@ After the prospective donor comparison, examine how much knowledge is available 
 
 The crossed assessment now runs under the verified public lock. Evaluate all eight contrasts and report harms before interpreting the deployment value of local outcome records. Keep the independent discovery comparisons masked until their complete cohorts pass audit.
 
+### Disentangle two physical changes
+
+On a fresh development cohort, vary which hidden physical quantities are common to the donor and recipient while preserving the setup. Before any new solver study, assess whether this learned information is useful after a strong one-shot control. Keep the autonomous and engineered findings separate.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

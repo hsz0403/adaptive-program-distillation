@@ -872,3 +872,66 @@ On tight starts without a table the placement term was .0474 [.0347, .0606]. Thi
 The two audits checked 1,331,200 offline-size decisions and 179,200 credit decisions plus 51,200 cyclic shifts. Together they cost 20.8 CPU seconds and 53 allocated core-seconds with no new physical simulation, GPU or paid API. Earlier measurements, candidate generation and model costs are additional. These repeated analyses reuse development devices and cannot count as independent replications.
 
 [Table size](../tables/x24_offline_size.csv) · [Subset sensitivity](../tables/x24_offline_sequences.csv) · [Credit controls](../tables/x24_credit.csv) · [Accounting identity](../tables/x24_credit_parts.csv)
+
+## Independent test on 128 devices and 128 layouts
+
+**What did the record have to match?** On nearly repeated starts, the robot benefited both from recognizing the layout and from using a history produced by the same physical device. It could use a different session on that device and layout almost as well as its own. On ordinary independent starts the value of updating the record was within the prespecified equivalence range.
+
+![Comparison of updates and independent donors](../figures/x24_fixture.png)
+
+The assessment ran after verification of the public design lock in commit `f690547`. All 64 independent blocks were included. Each crossed two physical devices and two layouts of starting configurations, with two independent sessions per crossing. Each session paid for one 100-action calibration followed by 50 jobs of 100 actions. Each job counts its actual work. The 512 sessions are correlated. All eight comparisons below resample whole blocks, with 40,000 draws and two-sided 99.375% intervals. One point is .01 of available actions. The positive decision required a point estimate of at least one point and a lower bound above zero. Equivalence required the entire interval inside ±1 point.
+
+| Updating versus keeping the first calibration and original rule | Fixed work | Updated work | Difference in points [adjusted interval] | Devices worse |
+|---|---:|---:|---:|---:|
+| Independent starts | .54477 | .54461 | −.017 [−.042, .007] | 40/128 |
+| Broad, .08 rad | .53213 | .54174 | +.961 [.511, 1.477] | 42/128 |
+| Intermediate, .035 rad | .53116 | .55161 | +2.045 [1.425, 2.704] | 21/128 |
+| Tight, .01 rad | .52949 | .56209 | +3.260 [2.402, 4.189] | 15/128 |
+
+The broad result fell short of the minimum effect despite excluding zero. The tight gain exceeded the ordinary gain by 3.277 points [2.420, 4.205]. The intervention altered 27.0% of follow-on action sequences at tight recurrence and 0.41% at ordinary starts. Independent starts still benefited from the first calibration together with the initial table, +4.48 points over the original motor [4.22, 4.75], pointwise. Comparing the complete program with the original motor would confound this initial advantage with later learning.
+
+### The same device in a different setting
+
+All donated records came from another session at the same point in its own history. Only prior outcome records changed. The recipient kept its own initial calibration. The two device and layout tests therefore compare independent donors in both arms. We measured the effect of reading that record at each job. The donor never learned from the recipient's outcomes.
+
+| Source of record at tight recurrence | Work | Misses per 51 |
+|---|---:|---:|
+| Recipient's own history | .56209 | 5.03 |
+| Independent history, same device and layout | .55957 | 5.16 |
+| Same device, different layout | .52956 | 7.22 |
+| Different device, same layout | .54813 | 5.97 |
+| Different device and layout | .52967 | 7.21 |
+| Erase local outcomes every five jobs | .53815 | 6.63 |
+| No outcome records | .52949 | 7.23 |
+| Original motor at every start | .49547 | 7.93 |
+
+Matching layout on the same device gained 3.001 points [2.160, 3.908]. Matching device on the same layout gained 1.143 points [.671, 1.683]. The latter passed the locked decision, but the interval includes gains smaller than one point and 40 of 128 devices lost work in this comparison. The two contrasts are conditional on different matches. They cannot be added. Using one's own history instead of a matched independent record gained .252 points [.055, .459], positive and inside the practical equivalence band.
+
+**Time and failure costs.** The first job after calibration produced identical results with and without updates. At tight recurrence the gap rose to 1.21 points in jobs 2 through 5 and 4.29 in jobs 41 through 50. A separate descriptive return schedule introduced new settings at job 21. The gain fell to .55 points over jobs 21 through 25 and reached 3.61 in the first five jobs back. This is consistent with reuse of local records. It does not isolate retrieval from a different distribution of task difficulty. The tight rule prevented 2.20 missed jobs per 51 [1.72, 2.71] relative to freezing. Relative to clearing every five it gained 2.39 points [1.95, 2.86]. These latter intervals are pointwise.
+
+**Audit and limits.** All first calibrations produced a record. We checked 512,000 donor links, reconstructed all 320,000 primary bootstrap effects from action-level event traces and counted 1,044,480 logical jobs. Reusing identical histories, initial jobs and execution prefixes reduced this to 900,608 physical simulations, or 90,060,800 commands. Evaluation and checks consumed 4,083.7 CPU seconds and 5,232 reserved core-seconds. No GPU or paid API was used. At tight starts the live program averaged 3.28 microseconds per action and 11.39 microseconds per update. The largest measured payload was 344 bytes there and 664 across all laws.
+
+This is one researcher-designed outcome rule on one selected, independently discovered motor. The thresholded velocity observation reveals the work objective. The repeatability stress tests have no measured industrial frequency. A device match shares both joint offsets and actuation strength. It could help through the value of observing past launches without improving the robot's estimate of either parameter. The next question is which physical change matters after conditioning on layout. Earlier transfer decisions remain closed.
+
+[Eight locked tests](../tables/x24_fixture_tests.csv) · [All methods](../tables/x24_fixture.csv) · [Time windows](../tables/x24_fixture_time.csv) · [Secondary differences](../tables/x24_fixture_effects.csv)
+
+## One measurement per job type or repeated refinement?
+
+A local learning rule can face a stronger competitor that remembers one observation *for each relevant choice*. We changed how much each record can remember and kept the original way of recognizing a start. Each branch saw only its own chosen launches. The development comparison reuses the same 64 devices, 32 pairs, two initial tables and four recurrence laws as above. It does not enter the independent assessment.
+
+| History, tight recurrence with full table | Work | Misses per 51 | Full minus this arm [95%] |
+|---|---:|---:|---:|
+| No outcomes | .5319 | 7.53 | .0285 [.0171, .0417] |
+| First outcome per context | .5520 | 6.05 | .0084 [.0027, .0147] |
+| Last outcome per context | .5441 | 6.77 | .0162 [.0107, .0227] |
+| First outcome per choice in each context | .5552 | 5.91 | .0052 [.0002, .0106] |
+| Last outcome per choice in each context | .5541 | 6.05 | .0062 [.0022, .0104] |
+| Half weight on older outcomes at each visit | .5539 | 5.92 | .0065 [.0026, .0107] |
+| One context only, accumulated outcomes | .5359 | 7.22 | .0244 [.0152, .0345] |
+| Accumulate within up to eight contexts | .5603 | 5.42 | Reference |
+
+Against first credit per choice, cumulative memory changed 11.8% of action sequences and lost work on 24 of 64 histories. About 30.8% of visits had records of two or more different choices in the full rule. The first two visits to each remembered context contributed zero difference by construction. Visits six through ten accounted for .0031 of the .0052 incremental work. Without a table, accumulation gained .0067 [.0010, .0128] over first credit per choice. On independent starts with the full table, keeping first credit alone in each context reproduced every cumulative decision.
+
+**Decision.** We required at least a one-point advantage and a positive lower bound against both first-credit controls. The screen failed. Retaining several contexts appears more important here than repeatedly refining the same value. This result cannot establish equivalence, and eviction of the only context can itself explain the poor one-context result.
+
+Pointwise intervals use 20,000 whole-pair bootstrap draws. A separate event-list implementation verified all 230,400 decisions and 600 aggregate checks. The analysis used 3.5 CPU seconds and 7 reserved core-seconds with no new simulator commands, paid API or GPU. A useful next test would give a fresh solver a recurring task without providing this decision structure. [All nine controls](../tables/x24_record_depth.csv) · [Visit order](../tables/x24_record_visits.csv)

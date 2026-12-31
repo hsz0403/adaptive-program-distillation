@@ -148,6 +148,10 @@ The pilot qualified the fixed executable and independent statistical reconstruct
 
 After the crossed design was publicly verified, independent sampling began. Separately, the development analysis varied the offline table and the information credited after each job. Restricted permutations gave much smaller effects than unrestricted permutations. [Details](reports/continual_adaptation.md)
 
+### December 31 · Independent assessment of repeated starts
+
+All 64 blocks passed the execution and independent statistical checks. We released the eight adjusted comparisons and all controls. An independent device match added 1.14 points with the layout held fixed. The separate development test of cumulative evidence failed its promotion rule. [Results](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

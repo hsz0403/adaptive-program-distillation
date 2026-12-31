@@ -213,3 +213,9 @@ The crossed evaluation makes a setup match independent of a device match. With a
 ## What should be held constant in a memory control?
 
 Preserving the overall number of each decision left an apparent 5.84-point benefit on independent starts where later updating was worth about zero. Preserving counts within the initial recommendation nearly removed it. A fair control needs to preserve usable offline information as well as action counts. Repeated starts still showed a positive residual. Can a solver independently discover a way to exploit this recurrence, and would it work on genuinely different configurations? [Control analysis](continual_adaptation.md)
+
+## Which feature is shared by two useful histories?
+
+An independent history on the same layout and device performed within the one-point equivalence band of the recipient's own. Layout match helped by 3.00 points, and device match on a fixed layout helped by 1.14 points. Both refer to tight recurrence. The second result allows effects below one point. Two plausible explanations are different physical responses to an identical launch and different residual errors in mapping a measured initial pose to a useful record. Varying actuation strength independently of encoder offset on fresh data can distinguish parts of these accounts.
+
+A separate development screen found +.52 points for full accumulation over one observation per choice in each context. The minimum required was one point. Should a future autonomous search aim first to discover which observations to keep separately, or to refine each estimate? Repeated starts and a directly recoverable task score are important assumptions. [Results and limitations](continual_adaptation.md)

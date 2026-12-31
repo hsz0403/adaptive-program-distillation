@@ -136,6 +136,10 @@ The continuing rule has an offline table of physical development outcomes and a 
 
 On independent starts an unrestricted permutation appeared to place the updating program 5.84 points ahead. After preserving its original recommendation, the gap shrank to 0.023 points. Removing the initial table also inflated measured learning on repeated starts while reducing total work. [Attribution](reports/continual_adaptation.md)
 
+### Which information carries between starts?
+
+Holding the robot's first calibration fixed, an independent history from the same device and layout came within about a quarter point of the robot's own history. Layout and device each mattered. A separate development test found less than one point of further benefit from repeated refinement over recording the first result of each local choice. [Evidence](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

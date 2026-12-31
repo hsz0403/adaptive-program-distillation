@@ -2,9 +2,9 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
-**Current decision at 12:55 UTC.** The verified, locked donor assessment is running on 128 new devices and 128 layouts. On separate development data, removing offline knowledge made the apparent improvement larger while reducing total work. [Credit controls](reports/continual_adaptation.md) · [Offline size](figures/x24_offline.png)
+**New evidence at 13:02 UTC.** On 128 unseen devices and 128 layouts, updating after calibration gained 3.26 points on tightly recurring starts and essentially zero on independent starts. With layout held fixed, a history from the same physical device added 1.14 points. With device held fixed, a matching layout added 3.00 points. [Eight adjusted comparisons](reports/continual_adaptation.md) · [Figure](figures/x24_fixture.png)
 
-**Strongest new evidence.** A selected fixed feedback motor won all twelve prospective deployment comparisons, yet the result depended on one discovery. Adding a researcher-designed history rule to that motor helped on tightly repeated starts in development and added almost nothing on independent starts. [Selection](reports/economic_analysis.md) · [Learning curves](figures/x24_recurrence.png)
+**Scope of the result.** Researchers added this learning rule to one independently discovered feedback motor. The robot could measure the objective from its velocity sensor. The benefit of averaging more observations per local choice fell below our development threshold. [Choice of motor](reports/economic_analysis.md) · [Role of offline information](figures/x24_offline.png)
 
 **Active work.** Three extended discovery sessions are running. Three Spin and two tongs panels have completed under mask. The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC on December 31. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Unresolved questions](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 

@@ -138,6 +138,10 @@ The pilot and its verification consumed 161.0 CPU seconds and 177 allocated core
 
 The development replays and independent checks used 20.8 CPU seconds and 53 core-seconds with no new simulator commands or paid API. A minimal reproduction of the full table would require 313,600 commands in addition to discovery. [Assumptions](reports/economic_analysis.md)
 
+### Crossed execution and record depth
+
+The locked comparison ran 900,608 paid or counterfactual simulated jobs of 100 actions each after deduplication. Evaluation plus checks cost 4,083.7 CPU seconds and 5,232 allocated core-seconds. A separate history-depth analysis cost 3.5 CPU seconds and seven allocated core-seconds. No GPU or paid API. [Deployment latency and memory](reports/continual_adaptation.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

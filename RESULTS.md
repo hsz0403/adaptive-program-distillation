@@ -138,6 +138,10 @@ The observation-only program matched all 3,696 original motor controls in the pi
 
 On tightly repeated development starts the same live rule reached .5414 without an initial table and .5603 with it. Holding the full initial rule gave .5319. On independent starts the full fixed and live rules both reached .5339. [Experimental controls](reports/continual_adaptation.md) · [Curves](figures/x24_offline.png)
 
+### Matching the starting layout and the physical device
+
+The locked comparison on 128 devices and 128 layouts found +3.26 points [2.40, 4.19] from continued updates at tight recurrence, versus −.017 [−.042, .007] on independent starts. On tight starts, matching the device with layout fixed gained 1.14 points [.67, 1.68]. The conditional layout match gained 3.00 [2.16, 3.91]. [Eight tests](tables/x24_fixture_tests.csv) · [Interpretation](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
