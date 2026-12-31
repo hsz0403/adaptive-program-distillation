@@ -315,3 +315,7 @@ A very small excess over a public action limit turned two otherwise viable Spin 
 ## Spin budget interpretation
 
 An hour-long standalone program scored .9803 on average after support and .9746 on reset. All five paths crossed .80 by the 15-minute checkpoint. Most of the discovery gain persisted on reset. The numerical alternative failed dramatically on two inherited-motor paths, for different reasons. The top priority for interpreting this [comparison](hl_scaling.md) is to vary command and time ceilings independently and examine safeguards against regression. A model-level scaling law is unsupported.
+
+## Robustness or learning?
+
+Six of eight hour-budget controllers could start without a record on at least 254 of 256 trials in a deliberately severe early interruption. Two were highly vulnerable, with just 8 and 40 successes, and had perfect performance after healthy support. Those two dominate the pooled contrast. Device-pair intervals exclude zero for all three primary comparisons. Incorporating discovery variability includes zero. Compare a fixed pause, a monitor for repeated readings and pilot-only selection of a cold policy on new devices. A saved calibration may insure against a failure of current feedback. Evidence for a second update requires a separate comparison with a frozen first calibration. [Counts and mechanism](modular_adaptation.md)

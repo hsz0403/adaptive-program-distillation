@@ -343,3 +343,7 @@ On earlier pilot cells the first independent check failed because a nine-signifi
 ## Marginal Spin work after long discovery
 
 At the hour checkpoint the average correct-record advantage over reset was 5.69 useful actions per 1,000 standalone and 2.89 with the inherited motor. If a 500-action calibration prevents other work at reset productivity, loses its entire output and remains valid indefinitely, dividing the lost output by these point estimates requires about 86 or 168 subsequent full jobs to repay it. These illustrative ratios omit uncertainty, discovery costs and outages. Free retention of a productive first job changes the accounting. A peer record had a much larger downside. See the [measured contrasts](hl_scaling.md).
+
+## Calibration insurance depends on what failed
+
+Across eight long-search tongs controllers, a healthy support bought 466 additional successful jobs in 2,048 early-interruption starts. It bought only two in 2,048 intact starts. If the support itself suffered the same early interruption, its net gain on interrupted jobs was zero. Healthy calibration took 350 commands per device and policy and completed 981 of 1,024 supports. A support can produce useful work. Equating every support with a full lost job is a separate assumption. These counts do not measure fault prevalence. We will vary the hypothetical chance of a wrong record separately from the chance of losing startup packets. [Sensor study](modular_adaptation.md)

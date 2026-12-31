@@ -202,6 +202,8 @@ Diagnosing two interrupted numerical searches used 42.0 CPU seconds and 73 reser
 
 Spin scaling evaluation and linked audits used 4,277.4 CPU seconds, 5,150 reserved core seconds and 123,869,000 physical commands. Includes one checker failure. Already counted where applicable in cumulative snapshots. No GPU or paid API. Model costs unknown.
 
+Tongs outage study including its independent checks used 55,177.9 CPU seconds and 58,129 reserved core seconds. Main execution used 17,193,641 commands plus 263,138 verification commands. Inference cost is unknown. No GPU or additional paid service. Avoid double counting in cumulative snapshots.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

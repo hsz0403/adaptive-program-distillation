@@ -166,6 +166,8 @@ Test an output safeguard with and without continued numerical search using only 
 
 Use the short versus hour Spin discrepancy to motivate the prespecified time and command comparison. Diagnose the numerical collapse on development cases. Keep the interrupted-branch study separate.
 
+Test a uniform startup delay, repeat detection and pilot-selected cold programs on new settings before crediting an operational advantage to stored calibration. Preserve all eight hour-budget discoveries. Investigate why a valid numerical update severely degraded control.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -2,11 +2,13 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**A good calibration rescued two tongs programs during a sensor outage.** Across eight controllers, early interruption made a saved record worth 22.75 percentage points over reset. Two programs supplied 464 of 466 net rescues. When the support had the same fault, the advantage vanished. [Study](reports/modular_adaptation.md) · [Figure](figures/x24_outage.png)
+
 **Longer discovery mainly improved Spin control.** On five independent paths and 640 unseen devices, standalone programs rose from .116 at one minute to .962 at fifteen and .980 at sixty. Reset scored .975 at sixty. Substituting a peer record cost .799 relative to the correct record. [Discovery curves](figures/x24_scale_a_curves.png) · [Evidence and limits](reports/hl_scaling.md)
 
 **The longer sessions produced late revisions.** The median final file first appeared at 54.4 minutes on Spin and 43.9 minutes on tongs. The last quarter included new controller files in 10 of 10 Spin and 5 of 10 tongs attempts. [Twenty timelines](figures/x24_occupancy.png) · [Audit and caveats](reports/hl_scaling.md)
 
-**Current work.** The tongs scaling cohort is incomplete. Hour-budget fixed controllers and the [matched change test](reports/continual_adaptation.md) are in progress. The next release examines the [sensor comparison](reports/modular_adaptation.md) on 128 independent devices. The twelve-hour review is due at 16:58 UTC. The manuscript target remains January 8. [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**Current work.** The tongs discovery curves and the [change test](reports/continual_adaptation.md) are still blinded. The remaining hour-budget Spin searches support a planned comparison with fixed controllers. Next we will compare the risk of a stale record with the cost of waiting for a fresh measurement. The interim review is due at 16:58 UTC. The manuscript target remains January 8. [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
 **An obsolete calibration caused 105 additional failures in 120 tongs starts.** After an unannounced change, all five modules retained the initial record. All five standalone programs revised it. Both groups achieved 120/120 after reset. The 12 development histories deliberately violated the stationary discovery contract. [Results and physical failures](reports/continual_adaptation.md) · [Figure](figures/x24_remount.png)
 

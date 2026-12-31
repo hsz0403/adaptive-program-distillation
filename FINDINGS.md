@@ -190,6 +190,8 @@ In two Spin continuations, limiting an illegal command at execution recovered mu
 
 On 640 held-out Spin devices, the benefit over reset at one hour was .0057 standalone and .0029 with A4. A foreign record cost .799 and .764 versus a correct record. [Paired estimates](reports/hl_scaling.md)
 
+A startup interruption materially changed calibration value for two of eight frozen tongs programs. Interrupted support eliminated their aggregate gain. Six programs already exceeded 99% under reset in this stress test. [Mechanism](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

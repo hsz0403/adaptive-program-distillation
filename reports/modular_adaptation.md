@@ -1,5 +1,41 @@
 # Separating a motor skill from the ability to calibrate it
 
+## When a saved calibration prevents a startup failure
+
+![Tongs success differences and paired uncertainty by sensor timing](../figures/x24_outage.png)
+
+**Question and design.** Can a correct prior record replace sensor information that gets lost as work begins? After conflicting pilot results, X103 locked 128 new tongs devices in 64 exchange pairs, two fresh starts per device and eight hour-budget programs excluded from the pilots. Four were standalone, four inherited frozen D4. Each had one 350-command healthy support. Each hidden finger command offset was constant and uniform within ±.15 radians. Score official completion by 1,000 commands with read-only memory. Each program contributes 256 jobs per cell. The 2,048 paired jobs within a schedule share devices and four discovery indices.
+
+At 50 Hz, the first finger sample was repeated for the next twelve readings, a maximum age of 240 ms. The matched later interruption began after reading 13. A separate schedule always delivered the finger measurements two samples late. Flange observations remained current throughout. No status flag, outcome or simulator information reached the programs. The deliberate interruptions are diagnostic stress conditions. Their field prevalence is unknown.
+
+| Sensor schedule | Correct record | Reset | Peer record | Correct minus reset in points |
+|---|---:|---:|---:|---:|
+| Intact | 2,046 | 2,044 | 1,284 | +0.10 |
+| Early hold | 2,046 | 1,580 | 1,034 | +22.75 |
+| Later hold | 2,043 | 1,937 | 1,174 | +5.18 |
+| Two-sample lag | 1,782 | 1,506 | 966 | +13.48 |
+
+**All three fixed-cohort tests passed the five-point criterion.** After 50,000 paired bootstrap draws of intact exchange pairs, Bonferroni 98.33% intervals put the early retention advantage at +22.75 points [21.68, 23.73], the extra advantage over intact sensing at +22.66 [21.58, 23.63] and the extra advantage over later interruption at +17.58 [15.38, 19.63]. Early retention rescued 467 jobs and cost one. One alternative explanation is benefits from any record. Peer success actually fell 26.66 points relative to reset, almost entirely in modules.
+
+**Two programs explain 464 of the 466 net rescues.** This limits generalization. Crossing discovery indices and device pairs gave intervals of [0, 47.27], [0, 47.27] and [−0.44, 39.57] points for the same three effects. The corresponding two-sided sign probabilities were .25, .50 and .375. With four discovery indices the minimum possible probability was .125. Several programs did just as well starting cold.
+
+| Independent index | Standalone retain / reset | With D4 retain / reset |
+|---|---:|---:|
+| 82 | 255 / 254 | 256 / 255 |
+| 83 | 256 / 8 | 255 / 255 |
+| 84 | 256 / 256 | 256 / 40 |
+| 85 | 256 / 256 | 256 / 256 |
+
+**Mechanism and falsification.** When the support also suffered the early interruption, the mean advantage over reset was exactly zero with a pointwise 95% interval of [−0.24, +0.24] points. Three rescues and three losses remained. Healthy support itself succeeded in 981 of 1,024 jobs, compared with 750 with the interruption. A good record can replace missing current information in some controllers. This design cannot establish updating beyond the first support.
+
+The first discordance in the prespecified trace order involved standalone 83. At the first command, wrist targets matched and finger commands differed. By action 50, wrist positions differed by 56 mm. The retained run reached its third pinch at 251, lifted at 269 and completed at 298. Reset achieved none of those milestones in 1,000 commands. On all 256 cold early starts for this program, only 30 reached a first pinch and eight reached the third. For module 84, 253 lifted but only 40 reached the third pinch. Each reached all three pinches on all 256 starts with clean support. Counting lifts alone would miss the latter failure mode.
+
+**Competing controls.** Under early hold, unmodified D4 achieved 31/256, classical calibration 200/256 and informed correction 204/256. The five earlier five-minute fixed programs achieved 341/1,280 in total. They have much smaller discovery budgets. Six hour-budget adaptive programs already scored at least 254/256 after a reset. A development-selected robust alternative may avoid the interruption loss without paying for calibration. No deployment recommendation or transfer gate follows.
+
+**Checks and resources.** A separate reconstruction checked 34,816 readouts. Independent reexecution checked 96 supports and 408 readouts. No invalid actions were recorded. The main allocation ran 35,744 physical episodes and 17,193,641 commands with 1,280 exact reuses. The main run and checks used 55,177.9 CPU seconds and 58,129 reserved core seconds. Each adaptive record used eight numerical bytes. No GPU or paid API. Model costs and inherited motor costs remain separate. The next analysis prices a mistaken record against the probability of losing early feedback. Before deployment, how should sensor faults be weighted and how often can the identity of a saved record be verified?
+
+[Program counts and milestones](../tables/x24_outage_cells.csv) · [Paired intervals](../tables/x24_outage_effects.csv) · [Discovery dispersion](../tables/x24_outage_index.csv) · [Support cost](../tables/x24_outage_support.csv)
+
 ## Where did tongs controllers fail?
 
 The motor may dominate the score of an adaptive program. We predicted that failures in the earlier from-scratch controllers would occur before the final lift. X02 is an exploratory diagnosis on 12 new starts per condition. D4 is the historical motor. We compared it with the same motor deprived of two thumb readings during approach, with common finger command errors sampled uniformly within ±0.15 radians and with the corresponding bounded, parameter-aware correction. We also reran the five historical adaptive policies at reset and their five fixed counterparts on nominal physics. No new policy was selected on these starts.

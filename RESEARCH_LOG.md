@@ -202,6 +202,8 @@ December 31, 15:50 UTC. Confirmed two development interruptions by directly repr
 
 **December 31, 15:58 UTC.** Opened five independently checked Spin scaling panels. All five standalone paths reached .80 by the 15-minute checkpoint. Preserved both interrupted numerical branches and a severe legal regression. Released 13 aggregate tables and [discovery curves](figures/x24_scale_a_curves.png).
 
+**December 31, 16:00 UTC.** Completed independent scoring and fixed-order failure replay for the 128-device tongs outage study. Preserved a positive fixed-cohort result, dependence on two controllers and the null when both support and readout lost early packets. [Study](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
