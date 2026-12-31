@@ -80,6 +80,8 @@ The independent 256-triple study and checks used 1,336 CPU seconds and 1,876 all
 
 The Spin recovery sweep and pilot used 192 CPU seconds and 343 allocated core-seconds. The tongs calibration integration pilot and both checks used 1,477 CPU seconds and 2,461 allocated core-seconds. The history replication harness used 33 CPU seconds and 58 allocated core-seconds, including a failed statistics invocation. No GPU use or new paid API calls. Inference costs remain unknown.
 
+The tongs friction pilot, 48-block development study and checks took 3,634 CPU seconds and 3,903 allocated core-seconds. At 10:09 UTC the active-goal counter showed 10,067,509 combined tokens. Agent attribution and prices are unavailable. The additional cash budget remains unused. [Calibration throughput](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

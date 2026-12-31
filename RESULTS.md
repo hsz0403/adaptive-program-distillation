@@ -80,6 +80,8 @@ Both preselected Spin cases passed four prospective return tests each. Over a sh
 
 A one-constant intervention on two programs reduced long failure streaks at some earlier timings. The latest timings maximized average work in both. Both selected versions missed more jobs than resetting during sustained changes. [Paired results](reports/continual_adaptation.md) · [Table](tables/x24_repair_effects.csv)
 
+Contact measurements raised development success by 7.44 points [2.08, 13.69] over a global choice under equal weight on seven friction levels. The sign reversed outside the lowest level. [Study](reports/modular_adaptation.md) · [Paired estimates](tables/x24_contact_effects.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

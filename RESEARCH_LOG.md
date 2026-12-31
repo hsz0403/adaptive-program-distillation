@@ -82,6 +82,8 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 **December 31, 10:00 UTC.** Finished the 48-block recovery timing intervention and eight-device calibration pilot. Froze all fifteen tongs conditions and statistical tests before sampling. Development parity for a new history replication passed after correcting an analysis dispatch error. No independent outcome was opened for that replication.
 
+**December 31, 10:12 UTC.** Reconstructed all 1,344 development choices on the friction grid. The advantage was concentrated at the lowest level. The separate 256-device motion study remains sealed. Deadline-specific discovery has started under the previously assigned order.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

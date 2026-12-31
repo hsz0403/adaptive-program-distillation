@@ -78,6 +78,8 @@ A large familiarity advantage can coexist with a net cost across two jobs. On tw
 
 Earlier recovery was an incomplete remedy. In a sustained change, an earlier trigger brought two five-miss streak rates down to 6.25%. Both timing choices lost work across the three development schedules. [All timing choices](tables/x24_repair_grid.csv)
 
+The observation-based grasp choice produced 25 more completions in 336 development starts. It gained 28 at the minimum friction alone and lost three on the remaining 288 starts. A fixed motor can dominate over much of the tested range while losing on average. [Figure](figures/x24_contact.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

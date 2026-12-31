@@ -439,3 +439,31 @@ On an eight-device integration pilot, each of the plain and globally tuned motio
 We will use 50,000 sign-stratified whole-pair bootstrap draws and three Bonferroni-adjusted two-sided 98.333% intervals. Both motion improvements must have lower limits above .02 to pass individually. For negligible saved benefit, require the bootstrap and paired stratified t intervals inside ±.02 and at least five pairs with nonzero net differences. Report both directions of outcome changes and exact bounds on any within-pair discordance separately. Discovery effort was unequal. These statements condition on fixed programs and the stationary offset law.
 
 The SHA-256 commitments before independent sampling are **fc8696deb426576c** for the controller manifests and **7e43ade407b9c777** for the protocol, evaluator and analysis, shown as prefixes. No interim selection. A low discordance count can prevent an equivalence conclusion even with identical observed rates.
+
+## Can a previous grasp tell us which controller to run?
+
+**Motivation.** A current joint measurement can reveal a command offset before touching a tool. Contact friction may remain hidden until after the move has begun. We tested whether a preceding grasp could guide the next one. This is a researcher-designed choice among four frozen historical controllers. It uses a single earlier experience. No coding agent discovered this selector.
+
+**Design.** We varied sliding friction on the interacting hand and tool surfaces at seven multipliers from 0.40 to 1.60, with equal weight. These include stress settings, with unknown frequency on real hardware. After a four-block pilot, each of 48 new blocks shared one calibration start and a different production start across all seven levels. Every motor ran on every production start. The native criterion requires three pinch cycles and a sustained lift. All five arms, including the support, received valid actions and made contact. A separate check verified the recorded extremes of 2,173,365 sampled active contact coefficients.
+
+We held out whole blocks in four folds of twelve. The global choice and a privileged choice for each friction level used only the other 36 blocks. The sensor-based selector used 128 finger-angle readings from a 350-action D4 trial to compare performance on similar development examples. Training used the production outcomes of other blocks. Deployment got no task outcome, object state or coefficient. The early control had the same number of readings before contact, which were identical within every block across friction levels. The exchanged control averaged the choices made after each other friction level on the same support pose. Choosing an arm on a new start is evaluated by looking up that independently executed arm on that exact start. This measures a decision rule offline. It does not demonstrate a running closed-loop selector.
+
+![Tongs success by contact friction](../figures/x24_contact.png)
+
+| Choice on the next start | Success | Pointwise 95% interval | Mean commands |
+|---|---:|---:|---:|
+| One fixed motor, always D4 across folds | 72.9% | 66.4–76.8% | 436.3 |
+| Friction supplied to selector | 85.1% | 78.0–89.6% | 359.3 |
+| Early sensor readings | 72.9% | 66.4–76.8% | 436.3 |
+| Readings during manipulation | 80.4% | 72.9–86.3% | 396.0 |
+| Readings from a different friction level | 67.9% | 61.7–71.7% | 492.5 |
+
+The sensor choice gained 7.44 percentage points [2.08, 13.69] over global and 12.50 [9.42, 16.32] over exchange. It hurt the mean versus global in 5 of 48 blocks. Supplying the actual level gained 12.20 points [5.65, 17.86] over global. Intervals refit the decisions for 5,000 whole-block bootstrap draws within folds. The seven levels are repeated measurements. These are exploratory comparisons, conditional on four motors and the specified grid.
+
+**A single level drove the benefit.** At 0.40 the fixed controller completed 0 of 48, the informed choice 29 and the observation-based choice 28. D4 reached the third pinch on only one start and the lifting height on one. D1 reached them on 32 and 44 respectively. At nominal friction D4 succeeded on 45 of 48 and D1 on 29. Across the grid the observation-based choice raised the count from 245 to 270 of 336. Restricting the same choices to the other six levels gives three fewer completions out of 288. This last sensitivity check is post hoc and does not refit the selector. The zero observed D4 rate also makes a percentile interval at that level degenerate. It does not establish impossibility.
+
+**Cost and next test.** The pilot and study used 988,029 simulation commands plus 51,598 verification commands, 3,634 CPU seconds and 3,903 allocated core-seconds. No GPU or new paid API. The independent calculation reproduced 1,344 choices and all 48 paired effects. A continuous distribution with the same endpoints places less probability near the lower edge than this grid. We will test that change without tuning to new outcomes. Does this contact regime justify paying for a measurement when starts are scarce?
+
+[Motor outcomes](../tables/x24_contact_controllers.csv) · [All choices](../tables/x24_contact_selection.csv) · [Paired effects](../tables/x24_contact_effects.csv) · [Setup scenarios](economic_analysis.md)
+
+The level numbers in the tables correspond in order to 0.40, 0.55, 0.70, 0.85, 1.00, 1.20 and 1.60. The retrospective best outcome on the actual scored start is unavailable to any controller.

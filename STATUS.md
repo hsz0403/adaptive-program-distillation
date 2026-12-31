@@ -2,7 +2,11 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
-**Latest development result.** Earlier recovery reduced streaks of misses on Spin but lost total work across three schedules. Both programs selected the latest timing. [Evidence](reports/continual_adaptation.md) · [Figure](figures/x24_trigger.png) · [Independent tongs test commitment](reports/modular_adaptation.md)
+**New contact experiment.** Measuring the earlier grasp raised out-of-fold success from 72.9% to 80.4% on a seven-level friction grid. At the lowest friction the measurement gained 28 completions. Elsewhere it lost three in aggregate. [Findings](reports/modular_adaptation.md) · [Setup costs](reports/economic_analysis.md) · [New literature](reports/literature_review.md)
+
+![Grasp outcomes by friction](figures/x24_contact.png)
+
+**Recovery timing.** Earlier recovery reduced streaks of misses on Spin but lost total work across three schedules. Both programs selected the latest timing. [Evidence](reports/continual_adaptation.md) · [Figure](figures/x24_trigger.png) · [Independent tongs test commitment](reports/modular_adaptation.md)
 
 **Independent result on 256 triples.** Two selected programs earned much more on familiar returns. They lost even more during the intervening job. Resetting on both short jobs gained 4.61 and 5.05 points. All eight prospective tests passed. [Result and limits](reports/continual_adaptation.md) · [Intervals](tables/x24_history_tests.csv)
 
@@ -16,7 +20,7 @@
 
 ![History and intervening costs](figures/x24_history.png)
 
-**Running and masked.** Three more hour-budget searches are active. The first tongs and Spin scaling panels completed all 832 and 1,664 blocks respectively. Scores remain masked until all five panels for each task finish. A separate tongs experiment has fixed its globally tuned baseline. An independent [deadline comparison](reports/startup_memory.md) will use 60 fresh coding sessions across ten development blocks.
+**Running and masked.** Nine hour-budget searches have closed. The first randomized deadline block is underway. The first tongs and Spin scaling panels completed all 832 and 1,664 blocks respectively. Scores remain masked until all five panels for each task finish. A separate tongs experiment has fixed its globally tuned baseline. An independent [deadline comparison](reports/startup_memory.md) will use 60 fresh coding sessions across ten development blocks.
 
 ### Evidence by research question
 
@@ -27,7 +31,7 @@
 | [Does updating beat one calibration?](reports/continual_adaptation.md) | On 128 devices running 50 long jobs, retained programs gained 5.97 and 4.27 points over a frozen first record. | Gains against reset and robust fixed controls were uncertain. |
 | [Does startup dominate?](reports/startup_memory.md) | On 256 fresh Spin devices, 84.3% of the gain came in the first 100 actions. With repeated short jobs, retention beat reset by 5.03 and 2.86 points. | The short jobs were outside the original contract. Missed jobs rose on average, and clearing every five remained competitive. |
 | [What limits tongs performance?](reports/modular_adaptation.md) | Changing only wrist motion raised success from 101 to 119 of 128 positive-shift starts. | The trajectory came from another simulation of the same start. [Crossed controls](figures/x24_wrist.png) |
-| [What did longer discovery buy?](reports/hl_scaling.md) | Six hour-budget paths had eligible submissions at all five cutoffs. The final selections were archived at 43.1–54.7 minutes. | The held-out comparison to numerical continuation remains masked. |
+| [What did longer discovery buy?](reports/hl_scaling.md) | Nine hour-budget paths had eligible submissions at all five cutoffs. The final selections were archived at 41.6–55.4 minutes. | The held-out comparison to numerical continuation remains masked. |
 
 **Limitations and corrections.** The initial fixed Spin archive exceeded its interaction ceiling. The eligible earlier archive was used in the later locked comparisons. Some candidate annotations were cumulative. We retain raw sums and report the [meter audit](reports/hl_scaling.md). A successful replay, feedback dependence or a comparison to exchanged memory alone cannot establish persistent learning.
 

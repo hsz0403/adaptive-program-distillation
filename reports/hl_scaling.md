@@ -141,3 +141,9 @@ The second wave added three paths. The Spin module used 23,998,781 commands and 
 ## First paired tongs panel sealed
 
 The first of five independent tongs evaluation panels completed all 832 blocks, combining 26 versions with 32 pairs of devices and two readouts per device. This used 29,951 CPU seconds and 31,176 allocated core-seconds. The instrumented status contains completion and error counts only. Performance will remain masked until all five tongs panels finish and the locked analyses run. Three more one-hour searches are in progress. No simulation time is counted as additional model reasoning.
+
+## Nine extended searches have closed
+
+Five Spin and four tongs hour-budget searches now have an eligible version at each requested deadline. The last three had 18, 29 and 11 archived selections. The two Spin searches used 23,999,820 and 23,999,118 of 24 million commands. The tongs search used 1,199,982 of 1.2 million, closing after 3,038.65 seconds. The numerical continuations have separate meters. Development validation continued after the last chosen change, so the final archived choices across all nine paths were made between 41.6 and 55.4 minutes. Session time does not measure continuous reasoning. The last allocation used 4,517 CPU seconds and 22,710 allocated core-seconds.
+
+Two archived tongs versions triggered the static name filter. Inspection found a local numerical scalar with no callable use. Only the two exact reviewed source hashes received an exception. Negative tests still reject direct and member calls. No controller, request history or statistical rule changed. The held-out performance panels remain masked. [Timing](../tables/x24_search_clock.csv) · [All search archives](../tables/x24_effort.csv) · [Numerical continuations](../tables/x24_numeric.csv)

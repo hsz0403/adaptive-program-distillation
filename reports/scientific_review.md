@@ -133,3 +133,7 @@ In tongs, the arithmetic inverse can demand an infeasible command. With positive
 ## Which failure should an adaptive program avoid?
 
 For both selected Spin cases, changing only the recovery timing could shorten some failure streaks. Maximizing mean work across three development schedules still selected the latest option. The mean implicitly assigns the same value to every rewarded action and no separate cost to blocking a sequence of jobs. An external application would need to justify a penalty before selecting a different operating point. The tongs study similarly specifies its practical margin in completions per 50 starts, with a safeguard against false precision from rare discordance. [Timing result](continual_adaptation.md) · [Tongs commitment](modular_adaptation.md)
+
+## Can a hard friction regime justify persistence?
+
+One prior grasp contained information that could change which of four frozen motors worked well. The evidence is narrow. A supervised engineering selector benefited mainly at the lowest friction level in a seven-level development grid. This is one-shot selection and its apparent effect depends on which levels receive mass. We need an independent continuous draw, a strong fixed alternative for the low range and identical deployment opportunities. The history question also has close motor-learning precedents, which constrain what we can claim from first-return work. [Contact experiment](modular_adaptation.md) · [Motor memory literature](literature_review.md)

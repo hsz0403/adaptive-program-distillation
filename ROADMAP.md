@@ -64,6 +64,8 @@ Test the same history pattern on all new discoveries without ranking. The main q
 
 The next independent tongs test fixes both the global and conditional motion rules. It separately asks whether today's measurement suffices. The next Spin discovery wave will randomize the advertised deployment deadline while holding the search budget fixed. [Calibration commitment](reports/modular_adaptation.md) · [Deadline study](reports/startup_memory.md)
 
+Freeze a contact-based grasp selector using only development examples. Compare it to a fixed choice under continuous friction with separate evidence for the lowest range. Keep the deadline-specific search experiment independent, preserve all failures, and keep both previously closed transfer routes closed.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
