@@ -2,53 +2,28 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
-**Does a familiar setting help?** In a new 24-block Spin experiment, matched histories improved return performance relative to a different history. All ten adaptive programs lost work versus resetting when we counted the intervening job as well. We will test whether an unchanged stale record explains the pattern. [Evidence](reports/continual_adaptation.md) · [Figure](figures/x24_history.png)
+**Question for review.** When a robot returns to familiar physics, did it retrieve a useful record or fail to learn the intervening setting? We locked a [256-triple duration experiment](reports/continual_adaptation.md) on two selected programs before drawing new cases. All 10,560 pilot episodes passed independent replay.
 
-**Tongs mechanism.** On 128 positive-shift starts, changing only vertical motion lifted success from 101 to 119. Restoring only early thumb authority lifted it to 109. We are testing a practical substitute for the simulated replay. [Study](reports/modular_adaptation.md) · [Figure](figures/x24_wrist.png) · [New Spin return experiment](reports/continual_adaptation.md)
+**Latest evidence.** On 24 development triples, familiar histories gained 12.1 and 10.1 points against other histories after a short intervening job. Most of this difference occurred with unchanged records. Counting the intervening job as well, every adaptive discovery lost mean work compared with two resets. [Study](reports/continual_adaptation.md) · [Individual programs](tables/x24_return_burden.csv)
 
-**Tongs failure analysis.** Restoring the thumb before closing gained 9.4 points [1.0, 18.8] under positive shifts. A deployable observation change rescued ten failures but lost eight successes. The next test separates wrist motion from contact mechanics. [Figure](figures/x24_phase.png) · [Paired results](reports/modular_adaptation.md) · [Deadline evaluator verification](reports/startup_memory.md)
+![History and intervening costs](figures/x24_history.png)
 
-**Scaling audit.** Six independent hour-budget searches reached all five submission checkpoints. Their final choices were archived at 43.1–54.7 minutes. The first paired tongs numerical searches are verified. Blind evaluations have begun. [Timing figure](figures/x24_search_time.png) · [What the clocks measure](reports/hl_scaling.md)
+**Running and masked.** Three more hour-budget searches are active. The first tongs scaling panel completed all 832 blocks. Scores remain masked until five panels finish. A tongs experiment is testing a deployable replacement for simulated wrist replay. An independent [deadline comparison](reports/startup_memory.md) will use 60 fresh coding sessions across ten development blocks.
 
-**Tongs follow-up.** With positive bias, restoring thumb authority raised success from 79.7% to 95.3%. Removing only the other finger errors left it at 79.7%. Lift rates stayed high while the third pinch changed. This was a diagnostic simulator intervention. [Figure](figures/x24_thumb.png) · [Paired evidence and limitations](reports/modular_adaptation.md)
+### Evidence by research question
 
-**What changed.** A new 48-device intervention found that larger errors triggered more record changes. The proposed extra persistence of small errors remained uncertain. The [failure analysis](reports/economic_analysis.md) also shows why a deployment recommendation depends on the cost of missed jobs. We locked ten independent blocks of six new [deadline-specific discoveries](reports/startup_memory.md) before launching any of them. [Mismatch figure](figures/x24_radius.png)
+| Question | Strongest completed evidence | Interpretation |
+|---|---|---|
+| [Does the motor matter?](reports/modular_adaptation.md) | On 128 new tongs devices, standalone nominal success was .263 versus .938 with an inherited motor. | The motor strongly constrained the short-budget comparison. |
+| [Does persistence help?](reports/modular_adaptation.md) | Shifted tongs modules achieved .907 with a record, .909 after reset and .198 with a peer's record. | Severe swap harm coexisted with no clear gain over reset. Both source transfer gates closed. |
+| [Does updating beat one calibration?](reports/continual_adaptation.md) | On 128 devices running 50 long jobs, retained programs gained 5.97 and 4.27 points over a frozen first record. | Gains against reset and robust fixed controls were uncertain. |
+| [Does startup dominate?](reports/startup_memory.md) | On 256 fresh Spin devices, 84.3% of the gain came in the first 100 actions. With repeated short jobs, retention beat reset by 5.03 and 2.86 points. | The short jobs were outside the original contract. Missed jobs rose on average, and clearing every five remained competitive. |
+| [What limits tongs performance?](reports/modular_adaptation.md) | Changing only wrist motion raised success from 101 to 119 of 128 positive-shift starts. | The trajectory came from another simulation of the same start. [Crossed controls](figures/x24_wrist.png) |
+| [What did longer discovery buy?](reports/hl_scaling.md) | Six hour-budget paths had eligible submissions at all five cutoffs. The final selections were archived at 43.1–54.7 minutes. | The held-out comparison to numerical continuation remains masked. |
 
-**Short deadlines changed the answer.** Across 50 jobs of 100 actions on 128 new devices, persistent state raised work over reset by 5.03 points from scratch and 2.86 points with a module. Both gains passed adjustment. The programs missed more jobs, and neither beat the robust fixed group with confidence. Clearing every five jobs remained competitive. [Results and intervals](reports/startup_memory.md) · [All controls](tables/x24_short_effects.csv)
+**Limitations and corrections.** The initial fixed Spin archive exceeded its interaction ceiling. The eligible earlier archive was used in the later locked comparisons. Some candidate annotations were cumulative. We retain raw sums and report the [meter audit](reports/hl_scaling.md). A successful replay, feedback dependence or a comparison to exchanged memory alone cannot establish persistent learning.
 
-![Work and missed jobs](figures/x24_deadlines.png)
-
-**Fifty-job study.** Programs maintained more useful records than a first calibration held forever. Resetting at each job remained competitive. Adjusted gains over the first record were 5.97 and 4.27 percentage points for standalone and modular programs. Gains over reset were +.96 and −.15 points, both uncertain. [All controls](reports/continual_adaptation.md) · [Early work](reports/startup_memory.md) · [Costs](reports/economic_analysis.md)
-
-![Continual adaptation against four controls](figures/x24_continual.png)
-
-**Can a controller recover from one bad record?** On 256 new Spin devices the next nine jobs averaged .833 versus .166 for standalone programs developed on changing versus stationary devices. After a one-time clear they averaged .849 and .841. This establishes a difference in recovery. The value of routine updating needs its own controls. [Paired results](reports/continual_adaptation.md) · [Figure](figures/x24_handoff.png) · [Scientific review](reports/scientific_review.md)
-
-**What the tongs study established.** On 128 new devices, modules built on D4 succeeded 90.9% of the time from reset, 90.7% after ten supports and 19.8% with a peer’s record. The adjusted effect of retaining memory was −0.16 [−1.72, +1.17] percentage points. All six stationary source groups across both tasks failed the transfer rule. [Main study](reports/modular_adaptation.md) · [Transfer decision](reports/transfer_followup.md) · [Costs](reports/economic_analysis.md)
-
-![Tongs with and without a device record](figures/x24_stationary_tongs.png)
-
-**Current work.** We are testing whether the deadline specified during discovery changes the result. Additional studies isolate the effect of small record mismatches and tongs joint limits. Hour-budget searches and numerical comparisons continue. [Study index](reports/campaign_24h.md) · [Continual adaptation](reports/continual_adaptation.md) · [Startup](reports/startup_memory.md) · [Scaling](reports/hl_scaling.md)
-
-**Stationary Spin.** On 256 unseen devices, all 15 adaptive programs wrote a record after the first support. None changed it over 34,560 further opportunities. From-scratch programs gained .026 over reset and .715 over exchange. [Paired comparisons](tables/x24_main_a_contrasts.csv)
-
-**When conditions change.** On 128 different devices, six stationary discoveries beat swapped memory by .359 [.315, .401] yet lost .290 [.269, .312] to reset after remount and return. [Independent test](reports/continual_adaptation.md) · [Time course](figures/x24_memory_timing.png)
-
-**New sensor test.** A correction that gained 35.5 and 34.3 percentage points under an abrupt angle shift gained just 0.8 and approximately 0 when speed readings shared the error. Both new drift corrections harmed unchanging devices. [Results and caveats](reports/continual_adaptation.md) · [Figure](figures/x24_sensor_coupling.png)
-
-**Where memory helps.** On stationary devices a separate prospective replication found +16.76 rewarded actions in the first 100 [15.86, 17.66]. Early actions explained 84.3% of the net gain. Restoring the initial movement helped one program. Direction mattered even at matched command magnitude. [Startup replication](reports/startup_memory.md)
-
-**Where motor control fails.** The same tongs program succeeded on 17 of 24 middle-height starts and none at either extreme. The two extremes produced different failures. All 384 earlier precision replays agreed, but small changes in numerical precision flipped outcomes. [Tongs diagnosis](reports/modular_adaptation.md)
-
-
-**Budget correction.** A replay found that one five-minute fixed Spin search exceeded its command limit. Earlier averages containing that program have unequal search budgets. The four main remount contrasts exclude it. On 64 new devices the eligible version was slightly stronger on average. Replay checks now cover all 988 successful requests across both tasks. Both corrections were on Spin. [Reconciliation and limitations](reports/economic_analysis.md) · [Counts](tables/x24_counter_corrections.csv)
-
-**Tongs mechanism.** [Observation interventions](reports/modular_adaptation.md) show that early readings let one program replace its prior calibration. At a sustained 40 ms packet delay this program succeeded on 7 of 16 starts both with and without memory. The startup hold yielded a larger difference with substantial uncertainty.
-
-**For review.** Does a memory method need to beat both per-episode reset and a strong fixed feedback controller to justify deployment? How representative is a sudden remount? [Scientific review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
-
-
-**Gain sensitivity.** A memory-based motor selector helped when devices could be exactly nominal. With continuously varying gain it lost to a single fixed motor. In a separate 32-device check, a gain shift of ten parts per million reduced the number of devices with an estimate after 50 actions from 32 to zero for one frozen program. A follow-up on 64 devices located the jump between actions 65 and 66. We have specified a separate study of five new searches per contract. [Diagnostic figure](figures/x24_gain_resolution.png) · [Controls](reports/startup_memory.md)
+[Scientific review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Closed transfer decisions](reports/transfer_followup.md) · [Resource assumptions](reports/economic_analysis.md) · [Findings](FINDINGS.md) · [Chronology](RESEARCH_LOG.md) · [Next experiments](ROADMAP.md)
 
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)

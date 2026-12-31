@@ -72,6 +72,8 @@ On 128 positive-shift starts, replaying a different vertical path rescued 20 fai
 
 Across 24 fresh development blocks, a familiar history gained .121 and .101 over another history after one short job. Over that intervening job and the return, all ten adaptive discoveries lost mean work versus two resets. [Results](reports/continual_adaptation.md) · [Individual estimates](tables/x24_return_burden.csv)
 
+All 10,560 return-pilot episodes and 456 common prefixes passed independent checks. The [independent study](reports/continual_adaptation.md) is fixed at 256 separate physical triples. Its pilot is excluded.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -70,6 +70,8 @@ Vertical motion and early finger actuation each affected tongs success after mat
 
 An old record can produce a familiarity advantage because the intervening job failed to replace it. The matched-history effect was concentrated in unchanged records. Both groups lost work during that intervening job. [Exploratory intervals](reports/continual_adaptation.md)
 
+The duration experiment is a conditional replication of two named programs. Independent physical variation cannot substitute for additional discoveries. The comparison includes a test of the cost of carrying state across both jobs.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

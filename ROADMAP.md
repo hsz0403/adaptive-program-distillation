@@ -56,6 +56,8 @@ Test a deployable wrist adjustment using a current-start estimate, an estimate r
 
 Freeze the sample size for the two development-selected return cases. Verify the initial 100 actions at the intervening setting are identical before allowing additional interaction. Demand a separate test of net work after a return.
 
+Complete blinded paired return-duration verification. Independently audit all 50,000-resample primary intervals. Keep scaling assessments closed until the entire five-panel task series is available.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

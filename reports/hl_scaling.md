@@ -137,3 +137,7 @@ The second wave added three paths. The Spin module used 23,998,781 commands and 
 **Review question.** How much of the search cost should be attributed to validation when late comparisons could have changed the choice, but did not? We charge the whole search. A matched command ceiling addresses simulator work and leaves proposal design, model reasoning and stopping behavior unmatched.
 
 [Search timing by cutoff](../tables/x24_search_clock.csv) · [All attempts](../tables/x24_discovery.csv) · [Archive audit](../tables/x24_effort.csv) · [Numerical audit](../tables/x24_numeric.csv) · [Resource ledger](economic_analysis.md)
+
+## First paired tongs panel sealed
+
+The first of five independent tongs evaluation panels completed all 832 blocks, combining 26 versions with 32 pairs of devices and two readouts per device. This used 29,951 CPU seconds and 31,176 allocated core-seconds. The instrumented status contains completion and error counts only. Performance will remain masked until all five tongs panels finish and the locked analyses run. Three more one-hour searches are in progress. No simulation time is counted as additional model reasoning.

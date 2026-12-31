@@ -74,6 +74,8 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 **December 31, 09:34 UTC.** Completed the history crossover and a cost analysis with all five discoveries in each adaptive group. The next case study varies the intervening duration alone. [Evidence](reports/continual_adaptation.md)
 
+**December 31, 09:37 UTC.** Locked 256 independent triples for the duration intervention. Committed all controller identities, uncertainty calculations, and mechanism thresholds before the draw. The first tongs scaling evaluation completed 832 blocks with no reported errors. Scores remain masked.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

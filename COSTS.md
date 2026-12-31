@@ -72,6 +72,8 @@ The crossed tongs replay, including its pilot, used 491,346 simulated commands a
 
 Through 09:34 UTC, 183 closed or terminated allocations accounted for 261,571 CPU seconds and 369,496 allocated core-seconds. The history experiments and verification used 1,929 CPU seconds. Running jobs excluded. No GPU use or added API purchases.
 
+At 09:36 UTC, 189 closed or terminated allocations totaled 292,153 CPU seconds and 401,468 allocated core-seconds. This includes 29,951 CPU seconds for the first sealed tongs scaling panel and 109 for the return-duration pilot and checks. GPU use and new paid API spending remain zero. Inference cost is unknown.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
