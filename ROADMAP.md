@@ -50,6 +50,8 @@ Separate thumb constraints before and after closure. Test an observation-only ca
 
 Finish the five independent indices for each task before opening any scaling outcomes for that task. Report numerical continuations separately, with actual elapsed time and interaction ceilings.
 
+Cross the commanded vertical path with physical thumb authority on identical starts. Keep sensor correction and simulator interventions separate. New deadline searches will use the verified paired evaluator.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

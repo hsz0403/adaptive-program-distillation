@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Tongs failure analysis.** Restoring the thumb before closing gained 9.4 points [1.0, 18.8] under positive shifts. A deployable observation change rescued ten failures but lost eight successes. The next test separates wrist motion from contact mechanics. [Figure](figures/x24_phase.png) · [Paired results](reports/modular_adaptation.md) · [Deadline evaluator verification](reports/startup_memory.md)
+
 **Scaling audit.** Six independent hour-budget searches reached all five submission checkpoints. Their final choices were archived at 43.1–54.7 minutes. The first paired tongs numerical searches are verified. Blind evaluations have begun. [Timing figure](figures/x24_search_time.png) · [What the clocks measure](reports/hl_scaling.md)
 
 **Tongs follow-up.** With positive bias, restoring thumb authority raised success from 79.7% to 95.3%. Removing only the other finger errors left it at 79.7%. Lift rates stayed high while the third pinch changed. This was a diagnostic simulator intervention. [Figure](figures/x24_thumb.png) · [Paired evidence and limitations](reports/modular_adaptation.md)

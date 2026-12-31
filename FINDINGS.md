@@ -64,6 +64,8 @@ A known setpoint error can leave a physical constraint unresolved. Restoring thu
 
 Across six hour-budget searches, final selections preceded the last simulator request by 4.0–12.8 minutes. Later trials add cost even when the selected program is unchanged. [Audit](reports/hl_scaling.md)
 
+A guided observation change advanced the approach signal and raised the third-pinch count on positive tongs shifts. It also lost nine lifts in aggregate. The practical success gain remains uncertain. [Failure analysis](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

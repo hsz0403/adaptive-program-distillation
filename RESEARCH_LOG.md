@@ -68,6 +68,8 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 **December 31, 09:18 UTC.** Verified six one-hour archives and the first tongs numerical pair. Mark annotations mix cumulative and phase counts. We retained the raw sums under a corrected heading. The first sealed tongs scaling panel is running without interim score access. [Timing figure](figures/x24_search_time.png)
 
+**December 31, 09:23 UTC.** The tongs timing study found a trade between completing a third pinch and lifting. We began a controlled wrist replay test. The deadline evaluator matched all 26,448 cached versus fully executed episodes. [Tongs study](reports/modular_adaptation.md) · [Verification](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -66,6 +66,8 @@ With a matched remount, giving two selected programs 140 instead of 100 actions 
 
 The [search audit](reports/hl_scaling.md) now covers six hour-budget paths. Between 5.5% and 18.0% of simulator commands returned after the last selection. Held-out scaling outcomes remain masked.
 
+On 48 new tongs offset magnitudes, restoring the thumb before closing gained 9.4 points [1.0, 18.8] for positive shifts. An observation-only change gave 2.1 [−8.3, 12.5]. [Paired failure transitions](tables/x24_thumb_transitions.csv) · [Report](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

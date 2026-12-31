@@ -66,6 +66,8 @@ The tongs joint study and pilot consumed 4,318 CPU seconds. These are diagnostic
 
 At 09:17 UTC, 171 completed or terminated allocations totaled 258,047 CPU seconds and 365,204 allocated core-seconds. The new three-path discovery wave used 4,547 CPU seconds. The first long tongs numerical comparison and verification used 16,927 CPU seconds. No additional API purchases or GPUs. [Cost boundaries](reports/economic_analysis.md)
 
+The phase-specific tongs intervention and verification used 2,019 CPU seconds and 2,671 allocated core-seconds. Independent checks on the matched-horizon evaluator used 686 CPU seconds and 812 allocated core-seconds, including replay. These costs are cumulative components. No additional paid API use.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

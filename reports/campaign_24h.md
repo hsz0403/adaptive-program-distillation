@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**Before closing.** Physical thumb restoration improved positive-shift tongs results, while the practical change traded more third pinches for fewer lifts. [Study and failure counts](modular_adaptation.md) · [Independent deadline checks](startup_memory.md)
+
 **Discovery timing.** Six completed one-hour paths have all five deadline versions. The first numerical tongs pair has a verified search history. The first tongs performance panel remains masked. [Timing and costs](hl_scaling.md)
 
 **Tongs joint limits.** With positive shifts, restoring the thumb alone recovered 10 more third pinches on 64 starts. Lifts were unchanged. [Mechanism](modular_adaptation.md) · [Figure](../figures/x24_thumb.png)

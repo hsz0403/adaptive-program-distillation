@@ -347,3 +347,32 @@ The modules received observations and one 350-action support. Physical intervent
 **Audit and costs.** We checked all 2,880 episodes, 981,754 commands and 160 stored trajectory segments. Main evaluation and analysis took 3,177 CPU seconds and 4,022 allocated core-seconds. A four-magnitude pilot took 1,141 CPU seconds and 168,241 commands. An initial pilot submission was cancelled before allocation to correct a vector comparison in the experimental wrapper. No new model calls or GPU. Can observation-only calibration compensate for the lost contact signal without changing physical authority?
 
 [Success and milestones](../tables/x24_reach_arms.csv) · [Paired interventions](../tables/x24_reach_effects.csv)
+
+## Does the tongs failure begin before closing?
+
+The previous intervention restored the thumb throughout the trial. If the damage is done on approach, restoring authority only before closing should recover much of the observed loss. A second hypothesis was that a deployable module could obtain a similar benefit by correcting the reading that guides the approach. We tested both on 48 new development magnitudes drawn uniformly between 0 and .15 rad, each with both signs and two paired starts. The outcome was official success by 1,000 commands. Intervals below are exploratory pointwise 95% intervals from 20,000 resamples of magnitudes, preserving signs, starts and intervention pairs.
+
+The first four rows use the true offset for bounded command correction. In three conditions the simulator also removed the offset at four thumb joints for part or all of the trial. We defined the boundary as the start of closing after the first 128 commands. In the other rows all physical offsets remained. The motor itself stayed frozen.
+
+| Intervention on 96 positive starts | Success | Third pinch | Lift |
+|---|---:|---:|---:|
+| Bounded command correction | 80 | 82 | 94 |
+| Restore thumb before closing | 89 | 92 | 92 |
+| Restore thumb from closing onward | 82 | 83 | 94 |
+| Restore thumb throughout | 88 | 91 | 93 |
+| Observation-only calibration | 78 | 81 | 94 |
+| Calibration plus adjusted reading | 80 | 86 | 85 |
+| Reverse the reading adjustment | 69 | 70 | 96 |
+| Adjust reading with perfect knowledge | 80 | 87 | 85 |
+
+![Success and component events on tongs](../figures/x24_phase.png)
+
+**Physical restoration.** With positive shifts, the early intervention gained 9.4 percentage points [1.0, 18.8]. The late intervention gained 2.1 [−3.1, 8.3] and the full intervention gained 8.3 [1.0, 16.7]. Restoring authority before closing rescued 13 failures and lost four successes. Of 13 starts that lifted without reaching the third pinch at baseline, 11 succeeded with early restoration. Negative shifts gave −2.1 [−6.3, 2.1] for early and +3.1 [−1.0, 7.3] for late restoration. The pooled early effect was +3.6 [−1.0, 8.9]. These comparisons do not establish a unique critical period or a sign interaction.
+
+**The implementable change fell short.** A separate 350-action observation-only calibration estimated the offset with mean absolute error .00153 rad. A researcher-designed transformation adjusted the perceived thumb position when clipping would leave a residual. On positive shifts this moved the approach signal earlier by 7.0 commands [5.2, 9.0]. It gained only 2.1 points of success [−8.3, 12.5] over calibration alone. The transformation rescued ten failures while breaking eight successes. Five additional third pinches coincided with nine fewer lifts in aggregate. Reversing the adjustment preserved lifting but produced 26 lifts without a third pinch. Giving the adjustment exact parameter knowledge left success at 80/96. On negative shifts the observation-only adjustment changed no success outcomes.
+
+This is a failure of a specific observation transformation. Other feedback or motion changes could still help. An earlier signal alone is a poor design objective. We will cross early actuator restoration with replay of the vertical command path from the same start, separating physical contact changes from changes in commanded motion. Which mechanism should guide the next observation-only intervention?
+
+**Verification and cost.** The main study used 96 calibration episodes plus 1,728 measurements, totaling 595,554 simulator commands. An independent reconstruction of the three-pinch and sustained-height criterion agreed throughout. All 192 baseline replays matched the original commands, and pre-switch prefixes agreed. A four-magnitude interface pilot used 44,295 commands. A pilot analysis dispatch failed before scoring and was corrected on those same outputs. All checks, the pilot and the main study used 2,019 CPU seconds and 2,671 allocated core-seconds. No GPU or additional paid API use. A hardware intervention cannot be credited to the executable program.
+
+[Arm estimates](../tables/x24_thumb_arms.csv) · [Effects, declines and uncertainty](../tables/x24_thumb_effects.csv) · [Disjoint failure classes](../tables/x24_thumb_failures.csv) · [Paired transitions](../tables/x24_thumb_transitions.csv)
