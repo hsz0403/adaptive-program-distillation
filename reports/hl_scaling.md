@@ -1,5 +1,52 @@
 # Discovery time and reliability
 
+## Why a valid search lost an effective controller
+
+![Development trajectory and component interventions](../figures/x24_drift.png)
+
+**Question.** Numerical branch AM84 fell sharply in the final checkpoint even though its submitted file was valid. X123 used only its private development history and new starts on 39 development settings for a diagnostic. It was chosen because of a test failure. It cannot estimate the frequency of this problem. Neither the primary study nor its scoring changed.
+
+Each round chose a proposal only if it beat the incumbent on that round's small common sample. The winner could still drift away from good performance on the broader population. In 678 rounds after minute 30, an exploratory least-squares split put the mean incumbent score at .880 in the first 427 rounds and .212 in the next 251. Search continued to accept 158 changes in that second segment.
+
+The transition nearest the split changed one calibration movement. It increased the two-case development objective from 2.687 to 2.739. Both original cases and both next-round cases replayed exactly for the selected program. On the 39-setting comparison it instead lowered retained performance from .724 to .601, a paired change of −.123 [−.226, −.033]. Sixteen settings improved and twenty deteriorated. The error of the second estimated angle increased by .312 radians on average. This single change cannot explain the full later deterioration.
+
+| Controller components | Retained work | Reset work | Mean absolute error on axes 1 and 2, radians |
+|---|---:|---:|---:|
+| First minute | .924 | .882 | .0001, .0006 |
+| Minute 30 | .932 | .894 | .034, .008 |
+| Final movement with minute 30 estimator | .214 | .173 | .024, .853 |
+| Final estimator with minute 30 movement | .002 | .002 | 2.142, .541 |
+| Final version | .001 | .005 | 2.132, 1.401 |
+
+Holding the earlier movement fixed and replacing only the estimator lowered retained performance on all 39 settings, by .931 [.913, .945] on average. Changing only the movement cost .719 [.606, .823]. The interventions overlap in their effects. They are unsuitable for adding up causal shares. On the first fixed example the earlier version reached the velocity criterion by action 17. The final version never did.
+
+These are pointwise 95% intervals from 50,000 paired resamples of settings conditional on this trajectory and the post hoc split. A separate check reconstructed the split and all 56 differences and checked 222 recorded trajectories. Total diagnostic use was 752,500 commands, 903 episodes, 23.5 CPU seconds and 58 reserved core seconds. No model, paid API or GPU. Should the numerical comparison protect the starting controller and reserve final commands for a broader validation sample? Test this separately without rewriting any failed path.
+
+[Development averages](../tables/x24_drift_progress.csv) · [Variants](../tables/x24_drift_variants.csv) · [Paired effects](../tables/x24_drift_effects.csv)
+
+## Accounting for the Spin discovery gain
+
+X69A uses only the published means by path. Let N denote nominal work, C work from reset on a shifted device and H work with one saved support. By identity, H = N + (C − N) + (H − C). The table expresses the corresponding changes in percentage points. The third term measures the incremental value of one record.
+
+| Scope and interval | Total | Nominal change | Change in cold shift penalty | Change in record benefit |
+|---|---:|---:|---:|---:|
+| Standalone, 1 to 60 min | +86.43 | +84.30 | +1.56 | +0.57 |
+| Module, 1 to 60 min | +4.22 | +7.57 | −0.04 | −3.32 |
+| Standalone, 15 to 60 min | +1.80 | +2.36 | −0.04 | −0.52 |
+| Module, 15 to 60 min | +0.68 | +0.95 | +0.01 | −0.28 |
+
+All five modules lost incremental memory value between minutes one and sixty while improving their retained scores. The change in that value was −3.32 points [−4.28, −2.28] with modules and +.57 [.31, .81] standalone. Descriptive 95% limits enumerate all 3,125 ordered five-index resamples. The cold and nominal starts differ. These sums do not identify causal mediation. The aggregate analysis cost 2.4 CPU seconds without further rollouts.
+
+[All decompositions](../tables/x24_components_a_parts.csv) · [Path-level differences](../tables/x24_components_a_versions.csv)
+
+## Tongs numerical opportunity before opening the performance panels
+
+![Actual command exposure and local comparisons](../figures/x24_num_d_exposure.png)
+
+Across 20 branches, one had no adjustable numbers. The remaining 19 used 9,018,225 commands in 8,673 evaluations, including incumbent retests. Of 6,925 new proposals, 245 were invalid, 3,805 tied the incumbent and 1,281 improved on it. Only 649 became incumbents. One later incumbent failed, separately from the proposal rejections. A standalone path had 526 scored proposals and all 526 tied. Local ties can reflect poor resolution of the development objective. The denominator and meaning of a numerical update differ across tasks. The comparison with hour-budget programs remains blinded pending complete checks.
+
+[Window costs](../tables/x24_num_d_window.csv) · [Cumulative costs](../tables/x24_num_d_cumulative.csv) · [Shares](../tables/x24_num_d_shares.csv)
+
 ## Spin discovery improves control much more than retention
 
 ![Held-out Spin by search deadline and controller inheritance](../figures/x24_scale_a_curves.png)

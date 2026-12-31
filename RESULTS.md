@@ -194,6 +194,8 @@ A single coefficient change caused illegal actions in 12/39 and 17/39 Spin devel
 
 **A good calibration rescued two tongs programs during a sensor outage.** Across eight controllers, early interruption made a saved record worth 22.75 percentage points over reset. Two programs supplied 464 of 466 net rescues. When the support had the same fault, the advantage vanished. [Study](reports/modular_adaptation.md) · [Figure](figures/x24_outage.png)
 
+**A numerical search lost a working Spin controller.** On 39 development settings the same program structure fell from .932 to .001 after the last half hour of local optimization. Changing just the estimator reproduced nearly all the loss. [Trajectory and paired interventions](reports/hl_scaling.md) · [Figure](figures/x24_drift.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

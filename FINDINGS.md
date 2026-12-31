@@ -192,6 +192,8 @@ On 640 held-out Spin devices, the benefit over reset at one hour was .0057 stand
 
 A startup interruption materially changed calibration value for two of eight frozen tongs programs. Interrupted support eliminated their aggregate gain. Six programs already exceeded 99% under reset in this stress test. [Mechanism](reports/modular_adaptation.md)
 
+A numerical branch lost working calibration despite strict local acceptance. All five hour-budget Spin modules improved their retained score while reducing their advantage over reset. [Breakdown](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

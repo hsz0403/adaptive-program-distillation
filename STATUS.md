@@ -2,13 +2,15 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**A numerical search lost a working Spin controller.** On 39 development settings the same program structure fell from .932 to .001 after the last half hour of local optimization. Changing just the estimator reproduced nearly all the loss. [Trajectory and paired interventions](reports/hl_scaling.md) · [Figure](figures/x24_drift.png)
+
 **A good calibration rescued two tongs programs during a sensor outage.** Across eight controllers, early interruption made a saved record worth 22.75 percentage points over reset. Two programs supplied 464 of 466 net rescues. When the support had the same fault, the advantage vanished. [Study](reports/modular_adaptation.md) · [Figure](figures/x24_outage.png)
 
 **Longer discovery mainly improved Spin control.** On five independent paths and 640 unseen devices, standalone programs rose from .116 at one minute to .962 at fifteen and .980 at sixty. Reset scored .975 at sixty. Substituting a peer record cost .799 relative to the correct record. [Discovery curves](figures/x24_scale_a_curves.png) · [Evidence and limits](reports/hl_scaling.md)
 
 **The longer sessions produced late revisions.** The median final file first appeared at 54.4 minutes on Spin and 43.9 minutes on tongs. The last quarter included new controller files in 10 of 10 Spin and 5 of 10 tongs attempts. [Twenty timelines](figures/x24_occupancy.png) · [Audit and caveats](reports/hl_scaling.md)
 
-**Current work.** The tongs discovery curves and the [change test](reports/continual_adaptation.md) are still blinded. The remaining hour-budget Spin searches support a planned comparison with fixed controllers. Next we will compare the risk of a stale record with the cost of waiting for a fresh measurement. The interim review is due at 16:58 UTC. The manuscript target remains January 8. [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**Current work.** The last two tongs discovery panels and the [matched change test](reports/continual_adaptation.md) are under evaluation. The remaining Spin searches are active. The review at 16:58 UTC will assess the recurring-start study and a randomized time and command comparison. January 8 remains the manuscript target. [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
 **An obsolete calibration caused 105 additional failures in 120 tongs starts.** After an unannounced change, all five modules retained the initial record. All five standalone programs revised it. Both groups achieved 120/120 after reset. The 12 development histories deliberately violated the stationary discovery contract. [Results and physical failures](reports/continual_adaptation.md) · [Figure](figures/x24_remount.png)
 
@@ -23,7 +25,8 @@
 | [Does the motor matter?](reports/modular_adaptation.md) | On 128 new tongs devices, standalone nominal success was .263 versus .938 with an inherited motor. | The motor strongly constrained the short-budget comparison. |
 | [Does persistence help?](reports/modular_adaptation.md) | Shifted tongs modules achieved .907 with a record, .909 after reset and .198 with a peer's record. | Severe swap harm coexisted with no clear gain over reset. Both source transfer gates closed. |
 | [Does updating beat one calibration?](reports/continual_adaptation.md) | On 128 devices running 50 long jobs, retained programs gained 5.97 and 4.27 points over a frozen first record. | Gains against reset and robust fixed controls were uncertain. |
-| [Does startup dominate?](reports/startup_memory.md) | On 256 fresh Spin devices, 84.3% of the gain came in the first 100 actions. With repeated short jobs, retention beat reset by 5.03 and 2.86 points. | The short jobs were outside the original contract. Missed jobs rose on average, and clearing every five remained competitive. |
+| [Does startup dominate?](reports/startup_memory.md) | Five historical programs, 256 fresh Spin devices and four readouts after one 500-action support. The first 100 actions contributed 84.3% of the full gain. | This was a prefix of a 1,000-action job. The estimated share ranged from 71.6% to 102.9%. |
+| [Does the benefit survive repeated deadlines?](reports/startup_memory.md) | A separate 128-device study charged every action in 50 consecutive 100-action jobs. Five searches per role. Retention beat reset by 5.03 and 2.86 points. | Programs were developed for longer jobs. Missed jobs rose on average, and clearing every five remained competitive. |
 | [What limits tongs performance?](reports/modular_adaptation.md) | Changing only wrist motion raised success from 101 to 119 of 128 positive-shift starts. | The trajectory came from another simulation of the same start. [Crossed controls](figures/x24_wrist.png) |
 | [What did longer discovery buy?](reports/hl_scaling.md) | Standalone Spin rose from .116 to .980 over an hour. With A4 it rose from .929 to .971. | Late gains were small and short independent attempts outscored the five-minute snapshots. |
 

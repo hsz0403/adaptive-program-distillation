@@ -319,3 +319,9 @@ An hour-long standalone program scored .9803 on average after support and .9746 
 ## Robustness or learning?
 
 Six of eight hour-budget controllers could start without a record on at least 254 of 256 trials in a deliberately severe early interruption. Two were highly vulnerable, with just 8 and 40 successes, and had perfect performance after healthy support. Those two dominate the pooled contrast. Device-pair intervals exclude zero for all three primary comparisons. Incorporating discovery variability includes zero. Compare a fixed pause, a monitor for repeated readings and pilot-only selection of a cold policy on new devices. A saved calibration may insure against a failure of current feedback. Evidence for a second update requires a separate comparison with a frozen first calibration. [Counts and mechanism](modular_adaptation.md)
+
+## Independent review of the public evidence
+
+A fresh coding-agent reviewer used only the public dashboard and aggregate tables. The review found no material arithmetic conflict in the inspected estimates. It did flag a reporting ambiguity. The 256-device historical startup study estimates an early share after support, whereas the 128-device short-job comparison charges every action in 50 successive jobs from a different set of controllers. The status table now separates them.
+
+The reviewer judged stationary one-shot calibration credible, and the evidence for useful updating more limited. Continued improvement beyond a first record on recurring layouts still comes from a researcher design. The review recommends independent discovery on recurring starts, full fixed-controller comparisons and a one-credit-per-context control before claiming repeated refinement. It also recommends the resource comparison only if nine blocks and full audits are feasible. Solver isolation, raw trajectories and bibliography were outside that review. The formal twelve-hour decision is still pending.

@@ -204,6 +204,8 @@ December 31, 15:50 UTC. Confirmed two development interruptions by directly repr
 
 **December 31, 16:00 UTC.** Completed independent scoring and fixed-order failure replay for the 128-device tongs outage study. Preserved a positive fixed-cohort result, dependence on two controllers and the null when both support and readout lost early packets. [Study](reports/modular_adaptation.md)
 
+**December 31, 16:12 UTC.** Added the Spin score decomposition and legal numerical regression study, and audited the full tongs numerical search budget. Reconciled all three new fixed Spin searches and seven unsuccessful development requests. Split the short-deadline and startup samples following an independent public-data review.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

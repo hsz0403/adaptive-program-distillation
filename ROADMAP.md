@@ -168,6 +168,8 @@ Use the short versus hour Spin discrepancy to motivate the prespecified time and
 
 Test a uniform startup delay, repeat detection and pilot-selected cold programs on new settings before crediting an operational advantage to stored calibration. Preserve all eight hour-budget discoveries. Investigate why a valid numerical update severely degraded control.
 
+Examine numerical safeguards using only development validation within the same command ceilings. Prioritize discovering repeated-start adaptation with new agents, and protect enough time to finish the audit of each proposed comparison.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
