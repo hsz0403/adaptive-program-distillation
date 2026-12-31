@@ -6,6 +6,8 @@ On tongs, masking two readings retained all 64 lifts yet lost 40 third pinches. 
 
 A [factorial comparison](figures/x24_height.png) traced much of the D4 replay failure to changing table height. This quantity is resampled each episode. A controller that learns just the device offset still has to solve the within-episode sensing problem.
 
+The first module on tongs succeeded 11/12 with correct memory and 11/12 with reset, falling to 5/12 with exchanged memory. This pilot is an example of why a swap contrast alone is insufficient. The [noisy screen](reports/continual_adaptation.md) also separates estimation accuracy from control performance.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

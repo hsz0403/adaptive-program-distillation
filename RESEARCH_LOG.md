@@ -6,6 +6,8 @@ Preserved the historical cohorts and verified the frozen evidence. Completed a S
 
 X05 independently varied table height and lateral placement. The large performance loss followed height mismatch. All own-trace checks reproduced the original outcomes. Six initial five-minute development sessions are sealed.
 
+The first ten discoveries completed. Native parity checks passed on both tasks. X07 evaluated one attempt per method on development devices. X08A found a negative case in which improving calibration RMSE reduced reward. Independent discovery replications are underway.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

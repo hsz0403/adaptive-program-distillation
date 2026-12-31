@@ -62,3 +62,47 @@ The paired advantage of matching height over matching position was **.539 [.406,
 Every own-replay check passed. The 640 trajectories used 280,795 actions and 803.3 worker CPU seconds in 69.3 seconds elapsed on 16 CPU cores, with no GPU or paid API. [Aggregate table](../tables/x24_factorial.csv)
 
 Table height changes at each ordinary benchmark reset. A device-specific memory cannot predict a fresh independent height. This makes current-start sensing a plausible bottleneck for newly synthesized motors. The result is specific to one controller and the nominal placement range. A stronger mechanistic test would restore only the height-dependent alignment and test whether success returns while keeping the donor's timing intact. That intervention would use privileged information solely for diagnosis.
+ 
+## X07D · The modular program is strong even after reset
+
+Before choosing the size of a separate independent evaluation, we ran an operational pilot on six new validation devices paired in draw order. All methods faced two nominal and two shifted starts per device. The same two shifted starts were used across memory conditions. Two 350-command support episodes had separate starts. The controller observed no scores or outcomes. Readouts were unable to save state. We measured official success by 1,000 actions.
+
+| One discovery per method | Nominal | Shifted reset | After one | After two | Exchanged after two |
+|---|---:|---:|---:|---:|---:|
+| From scratch | 5/12 | 7/12 | 8/12 | 10/12 | 8/12 |
+| Module around D4 | 11/12 | 11/12 | 11/12 | 11/12 | 5/12 |
+| Nominal first stage | 2/12 | 1/12 | — | — | — |
+| Independent second stage | 5/12 | 3/12 | 2/12 | 2/12 | 3/12 |
+| Robust fixed | 0/12 | 0/12 | — | — | — |
+| D4 with classical identification | 11/12 | 4/12 | 9/12 | 9/12 | 2/12 |
+
+Informed correction of D4 scored 9/12. The strongest shifted result came from the D4 module. Its gain from keeping the correct memory was zero. Exchanging memory cost six successes. This distinction matters because a large exchange penalty can coexist with no gain over starting fresh.
+
+The from-scratch policy gained .250 versus reset, .167 versus frozen after one, and .167 versus exchange after two supports. The respective descriptive paired 95% bootstrap intervals were [0, .500], [0, .250] and [0, .250]. There are only three independent device pairs. These are unstable intervals conditional on one discovery. Nominal and shifted starts differ. The higher shifted score does not establish that a perturbation helps.
+
+In the two readouts that improved between supports one and two, the object already rose above the height threshold under the earlier state. The new state allowed a third closure. On one other start, retaining the first state lost the third closure compared with reset. The second support shifted the stored scalar by less than .002 radians on every device. All 12 action sequences changed. Contact sensitivity, small sample variation and improved calibration could each contribute. A larger test must include all discoveries, estimate how often a change makes behavior worse and perturb the stored estimate independently of its accuracy.
+
+The pilot used 330 executed episodes, 197,027 actions and 589.2 parent-worker CPU seconds in 66.1 elapsed seconds. There were zero invalid episodes. Exact deterministic reuse avoided 312 duplicate readouts. Actor and infrastructure costs are additional. The six distinct controller paths also passed a repeated action-digest check. No GPU or additional paid service was used.
+ 
+## X07AR · High Spin scores need little persistence
+
+We froze the first independent five-minute attempt in each condition and evaluated two readout starts on each of 16 development devices. Two 500-action supports ran before the last readout. Device pairs shared start assignments across methods and budgets. The mean is the fraction of 1,000 rewarded actions. The last column gives the after-two minus reset difference with a pointwise 95% percentile interval from 10,000 resamples of eight paired-device blocks. This is a resource and variance pilot with only one new discovery per method.
+
+| Method | Nominal | Reset | One | Two | Swapped | Two minus reset [95%] |
+|---|---:|---:|---:|---:|---:|---:|
+| From scratch | .833 | .825 | .889 | .889 | .072 | .064 [.003, .126] |
+| Module around A4 | .942 | .946 | .950 | .950 | .109 | .004 [−.003, .011] |
+| New nominal stage | .971 | .352 | — | — | — | — |
+| Independent second stage | .960 | .952 | .963 | .963 | .235 | .011 [.001, .025] |
+| Robust fixed | .919 | .909 | — | — | — | — |
+| A4 with classical identification | .924 | .201 | .869 | .817 | .100 | .616 [.435, .787] |
+
+The strongest adaptive program was already strong at reset. None of the three new adaptive programs changed its stored state after the first support. The from-scratch controller gained the most from a first support but fell below the robust fixed controller after calibration. The second classical sample made performance worse on average. Its paired change was −.052 [−.165, .011]. Informed A4 scored .922. Nominal and shifted starts are distinct.
+
+The Spin pilot also included all ten historical adaptive and robust submissions on the new validation starts to size an independent startup study. The entire pilot used 2,000 executed episodes, 1,856,000 actions and 33.0 parent-worker CPU seconds in 6.0 elapsed seconds. It avoided 1,952 identical deterministic readouts. No invalid episodes occurred. The evaluation harness initially imposed an unneeded equality between a module's internal phase and the external clock. We withdrew the pending run before allocation or evaluation, preserved the complete draw and all program hashes, and kept the one-motor-call-per-action rule. Each controller passed a repeated reset action-digest check. No GPU or additional paid API was used.
+
+### Scope and costs of both pilots
+
+The [pilot table](../tables/x24_pilot.csv) lists all sessions and estimates. A and D indicate Spin and tongs. S is from scratch, M uses an inherited controller, N is the first nominal stage, T is the second adaptive stage, and R is robust fixed. H4 combines the frozen historical controller at reset with classical identification during support. L and F denote historical adaptive and fixed programs used for the Spin variance estimate. Changed states and actions compare support one with support two. Memory bytes count the numeric payload. An action time includes policy computation, excluding simulator and communication. Mean update time counts only the end-of-support operation. An update can also do work during control. Latencies from this pilot are machine-dependent.
+
+[Discovery accounting](../tables/x24_discovery.csv) covers the ten new programs. Each adaptive or robust attempt received its own five minutes, with a separate first stage for T. M inherited the cost of an earlier motor discovery. No inference price is inferred from elapsed time. Different session-specific methods cannot yet support a population-level comparison. Additional independent sessions remain necessary.

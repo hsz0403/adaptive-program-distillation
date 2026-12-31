@@ -6,6 +6,8 @@ The first three development studies used 986,389 simulation commands and about 9
 
 X05 added 280,795 commands and 803.3 worker CPU seconds in a four-start factorial design.
 
+Ten initial discovery sessions used 10,210,587 simulation commands. Through the first four discovery allocations, two parity checks, initial evaluation pilots and noise screening, total measured usage including the earlier development work reached 4,206.3 CPU seconds and 14,718 reserved core seconds. The discovery allocations include two subsequent repetitions. Model price and per-agent tokens remain unknown.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

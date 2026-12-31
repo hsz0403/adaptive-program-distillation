@@ -12,3 +12,16 @@ The comparison separates one-time motor discovery, additional module discovery, 
 Additional paid API and cloud spend is $0. GPU allocation is zero. Institutional computing has opportunity cost. Model tokens, subscription allocation and inference dollars are unknown. The table excludes historical discovery and new coding-agent sessions. Reusing a controller requires reporting its historical acquisition separately.
 
 For methods meeting a common quality threshold, compare total cost for N deployments as discovery cost plus N times per-deployment cost. The latter includes amortized startup time, ordinary control and expected losses per failure. Relative to repeated rediscovery, a break-even volume exists only when the executable saves enough per deployment to cover any extra fixed cost. Repeated changes may trigger additional calibration or new discovery. No numerical payback claim is justified yet. The next analysis should vary both failure penalties and the number of restarts per device.
+
+## Resource checkpoint after the first evaluations
+
+The ten initial five-minute discoveries consumed 10,210,587 actions in total. The first four discovery allocations also hosted two follow-on replications. Together these allocations consumed 1,591.6 measured CPU seconds and 10,800 reserved core seconds. The accounting system groups concurrent agents. These numbers cannot be assigned entirely to the first ten or divided into per-candidate reasoning prices.
+
+| Additional work | Measured CPU seconds | Reserved core seconds |
+|---|---:|---:|
+| Native parity on both tasks | 51.6 | 58 |
+| Tongs pilot | 602.6 | 1,104 |
+| Spin pilot | 59.1 | 108 |
+| Noisy calibration screen | 95.4 | 140 |
+
+Cumulative through these closed allocations and all earlier development and infrastructure checks, 4,206.3 CPU seconds and 14,718 reserved core seconds were recorded. Worker timers in individual reports exclude scheduling and auxiliary processes. Use allocation accounting for the overall total. A whole-campaign reasoning counter was visible at 783,667 tokens roughly 25 minutes after launch. Its coverage of input reuse, supervising work and the individual solvers is unclear. It is neither a per-program usage measurement nor an invoice. No additional spending was incurred.

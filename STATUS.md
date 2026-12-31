@@ -2,11 +2,15 @@
 
 ## [Adaptive HL research campaign](reports/campaign_24h.md) · December 31, 2026
 
-**New evidence.** A controlled tongs experiment isolated table height as a major reason why recorded motions fail across starts. With matched height and changed lateral position D4 succeeded on 122/128 starts. Changing height alone left 53/128. The paired difference was .539 [.406, .672] across 32 independent blocks. [Motor diagnostics](reports/modular_adaptation.md) · [Aggregate results](tables/x24_factorial.csv)
+**New pilots.** The tongs module scored 11/12 both with and without its memory, falling to 5/12 after exchange. The independent from-scratch controller improved from 7/12 to 10/12 after two supports across just three device pairs. The three new Spin adaptive programs all stopped changing state after the first support. These are development results for one synthesis per method. [Paired pilot results](reports/modular_adaptation.md) · [All pilot arms](tables/x24_pilot.csv)
+
+**New negative result.** Under mild noise, averaging five classical probes reduced estimation error and also reduced Spin reward. A median was more robust in that sample. [Uncertainty screen](reports/continual_adaptation.md)
+
+**Current work.** Independent discovery repetitions continue. The next decisions concern startup replication, comparison with a frozen first estimate under drift and longer discovery sessions. [Discovery counts](tables/x24_discovery.csv) · [Review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
+
+[Earlier motor intervention](reports/modular_adaptation.md) isolated table height as a major source of failure. It is resampled each episode.
 
 ![Effect of changing table height or lateral placement](figures/x24_height.png)
-
-**In progress.** Independent motor and adaptation discovery is running on both tasks. The original six pilot discoveries are sealed. New held-out results are pending. The [Spin screen](reports/continual_adaptation.md) found strong ordinary feedback, making a frozen-after-one control and a [prospective startup test](reports/startup_memory.md) priorities. [Advisor review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
 
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)

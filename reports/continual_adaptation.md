@@ -24,3 +24,26 @@ X01 consumed 672 rollouts, 672,000 commands and 10.5 measured worker CPU seconds
 ## Next tests and review
 
 A subsequent experiment should compare the same frozen program with updates enabled, reset every episode, frozen after the first support and swapped across devices. New independent start and change sequences should distinguish initial calibration from continued tracking. A robust controller and classical identification are essential controls. Would a reduction in startup loss justify persistent calibration if robust control already matches the full-episode average? Should motor gain uncertainty be retained only if recovery improves with a stronger reference?
+
+## X08A · Can one bad probe outweigh four useful ones?
+
+We tested five successive classical endpoint probes on each of 32 new Spin development devices per condition. Every support took 500 actions and the independent readout took 1,000. We kept matched starts and noise realizations across methods. The fixed column averages all five historical robust controllers. First, mean and median use the same A4 motor with parameter estimates from one or five supports. Informed correction knows the persistent bias and motor effectiveness. The final column is a paired difference between averaging five estimates and using only the first. Pointwise 95% intervals resample the 32 devices 10,000 times.
+
+| Condition | Fixed | Informed | First | Mean of five | Median of five | Mean minus first [95%] |
+|---|---:|---:|---:|---:|---:|---:|
+| Clean | .888 | .931 | .898 | .850 | .931 | −.049 [−.141, .017] |
+| Mild noise | .853 | .940 | .902 | .812 | .923 | −.090 [−.188, −.013] |
+| Larger restart error | .785 | .755 | .558 | .687 | .707 | .129 [.001, .261] |
+| Mild, gain ±3% | .836 | .936 | .868 | .843 | .902 | −.025 [−.120, .069] |
+| Mild, gain ±6% | .790 | .870 | .812 | .840 | .868 | .028 [−.057, .103] |
+| Mild, gain ±12% | .689 | .755 | .658 | .567 | .636 | −.091 [−.199, .012] |
+| Larger restart error, gain ±6% | .726 | .687 | .564 | .606 | .661 | .042 [−.075, .154] |
+| Offset extrapolation, gain ±6% | .641 | .870 | .382 | .384 | .381 | .002 [−.001, .008] |
+
+Mild noise combines standard deviations of .004 radians per measurement and .008 radians per restart. The larger condition uses .010 and .030. Nominal bias magnitudes are bounded by .35 radians. Extrapolation moves each magnitude into .35 to .4725. The classical estimator retains its development bounds there. Motor effectiveness is uniform around one. The environment is stationary across these supports except for independent restart and measurement noise.
+
+Under mild noise, averaging five estimates reduced bias RMSE from .0853 to .0280 radians but reduced reward by .090. Four of 160 probe errors exceeded .05 radians in vector norm. The median achieved .0047 radians RMSE and .923 reward. A few inaccurate starts might spread errors under arithmetic averaging. Trace-level checks and independent confirmation are needed. With larger restart uncertainty even the five-sample median fell below fixed feedback. Giving the reference the otherwise unknown current restart error raised its score from .755 to .922. No amount of history can predict that independent draw. A common motor with a stronger in-episode strategy remains important.
+
+This is a development screen across eight related conditions. Intervals are unadjusted and no claims of statistical discovery are made. A common reference can underperform its own variants because clipped gain compensation is imperfect. X08A used 4,352 rollouts, 3,712,000 commands and 92.6 worker CPU seconds in 10.1 seconds elapsed. No GPU or paid API was used. [All arms and errors](../tables/x24_noise.csv) · [Contrasts](../tables/x24_noise_contrasts.csv)
+
+The next screen should distinguish contact-related probe failures from ordinary sensor noise, then compare updating and freezing at one under changing offsets. Retain mild noise and the moderate gain condition for development. Keep severe extrapolation as a stress diagnostic. A key review question is whether the extra episodes buy useful work when they displace production time.

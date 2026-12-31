@@ -6,6 +6,8 @@
 
 The new factorial intervention isolated a .539 [.406, .672] gain from matching table height instead of matching horizontal position when borrowing vertical motion. [Crossed comparison](tables/x24_factorial.csv)
 
+In the first [paired pilots](tables/x24_pilot.csv), keeping state gained .064 for standalone Spin and .004 for the inherited module. Neither improved on a second support. A tongs module gained zero over reset despite a large swap penalty. All results are development estimates on one discovery per method.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
