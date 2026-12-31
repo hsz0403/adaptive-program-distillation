@@ -28,7 +28,11 @@ The startup effect replicated on new devices. Short jobs under changing dynamics
 
 **A single 20 ms step exposed a limit of the previously perfect cold tongs controller.** On 128 fresh devices, extending a sensor interruption from 24 to 25 extra readings cut success from 256/256 to 18/256. Restoring one reading in a longer fault recovered 256/256. Across eight programs an informed wait beat retention by 19.04 points, with wide conservative bounds. [Interventions and failures](reports/modular_adaptation.md) · [Figure](figures/x24_late_timing.png) · [Costs](reports/economic_analysis.md)
 
-**Current work.** The independent tongs reading-origin test and recurring-start searches are active. The four studies committed in the previous update are at different stages of scheduling and verification. A new development screen tests whether calibration assumes a common offset across the hand. **Timing correction.** Separate replay identified a sensor change after 61 commands and a motor change after 71 in the cited contact example. [What changed](reports/modular_adaptation.md)
+**Matching the size of the error did not preserve tongs success.** On a development screen the eight frozen programs completed 64/64 jobs with a common offset, 20/64 with opposite signs across fingers, and 15/64 with different signs inside each finger. D4 with sixteen estimates recovered 6/8 and 7/8. Only four exchange pairs. [Pilot and independent protocol](reports/modular_adaptation.md)
+
+**Continuing three stopped numerical searches made all three worse on fresh devices.** Retained work fell by 4.05 and 69.54 points on Spin and 30.47 on tongs relative to the first minute. These three searches had already failed command checks. [Paired estimates](reports/hl_scaling.md) · [When the setup cost pays back](reports/economic_analysis.md) · [Workload figure](figures/x24_wait_risk.png)
+
+**Current work.** Independent recurring-start searches continue. The sensor-origin and short-switch results have reached verification. Physical contact and deadline comparisons are in progress. The next tongs confirmation has a public commitment for 128 new devices. Three new diagnostic analyses examine why numerical tuning lost work.
 
 **For advisor review.** Should evidence for learning require an advantage over the first encounter with *each* distinct start? Should we assess a typical search or the outcome of a development tournament? Our proposed tests separate these objectives.
 

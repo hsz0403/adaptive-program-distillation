@@ -411,3 +411,32 @@ The [159 closed search sessions](../tables/x24_discovery.csv) had 35.75 offered 
 In the [long interruption test](modular_adaptation.md), all 256 matched jobs on the development-selected DM83 completed with either a stored record or a 31-action pause. Total execution used 58,050 actions with the record and 65,943 with the pause. The stored record thus saved 30.83 actions per subsequent job at equal observed completion. If a single 350-action support produces no useful work and the same device remains available, the mean action count favors retention from the twelfth subsequent job. This is conditional arithmetic. Each of the 128 supports actually reached success, so crediting that work changes the comparison. The interruption was imposed on every production job. This is neither a field frequency nor a price estimate.
 
 Across all eight files at the same outage length the informed wait achieved 95.95% success in 313.69 actions per attempt. Retention gave 76.90% in 422.77 actions plus its support. Cold performance was 18.31% in 861.50 actions. Failures cost the full 1,000 actions. Quality differs substantially, so pooling these programs into a single equal-quality break-even volume would be misleading. The pause kept the measured initial pose as its target and benefited from knowledge of the longest interruption. A 31-action wait costs 620 ms on every job, even when sensor readings are healthy.
+
+## When is it worth waiting for a healthy reading?
+
+The independent interruption test showed that a fixed delay could be more dependable than memory when every job lost its first 30 finger updates. What if only some jobs are interrupted? In this post-result calculation a production job draws a fault with probability $p$. A fraction $q$ of faults hold 30 extra readings and the rest hold 18. The distribution is an assumption. No field failure rate was measured.
+
+For each of the eight fixed programs, use the observed paired success and capped action counts on 128 devices, two starts per device. Mix the three conditions with weights $1-p$, $p(1-q)$ and $pq$. Let $s$ and $a$ be the resulting mean successes and actions per job. With $N$ production jobs the rate per 1,000 actions is $1000(Ns+b)/(Na+c)$. Retention pays $c=350$ for one healthy support. The other methods pay zero setup actions. The informed wait spends 31 commands at each start and knows the maximum interruption. Failure costs 1,000 commands. Set $b=0$ below. The [full table](../tables/x24_wait_value.csv) also gives the sensitivity case with actual successes during support credited.
+
+![Success and throughput against the assumed chance of a long fault](../figures/x24_wait_risk.png)
+
+### Expected workload across all eight programs
+
+For 50 jobs, with every fault long, pooling successes and actions equally across the eight discoveries gives the following projections. Intervals in the last two columns are pointwise 95% paired intervals for throughput differences, using 10,000 draws of whole devices with replacement. The gross success probabilities matter because throughput alone can reward completing easy jobs quickly.
+
+| Risk | Success, reset / retain / wait | Throughput, reset / retain / wait | Retain minus reset | Retain minus wait |
+|---|---|---|---|---|
+| 0% | .998 / .998 / .959 | 3.917 / 3.820 / 3.059 | −.097 [−.139, −.055] | +.761 [.665, .860] |
+| 1% | .989 / .996 / .959 | 3.795 / 3.787 / 3.059 | −.008 [−.048, .032] | +.728 [.631, .827] |
+| 10% | .916 / .975 / .959 | 2.905 / 3.506 / 3.059 | +.601 [.568, .633] | +.448 [.349, .547] |
+| 25% | .794 / .941 / .959 | 1.954 / 3.101 / 3.059 | +1.147 [1.112, 1.181] | +.042 [−.058, .144] |
+| 50% | .590 / .884 / .959 | 1.058 / 2.557 / 3.059 | +1.499 [1.463, 1.534] | −.501 [−.605, −.397] |
+| 100% | .183 / .769 / .959 | .213 / 1.789 / 3.059 | +1.577 [1.543, 1.611] | −1.269 [−1.377, −1.160] |
+
+The first two reset and retention success rates at zero risk round to the same number. Retention has a measurable setup cost. At 25% risk, its point estimate for throughput is slightly higher than waiting, with lower completion probability. A service requirement needs to specify which matters.
+
+### One matched comparison
+
+On DM83 when every job has a long fault, retention and waiting each completed 256/256 production starts. The two methods consumed 58,050 and 65,943 commands respectively before charging support. Retention saved 30.83 [30.61, 31.05] actions per production job. Dividing 350 by the saving gives 11.35 [11.27, 11.44] jobs. **Job 12** is the first integer with a lower expected action total after setup. It remained 12 at both bootstrap limits. This is one program and one physical law. Identical empirical success does not guarantee equal reliability.
+
+A separate calculation from the public [cell counts](../tables/x24_late_cells.csv) and [support totals](../tables/x24_late_supports.csv) reproduced all 10,584 point quantities in 1,512 rows. There were no new physical jobs. Scenario length adds no independent observations. Occupancy, elapsed time between jobs, correlation of faults, record corruption and the cost of identifying a healthy support remain outside this calculation. An external reviewer should decide whether an action or a missed deadline better represents a useful deployment. A prospective test with randomly arriving outages would check how much the static mixture misses.

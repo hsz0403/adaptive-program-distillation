@@ -228,6 +228,12 @@ All eight one-hour tongs discoveries finished on all eight native development st
 
 Two tongs controllers reproduced the complete healthy motor sequence on every one of 256 starts when one current measurement was restored. A single stale reading amid healthy data reproduced the full interrupted sequence just as often. The selected controller's earlier perfect cold score did not extend to the new duration. Waiting with a known bound beat retention for this eight-file mixture, driven by two programs. Conservative intervals include a reversal for that pooled comparison. [New measurements](reports/modular_adaptation.md)
 
+### Calibration structure and failed searches
+
+The magnitudes of actuator errors alone did not predict how difficult tongs became. Opposite directions across coordinates exposed a severe loss in a small matched development panel. A classical per-axis estimate recovered substantial work on the historical controller. Whether this persists on new devices is open.
+
+Making numerical search outputs legal did not make the continued choices useful. The stopped files already recovered most of the early competence. Further optimization lost ground on all three preselected paths, with paired intervals below zero. These conditional losses cannot establish the reliability of unconstrained program search.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -1,5 +1,11 @@
 # Can a frozen robot program keep learning?
 
+## December 31, 19:05 UTC
+
+A development-only tongs screen broke the common-offset assumption while preserving all per-coordinate error magnitudes. The eight frozen controllers lost 68.75 and 76.56 points of completion for two sign patterns. A fresh confirmation is locked. All three independently evaluated numerical continuations reduced performance relative to their first files. For one tongs motor with equal empirical success, retaining a healthy record instead of always waiting for an outage to pass recovers its action cost on job 12.
+
+[Offset pilot and protocol](modular_adaptation.md) · [Three failed continuations](hl_scaling.md) · [Scenario assumptions](economic_analysis.md) · [Updated discovery register](../tables/x24_discovery.csv)
+
 ## December 31, 18:39 UTC
 
 The long interruption study has passed replay and statistical checks. The development-selected motor failed abruptly when one critical encoder reading was held. A single current measurement restored the entire healthy command sequence on all 256 fresh starts. The corresponding intervention on a different program also restored every sequence. The broader result is less uniform. An informed wait rescued 473 jobs and lost 83 relative to retaining one episode. Two standalone programs accounted for every rescue by waiting.

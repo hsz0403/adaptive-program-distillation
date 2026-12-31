@@ -978,3 +978,38 @@ The 31-command wait helped some programs and hurt others. The 473 jobs where wai
 This result limits the earlier selection claim to the tested faults. It establishes a causal timing dependency in two fixed files, conditional on the affected sensors. It does not establish continuing improvement across support episodes. An informed pause changes physical posture, consumes time and assumes a known fault bound. The independent reading-origin study asks how much device information a timely reading must contain. Should a deployment comparison include a readiness detector that has to work without a known duration? How much should we value success during the support job?
 
 [184 program conditions](../tables/x24_late_cells.csv) · [239 comparisons](../tables/x24_late_effects.csv) · [Conservative bounds](../tables/x24_late_bounds.csv) · [Support costs](../tables/x24_late_supports.csv) · [Economic scenarios](economic_analysis.md)
+
+## Does calibration generalize when different fingers need different corrections?
+
+The eight one-hour tongs programs were discovered under a single unknown angular offset shared by all 16 finger targets. Is success robust to a different pattern with the same error magnitude? We tested the frozen files on a fresh development panel, together with the historical D4 controller. No new synthesis and no object observations. Every shifted case used the same magnitude and native physical start across the three sign patterns. The actuator adds the offset to the requested angle and respects the joint limits. A target clipped by the actuator is distinct from a prohibited request.
+
+* **Common.** All sixteen coordinates have the same signed offset sampled uniformly within ±.15 radians.
+* **By finger.** Two randomly selected fingers have the opposite sign from the other two.
+* **Within finger.** Each finger has two randomly selected coordinates of each sign.
+
+These constructions preserve every coordinate's marginal distribution and both the maximum and Euclidean norms before saturation. They alter correlations. They are custom stress tests. Their prevalence on hardware is unknown. Each of eight physical settings has one 350-action support and a fresh production start, paired across alternatives. The outcome is task completion by action 1,000 on a fresh start, with invalid output scored as failure. The deployed program receives only its usual measurements, with no correction labels or feedback on success. An independent driver reproduced the first exchange pair.
+
+### Development results
+
+| Pattern | Retain | Reset | Other device | D4 uncorrected | D4 scalar | D4 per axis | D4 informed |
+|---|---|---|---|---|---|---|---|
+| Common | 64/64 | 64/64 | 53/64 | 0/8 | 6/8 | 6/8 | 7/8 |
+| By finger | 20/64 | 18/64 | 23/64 | 1/8 | 1/8 | 6/8 | 5/8 |
+| Within finger | 15/64 | 13/64 | 15/64 | 2/8 | 2/8 | 7/8 | 7/8 |
+
+On unshifted layouts the eight programs completed all 64 jobs and D4 completed 8/8. Across all eight files, retained completion fell by 68.75 and 76.56 points after changing signs. With mixed signs inside each finger only 37 of 64 retained jobs reached one pinch and 18 reached three. Replacing the common D4 estimate by sixteen values added 62.5 points in each altered setting. The two classical estimators see the same measured support. The informed alternative uses the true deviations without support, as an evaluator diagnostic. It can still lose control authority at a bound. It lost to per-axis estimation on the by-finger panel.
+
+There are **four independent exchange pairs**. Treat the apparent effects as provisional. Resampling whole pairs gives adjusted intervals of [62.5, 81.25] and [56.25, 93.75] points for the two pooled losses, but distribution-free sensitivity bounds include zero for all eight contrasts. A zero empirical standard deviation for one swap comparison also provides no assurance. The full tables show every program, with within-finger retained scores spanning 0/8 to 6/8. Successful calibration with a common shift could exploit the specific development law. These files were never asked to discover a method for heterogeneous errors.
+
+[Outcomes and task stages](../tables/x24_offset_pilot_cells.csv) · [All paired effects and uncertainty](../tables/x24_offset_pilot_effects.csv) · [Support costs](../tables/x24_offset_pilot_support.csv) · [Compute](../COSTS.md)
+
+### Prospective confirmation
+
+Both interventions passed the development rule. A ten-point retained loss or ten-point advantage of per-axis over common estimation had to coincide with at least 60% informed D4 success on the same intervention. The next study is locked at **32df2d3e19006ceb** before sampling. Draw 128 new devices in 64 whole exchange pairs. Keep the three patterns, the native control and all nine files. Give each applicable method one 350-action support and two new non-updating production starts, paired across every alternative. Test four contrasts per altered law, averaged over all assigned starts with equal weight per discovered program where applicable.
+
+1. Common minus altered retained success.
+2. Retention minus reset under the altered law.
+3. Retention minus exchange under that same law.
+4. D4 per-axis minus common estimation under that law.
+
+Use 50,000 paired resamples, keeping the entire exchange pair together, with two-sided 99.375% intervals for eight comparisons. Require a point gain of at least five points in the predicted direction and a positive lower limit. Require both memory comparisons to support device-specific value. Show bounded sensitivity limits using Bernoulli divergence on the rescaled paired differences, with tail probability .05/16. The pilot projected simultaneous half-widths of roughly 3.0 and 5.9 points for the two pooled losses and 16.4 points for the two classical comparisons. Audit the first, middle and last pairs through the official task driver. No interim selection, tuning, rank changes or transfer decision. This tests distributional sensitivity on a fixed roster. A subsequent discovery study could ask whether providing the richer development law closes the gap. Which physical offset correlations should be considered plausible outside simulation?

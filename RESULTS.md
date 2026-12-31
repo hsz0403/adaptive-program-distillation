@@ -2,6 +2,10 @@
 
 ## Current findings
 
+**Matching the size of the error did not preserve tongs success.** On a development screen the eight frozen programs completed 64/64 jobs with a common offset, 20/64 with opposite signs across fingers, and 15/64 with different signs inside each finger. D4 with sixteen estimates recovered 6/8 and 7/8. Only four exchange pairs. [Pilot and independent protocol](reports/modular_adaptation.md)
+
+**Continuing three stopped numerical searches made all three worse on fresh devices.** Retained work fell by 4.05 and 69.54 points on Spin and 30.47 on tongs relative to the first minute. These three searches had already failed command checks. [Paired estimates](reports/hl_scaling.md) · [When the setup cost pays back](reports/economic_analysis.md) · [Workload figure](figures/x24_wait_risk.png)
+
 **A single 20 ms step exposed a limit of the previously perfect cold tongs controller.** On 128 fresh devices, extending a sensor interruption from 24 to 25 extra readings cut success from 256/256 to 18/256. Restoring one reading in a longer fault recovered 256/256. Across eight programs an informed wait beat retention by 19.04 points, with wide conservative bounds. [Interventions and failures](reports/modular_adaptation.md) · [Figure](figures/x24_late_timing.png) · [Costs](reports/economic_analysis.md)
 
 **Tongs often completed with less overlap.** On eight paired development starts, eight cold programs completed 64/64 jobs at native settings and 64/64 with a faster contact response. Mean peak collision overlap fell from 7.56 to 4.65 mm. A slower response gave 56/64. Two programs accounted for all eight losses. [Physical checks and new test](reports/modular_adaptation.md) · [Pilot estimates](tables/x24_compliance_pilot_effects.csv)

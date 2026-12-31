@@ -726,3 +726,32 @@ Commitment **80aa57eb0436b386** fixes the test on 128 fresh Spin devices and 64 
 [Cost and failure accounting](../COSTS.md)
 
 **For review.** Does a controller that has to be corrected on most development trials belong in a separate deployment category? How should results at the intended horizon and at the other horizon be weighted for an operator facing a mixture of job lengths?
+
+## A legal command can still be a poor command
+
+The guarded search comparison was restricted to numerical branches whose final incumbent had stopped on an invalid command. A supervisor-provided safeguard enforces the published action limits. We distinguish projecting only the stopped file from also spending the remaining numerical search allowance with that safeguard. Both alternatives use exactly the original parameterization. The archived outcomes retain their initial scores.
+
+### Spin
+
+On 128 fresh devices in 64 exchange pairs, both interrupted trajectories produced usable controllers when their stopped files were simply projected. Further search reduced work on both paths. Each value below averages two new 1,000-action readouts after a paid 500-action support. The last column is continued minus first, in points, with 95% pointwise intervals over 50,000 whole-pair draws.
+
+| Path | First minute | Last fallback | Stopped with guard | Continued with guard | Final agent | Change from first |
+|---|---|---|---|---|---|---|
+| AM03 | .9372 | .9372 | .9120 | .8967 | .9432 | −4.05 [−5.07, −3.12] |
+| AM81 | .9330 | .9330 | .9307 | .2376 | .9735 | −69.54 [−74.72, −63.95] |
+
+On each path the first and fallback files were identical. Continued search lowered the device average relative to the first file on 105/128 and 128/128 devices. The second loss also appeared under reset, from .9057 to .2298. Swapping records still reduced the continued score to .1543. The guard altered 30,720 of 1,088,000 commands for the continued AM81 file, affecting 640 of 1,152 assigned jobs. Its first and terminal guarded versions came from one discovery path. The paired intervals generalize across physical settings, not across independent optimizers.
+
+One interpretation is that numerical continuation damaged the stored estimate. A second is that control acts differently even when given the same estimate. A separate exploratory test will exchange the two available records within each device and apply both frozen readers, including mixed-coordinate checks. We retained every unsuccessful original discovery. The new tests can explain those failures without changing their scores.
+
+[All Spin outcomes](../tables/x24_rescue_a_outcomes.csv) · [All paired Spin differences](../tables/x24_rescue_a_effects.csv) · [Cost accounting](../COSTS.md)
+
+### Tongs
+
+On 64 new devices in 32 exchange pairs, with two production starts per setting after a 350-action support, the final agent file completed 128/128 jobs with memory and the same number from reset. The earlier first-minute and fallback versions were identical. They completed 101/128 retained jobs. Projecting the stopped version recovered 103/128, but further numerical tuning cut this to 62/128. The preassigned continued-minus-first contrast was **−30.47 points [−43.75, −17.19]**. Nine starts improved and 48 worsened. Twenty-seven devices had lower mean performance over the two starts.
+
+The continued version still completed 120/128 nominal jobs but just 58/128 shifted jobs from reset. Its guard intervened on 144,769 of 336,712 requests. At least part of the loss concerns control under shift. Clearing the record did not remove the deficit. The agent file's 128/128 retained versus 34/128 exchanged and 128/128 reset again shows that sensitivity to a foreign record can coexist with zero measured benefit from a matched record.
+
+All three continuations lost ground on the retained endpoint. These paths were selected for failed validity, so the result cannot estimate the average effect of more optimization. A useful competing explanation is that the numerical comparison rewards the winner on very few starts. We will re-evaluate completed Spin choices with new calibration starts, execution starts and physical settings separately. Should model and numerical search be compared with a validation reserve at both ends, in addition to a common command budget?
+
+[All tongs outcomes](../tables/x24_rescue_d_outcomes.csv) · [Paired tongs differences](../tables/x24_rescue_d_effects.csv) · [Cost accounting](../COSTS.md)

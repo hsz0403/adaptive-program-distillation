@@ -201,6 +201,10 @@ Complete development ranking and independent verification on all sixty deadline 
 
 Repeat the paired reading substitutions on 64 new pairs under the [fixed protocol](reports/modular_adaptation.md). Check the installed physics for sustained finger and tool overlap. A separate question is whether natural observation delays ever resemble the deliberately imposed holds.
 
+### Test structure and mechanism
+
+Confirm heterogeneous actuator errors without changing any of the eight frozen discoveries. Separate the effects of record acquisition, record interpretation, calibration start and deployment start in the two interrupted Spin paths. Verify the fresh-device pulse and encoder intervention results before drawing any general conclusions from old records.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

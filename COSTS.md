@@ -254,6 +254,16 @@ Replaying the contact screen to separate sensor and motor traces consumed 81,230
 
 The 128-device study used 1,024 supports and 47,104 assigned readouts. Exact repeated waiting branches saved 8,128 rollouts, leaving 40,000 physical runs including supports and 17,036,709 commands. A separate uncached check replayed 1,104 readouts and 24 supports with 479,000 commands. Evaluation, check, aggregation and independent reconstruction consumed 61,083.04 CPU seconds and 63,259 allocated core seconds. No further synthesis, GPU or paid API. Attributing one support per record, rather than one per paired comparison, matters for deployment economics. [Scenario](reports/economic_analysis.md)
 
+### Independent assessment of numerical repairs and outage scenarios
+
+Spin used 8,646,000 commands plus 340,000 for direct replay, with 335.41 CPU seconds and 483 allocated core seconds. Tongs used 1,090,887 plus 81,477, with 3,590.32 CPU seconds and 4,417 allocated core seconds. These costs cover testing, replay and statistical checks. Exact duplicates keep their assigned weight and can reuse the same physical results. The outage workload calculation took 2.87 CPU seconds on seven allocated core seconds with no new simulated jobs. [Assumptions and sensitivity](reports/economic_analysis.md)
+
+### Offset pilot and discovery receipts
+
+The pilot used 512,498 commands, including 216 supports and 744 readouts. Official replay added 130,291 commands on 54 supports and 186 readouts. Including failed checks, this took 2,109.54 CPU seconds and 2,514 allocated core seconds. Two cancelled dependencies used no cores. A conservative pilot extrapolation projects 3,938 seconds at 24 cores for the main physical runs. This is a forecast.
+
+Six further recurring searches used 1,095.13 recorded CPU seconds in 12,246 allocated core seconds, including a worker memory failure. Across all [183 concluded searches](tables/x24_discovery.csv), there were 39.75 offered and 38.68 recorded hours, 661,338,146 commands, 8,881,049 resets, and 79 failed requests among 7,392. No additional API purchase or GPU use. Agent inference cost and per-session tokens are unknown.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
