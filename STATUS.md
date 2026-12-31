@@ -2,11 +2,13 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**What makes prior calibration worthwhile?** With 50 jobs, a charged support lost to a sensor-based wait at a 25% outage rate and won at 50%. These are hypothetical rates on one program. [Scenario figure](figures/x24_fault.png) · [Calculations and limitations](reports/economic_analysis.md)
+
 **A simple delay matched the retained program’s success count on one tongs controller.** With startup readings held and fresh jitter added, a cold start achieved 1/16 at negative offsets. A prior record, a 25-tick delay and a tolerance-based wait each gave 16/16. The first used an additional 350-command support. These are development results. [Figure](figures/x24_jitter.png) · [Outages and physical motion](reports/modular_adaptation.md) · [When does a support pay?](reports/economic_analysis.md)
 
 **What changed.** Exact repeat detection failed under jitter. At positive offsets a wrong-device record harmed six jobs that cold control completed. A separate [numerical failure](figures/x24_limits.png) arose from an invalid action limit. [Earlier progress](reports/campaign_24h.md) · [Related work](reports/literature_review.md)
 
-**Active at 14:49 UTC.** Eighteen hour-budget searches provided 90 archived selections. Two additional adaptive agents and one fixed-control agent are working. Four Spin panels and three tongs panels have finished under mask. A prospective outage comparison is waiting for the final eligible tongs discovery. The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**Active at 14:58 UTC.** Eighteen hour-budget searches provided 90 archived selections. Two additional adaptive agents and one fixed-control agent are working. Four Spin panels and three tongs panels have finished under mask. A prospective outage comparison is waiting for the final eligible tongs discovery. The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
 ### Evidence by research question
 

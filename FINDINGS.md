@@ -172,6 +172,8 @@ A suspended decision process can leave the wrist in motion. Holding its observed
 
 A prior record outperformed cold by 15 of 16 under output jitter on the negative side of a paired tongs study. On the positive side all cold jobs succeeded and a mismatched record damaged six. At both signs a fixed delay sufficed within the tested fault envelope. [Figure](figures/x24_jitter.png)
 
+The value of a previously completed calibration depends on fault frequency. With a capable wait alternative, recovering the support cost ranged from 18 to 401 further jobs on one sign of a development study. [Scenario assumptions](reports/economic_analysis.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

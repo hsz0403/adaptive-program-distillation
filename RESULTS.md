@@ -174,6 +174,8 @@ In 24 paired layouts at 11 tongs actuator offsets, retaining memory rescued 56/7
 
 **X110.** Jitter after buffering changed success of a wrist hold triggered by identical packets from 16/16 to 1/16 at negative offsets. Waiting a fixed 25 commands preserved 16/16. Opposite-sign memories harmed six positive-offset cases with no recovery above cold. [Paired results](reports/modular_adaptation.md)
 
+**X112 scenarios.** With 50 subsequent jobs and a charged support, retention lost .020 completions per thousand commands at 25% faults and gained .051 at 50% versus a tolerance-based wait. [Economic analysis](reports/economic_analysis.md) · [Figure](figures/x24_fault.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

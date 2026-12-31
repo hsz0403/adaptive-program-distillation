@@ -148,6 +148,8 @@ Test how the no-support wait behaves when data repeat imperfectly and the startu
 
 Use the multi-program startup interruption comparison to decide whether further single-program diagnostics are justified. At the twelve-hour review weigh a complete resource study against a smaller descriptive analysis with insufficient sign-test resolution.
 
+The original scaling analysis will be accompanied by a separate check for invalid commands during support. Preserve the primary definition. Determine at the twelve-hour review whether the full two-factor resource study is feasible.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

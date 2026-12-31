@@ -184,6 +184,8 @@ X109 used 378,142 commands, 1,066.2 measured CPU seconds and 1,170 reserved core
 
 X110 used 828.1 measured CPU seconds and 955 reserved core seconds. The separate synthetic resource audit used 7.0 CPU seconds and nine reserved core seconds. Both used no GPU or paid model API. Retained inference costs remain unknown.
 
+The last scheduler snapshot at 14:55 UTC covered 467 closed allocations, 529,704.5 CPU seconds and 740,660 reserved core seconds. Open allocations were excluded. Across both tasks the resource replay and aggregation fixture used 1,230.7 CPU seconds. The separate X112 economic analysis used 1.93 CPU seconds. Partial snapshots overlap experiment totals. No new paid API or GPU. Per-discovery inference prices remain unknown.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

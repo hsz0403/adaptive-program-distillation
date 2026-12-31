@@ -275,3 +275,9 @@ On a single tongs policy a no-support position hold achieved 20/20 under the sam
 When output jitter obscured repeated readings, an exact duplicate check did nothing. A 25-tick delay knowing the maximum interruption duration and a less sensitive sensor test both reached the retained success count on 16 negative-offset jobs. With positive offsets retention beat the wrong record while cold execution succeeded on every job. Distinguish a useful prior from protection against an especially poor donor. The broader locked comparison will indicate whether other programs need the same diagnostic. [Evidence](modular_adaptation.md)
 
 The crossed resource study also faces a resolution limit. The six-block alternative cannot pass its family criterion even with unanimous signs. Prefer preserving nine complete blocks or reporting any reduced design explicitly as descriptive. [Analysis](hl_scaling.md)
+
+### Which denominator reflects deployment value?
+
+At fixed measured success and 50 further jobs, the direction of the command-efficiency comparison changes between 25% and 50% assumed interruption rates. The key unknowns are fault prevalence, credit for support and time to physical drift. The test deliberately used severe actuator offsets. Evidence of useful calibration under repeated faults is compatible with a deployment recommendation to wait instead. [Economic analysis](economic_analysis.md)
+
+A separate [support-validity audit](hl_scaling.md) is fixed before interpreting the scaling panels. Observed readout validity alone need not imply a legitimate record. The original headline estimand remains frozen.

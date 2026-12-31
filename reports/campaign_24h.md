@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 14:58 UTC.** A support pays back in 18 to 401 subsequent jobs depending on the assumed fraction with startup faults, for one tongs program. No deployment rate is known. [Throughput](economic_analysis.md) · [Measurement audit](hl_scaling.md)
+
 **December 31, 14:49 UTC.** With imperfectly repeated readings, exact duplicate detection failed. A fixed wait still matched the observed success count of a saved record on a single controller. [Jitter](modular_adaptation.md) · [Related work](literature_review.md) · [Statistical limits of a smaller discovery cohort](hl_scaling.md)
 
 **December 31, 14:44 UTC.** Both ways of waiting cost 18 ticks. Changing what the wrist held changed success from 0/20 to 20/20. [Motion during waits](modular_adaptation.md) · [When would retention save work?](economic_analysis.md)

@@ -184,6 +184,8 @@ Reconciled all 18,263 numerical trials on four development search branches, incl
 
 **December 31, 14:49 UTC.** X110 verified all 672 readout prefixes and isolated a failure of exact repeat detection. A separate synthetic check identified the inferential limit of a smaller resource study. [Timing](reports/modular_adaptation.md) · [Search design](reports/hl_scaling.md)
 
+**December 31, 14:58 UTC.** X112 reweighted the completed paired jitter study at seven possible outage rates. X106 software replay checked 408 physical episodes. X111 froze a secondary support-validity calculation before opening any completed scaling comparison.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

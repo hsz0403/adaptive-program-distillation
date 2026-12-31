@@ -301,3 +301,25 @@ X109 compared two ways to handle 18 missing readings at startup. Across 20 new n
 Assume K repetitions at those mean rates with the same fault and device. If calibration is unproductive, compare K / (350 + 256.25 K) with 1 / 273.55. Retention first exceeds the position hold at K = 21. If the successful support counts as one completed production job, replace the first numerator with K + 1. The crossing is then five subsequent jobs. Against waiting before moving, the two crossings are 19 and four. At one subsequent job, charging the support gives 1.65 completions per thousand commands with no credit, or 3.30 with credit, versus 3.66 for the position hold.
 
 These are conditional throughput scenarios from a reused sample. Actual repeated work, offset persistence, equal future success, support availability and pricing remain uncertain. The experiment provides no financial break-even estimate. A fair comparison should include a supervisor-designed alternative that operates without a support as well as a reset program. [Scenarios](../tables/x24_pose_rates.csv) · [Methods and failure analysis](modular_adaptation.md)
+
+## When does a support save work if most jobs start normally?
+
+An evaluation with a fault on every job may overvalue retention. X112 reweights the 16 matched layout blocks from X110. It asks how often startup loss would need to occur before a retained record beats an observation-only wait. The comparison uses the fresh and output-jitter rows, with the same random interruption durations and negative actuator offsets. The wait uses a tolerance to avoid treating a tiny fluctuation as a fresh reading. In these data both methods succeeded on every job. One other option, a fixed 25-command wait, assumes a known maximum interruption length. We also report cold control and the positive sign in the tables.
+
+![Throughput advantage of one support over waiting as fault prevalence varies](../figures/x24_fault.png)
+
+If p is the affected fraction of subsequent jobs, the sample mean command saving per job is 0.875 + 19.1875 p. This follows from averaging the observed saving of 0.875 with fresh sensing and 20.0625 with output jitter. With K follow-up jobs and no credit for the 350-command support, retention is faster when K times the saving exceeds 350. If the support produces a usable job, compare completions per command with one additional completion in the numerator.
+
+| Assumed affected fraction | Commands saved per job | First subsequent job count favoring retention, no credit | With support credit |
+|---|---:|---:|---:|
+| 0% | 0.88 | 401 | 111 |
+| 1% | 1.07 | 329 | 91 |
+| 5% | 1.83 | 191 | 52 |
+| 10% | 2.79 | 126 | 34 |
+| 25% | 5.67 | 62 | 17 |
+| 50% | 10.47 | 34 | 9 |
+| 100% | 20.06 | 18 | 4 |
+
+With 50 jobs and an unproductive support, at 25% faults retention lost 0.020 completions per 1,000 commands [−0.028, −0.011]. At 50% it gained 0.051 [0.036, 0.065]. These pointwise 95% paired layout intervals use 50,000 bootstrap draws, conditional on the assumed rate, uniform weighting of the sampled device settings and a single program. They omit uncertainty in fault prevalence and between-program variation. For the other sign, cold control completed all trials even under interruption. There is no reason to assume that a support is the best investment across devices.
+
+We report strict integer crossings only when observed completion matches within blocks and there is a crossover. Blanks include incomparable quality and no crossing. A separate decimal calculation checked 58 crossings and all 588 scenario values. This analysis used 1.93 CPU seconds, seven reserved core seconds and no new simulation, GPU or paid API. The original controller cost remains unpriced. This is a scenario analysis, with no empirical estimate of how often failures occur or how long a record stays useful. Should a real calibration be credited, and how often does a device need recalibration? [Thresholds and cost intervals](../tables/x24_fault_threshold.csv) · [Job rates and expected misses](../tables/x24_fault_volume.csv) · [Paired experiment](modular_adaptation.md)
