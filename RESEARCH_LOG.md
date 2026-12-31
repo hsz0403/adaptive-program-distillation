@@ -132,6 +132,10 @@ The new 64-device movement intervention passed its checks and failed its expansi
 
 A fresh physical sample confirmed the advantage of the selected fixed program. Independent re-ranking and an omission analysis separate variation in development histories from dependence on the particular discoveries. The declared service floor barred comparison against one random draw. [Main table](tables/x24_rank_test.csv) · [Economics](reports/economic_analysis.md)
 
+### December 31 · Crossed start diagnostics
+
+Independently reproduced 7,168 launch decisions and 193 aggregate checks. The new development study keeps the first calibration frozen and varies repeatability of task starts. [Crossed grids](reports/startup_memory.md) · [Next experiment](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

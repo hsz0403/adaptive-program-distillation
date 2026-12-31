@@ -104,6 +104,10 @@ The candidate order and evaluation procedure were sealed at fingerprint `817596c
 
 End the fixed-duration preparation experiment at development. Use the reversal of first-contact direction to examine which physical initial conditions make movement valuable. Keep the independently ranked test and the extended discovery panel sealed through verification.
 
+### Recurring contexts
+
+Measure performance of a frozen first calibration with and without additional memory about earlier starts. Compare ordinary resets, repeated setups and return after a change. Restrict the result to the type of recurrence actually tested.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

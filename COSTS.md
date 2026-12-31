@@ -122,6 +122,10 @@ Pilot, screen and independent checks used 31,606,400 commands, 1,138.4 CPU secon
 
 Held-out scoring and independent verification used 120,960,000 commands, 4,092.4 CPU seconds and 4,604 allocated core-seconds. Economic analysis including one failed precision check used 1.7 CPU seconds and 10 allocated core-seconds. The 15 searches had already consumed 1,056.0 CPU seconds across shared reservations. The one-search comparison failed the service rule. A scenario with a cost of ten productive jobs would repay a fifth fixed search in 11 sequences of 21 jobs at the wide-mixture point estimate. No inference price is available. [Assumptions and sensitivity](reports/economic_analysis.md)
 
+### Crossed grids and resource checkpoint
+
+The posture experiment used 884,000 commands, 101.4 CPU seconds and 147 allocated core-seconds. By the December 31 accounting snapshot at 12:30 UTC, 362 settled campaign allocations had consumed 410,852 CPU seconds and 584,941 allocated core-seconds. Running jobs and unsettled records are excluded. A counter at 12:28 UTC displayed 14,617,391 tokens. The share of each solver, supervisory work and cached input is unknown. No GPU or added API spend. [Details](reports/startup_memory.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

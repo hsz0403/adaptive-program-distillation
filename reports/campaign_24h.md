@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 12:32 UTC.** The initial angle and arm posture both changed the sign of the preparation effect. We are testing whether a frozen executable can use its own experience of similar starts after a first calibration. The new curves will be distinguished from autonomous synthesis and from physical identification. [Physical diagnosis](startup_memory.md)
+
 **December 31, 12:28 UTC.** All twelve tests favored the selected fixed program. The conclusion reversed when one matched discovery was omitted. Model pricing remains unknown. Three independent long searches continue. [Results, costs and attribution](economic_analysis.md) · [Independent comparison](../figures/x24_ranked.png)
 
 **December 31, 12:19 UTC.** The startup comparison has a negative result. Shortening preparation helped early contact on some starts but failed against current measurement over the first 100 actions. Development-ranking evaluation and the next three long searches continue. [Timing and motion](startup_memory.md)

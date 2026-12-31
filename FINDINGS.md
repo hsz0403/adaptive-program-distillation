@@ -120,6 +120,10 @@ A 37.27-point loss under a peer record coexisted with only +.51 points [−1.66,
 
 Mean fixed feedback lost to the adaptive groups, yet the selected fixed motor won all twelve tests. Removing one matched discovery index reversed the wide-mixture result. The credible claim concerns what a development-ranking procedure found among these programs. The chance of another roster containing an equally strong program is unknown. [Evidence](reports/economic_analysis.md)
 
+### What a faster first touch misses
+
+Immediate launch made contact six actions earlier but more often started the rotor in the wrong direction. Posture and angle each explained roughly a quarter of the variation within the balanced grids. The remaining half cannot be assigned to one factor. [Mechanism check](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

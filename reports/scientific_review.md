@@ -197,3 +197,7 @@ A previous angular estimate beat a peer record by 37 points at a shortened relea
 ## Does the baseline depend on what can be afforded?
 
 Under equal five-candidate screening, a fixed motor beat both adaptive groups in twelve prospective tests. A comparison of random single programs favored adaptation on average in the widest risk mixture. The reversal depends on one discovery. Even re-ranking on new development resamples cannot establish its probability of recurring. Repeated independent pools and matched horizons carry more weight than tighter intervals on this roster. Should the main paper report both an expectation over a single discovery and a prospective selection policy, including the cost of screening? [Independent ranking result](economic_analysis.md)
+
+## Is repeated context an alternative explanation for learning?
+
+Changing only the initial rotor angle reversed the effect of preparation in more than two thirds of the balanced four-angle sets. Choosing with angle alone improved the development estimate by 1.59 points over a single timing. The physical grid deliberately excludes starts incompatible with any other configuration in its block. Repeated-start benefits may not survive ordinary resets. A repeatability study should condition on the same initial calibration and measure how much later experience adds, including failures while exploring. [Grid evidence](startup_memory.md)

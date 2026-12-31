@@ -122,6 +122,10 @@ The 64-device development comparison found +.51 points [−1.66, +2.83] for earl
 
 On 128 unseen pairs the selected fixed feedback program won all twelve comparisons against selected adaptive programs. Wide risk work was .5014 versus .4191 standalone and .4346 modular. Mean random fixed work was only .3107. [Adjusted comparisons](tables/x24_rank_test.csv) · [Ranking and sensitivity](reports/economic_analysis.md) · [Figure](figures/x24_ranked.png)
 
+### Startup reversals
+
+In a 64-device crossed experiment, moving before release gained 2.88 points [0.72, 5.04] over immediate use of a stored estimate and only .43 points [−1.24, 2.09] over current feedback. With arm posture fixed, changing the rotor angle reversed the effect in 69.5% of four-angle sets. [Study and interpretation](reports/startup_memory.md) · [Figure](figures/x24_grid.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
