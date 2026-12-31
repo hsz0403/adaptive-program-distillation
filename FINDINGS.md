@@ -152,6 +152,10 @@ Matching actuator response and continuing to update both changed about 22% of la
 
 In a developmental comparison of identical visit histories with and without a temporary change to actuation, the benefit of collecting fresh feedback was .00491 during the change, −.00698 on return and −.00055 overall. Half-weighting old observations and clearing after large prediction errors both reduced work in stationary conditions. [Trajectory examples and control groups](reports/continual_adaptation.md) · [Figure](figures/x24_switchback.png)
 
+### A return penalty need not mean the robot overwrote useful knowledge
+
+The robot that resumed from its original saved record had also missed the chance to practice at the original strength. Its return work was close to the robot that had continued to learn elsewhere. The larger difference was against a robot that had practiced at the original strength throughout. [Explanation and sensitivity checks](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

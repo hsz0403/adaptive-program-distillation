@@ -2,7 +2,9 @@
 
 ## Current priorities for January 8
 
-**Current decision at 13:42 UTC.** Stop expansion of the three reviewed tracking rules. At the twelve-hour review, decide on commissioning ten independent discovery blocks for recurring starts. Complete masked scaling and startup comparisons on their original schedules. The manuscript target is January 8. [Qualification and sample rule](reports/continual_adaptation.md)
+**Current decision at 13:50 UTC.** Include a restore-and-resume comparison when interpreting any loss on return. Keep the original development screen closed, complete both tasks' masked scaling panels and review the prospective autonomous discovery allocation at 16:58 UTC. [Methodological assessment](reports/scientific_review.md)
+
+**Decision at 13:42 UTC.** Stop expansion of the three reviewed tracking rules. At the twelve-hour review, decide on commissioning ten independent discovery blocks for recurring starts. Complete masked scaling and startup comparisons on their original schedules. The manuscript target is January 8. [Qualification and sample rule](reports/continual_adaptation.md)
 
 **Decision at 13:26 UTC.** Preserve the closed target decisions. Test the affordability of measuring autonomous learning in recurring jobs, keep the extended searches independent and complete the masked scaling and startup panels. The critical evidence review at 16:58 UTC on December 31 will set the next discovery allocation. The manuscript target is January 8.
 

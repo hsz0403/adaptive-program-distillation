@@ -1053,3 +1053,46 @@ Projected work for the main panel is about one hour on 24 cores at pilot speeds.
 For each adaptive role, test full memory against the first record, reset and matched fixed discovery on recurring jobs. The fourth contrast per role is the difference in the full versus first-record gain between recurring and independent starts. We will resample complete discovery blocks and complete physical pairs independently 50,000 times. Eight primary 99.375% intervals, a one-point effect requirement and a positive lower limit govern advancement. Evidence for post-calibration learning must pass both the first-record and reset comparisons. A separate comparison with fixed feedback concerns deployment. We will report all 1,024 discovery sign flips under joint symmetry and sensitivity to leaving each discovery out.
 
 A separate family of 12 comparisons includes gain and layout donors, unrelated exchange, restoration of the first record every five jobs, the historical inherited motor and classical calibration. We also compare the selected programs in six conditional contrasts against their own first record, reset and selected fixed control. Each secondary family has its own Bonferroni correction. The complete design fingerprint is `c7620830761e5e3f`. A positive result could mean one useful record per recurring situation. It could not alone demonstrate tracking of nonstationary actuation.
+
+## Did the intervening experience damage the record?
+
+**Exploratory follow-up on the same 128 development devices.** The return penalty is largely consistent with fewer opportunities to practice under the original actuator. Restoring the saved record from before the change offered no clear benefit over keeping the actual experience. This result changes how we interpret the preceding negative finding.
+
+![Separating interrupted practice and the effect of acquiring experience elsewhere](../figures/x24_rewind.png)
+
+We kept the same calibration, layout, sensor noise, actions available and trajectory library. Let $L$ be the live record when the first actuator strength returns, $R$ a copy restored from just before the first change and $F$ the record after uninterrupted practice at the original strength. All three now continue to learn from their own chosen outcomes. Restoration requires knowledge of both transition times. Uninterrupted practice requires a counterfactual simulator. The deployable program receives neither. For mean return work $W$, the identity on each device is
+
+$$
+W(L)-W(F) = [W(L)-W(R)] + [W(R)-W(F)].
+$$
+
+The first component measures what the changed experience added relative to resuming an earlier record. The second measures the cost of missing practice under the original response. Our comparison with an empty record on return keeps the initial calibration intact.
+
+| Return work on 2,237 jobs | Paired difference | Devices worse |
+|---|---|---|
+| Live minus uninterrupted practice | −.00698 [−.01195, −.00228] | 32.8% |
+| Live minus restored | −.00089 [−.00514, .00330] | 25.8% |
+| Restored minus uninterrupted practice | −.00609 [−.01025, −.00216] | 32.8% |
+| Live minus empty record | +.01109 [.00511, .01702] | 30.5% |
+
+Mean work was .57236 live, .57324 restored, .57933 following uninterrupted practice and .56126 with no earlier outcomes. The penalty from missing practice was .01220 [.00517, .01959] in the first five jobs back. Its subsequent estimate was .00390 [−.00035, .00834]. Intervals use 20,000 paired draws of whole devices. They are pointwise, with a separate resampling seed from the preceding analysis. We did not select a new algorithm or draw new devices.
+
+There was substantial variation around these averages. Compared with the restored record, live choices differed on 306 return jobs. Work improved on 34.4% of devices and fell on 25.8%. In the first favorable disagreement the live option initiated motion later but delivered 40 useful actions versus 31 after restoration. In the first harmful disagreement it delivered 9 versus 72. The first useful action in the latter case came at 33 versus 29. A four-command difference in onset greatly understated the difference in sustained rotation.
+
+### Separating the actions experienced from the outcomes recorded
+
+We used two additional artificial histories. In the middle period each preserved the launch sequence chosen in one simulation and assigned the outcomes those same choices earned in the other simulation. On return both policies resumed normal operation. Averaging the effect of changing the action sequence over both sources of outcomes gave +.00024 [−.00214, .00273]. Averaging the effect of changing the outcomes over both sequences gave −.00722 [−.01166, −.00310]. The interaction was −.00022 [−.00476, .00399].
+
+These two average terms also sum to the live versus uninterrupted difference. They indicate sensitivity to the values acquired during practice. They do not show destructive interference relative to receiving no intervening evidence. This second decomposition requires knowledge of unobserved outcomes and supports only an analysis of the recorded simulation.
+
+[Means, disagreement and misses](../tables/x24_rewind_scores.csv) · [All periods and decompositions](../tables/x24_rewind_terms.csv)
+
+### An exact-tie failure in the independent auditor
+
+One verification run failed because a compensated floating-point sum of previous outcomes produced .6924999999999999 where the archived sequential update had a tie at .6925. Replaying additions in the original order reproduced all 13,422 return decisions and 56 summary rows. We retained the failed audit. As a sensitivity analysis, we reconstructed the choices again with exact integer counts, independently checked with rational arithmetic, under all six possible priority orders for resolving ties. These are variants of a calculation on the same data.
+
+With original tie priority, exact counting matched all evaluated sequential choices. Compensated summation changed two decisions in the unchanged history and zero in the live history. The live path encountered five exact ties among 6,400 recurring jobs. Switching priority altered as many as 22 decisions on five devices because earlier decisions affect later evidence. The mean change-period benefit across priorities ranged from .00491 to .00567. The return effect ranged from −.00714 to −.00661. The missed-practice contrast ranged from −.00616 to −.00609. The qualitative conclusion survived this check.
+
+[Arithmetic sensitivity](../tables/x24_counts_sensitivity.csv) · [Exact ties and affected histories](../tables/x24_counts_exposure.csv)
+
+Both analyses together, including the failed auditor, used 11.1 CPU seconds and 22 reserved core-seconds. They added no simulated commands, GPU use, paid API calls or solver sessions. The sensitivity audit reconstructed 204,800 decisions. Model costs remain unknown. No prior gate changes. A replication on independently synthesized policies would test whether the same decomposition applies beyond this engineered controller. Should an external comparison with an always-practicing reference count as evidence of forgetting without a matched pause-and-resume control?

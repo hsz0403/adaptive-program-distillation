@@ -164,6 +164,10 @@ Reproduced the effect of updating after calibration on a fresh crossed sample. C
 
 Verified 12,800 recurring decisions on 128 fresh development devices and reconstructed 518 statistical comparisons and summaries. Closed three tracking hypotheses for this architecture. Checked identical input replay on 42,688 paired jobs for a proposed new discovery study. Recorded the primary and secondary comparisons and a timing-based fallback before deciding whether to commission solvers. [Evidence and prospective methods](reports/continual_adaptation.md)
 
+### December 31, 13:50 UTC
+
+Replayed 13,422 return decisions, diagnosed a summation-order disagreement and reproduced all 56 summaries with an independent replay in the original temporal order. Exact counts and all six tie orders preserved the interpretation. The fourth Spin scaling panel completed and remains masked with the others. [Audit and results](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

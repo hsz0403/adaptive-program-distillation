@@ -209,3 +209,9 @@ The following medians summarize the eight Spin and seven tongs long searches ava
 Median command counts are rounded to the nearest whole action. The same calendar time permits quite different simulator exposure across tasks. The new three-session allocation used 7,419 CPU seconds and 22,554 reserved core-seconds. No GPU or paid API. Per-session model cost remains unknown. Numerical-only branches are running under the same simulator-command ceilings. Completed test panels remain sealed pending five verified panels for each task.
 
 [Time and exposure](../tables/x24_search_clock.csv) · [Archived candidates](../tables/x24_discovery.csv) · [Program revisions](../tables/x24_effort.csv) · [Numerical search](../tables/x24_numeric.csv)
+
+### Fourth Spin panel sealed
+
+At 13:50 UTC the fourth independent Spin panel had completed all 1,664 paired program-by-device blocks with no recorded execution errors. We have kept outcomes masked until all five panels and the independent analyses for this task finish.
+
+Two completed one-hour numerical branches for this replication used 22,904,555 and 23,427,002 actual development actions under limits of 23,945,726 and 23,777,767. The branches generated 6,384 and 6,341 new candidate programs, including 348 and 119 invalid proposals respectively. With full charges for invalid attempts, total debits were 23,943,000 and 23,776,500 actions. Neither branch received coding-agent updates after the first minute. The two searches shared an allocation of 4,780 core-seconds and used 4,596 CPU seconds. Their matched command ceilings do not imply equal wall or model computation.

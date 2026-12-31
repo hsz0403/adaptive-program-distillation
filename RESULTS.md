@@ -154,6 +154,10 @@ All 15 archived long searches have been checked at every deadline. Independent p
 
 The same engineered controller scored .56268 [.54456, .58063] across 51 paid jobs. Retaining later experience gained .02298 [.01591, .03039] over freezing the initial calibration, but only .00172 [−.00080, .00438] over freezing at the change. The gain over practice on an otherwise identical unchanged robot reversed sign on return. No rule advanced. [All intervals](tables/x24_switchback_effects.csv) · [Control logic](reports/continual_adaptation.md)
 
+### Return loss and missed practice
+
+The [restoration control](reports/continual_adaptation.md) on the same development sequences found −.00089 [−.00514, .00330] for learning at the changed setting versus pausing and resuming. Lost practice at the original setting contributed −.00609 [−.01025, −.00216]. An arithmetic discrepancy changed two decisions in a control history. Exact counts under all six tie orders preserved the main pattern. [All contrasts](tables/x24_rewind_terms.csv) · [Figure](figures/x24_rewind.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

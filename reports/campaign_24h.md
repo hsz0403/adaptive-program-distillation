@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 13:50 UTC.** Restoring the earlier record separated missed practice from a potential adverse effect of new experience. [Result](continual_adaptation.md) · [Figure](../figures/x24_rewind.png) · [Scaling progress](hl_scaling.md)
+
 **December 31, 13:42 UTC.** On 128 devices we compared the live robot with its own continuously updated history from a simulation without a change. The advantage reversed on return. Two revisions failed, and the next autonomous comparison passed a timing and integrity pilot. [Results, failures and prospective test](continual_adaptation.md) · [Figure](../figures/x24_switchback.png)
 
 **December 31, 13:26 UTC.** Continuing to update raised work by 2.81 points in an independent recurring-start experiment. The gain-match effect missed the locked threshold. No new target sample was opened. [Physical attribution and failures](continual_adaptation.md) · [Decision](transfer_followup.md) · [Figure](../figures/x24_property.png)

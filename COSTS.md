@@ -156,6 +156,10 @@ Software validation and development together used 38,088 simulations of 100 acti
 
 The accounting snapshot at 13:40 UTC contained 417 closed allocations, 455,477.9 CPU seconds and 647,463 reserved core-seconds. These partial totals exclude open allocations. The aggregate campaign counter was 16,492,054 tokens at 13:31 UTC. Its coverage of agent contexts, caches and supervision remains uncertain. We have no valid allocation by candidate or monetary inference estimate. Zero additional paid services and zero allocated GPU seconds.
 
+### Restore-and-resume and exact arithmetic checks
+
+Replaying six histories on the previous 128 development devices used 2.53 CPU seconds including a failed audit, and eight reserved core-seconds. A separate arithmetic check of 204,800 decisions used 8.61 CPU seconds and 14 reserved core-seconds. Neither needed additional physical simulation, a new model search, a GPU or a paid API. These tests reused existing trajectories. [Numerical sensitivity](tables/x24_counts_sensitivity.csv)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
