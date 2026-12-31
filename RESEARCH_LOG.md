@@ -48,6 +48,8 @@ X40V located the support-length discontinuity on 64 development devices. Angular
 
 Fifteen separate five-minute searches had access to development streams with drift and abrupt changes. All made eligible selections. The sample-size pilot uses only four development devices. Independent one-minute searches are running for both tasks.
 
+All 20 explicit one-minute solvers produced an eligible archive. We compared their timing with 20 distinct five-minute searches. One late file was excluded. The startup replication passed its interface pilot. The main continual study was drawn after remote verification of its three commitments.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

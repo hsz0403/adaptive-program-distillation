@@ -44,6 +44,8 @@ In the selected standalone motor, actuator variation or a noisy encoder delayed 
 
 The stationary Spin study and a one-program support-length intervention show two different reasons an update can be misleading. A persistent record can remain unchanged after the first support. A short support can also end before a controller writes its record. We will measure record changes, effects on future actions and work separately.
 
+Completed work and information available when selecting a program differ. In 13 of 40 searches more than half of first-minute commands completed after the selected submission for that minute. [Timing audit](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

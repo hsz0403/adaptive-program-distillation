@@ -77,3 +77,7 @@ A 66-action setup rescued short starts for one motor, but did not make that moto
 ## Before opening the changing-device study
 
 The difficult comparator is a motor that measures the current device again on each restart. A discovery that beats its own stale initial estimate can still lose to that comparator. The next test counts the measurement cost in every real episode. Exchanged state is an additional check for specificity. The primary decision requires an improvement over reset and the mean of independent fixed controllers too. With five independent searches in each role, uncertainty across searches will remain even if we can afford many devices. A scientific question for review is whether the same policy should have to satisfy a separate no-harm rule on stationary devices before being recommended for mixed use.
+
+## What information could have informed a submission?
+
+For 13 of 40 independent short searches, most completed first-minute work happened after the selected submission. Those calls can still test a policy and help an agent decide to retain it. They cannot change that version's executable behavior. Report both clocks and treat search effort, model reasoning and simulator work as distinct. A second emerging concern is how often a program can rewrite a record without altering its decisions. We will measure dependence on the latest calibration separately from dependence on a longer history.

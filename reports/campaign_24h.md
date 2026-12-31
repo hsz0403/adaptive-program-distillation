@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**New evidence.** The first-minute audit covers 40 independent searches. In 13, most simulator commands completed after the selected submission. The continual comparison has been submitted and the two new history checks are separate diagnostics. [Discovery timing](hl_scaling.md) · [Online controls](continual_adaptation.md)
+
 **Current milestone.** Fifteen five-minute searches on changing devices produced eligible programs. The [continual test](continual_adaptation.md) is locked for 128 independent devices before sampling. The tongs evaluation is in progress and the Spin transfer route is closed.
 
 Started December 31, 2026 at 04:58:18 UTC. Review at 16:58:18 UTC. Stop by January 1, 2027 at 04:58:18 UTC. Manuscript target January 8. This is a new campaign. Historical evaluation cohorts remain closed.
@@ -15,7 +17,7 @@ Across 64 new tongs starts, feedback succeeded 63 times. An exact own-start repl
 | [Motor competence and modules](modular_adaptation.md) | X02, X04 and X05 complete. Spin comparison complete. Tongs evaluation is underway. |
 | [Continued updating](continual_adaptation.md) | Independent 128-device timing test complete. The new 15-program continual study is locked for 128 devices. |
 | [Startup value](startup_memory.md) | Independent 256-device replication complete. Both startup criteria passed. |
-| [Discovery scaling](hl_scaling.md) | Initial five-minute sessions and one-minute checkpoints complete. Three hour-budget trajectories archived. Independent short searches and numerical branches underway. |
+| [Discovery scaling](hl_scaling.md) | Initial five-minute sessions and one-minute checkpoints complete. Three hour-budget trajectories archived. All 20 dedicated one-minute attempts closed. Further hour-budget paths and numerical controls are active. |
 | [Cross-task transfer](transfer_followup.md) | The Spin source failed the new gate. Tongs eligibility remains unknown. |
 | [Economics](economic_analysis.md) | Initial worker costs measured. Model inference cost unknown. |
 | [Prior work](literature_review.md) | Closest conflicts and baselines reviewed. |

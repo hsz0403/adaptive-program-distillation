@@ -46,6 +46,8 @@ The preparation-window intervention required 172.2 CPU seconds and 276 allocated
 
 The changing-device searches used 1,056 CPU seconds and 11,262 allocated core-seconds. The four-device pilot with verification used 1,731 CPU seconds and 1,847 allocated core-seconds. These figures exclude model reasoning and the original historical motor. [Decision and costs](reports/continual_adaptation.md)
 
+Six further allocations for 16 short attempts used 236.5 CPU seconds and 3,626 allocated core-seconds. The new startup measurement check used 19.8 CPU seconds and 49 allocated core-seconds. A short search timed out on a request with 3,788 charged commands. [Discovery accounting](reports/hl_scaling.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

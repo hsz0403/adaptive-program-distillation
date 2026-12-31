@@ -2,7 +2,9 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
-**New prospective decision.** The continual comparison is locked for 128 new devices after a four-device pilot and independent analysis check. All 15 discoveries remain in the study. [Sample size, resource estimates and commitments](reports/continual_adaptation.md)
+**Latest discovery audit.** The first-minute audit covers 40 independent searches. In 13, most simulator commands completed after the selected submission. The continual comparison has been submitted and the two new history checks are separate diagnostics. [Timing figure](figures/x24_first_minute.png) · [Evidence and caveats](reports/hl_scaling.md)
+
+**Continual adaptation.** The 128-device evaluation was submitted after public verification of the protocol. The first review of independent support-length checks passed. [Sample size, resource estimates and commitments](reports/continual_adaptation.md)
 
 **New independent result.** On 256 unseen Spin devices, every one of 15 adaptive programs wrote a record after the first support. None changed that record over 34,560 further update opportunities. From-scratch programs gained .026 over reset but .715 over exchange. Wrong-device records account for most of that gap. None of the three method groups cleared the preset transfer threshold. [Results and limitations](reports/modular_adaptation.md) · [All comparisons](tables/x24_main_a_contrasts.csv) · [Economics](reports/economic_analysis.md)
 

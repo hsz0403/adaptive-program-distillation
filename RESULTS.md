@@ -46,6 +46,8 @@ The first-50 reward fraction increased from .003 after 65 support actions to .51
 
 The changing-device discovery stage produced 15 eligible programs in 15 attempts. This is an availability result. The held-out outcome compares actual work over 50 episodes with four controls per adaptive group. [Protocol](reports/continual_adaptation.md)
 
+Twenty dedicated one-minute sessions submitted on time. For short tongs searches inheriting a motor, the median command count was 184 at submission and 4,234 at the deadline. The main performance panel is sealed until all search paths finish. [Timing evidence](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

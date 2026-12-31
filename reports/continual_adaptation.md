@@ -299,3 +299,11 @@ The three commitments below use SHA-256. They bind the selected executable archi
 | Analysis | `00e961745054f8cd6ea1220a2f706396a7a9052b3a0e1d7e1a731646caa4b6d3` |
 
 Discovery consumed 29,588,088 simulator commands and 1,056 CPU seconds across five allocations. One request failed. The pilot and verification took 39,784,500 commands and 1,731 CPU seconds, including the uncached pass. No new paid API services or GPUs. Agent-level price and token consumption remain unknown.
+
+## Diagnostic questions from development
+
+After locking sample size and the main decisions, we inspected the four development devices. Across drift, remount and combined conditions, the five standalone programs gained .0522 over freezing, .0054 over reset and .1317 over exchange. For the five inherited modules the respective differences were .0355, −.0028 and .0882. The two pair estimates against reset were −.0031 and .0140 for standalone and −.0009 and −.0046 for modules. With only two pairs these estimates have little inferential value. They do not enter the independent test.
+
+On the combined condition, one program rewrote memory on every opportunity after its first record, yet only 1.04% of subsequent action sequences differed from the frozen record. This motivates two additional descriptive tests. The first separates the first 100 actions from the remaining 400 in each paid support episode. The second intervenes on new development trajectories. It clears the state every five episodes or replaces it with the calibration produced by a matched cold rollout of the preceding episode. The latter costs an extra trajectory and is a mechanism check. All 15 programs remain in the comparison, with separate arms for 500-action supports and a shortened 100-action deadline outside the original contract. We do not assume a solver can write a useful record early.
+
+All 15 programs executed under both lengths in the four-device development check. We simulated 67,474 episodes and repeated 39,000 more with reuse disabled. Every repeated action sequence, score and memory fingerprint agreed. The pilot used 32,119,000 commands, 1,109 CPU seconds and 1,184 allocated core-seconds. No additional paid service or GPU was used.

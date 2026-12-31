@@ -88,3 +88,22 @@ Report calibration gain, exchange harm, absolute scores, competence counts, time
 The first completed long numerical branch changed only three eligible constants in its one-minute program. The verified history comprises 7,992 candidate evaluations, including 6,392 new proposals and 1,086 accepted updates. It executed 23,976,000 of 23,977,121 available incremental commands. The search and verification used 1,410 CPU seconds and 1,446 allocated core-seconds. The branch cannot add new observations or state. A second development comparison will allow a later, richer starting structure before restricting edits to numeric constants. Neither comparison isolates model reasoning alone. [All numerical archives](../tables/x24_numeric.csv) · [Spin audit](economic_analysis.md)
 
 **Audit update.** The initial accounting replay is complete for successful requests. Neither confirmed correction affected an ancestor of the numerical branches. Distinct search effort and the original meter totals remain available in the [effort table](../tables/x24_effort.csv) and the [reconciliation](../tables/x24_accounting_audit.csv).
+
+## A minute to submit or a minute to experiment?
+
+Twenty independent solvers were told they had just 60 seconds. We compared their archives with the first minute of 20 independent five-minute sessions. All 40 had an eligible submission at 60 seconds. We counted commands whose requests completed by the final eligible submission and by the deadline. Completed work can include diagnostics, validation or rejected candidates. It gives an upper limit on fully returned evidence available to the solver. We cannot infer how much of it the agent used.
+
+![First-minute simulator work](../figures/x24_first_minute.png)
+
+| Task and contract | 1 min at selection | 1 min at cutoff | 5 min at submission by 60 s | 5 min at 60 s |
+|---|---:|---:|---:|---:|
+| Spin from scratch | 374,140 | 374,140 | 219,675 | 231,015 |
+| Spin with motor | 107,120 | 157,120 | 61,296 | 261,635 |
+| Tongs from scratch | 1,440 | 1,540 | 120 | 1,264 |
+| Tongs with motor | 184 | 4,234 | 250 | 250 |
+
+These are separate medians of five searches per column and row. In 6 of 20 explicit one-minute searches and 7 of 20 first-minute checkpoints of longer searches, more than half of the commands completed by 60 seconds came after the archive. No selected submission fell inside a simulator request. Eight requests spanned the first deadline. One out-of-time submission was excluded.
+
+The explicit one-minute group used 2,422,622 commands in 87 requests. One final request timed out with 3,788 commands charged. It was still active when the solver signed off. That leaves 2,418,834 commands in requests completed by the deadline and 2,248,295 before selection. The 16 new searches within this group shared six allocations, using 236.5 CPU seconds and 3,626 allocated core-seconds. The four earlier attempts shared allocations already counted. No GPU or additional paid API service was used. Per-agent inference cost and token counts are unavailable.
+
+This descriptive timing comparison uses exact archived counts for the selected sessions. The five-minute agents had a larger total command budget and no one-minute command cap. Advertised time, scheduling, search strategy and interaction volume may all differ. The first-minute archives do not establish comparable competence. The sealed numerical comparison still matches commands completed between deadlines. A question for review is whether a second comparison should match commands available at the selected submission. [All 40 timings](../tables/x24_first_minute.csv) · [Discovery denominators](../tables/x24_discovery.csv) · [Activity](../tables/x24_effort.csv)

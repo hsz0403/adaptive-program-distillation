@@ -30,6 +30,8 @@ Assign five new one-hour standalone searches, five modules and five equally budg
 
 Run all 15 programs developed on changing devices through the prospective continual test. Keep a fixed-after-one control on the identical stream. Review error timing before proposing new discovery tasks. The hour-budget comparison continues independently.
 
+Check how much of the online difference comes from the first 100 actions. On separate development devices compare history carried across the full deployment with a five-episode reset schedule and a last-episode diagnostic. Complete the time-budget panel without treating checkpoints as new searches.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
