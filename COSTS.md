@@ -130,6 +130,10 @@ The posture experiment used 884,000 commands, 101.4 CPU seconds and 147 allocate
 
 The new 64-device study and live replay, including pilots and checks, used 5,086,400 commands, 401.4 CPU seconds and 518 allocated core-seconds. The earlier grid and motor acquisition costs remain separate. The new program has 71,738 bytes of fixed development data in its 76,582-byte source. Its bounded mutable record used up to 664 numerical bytes. No GPU or additional paid API. [Timing and verification](reports/continual_adaptation.md)
 
+### Resource check before independent donor evaluation
+
+The pilot and its verification consumed 161.0 CPU seconds and 177 allocated core-seconds on 3,184,000 actual commands, with no GPU or paid API. The outcome, controller and analysis commitments precede independent sampling. [Resource projection](reports/continual_adaptation.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

@@ -187,3 +187,7 @@ This brings the extended factorial study to three searches per task and role of 
 ### Discovery breadth and discovery duration are different interventions
 
 On a separate test, the development-selected fixed program from five short searches gained 19.07 points over a uniform draw from those five. One unusually strong program accounts for most of the gain. The comparison is conditional on a finite roster. It provides no evidence about what happens when the same model continues revising one discovery for an hour. [Complete ranking analysis](economic_analysis.md)
+
+### Masked progress at 12:49 UTC
+
+Three of five independent Spin panels and two of five tongs panels have completed execution. Their scores remain sealed. Twelve hour-long attempts had reached their full deadline in the previous archive. Three more are running. Thirty short deadline-specific attempts remain scheduled in the protocol after the extended cohort. The review requires all five panels for a task before opening its comparisons.

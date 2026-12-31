@@ -205,3 +205,7 @@ Changing only the initial rotor angle reversed the effect of preparation in more
 ## What is the right donor?
 
 The new learner reconstructs task work from the normal velocity sensor and keeps an outcome history after calibration. An unrelated history erased its advantage on tight repeats. This donor changed both the robot and the setup. The next experiment varies those matches independently. The donor with the same setup and different device is especially important for any claim of device-specific learning. The method also depends on a large fixed development table. Should the paper report it as an engineered positive control for what later learning could achieve, alongside whatever independent agents discover? [Methods and limits](continual_adaptation.md) · [Precedents](literature_review.md)
+
+## What if the device match is unresolved?
+
+The crossed evaluation makes a setup match independent of a device match. With a one-point equivalence margin the planned precision could still be insufficient. A null difference cannot establish that devices are interchangeable. Any claim needs to identify which donor was used, what stayed fixed and how much benefit already came from offline samples. [Analysis lock](continual_adaptation.md)

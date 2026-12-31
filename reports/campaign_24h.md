@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 12:49 UTC.** The crossed device and setup pilot passed. The eight-test assessment is now locked prior to independent sampling. Three Spin and two tongs extended-search panels are closed under mask. [Prospective design](continual_adaptation.md) · [Scaling](hl_scaling.md)
+
 **December 31, 12:42 UTC.** Development work after first calibration improved only enough to pass our screen on highly repeatable schedules. We verified execution of all selected decisions. The planned donor experiment will keep the recipient's calibration and change the device and layout matches separately. [Evidence and prospective design](continual_adaptation.md)
 
 **December 31, 12:32 UTC.** The initial angle and arm posture both changed the sign of the preparation effect. We are testing whether a frozen executable can use its own experience of similar starts after a first calibration. The new curves will be distinguished from autonomous synthesis and from physical identification. [Physical diagnosis](startup_memory.md)

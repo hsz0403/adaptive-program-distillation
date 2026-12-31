@@ -128,6 +128,10 @@ Immediate launch made contact six actions earlier but more often started the rot
 
 A fixed table plus one measurement improved the original motor on independent starts. Further updates added about zero. On tight repeats, subsequent interaction gained 2.85 points and reduced missed jobs. The history is about local action outcomes and can be useful even with an unchanged physical estimate. [Details](reports/continual_adaptation.md)
 
+### Two sources of prior information
+
+The continuing rule has an offline table of physical development outcomes and a much smaller live history. On ordinary starts the latter almost never changed actions. A new development analysis will vary the table size while preserving the live rule. [Launch experiment](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

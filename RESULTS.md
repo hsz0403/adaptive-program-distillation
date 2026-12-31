@@ -130,6 +130,10 @@ In a 64-device crossed experiment, moving before release gained 2.88 points [0.7
 
 After the first calibration, an engineered rule gained 2.85 points [1.69, 4.19] on nearly repeated starts, .92 [.09, 1.81] on broader repeats and approximately zero on independent starts. Only the tight schedules passed the development criterion. All 12,800 action sequences on the follow-on jobs matched in live replay. [Evidence](reports/continual_adaptation.md) · [Learning curves](figures/x24_recurrence.png)
 
+### Crossed donor pilot verified
+
+The observation-only program matched all 3,696 original motor controls in the pilot. The study of device and layout identity has 64 independent blocks and eight tests. Pilot data do not enter the main comparison. [Frozen design](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

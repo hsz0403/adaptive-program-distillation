@@ -112,6 +112,10 @@ Measure performance of a frozen first calibration with and without additional me
 
 Test agents' recorded work separately from the numerical calibration. The next study keeps the recipient's calibration, varies whether a donor used the same device or the same starting settings, and measures the value of the original session above a physical match.
 
+### What did the robot actually acquire?
+
+After the prospective donor comparison, examine how much knowledge is available before deployment. Vary the initial sample size on development histories only. Continue the independent extended-search trajectories and their matched numerical branches without releasing partial test scores.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
