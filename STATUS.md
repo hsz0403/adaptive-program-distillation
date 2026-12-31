@@ -12,9 +12,9 @@
 
 **In progress.** Replicating the five-minute searches on both tasks. The first [three hour-budget paths](reports/hl_scaling.md) reached high reset scores. Both standalone discoveries crossed competence by minute 15 on a separate development bank. A classical approach now fits measurement and work in the same episode. New solvers will face changing conditions during discovery. The transfer gate remains closed. [Compute comparison](reports/hl_scaling.md) · [Transfer](reports/transfer_followup.md)
 
-**Budget correction.** A replay found that one five-minute fixed Spin search exceeded its command limit. Earlier averages containing that program have unequal search budgets. The four main remount contrasts exclude it. [Correction and remaining checks](reports/economic_analysis.md) · [Counts](tables/x24_counter_corrections.csv)
+**Budget correction.** A replay found that one five-minute fixed Spin search exceeded its command limit. Earlier averages containing that program have unequal search budgets. The four main remount contrasts exclude it. On 64 new devices the eligible version was slightly stronger on average. Spin replay checks covered all 550 originally successful requests. [Correction and remaining checks](reports/economic_analysis.md) · [Counts](tables/x24_counter_corrections.csv)
 
-**Tongs mechanism.** [Observation interventions](reports/modular_adaptation.md) show that early readings let one program replace its prior calibration. A whole-packet delay test is underway.
+**Tongs mechanism.** [Observation interventions](reports/modular_adaptation.md) show that early readings let one program replace its prior calibration. At a sustained 40 ms packet delay this program succeeded on 7 of 16 starts both with and without memory. The startup hold yielded a larger difference with substantial uncertainty.
 
 **For review.** Does a memory method need to beat both per-episode reset and a strong fixed feedback controller to justify deployment? How representative is a sudden remount? [Scientific review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
 

@@ -47,3 +47,9 @@ Five searches each assessed on dozens of devices improve estimation of performan
 ## Accounting integrity
 
 A closed fixed-feedback pilot result came from a discovery that exceeds its interaction ceiling when reconstructed from a deterministic replay. The four remount tests compare the six adaptive programs with their own controls. Their arithmetic does not use this program. The next independent comparison must use the earlier eligible archive and explicitly report the sensitivity on new devices. [Affected comparisons](economic_analysis.md)
+
+## Limits of the stored-information result
+
+An eight-device follow-up challenged the targeted sensor intervention. On sustained 40 ms delays the standalone program succeeded on seven of sixteen starts with or without memory. A transient startup interruption gave a larger observed advantage, but its paired interval includes zero. This places the burden on a larger independent replication and evidence about likely operating conditions. [Packet results](modular_adaptation.md)
+
+The [new-device budget sensitivity](economic_analysis.md) shows that the earlier compliant program was slightly stronger on average in all three regimes. Treat it as an independent sensitivity check. It does not replace any score on a closed bank.

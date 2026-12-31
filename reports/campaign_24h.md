@@ -64,3 +64,7 @@ All three initial hour-budget paths closed near their command ceilings. Both sta
 ## Protocol decisions before further independent draws
 
 Full and cached rollout paths agreed on 10,260 episode outcomes in a [six-law validation](continual_adaptation.md). The [replicated search comparison](hl_scaling.md) now specifies devices, uncertainty and exact checks. A [new tongs diagnostic](modular_adaptation.md) found a strong interaction between access to current observations and the value of memory. The closed transfer study remains unchanged.
+
+## Accounting and observation timing
+
+The [Spin audit](economic_analysis.md) reproduced every previously successful request and corrected two counts. The earlier eligible comparator remained competitive on 64 new devices. An independent [packet experiment](modular_adaptation.md) found that preserving memory could not prevent the loss of feedback under sustained delay in one standalone program. Initial results on transient packet loss are uncertain.

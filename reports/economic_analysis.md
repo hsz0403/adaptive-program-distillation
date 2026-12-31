@@ -49,3 +49,19 @@ The audit has now identified a second undercount. A saved development sweep of f
 Earlier pilot scores for fixed program one and means containing it describe a program with excess development interaction. They do not support an equal-budget comparison. This affects the pilot's fixed-control aggregate, the reference means in the development streams, and secondary comparisons involving the fixed mean in the prospective remount study. The four primary remount contrasts compare six other policies against their own interventions. They do not depend on AR01. The historical startup replication used an entirely separate fixed set. No earlier outcome was rewritten or reassessed on its closed bank.
 
 [Original and revised counts](../tables/x24_counter_corrections.csv). The discovery ledger preserves the initial measurements. We are preparing a new-device sensitivity comparison with both sealed versions. The broader audit still has requests with missing auxiliary input snapshots. A failed accounting replay is an unresolved record, never evidence of a zero-cost search.
+
+## What the Spin audit changed
+
+All 550 previously successful requests from the original 19 Spin contexts were replayed in isolation. Forty-five required original auxiliary data that predated the request. All 45 succeeded after those inputs were made available. In total 549 outputs matched byte for byte, 548 counts matched and the two known discrepancies were confirmed. The other six original requests ended with an error and remain separate. The revised aggregate is 56,543,897 recorded commands, including the original charges for those failed requests. The accounting replays consumed 980 CPU seconds and 2,196 allocated core-seconds in addition to discovery. No GPU or paid API was used. Tongs accounting is tracked separately. [Session audit](../tables/x24_accounting_audit.csv) · [Confirmed adjustments](../tables/x24_counter_corrections.csv)
+
+We compared both archived versions of the affected fixed discovery on 64 fresh devices across three laws. Each work rate includes all 50 episodes of 500 actions. The pointwise 95% intervals resample devices. No prior evaluation bank was reopened. The lower-cost selection was slightly stronger on average in all three settings.
+
+| Setting | Eligible | Over budget | Eligible minus later | Change to mean of two fixed programs |
+|---|---:|---:|---:|---:|
+| Clean stationary | .834 | .827 | +.0068 [.0030, .0106] | +.0034 |
+| Drift | .779 | .766 | +.0135 [.0087, .0185] | +.0067 |
+| Remount | .779 | .767 | +.0123 [.0075, .0174] | +.0062 |
+
+On remounts the eligible version was worse on 31.25% of devices. The slight improvement in the aggregate does not remove the original budget mismatch. These are sensitivity estimates on a separate sample. The sensitivity study used 34,302 episodes, 19,902,000 commands, 533 CPU seconds and 600 allocated core-seconds. [Fixed control sensitivity](../tables/x24_fixed_sensitivity.csv)
+
+**Unexpected result.** The second fixed discovery gave identical reward counts on all 3,200 paired episodes under drift and remounts. Its action digests differed on 3,198 of them. This may reflect cancellation of a per-episode offset during early closed-loop operation. A new development intervention should test whether the invariance persists when the offset changes while the robot is already working. An external review should distinguish fixed program state across restarts from inference within a single execution.

@@ -32,6 +32,8 @@ In the first [paired pilots](tables/x24_pilot.csv), keeping state gained .064 fo
 
 **Budget correction.** One fixed Spin discovery exceeded the cap. Comparisons using that campaign fixed-program mean have unequal search budgets. The four primary remount contrasts and the earlier startup replication use other programs. [Affected results and correction](reports/economic_analysis.md)
 
+**Fixed comparator and packet timing.** On 64 new devices the earlier eligible fixed Spin program improved .0123 [.0075, .0174] over the over-budget version under remounts. A tongs program lost nine of 16 successes under 40 ms of feedback delay even with retained memory. [Sensitivity](reports/economic_analysis.md) · [Sensor timing](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

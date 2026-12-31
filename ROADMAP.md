@@ -16,6 +16,8 @@ Continue replicating long-budget paths and distinguish motor competence threshol
 
 The [continual-learning design](reports/continual_adaptation.md) now includes explicit renewal and first-only alternatives. The [scaling protocol](reports/hl_scaling.md) separates uncertainty across independent searches from conditional uncertainty over devices. A separate tongs sensor interruption test examines how much current observation can substitute for a stored estimate.
 
+Test whether unexpectedly stable Spin scores reflect fast within-episode compensation. Keep observation timing distinct from overall task delay. Continue independent stationary and changing-environment searches with the corrected accounting. [Review priorities](reports/scientific_review.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -30,6 +30,8 @@ Live observations can substitute for a stored estimate. [Targeted suppression](r
 
 One five-minute fixed Spin comparator exceeded the search cap. Comparisons involving its average are provisional. This does not change the primary evidence of a sign reversal between device specificity and incremental value. [Audit scope](reports/economic_analysis.md)
 
+Useful early knowledge did not protect one standalone tongs controller against sustained delay. Its retained and reset variants both succeeded on 7/16 trials at 40 ms. A separate modular discovery reached 16/16 in both conditions. The difference is descriptive and based on one program of each type. [Complete table](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

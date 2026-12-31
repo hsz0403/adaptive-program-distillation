@@ -34,6 +34,8 @@ X11A compared classical estimators across six schedules. X12A retested an unfavo
 
 **07:10 UTC.** A byte-identical simulator replay identified excess interaction in one fixed Spin discovery. Its last budget-compliant candidate was preserved separately before the stationary holdout was drawn. Earlier fixed means remain visible with a qualification. [Audit status](reports/economic_analysis.md)
 
+**07:15 UTC.** Completed the Spin replay audit, fixed-comparator sensitivity on 64 fresh devices and tongs packet-delay tests on eight devices. Closed 45 synthesis attempts through the latest full wave. The [interaction correction](reports/economic_analysis.md) changed one eligible submission. The [tongs intervention](reports/modular_adaptation.md) showed why a stored estimate can fail to protect sustained feedback.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

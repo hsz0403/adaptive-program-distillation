@@ -200,3 +200,27 @@ The first long standalone tongs discovery succeeded even with a peer's record on
 [All 15 cells and milestones](../tables/x24_reacquisition.csv) · [Contrasts and interactions](../tables/x24_reacquisition_effects.csv). The 744 episodes used 262,604 commands, 754 CPU seconds and 912 allocated core-seconds. There was no GPU allocation or paid API call. Inference cost remains unknown.
 
 **Eligibility correction before the independent draw.** Reconstructed interaction counts changed the eligible incumbent for one fixed Spin search. The stationary comparison will use the latest submission that met both limits. All previous programs and study results remain archived. [Counter evidence](economic_analysis.md)
+
+## Whole-packet lag challenges the substitution result
+
+The selected-channel result could reflect the diagnostic mask itself. To test that objection we delayed the complete packet of 16 finger readings while leaving the wrist observation current. Each trial used the true initial packet when history was unavailable. We froze both initial long tongs discoveries, two fixed discoveries and D4 before drawing eight new development devices in four pairs. Each device supplied two fresh readouts with the same physical parameters, starts and intact support across memory assignments. Scores use official success within 1,000 actions. All 44 zero-delay checks reproduced task events and actions.
+
+| Program and state | Intact | 20 ms | 40 ms | 100 ms | 240 ms | Startup hold | Slower updates |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Standalone retained | 16 | 16 | 7 | 4 | 1 | 16 | 16 |
+| Standalone reset | 16 | 16 | 7 | 4 | 1 | 10 | 16 |
+| Standalone exchanged | 16 | 16 | 5 | 3 | 1 | 13 | 16 |
+| Module retained | 16 | 16 | 16 | 16 | 16 | 16 | 16 |
+| Module reset | 16 | 16 | 16 | 16 | 16 | 16 | 16 |
+| Module exchanged | 6 | 6 | 5 | 5 | 5 | 6 | 6 |
+| Classical identification | 15 | 16 | 16 | 15 | 13 | 15 | 16 |
+| Known offset | 16 | 16 | 16 | 15 | 13 | 16 | 16 |
+| D4 alone | 2 | 2 | 3 | 1 | 0 | 2 | 2 |
+| Fixed discovery one | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Fixed discovery two | 7 | 8 | 7 | 6 | 4 | 7 | 8 |
+
+Each cell counts successes out of 16. Startup hold repeats the initial packet for 13 actions and then restores current measurements. Slower updates deliver a fresh packet every 100 ms with no fixed lag. The first four delays are sustained throughout the readout. Longer delays are deliberate stress conditions. All times refer to the simulator's 20 ms command period.
+
+**What survived the change of intervention.** With the startup hold, the retention advantage for the standalone program was .375 [0, .750]. Its advantage over exchange was .188 [0, .375]. Under sustained delays, retention and reset had identical aggregate success in every cell. Both lost over half of their successes by 40 ms. The module remained at the ceiling with both retention and reset. These results narrow the interpretation. A stored record may bridge a gap at startup, while delayed feedback can impair subsequent manipulation even with a correct estimate. Four independent pairs give little precision. Equal totals can hide individual reversals. Neither effect establishes post-deployment updating beyond the first episode.
+
+**Next test and scientific review.** A defensible replication would distinguish early packet loss from ongoing delay using new discoveries and paired starts. How often do such outages occur, and should the practical question be robustness to missing information rather than benefit under continuous sensing? The study used 1,300 episodes, 694,182 commands, 2,010 CPU seconds and 2,500 allocated core-seconds. No GPU allocation or new paid service. [Every cell and milestone](../tables/x24_packet_timing.csv) · [Paired effects and uncertainty](../tables/x24_packet_effects.csv)

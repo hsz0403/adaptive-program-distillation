@@ -32,6 +32,8 @@ One development counter under-recorded 295,061 Spin commands. An independent rep
 
 A second reproducible counter discrepancy added 297,182 commands to fixed Spin discovery one. The session total exceeded the cap. The prior eligible incumbent will enter the prospective comparison. [Both corrections](tables/x24_counter_corrections.csv)
 
+Spin discovery accounting now includes both verified corrections. The replay cost was 980 CPU seconds, separate from the 533 CPU seconds used for the new-device sensitivity study. The tongs packet-delay test used 2,010 CPU seconds. The first long numerical control and check used 1,410 CPU seconds. [Ledger and assumptions](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
