@@ -296,3 +296,36 @@ The existing command-limited stationary driver was tested with four previously f
 ### When is a valid readout insufficient?
 
 X111 was set before the first analysis of any five-panel results, fingerprint **f260f3cd0661a2e7**. The existing scaling outcome credits valid readouts after support. An invalid action during support could still have produced a record. Without changing the primary outcome, we will check whether requiring validity of both support and readout changes either original comparison, using the donor's support in exchanged conditions. Missing executables receive zero credit in both definitions. We will show counts of invalid supports, lost positive outcomes, effects for all five paths and pointwise 95% sensitivity intervals enumerating the 3,125 ordered whole-path resamples. The extra audit offers no new way to pass the original test. The proposed crossed resource study would use the stricter definition from the start.
+
+## All 20 long adaptive discovery paths have closed
+
+All five from-scratch and five modular adaptive attempts per task had an eligible filing by each of the five deadlines. This supplies 100 correlated selections across 20 adaptive trajectories. The first hour-budget robust control also filed at all five cutoffs. Three more fixed Spin attempts are underway. These are observations about discovery and availability. Held-out quality requires the remaining numerical controls, full panels and independent checks.
+
+| Newly archived role | Time observed in seconds | Marks | Distinct syntax after masking numbers | Commands | Last filing in seconds | Last request returned in seconds | Failed requests |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Spin module | 3,573.77 | 24 | 24 | 23,999,171 | 3,313.89 | 3,528.10 | 2 |
+| Tongs module | 3,584.32 | 11 | 10 | 883,175 | 2,887.45 | 3,571.43 | 1 |
+| Fixed Spin | 3,567.12 | 20 | 18 | 23,999,213 | 3,165.51 | 3,543.82 | 2 |
+
+The newly closed allocation used 7,701 CPU seconds and 22,254 reserved core seconds. Combined observations from all 21 hour-budget searches total 274,820,259 commands and 5,037,199 resets across 3,127 simulator requests, of which 29 failed. Syntax counts are proxies. A validation after the last mark may inform a decision to stop without changing the filed code. We cannot measure the separate reasoning fraction or price per filing. GPU use and additional paid API spending were zero.
+
+**A second numerical edge case.** The first-minute file in the fifth long tongs module had no eligible numerical constants under the original rule. We verified the unchanged file and absence of proposals. The numerical control uses the first-minute version at every later cutoff with zero executed commands in the branch. The unused ceiling remains reported. This differs from the earlier branch that became unavailable after a permitted update produced a bad command. Including all attempts can estimate what the prespecified optimization procedure delivers. It cannot reveal how a parameterization chosen for easier tuning would fare.
+
+[Search clock](../tables/x24_search_clock.csv) · [All 136 attempts with archives](../tables/x24_discovery.csv) · [Revisions](../tables/x24_effort.csv) · [Checked numerical branches](../tables/x24_numeric.csv)
+
+## Can the prior episode still change an action after the next one?
+
+A program may keep a running record yet use only the most recent measurement. It may also overwrite every field at the end of a job, while its prior record has already changed which observations it receives. X113 separates these possibilities in development. This is a test of how an executable uses information. It cannot establish learning or task utility.
+
+Call two fresh support starts on a device A and B. Record the full sensor stream for B when starting cold. Next compare experiencing B directly after A with receiving that exact original B stream after A. During the latter intervention we record intended commands without using them to move the simulator. The program may use its own commands during the update. Holding observations fixed therefore still allows a path through those internal decisions. Finally, compare the resulting programs on a third identical, non-updating 100-action observation prefix.
+
+| Comparison | Question |
+|---|---|
+| A or B alone versus cold | Can a single support affect action? |
+| A then B versus B alone | Can an earlier experience influence action after the latest job? |
+| A then the recorded B stream versus B alone | Does earlier influence persist given identical latest sensor inputs? |
+| Natural versus recorded B after A | Does the changed stream matter? |
+
+The sample includes both the minute-one and final hour selections of five standalone and five modular discoveries per task. Each task uses 24 new stationary development devices with common starts across discoveries. A change is material for this diagnostic if a component differs by more than 0.0001 in any command on the prefix. We also report two other thresholds, changed fractions, first difference, state differences without action differences, unavailable programs and invalid sequences. Actions are in native units and magnitudes cannot be compared directly between tasks. Invalid histories do not count as demonstrated changes. The planned descriptive 95% intervals use joint bootstrap draws of whole discovery paths and independent devices. All other studies retain their locked criteria.
+
+**Fixture test.** Two unrelated five-minute archive files per task on four development devices exercised 22,000 physical commands and 21,600 replay actions in the completed fixtures. Raw action arrays and sensor prefixes passed an independent check. The first tongs check failed because it assumed independent layouts must have different first hand observations. We replaced this assumption with a check of distinct start identifiers and reran the identical bank. All eight tongs comparisons began with the same sensed hand posture across the two starts. The fixture sequence used 52.4 CPU seconds including the failed attempt, whose unfinished command count is unavailable, with zero GPU or paid API. Model discovery charges are separate and unknown. These checks do not estimate efficacy. Can extra discovery time change how long a past observation remains actionable?

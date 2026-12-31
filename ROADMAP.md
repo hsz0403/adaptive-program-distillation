@@ -150,6 +150,8 @@ Use the multi-program startup interruption comparison to decide whether further 
 
 The original scaling analysis will be accompanied by a separate check for invalid commands during support. Preserve the primary definition. Determine at the twelve-hour review whether the full two-factor resource study is feasible.
 
+Next, run the tongs outage comparison on 128 fresh devices after verifying the public roster commitment. Finish the fixed Spin discoveries and conditional scaling panels. On separate development histories measure whether the first support can still change a command after a second support delivers identical observations.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

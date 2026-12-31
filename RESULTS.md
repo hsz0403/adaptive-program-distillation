@@ -176,6 +176,8 @@ In 24 paired layouts at 11 tongs actuator offsets, retaining memory rescued 56/7
 
 **X112 scenarios.** With 50 subsequent jobs and a charged support, retention lost .020 completions per thousand commands at 25% faults and gained .051 at 50% versus a tolerance-based wait. [Economic analysis](reports/economic_analysis.md) · [Figure](figures/x24_fault.png)
 
+**Search availability.** The 20 long adaptive paths supplied 100 deadline versions, and one fixed path supplied five more. The final completed numerical branch had no eligible parameter at its starting point. [Measurements and new history diagnostic](reports/hl_scaling.md) · [Outage cohort commitment](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -281,3 +281,7 @@ The crossed resource study also faces a resolution limit. The six-block alternat
 At fixed measured success and 50 further jobs, the direction of the command-efficiency comparison changes between 25% and 50% assumed interruption rates. The key unknowns are fault prevalence, credit for support and time to physical drift. The test deliberately used severe actuator offsets. Evidence of useful calibration under repeated faults is compatible with a deployment recommendation to wait instead. [Economic analysis](economic_analysis.md)
 
 A separate [support-validity audit](hl_scaling.md) is fixed before interpreting the scaling panels. Observed readout validity alone need not imply a legitimate record. The original headline estimand remains frozen.
+
+### Did numerical search receive a meaningful opportunity?
+
+A matched ceiling can lead to no search when there are no admissible constants. The final tongs module had exactly this property at the early branch point. The fixed procedure includes this case and an earlier invalid-action branch. A favorable result for open search would require a separate interpretation from an equal-budget comparison over tunable parameterizations. The [search report](hl_scaling.md) also outlines a functional check of longer memory. It asks whether the same most recent readings erase the effect of an earlier history. Both action dependence and state dependence can occur without improved performance.

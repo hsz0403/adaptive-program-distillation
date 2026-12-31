@@ -186,6 +186,8 @@ X110 used 828.1 measured CPU seconds and 955 reserved core seconds. The separate
 
 The last scheduler snapshot at 14:55 UTC covered 467 closed allocations, 529,704.5 CPU seconds and 740,660 reserved core seconds. Open allocations were excluded. Across both tasks the resource replay and aggregation fixture used 1,230.7 CPU seconds. The separate X112 economic analysis used 1.93 CPU seconds. Partial snapshots overlap experiment totals. No new paid API or GPU. Per-discovery inference prices remain unknown.
 
+The latest three hour-budget paths used 7,701 CPU seconds on a shared reservation of 22,254 core seconds. A separate mechanism fixture used 52.4 CPU seconds including a failed tongs start check. The history test fixture had no model calls. No additional paid API or GPU resources were used.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

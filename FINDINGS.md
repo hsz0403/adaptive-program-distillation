@@ -174,6 +174,8 @@ A prior record outperformed cold by 15 of 16 under output jitter on the negative
 
 The value of a previously completed calibration depends on fault frequency. With a capable wait alternative, recovering the support cost ranged from 18 to 401 further jobs on one sign of a development study. [Scenario assumptions](reports/economic_analysis.md)
 
+A valid one-minute program may have no constants that a restricted optimizer can edit. One long tongs branch therefore measures carrying the same program forward, with no optimization cost beyond checking eligibility. [Interpretation](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

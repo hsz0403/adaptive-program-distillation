@@ -2,13 +2,15 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**All 20 one-hour adaptive searches have finished.** They supplied 100 correlated versions at five deadlines. The newest numerical control has no adjustable parameters and carries the original early file forward. The four Spin and three tongs evaluation panels completed so far remain masked. [Search accounting and memory diagnostic](reports/hl_scaling.md)
+
 **What makes prior calibration worthwhile?** With 50 jobs, a charged support lost to a sensor-based wait at a 25% outage rate and won at 50%. These are hypothetical rates on one program. [Scenario figure](figures/x24_fault.png) · [Calculations and limitations](reports/economic_analysis.md)
 
 **A simple delay matched the retained program’s success count on one tongs controller.** With startup readings held and fresh jitter added, a cold start achieved 1/16 at negative offsets. A prior record, a 25-tick delay and a tolerance-based wait each gave 16/16. The first used an additional 350-command support. These are development results. [Figure](figures/x24_jitter.png) · [Outages and physical motion](reports/modular_adaptation.md) · [When does a support pay?](reports/economic_analysis.md)
 
 **What changed.** Exact repeat detection failed under jitter. At positive offsets a wrong-device record harmed six jobs that cold control completed. A separate [numerical failure](figures/x24_limits.png) arose from an invalid action limit. [Earlier progress](reports/campaign_24h.md) · [Related work](reports/literature_review.md)
 
-**Active at 14:58 UTC.** Eighteen hour-budget searches provided 90 archived selections. Two additional adaptive agents and one fixed-control agent are working. Four Spin panels and three tongs panels have finished under mask. A prospective outage comparison is waiting for the final eligible tongs discovery. The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**Active at 15:08 UTC.** Three more fixed-control agents are working. A development study measures the influence of earlier experience given the same latest observations. Four Spin panels and three tongs panels have finished under mask. The independent tongs outage comparison has a [locked roster](reports/modular_adaptation.md). The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
 ### Evidence by research question
 
@@ -19,7 +21,7 @@
 | [Does updating beat one calibration?](reports/continual_adaptation.md) | On 128 devices running 50 long jobs, retained programs gained 5.97 and 4.27 points over a frozen first record. | Gains against reset and robust fixed controls were uncertain. |
 | [Does startup dominate?](reports/startup_memory.md) | On 256 fresh Spin devices, 84.3% of the gain came in the first 100 actions. With repeated short jobs, retention beat reset by 5.03 and 2.86 points. | The short jobs were outside the original contract. Missed jobs rose on average, and clearing every five remained competitive. |
 | [What limits tongs performance?](reports/modular_adaptation.md) | Changing only wrist motion raised success from 101 to 119 of 128 positive-shift starts. | The trajectory came from another simulation of the same start. [Crossed controls](figures/x24_wrist.png) |
-| [What did longer discovery buy?](reports/hl_scaling.md) | Fifteen completed hour-budget searches have submissions at all five cutoffs. | Performance remains sealed until all five panels for each task pass independent checks. |
+| [What did longer discovery buy?](reports/hl_scaling.md) | Twenty adaptive searches and one fixed control have submissions at all five cutoffs. | Performance remains sealed until all five panels for each task pass independent checks. |
 
 **Limitations and corrections.** The initial fixed Spin archive exceeded its interaction ceiling. The eligible earlier archive was used in the later locked comparisons. Some candidate annotations were cumulative. We retain raw sums and report the [meter audit](reports/hl_scaling.md). A successful replay, feedback dependence or a comparison to exchanged memory alone cannot establish persistent learning.
 
