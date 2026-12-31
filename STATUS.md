@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**An obsolete calibration survived five opportunities to replace it.** On 128 new tongs histories, modules fell from 100% to 28.5% when only the prior setting changed. Clearing the record every job achieved 99.9%. Standalone discoveries stayed near 99.6%. This stress test used controllers developed on stationary devices. [Independent evidence](reports/continual_adaptation.md) · [Figure](figures/x24_switch.png)
+
 **A short wait recovered most of the outage loss in a pilot.** On eight development devices, saved calibration won 128/128 interrupted jobs. Reset won 89 and each waiting strategy won 122. A cold program chosen on those data won all 24 of its own jobs. [Fresh test commitment](reports/modular_adaptation.md) · [Cost scenarios](reports/economic_analysis.md)
 
 **A numerical search lost a working Spin controller.** On 39 development settings the same program structure fell from .932 to .001 after the last half hour of local optimization. Changing just the estimator reproduced nearly all the loss. [Trajectory and paired interventions](reports/hl_scaling.md) · [Figure](figures/x24_drift.png)
@@ -12,7 +14,7 @@
 
 **The longer sessions produced late revisions.** The median final file first appeared at 54.4 minutes on Spin and 43.9 minutes on tongs. The last quarter included new controller files in 10 of 10 Spin and 5 of 10 tongs attempts. [Twenty timelines](figures/x24_occupancy.png) · [Audit and caveats](reports/hl_scaling.md)
 
-**Current work.** Tongs discovery scores and the results of a matched device change remain masked. Two hour-budget Spin searches are active. A new 256-device test will compare paying for calibration with waiting or choosing a reliable cold controller. The interim review is due at 16:58 UTC. January 8 remains the manuscript target. [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**Current work.** We are checking the masked tongs discovery results and comparing saved calibration with waiting on 256 fresh devices. Two hour-budget Spin searches are active. The interim allocation review is due at 16:58 UTC. The manuscript target is January 8. [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
 **An obsolete calibration caused 105 additional failures in 120 tongs starts.** After an unannounced change, all five modules retained the initial record. All five standalone programs revised it. Both groups achieved 120/120 after reset. The 12 development histories deliberately violated the stationary discovery contract. [Results and physical failures](reports/continual_adaptation.md) · [Figure](figures/x24_remount.png)
 

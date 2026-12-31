@@ -172,6 +172,8 @@ Examine numerical safeguards using only development validation within the same c
 
 Next compare an intact calibration against waits and an independently tested pilot-selected cold controller. Use a separate set of development starts to choose among saved numerical versions before any new independent test. Preserve the earlier failures.
 
+**December 31, 16:43 UTC.** Compare the cost of retaining a record with fresh identification under sensor interruptions. Keep the [remount result](reports/continual_adaptation.md) separate from continual discovery under explicit change exposure. Resolve eligibility and time-limit handling before the next independent sessions.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

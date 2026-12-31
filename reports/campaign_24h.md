@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**An obsolete calibration survived five opportunities to replace it.** On 128 new tongs histories, modules fell from 100% to 28.5% when only the prior setting changed. Clearing the record every job achieved 99.9%. Standalone discoveries stayed near 99.6%. This stress test used controllers developed on stationary devices. [Independent evidence](continual_adaptation.md) · [Figure](../figures/x24_switch.png)
+
 **A short wait recovered most of the outage loss in a pilot.** On eight development devices, saved calibration won 128/128 interrupted jobs. Reset won 89 and each waiting strategy won 122. A cold program chosen on those data won all 24 of its own jobs. [Fresh test commitment](modular_adaptation.md) · [Cost scenarios](economic_analysis.md)
 
 **A numerical search lost a working Spin controller.** On 39 development settings the same program structure fell from .932 to .001 after the last half hour of local optimization. Changing just the estimator reproduced nearly all the loss. [Trajectory and paired interventions](hl_scaling.md) · [Figure](../figures/x24_drift.png)

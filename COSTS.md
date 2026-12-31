@@ -208,6 +208,8 @@ The three recent fixed Spin attempts used 71,999,257 commands, 1,483.1 CPU secon
 
 Eight-device tongs pilot and checks, including a failed direct replay, used 962.8 CPU seconds and 1,215 reserved core seconds. The risk calculation reused published aggregates and consumed .75 CPU seconds. A 10% outage and 5% unrelated records assume independent incidents in the 89-job repayment scenario. These are conditional job counts. Real prices, inference costs and event frequencies are unknown. [Scenario estimates](reports/economic_analysis.md)
 
+X116 used 69,837.6 CPU seconds and 72,524 reserved core seconds, with 20,337,305 measurement commands and 500,857 replay commands. The X128 failure audit used 1.86 CPU seconds and four reserved core seconds. These are evaluation costs. No GPU or paid API, offline model price unknown.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

@@ -196,6 +196,8 @@ A numerical branch lost working calibration despite strict local acceptance. All
 
 A saved record can insure against a startup loss but unrelated records are costly. With an assumed 10% early interruption rate, the estimated benefit in the mixed tongs cohort vanishes at 6.15% unrelated records under independent incidents. These are scenario assumptions. [Analysis](reports/economic_analysis.md)
 
+**Memory can retain a mistake indefinitely within the observed window.** All 640 modular histories preserved the initial calibration through five jobs after a remount. In 399 histories the module completed none of those five jobs. Resetting each time left zero such histories. [Paired study](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

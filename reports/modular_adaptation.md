@@ -796,3 +796,7 @@ The independent comparison now has an eligibility receipt, **c2ea42ca10d4aab6**.
 ## What happens if a calibration becomes obsolete?
 
 On twelve deliberately changed tongs devices, initial modular support succeeded 60/60 times. With the previous record, support at the new setting succeeded 7/60 times. Starting fresh recovered 60/60. The stored value never changed in any of the five modules. On 120 new starts, retaining it cost 87.5 points versus clearing it [68.3, 100]. All five standalone programs rewrote their state. They also succeeded on every fresh start when reset. The stationary discovery objective rewarded reliable calibration without requiring later revision. [Protocol, uncertainty, physical failures and costs](continual_adaptation.md) · [Figure](../figures/x24_remount.png)
+
+## Transport after a physical change
+
+The [paired history experiment](continual_adaptation.md) changed calibration only in the first job while holding the current physical setting and starts equal. After five new jobs the five modules completed 365/1,280 fresh trials with an obsolete record and 1,280/1,280 with an unchanged history. All five retained the earlier estimate. Reset achieved 1,279/1,280. Standalone programs were already near ceiling without any new support. These ten hour-budget programs had been developed under a stationary contract. The result identifies a failure of record reuse on particular programs. Motor provision, estimation method and action strategy vary together across groups.

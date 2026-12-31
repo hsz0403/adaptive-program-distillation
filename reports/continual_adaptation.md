@@ -1159,3 +1159,47 @@ A lower simultaneous limit above ten percentage points indicates a meaningful pe
 **Preflight.** The first raw replay requested an update from a fixed policy. The second wrote into an array shared with the classical probe. Both validation attempts failed. Using the correct read-only finish and copying the command before applying physical offsets reproduced 363 trajectories and 133,224 commands against the original records. Independent scoring reproduced 588 supports and 408 evaluations on six development histories. A further check covered the two policies whose initial memory is nonempty. The test devices were still undrawn. The conditional question is whether restoration after five jobs can outperform resetting at every start and whether any new intervention has to know when the device changed.
 
 The nonempty initializers passed 92 additional direct replays over 28,915 commands. The complete development preflight used 2,215.3 CPU seconds and 3,713 reserved core seconds including failed checks. No paid API or GPU was used. The two fixture banks contribute no independent results.
+
+## When an obsolete calibration survives five more jobs
+
+![Effect of changing the prior setting alone on fresh tongs trials](../figures/x24_switch.png)
+
+**Question.** Was the remount failure in the development pilot caused by a harder new device or by the history carried into that device? The registered X116 comparison changes only the first setting. The hypothesis was that a module would retain a calibration made at A even after working at B. Its counterfactual first calibrates at B, then receives exactly the same B settings, starts and observation interface. The coding agents had been told that calibration was stationary. The hidden change deliberately tests behavior outside that contract.
+
+**Setup.** Draw 128 fresh independent histories with two independent common finger target errors uniform over ±.15 radians. Use all five standalone and all five modular one-hour tongs discoveries. Each history has a prior job and five actual 350-action jobs. On two separate starts, measure official three-pinch and sustained lift success by command 1,000 without any memory writes. Repeat the same readout layouts at 0, 1, 2 and 5 new jobs. Every readout rate below includes 1,280 starts per adaptive role. The replication units are 64 device pairs and five programs per role. A single prior measurement is already available at zero.
+
+| Prior and use of state | Standalone | With motor |
+|---|---:|---:|
+| Unchanged, after one new job | 99.77% | 100.00% |
+| Changed, after one | 99.69% | 28.52% |
+| Unchanged, after five | 99.69% | 100.00% |
+| Changed, after five | 99.61% | 28.52% |
+| Reset on every job | 99.61% | 99.92% |
+| Clear once at the change and resume | 99.61% | 100.00% |
+| Peer history after five | 99.45% | 25.31% |
+
+The one-time clear is a diagnostic provided the change time. The every-job reset uses no such cue. The five shorter fixed searches achieved 28.52%. A single original motor achieved 12.11%, or 79.30% with a fresh classical position probe and 79.69% with informed subtraction. Their discovery budgets, motor improvements and calibration costs are unmatched. A classical probing job itself produces no completed grasps here.
+
+**Registered comparisons.** Let the penalty be the success fraction with a B prior minus that with an A prior. Use 50,000 resamples of whole exchange pairs, conditional on the programs. The simultaneous 98.333% intervals address three tests. Each required a lower endpoint above ten percentage points. The final column adds uncertainty from independently drawing the five discoveries within each role and is pointwise.
+
+| Penalty in points | Estimate | Simultaneous | Crossed 95% |
+|---|---:|---:|---:|
+| Module, one new job | 71.48 | [63.13, 79.38] | [63.44, 79.06] |
+| Module minus standalone, one | 71.41 | [63.05, 79.38] | [63.36, 79.06] |
+| Module, five | 71.48 | [63.13, 79.38] | [63.44, 79.06] |
+
+All three passed. There were 63 positive pairs and one tie in each test. The module penalty ranged from 63.67 to 75.78 points across the five programs. After five jobs, 915 of 1,280 paired readouts lost success relative to unchanged history and none improved. The deficit occurred on 110 of 128 histories. A ceiling of 100% in this sample gives no population guarantee.
+
+**Mechanism.** Each program returned one numerical value. For the modules, every one of 640 program-device records still equaled its prior value after five new jobs. Mean absolute error stayed at .10416 radians. Among standalone programs the error fell from .10420 to .00010 after one new job. Yet those programs also succeeded on 99.69% of fresh readouts immediately after remount, before any new support. Accurate rewriting and superior task performance are distinct observations. Both groups changed commands in every final readout relative to reset.
+
+As the absolute offset change grew through bands below .05, .05 to .10, .10 to .20 and at least .20 radians, module success fell to 80.54%, 18.28%, 3.04% and 0% across 37, 29, 46 and 16 histories. With five new jobs the modules reached a first pinch on 845 starts and a third on 427. The object reached lift height on 776 starts but just 365 met the complete task. These milestones can occur in different orders. Unchanged calibration completed every start.
+
+**Failure analysis.** A separate exploratory reconstruction counted 15,360 paired program-start conditions and cost 1.86 CPU seconds. With an increased target offset, 346 of 421 module failures completed one or two pinches. With a decreased offset, 364 of 494 never completed a first pinch. Direction and magnitude can be associated in this draw. In the first archived matched failure, the stale run pinched once at action 134, displaced the object by .346 m and timed out. Its matched unchanged run pinched at 141, 172 and 199, raised the tongs at 230 and finished at 259. Displacement was .047 m. [Failure stages](../tables/x24_switch_stages.csv)
+
+**Deployment cost.** Modules completed 883 of 3,200 post-change support jobs compared with 3,196 from reset. Retaining the prior cost 3.614 completions per five-job sequence, pointwise crossed 95% interval [3.216, 3.992]. In 399 of 640 sequences no success appeared in five jobs. With six assigned to censored paths, mean time to first completion was 4.306 jobs, compared with 1.002 on reset. Relative to the informed motor, the mean shortfall was 2.738 completions. Standalone controllers completed 2,984 jobs versus 2,992 after reset. Averaging over the readout curve by trapezoids, the retention advantage over reset was −.7141 for modules and +.00055 standalone. The additional four jobs after the first changed final success by zero and −.00078 respectively.
+
+**Audit.** Evaluation used 56,294 physical rollouts and 20,337,305 commands. Sharing 30,490 identical requests preserved every logical assignment. The direct check reran 1,409 trajectories and 500,857 commands. No invalid action was recorded. A separate calculation rebuilt the three effects. Across simulation and checks the scheduler reported 69,837.6 CPU seconds and 72,524 reserved core seconds. The eight-byte records took 1.15 to 4.05 microseconds on average to update across program and support cells. Mean final action time ranged from 25.5 to 57.2 microseconds. No GPU or added paid API use. Model inference prices remain unknown.
+
+**Limits and next decision.** The matched prior isolates history on these programs. Motor inheritance, within-job estimation and control design vary together across roles, so the difference does not establish that modularity causes stale memory. The programs were never asked to detect remounts. Would verifying a stored calibration before relying on it preserve any useful insurance against a sensor outage? Compare with simply recalibrating every time. The next independent outage test includes cold feedback, timed waiting and a preselected controller. No cross-task cohort was opened.
+
+[Primary](../tables/x24_switch_primary.csv) · [Per-file readouts](../tables/x24_switch_paths.csv) · [Effects](../tables/x24_switch_history_effects.csv) · [Rates](../tables/x24_switch_rates.csv) · [Actual jobs](../tables/x24_switch_jobs.csv) · [Recovery](../tables/x24_switch_recovery.csv) · [State](../tables/x24_switch_states.csv) · [Distance](../tables/x24_switch_mismatch.csv)

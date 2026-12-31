@@ -329,3 +329,7 @@ The reviewer judged stationary one-shot calibration credible, and the evidence f
 ## A wait incurs its own risk
 
 Fixed waiting cost three healthy jobs in 64 development starts. A detector recovered those three on healthy readings, though both waits lost six interrupted starts in 128, all on one program. Five of eight unmodified controllers achieved every development job cold. Does a development-selected program avoid the need for a reliable device record? The prescribed comparison uses 256 independent devices and preserves the mean across all eight controllers. [Development and prospective test](modular_adaptation.md)
+
+## Can successful one-shot calibration be a deployment hazard?
+
+In the [paired history study](continual_adaptation.md), changing the earlier setting alone caused 915 failures in the modular cohort after five new jobs. The three simultaneous lower limits for persistence and the difference between roles all exceeded 63 points. With no saved state, the modules succeeded on all but one readout. Standalone programs refreshed their records and also operated near ceiling without a refresh. Studying the prior in matched conditions rules out a simple difference in current-task difficulty. The relative role of inheritance and development exposure remains open. A useful next test of retention must compete with recalibrating during execution.

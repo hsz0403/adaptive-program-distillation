@@ -198,6 +198,8 @@ A single coefficient change caused illegal actions in 12/39 and 17/39 Spin devel
 
 **A short wait recovered most of the outage loss in a pilot.** On eight development devices, saved calibration won 128/128 interrupted jobs. Reset won 89 and each waiting strategy won 122. A cold program chosen on those data won all 24 of its own jobs. [Fresh test commitment](reports/modular_adaptation.md) · [Cost scenarios](reports/economic_analysis.md)
 
+**Matched history.** On 128 new tongs histories, keeping an obsolete record reduced success by 71.48 percentage points [63.13, 79.38] after five new jobs for modules. The matched standalone loss was .08 points. [Readouts, support work and controls](reports/continual_adaptation.md) · [Three primary tests](tables/x24_switch_primary.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

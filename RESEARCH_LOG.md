@@ -208,6 +208,8 @@ December 31, 15:50 UTC. Confirmed two development interruptions by directly repr
 
 **December 31, 16:19 UTC.** Verified the 168 service scenarios, the eight-device waiting pilot and all 144 contrasts. Committed the selected cold baseline and a fresh 256-device roster design. A separate development study will reserve validation resources for the fixed-structure comparator.
 
+**December 31, 16:43 UTC.** X116 and X128 closed. All three precommitted effects cleared the ten-point criterion on 64 device pairs. Holding the current setting constant separated previous calibration from the physical difficulty of the new task. The exploratory failure-stage report includes increased and decreased offsets. [Report](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
