@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Reset timing.** A rule using motion signals tied tuned periodic clearing at 100 actions and lost .51 points at 500. Knowing the actual change time helped by 4.21 points on short jobs. No deployed program received that information. [Full comparison](reports/continual_adaptation.md) · [Figure](figures/x24_clear.png)
+
 **How much does the past add?** On stable short jobs, full history changed 80% and 98% of action sequences compared with one recent calibration, yet added less than .4 points of work. This required replay. The next comparison tests decisions one robot could make. [Results and uncertainty](reports/continual_adaptation.md) · [Figure](figures/x24_suffix.png) · [Closest prior work](reports/literature_review.md)
 
 **Latest finding on Spin.** Between 0% and 50% replacement probability, the observed short-job advantage of memory over reset changed from +8.35 to −8.55 points for standalone programs and +5.62 to −8.16 for modules. At 50% both still beat freezing after one job. [Risk and recovery](reports/continual_adaptation.md) · [Costs](reports/economic_analysis.md)

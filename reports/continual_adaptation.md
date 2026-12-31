@@ -642,3 +642,35 @@ We specified a comparison between 21 fixed intervals and 21 observation-only rul
 For a retrospective comparison, U(i,j) counts work when starting cold at i and retaining through the job immediately before j. The best partition over j jobs satisfies F(0) = 0 and F(j) = max over i < j of F(i) + U(i,j). A reset severs the incoming state. Physical starts and disturbances are exogenous to prior actions. This establishes a ceiling only for binary clearing among these programs on these jobs. It cannot be executed without future outcomes. This use of [established partitioning and reset ideas](literature_review.md) is a researcher-designed diagnostic. No program received these instructions during discovery.
 
 A simple gate must add more than one point against both tuned periodic timing and matched peer timing in the average of both roles before an independent trial is justified at a given deadline. Short exhaustive fixtures covered 6,138 schedules. The implementation pilot independently recovered 320 optima, 14,400 schedule scores and 6,720 donor controls. Protocol fingerprint `3e2fa48502fb7df1`. For review, is there an operational reason to expect information from more than the previous job under independent replacement?
+
+## A motion-based reset rule failed to improve on a tuned period
+
+The two families of 21 options each used the same verified histories. Each of four folds held out six physical pairs at all four rates. The rule at each deadline was chosen using all ten programs on the other 18 pairs. The test here is still development analysis. The 0%, 10%, 50% and 100% turnover rates receive equal weight across histories, so half the weight lies on deliberately severe conditions.
+
+![Tuned clearing, information about changes and retrospective schedules](../figures/x24_clear.png)
+
+| Information available | Work at 100 actions | Work at 500 actions |
+|---|---:|---:|
+| Carry continuously | .3198 | .7861 |
+| Clear every five | .3333 | .7937 |
+| Tuned fixed period | .3551 | .8196 |
+| Motion-based decision | .3551 | .8145 |
+| Use peer's timing | .3551 | .8140 |
+| Know only the underlying rate | .3813 | .8221 |
+| Know which jobs have a new device | .3973 | .8267 |
+| Know both current scores | .4415 | .8533 |
+| Know every future score | .4517 | .8567 |
+
+**The apparent tie was complete.** On short jobs the fitted period and the motion rule both cleared all 20 times. Thus the timing intervention also had no variation. A zero-width difference in this setting says nothing about the usefulness of sensing when it changes a decision. On the longer jobs the motion rule cleared 14.62 times on average. Relative to tuned timing it lost .51 points [−.96, −.08]. Relative to matched peer timing it gained only .05 [−.10, .21]. Seven of ten discoveries did worse with the monitor than with the tuned period. Excluding the assessed program from training as well as the physical fold gave a short-job difference of −.87 [−2.10, 0.00] versus the fixed period. Neither deadline cleared the one-point gate against both alternatives. We will not promote the speed-only rule to independent testing.
+
+**What was missing?** On short jobs a period selected knowing only the rate gained 2.61 points over the motion rule. Receiving an immediate change notification gained 4.21 [2.26, 6.29] over the tuned period. Given both possible scores at the current job, immediate greedy decisions already reached .4415. Looking ahead through all remaining opportunities added another 1.01 points [.63, 1.43]. No robot had these scores. These computations restrict the intervention to clearing or retaining the same state at job boundaries. They cannot tell us what a different controller could achieve.
+
+Uncertainty uses 20,000 pointwise paired resamples of the 24 physical pairs and the five discoveries in each role, keeping the chosen rules fixed. Results can be optimistic when interpreting a selected family across different mixtures. An independent backward calculation matched all 3,840 optima and checked 172,800 scores, 3,379,200 choices and 80,640 partner assignments. Each candidate family used 80,640 schedule evaluations, with no further physical simulations beyond the charged history table. Including the pilot, scheduling analysis used 17.7 CPU seconds and 43 allocated core-seconds. No GPU or paid API.
+
+[All controls](../tables/x24_clear.csv) · [Contrasts and uncertainty](../tables/x24_clear_effects.csv) · [Program outcomes](../tables/x24_clear_programs.csv) · [Candidate families](../tables/x24_clear_candidates.csv) · [Fold decisions](../tables/x24_clear_choices.csv)
+
+### Can several cold starts reveal whether a device is likely to stay?
+
+The next engineered readout uses consistency across several early calibration records made by each original program. It pays for those jobs in the 21-job total. After the initial observations it selects how often to clear. The comparison tests 21 settings and 21 unconditional alternatives with matched initial lengths. We will also test borrowing only the decision from a separate history with the same underlying rate, or with an independently assigned rate. In both cases the working record stays on the recipient device. If a donor sharing only the rate suffices, a gain could reflect learning how often the setting changes.
+
+This proposal required inspecting how the programs represent calibration, and has a separate authorship label. It is limited to controllers with that representation. The deployment validation repeats actual sensor-only control and checks each action and record against the simulator reconstruction. Before an independent trial, require a mean gain exceeding one point over both tuned periodic and unrelated-rate timing with positive pointwise lower limits. Protocol fingerprint `1285b7366abb4d56`. Should this class of adaptation be valued if the operator already knows the replacement rate?

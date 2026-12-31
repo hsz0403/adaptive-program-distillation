@@ -82,6 +82,8 @@ Determine whether the full history adds work over recent calibration or a cheap 
 
 Compare clearing on an observed signal to tuned periodic clearing, matching the timing budget with another history. Keep the additional cost of counterfactual data visible. Evaluate the already locked recent-history contrast on new discoveries as a secondary analysis. The longer search trajectories remain masked.
 
+End the speed-only comparison after failure against the calendar. Verify an intervention that uses consistency across several program-generated calibration records. Compare decisions from the same turnover regime with decisions drawn from unrelated regimes before interpreting device specificity. Continue the fresh discovery trajectories and keep all independent tests masked.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

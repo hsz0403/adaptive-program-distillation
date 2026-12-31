@@ -94,6 +94,8 @@ More third pinches and more lifts can accompany fewer successful holds. By delay
 
 **Action dependence exceeded useful memory.** On stable 100-action jobs, older history changed 80% and 98% of action sequences relative to a fresh one-job calibration and added only .37 and .29 points in average work. The diagnostic requires replay. Periodic clearing is directly executable. [History results](reports/continual_adaptation.md)
 
+**The choice of reset frequency can dominate monitoring.** A short-job rule permitted to use motion signals chose the same 20 resets as the tuned calendar. Giving it the actual hazard or change event would be privileged. The next test asks whether the hazard is predictable from repeated calibrations alone.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

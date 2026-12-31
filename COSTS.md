@@ -96,6 +96,8 @@ The replacement-frequency study and the subsequent event alignment cost 295,105,
 
 The history-length diagnostic used 222,753,900 simulator actions including its pilot and independent repeats. Eight allocations totaled 6,767 CPU seconds and 7,317 allocated core-seconds. A total of 211,805 identical computations were reused in the main analysis. The timing comparison reuses the same verified physical runs. This avoids additional rollouts during selection but does not make the original data free.
 
+Each family of 21 reset schedules scored 80,640 program-history combinations by reusing the verified simulation table, with 17.7 CPU seconds and 43 allocated core-seconds for the entire analysis and pilot. At 11:31 UTC, 289 closed allocations totaled 372,969 CPU seconds and 533,936 allocated core-seconds. This excludes active and recently closed jobs. The aggregate active-session counter read 12,949,519 tokens at 11:29 UTC. It has no reliable breakdown by solver, cache or supervisor and supplies no price. No additional paid API or GPU usage.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

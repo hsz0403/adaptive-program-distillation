@@ -102,6 +102,10 @@ December 31, 11:24 UTC. The history study verified 887,040 combinations and 1,31
 
 December 31, 11:27 UTC. The publication check stopped before commit because two distinct figures had the same local file name. The earlier figure was reproduced from its original aggregate table and matched the published fingerprint byte for byte. The new figure now has its own name. No public file was affected.
 
+December 31, 11:32 UTC. A held-fold comparison on development data rejected the simple motion-triggered monitor. An independent audit matched all 3,840 retrospective optima. We introduced a separate researcher-designed decision from calibration consistency. Initial checks matched 42,240 records from the same development histories. No new independent devices have been counted.
+
+A path validation error in the first causal execution pilot stopped it before a trial. The batch was cancelled. The corrected harness checks the same frozen program fingerprints and reports any initialization failure directly.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

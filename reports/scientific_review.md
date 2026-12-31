@@ -167,3 +167,7 @@ At a 50% unannounced replacement risk, both short-job groups gained about 5.5 po
 ### Active use of history without a measurable benefit
 
 On stable short jobs the action sequence changed in 80% and 98% of comparisons against the one-recent-job diagnostic, yet mean gains from older jobs stayed under .4 points. Older experience did not produce a clear increase at any of 16 tested combinations. This exploratory absence of a positive lower bound cannot establish equivalence. The recent intervention simulates alternative histories. Only periodic clearing and decisions based on available observations qualify as deployment alternatives. A prospective comparison to the most recent calibration already exists as a secondary endpoint in the deadline study. Keep its original status.
+
+### Information timing is a competing explanation
+
+A tuned motion threshold offered no benefit over the simpler calendar in the equal-risk mixture. Perfect timing based on current scores, if available, left only about one additional point for planning over the complete future on short jobs. A score-aware intervention is unavailable in operation. A more plausible improvement might come from identifying which turnover regime the robot is in during early work. The distinction between an individual measurement and a risk estimate shared by many devices matters for any claim of personalization.

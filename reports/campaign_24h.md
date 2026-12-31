@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 11:33 UTC.** A simple motion rule failed against the tuned calendar. We are testing whether several early calibration records reveal enough about the likelihood of future replacements to change the decision. [Mechanism and stopping rule](continual_adaptation.md)
+
 **December 31, 11:25 UTC.** The complete history rarely improved mean work over one recent job. We are measuring when to discard an old calibration and what a retrospective schedule could accomplish. [Experiment and costs](continual_adaptation.md) · [Previous work](literature_review.md)
 
 **December 31, 11:15 UTC.** Repeated device changes eroded the benefit of memory even on later jobs without a change. A shorter-history comparison has entered development evaluation. The hour-long searches continue. [Replacement and recovery](continual_adaptation.md) · [Economic interpretation](economic_analysis.md)

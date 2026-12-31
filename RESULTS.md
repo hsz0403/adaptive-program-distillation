@@ -96,6 +96,8 @@ Eight memory-free movement adjustments failed to improve the original tongs cont
 
 **History length.** Across 16 role, deadline and turnover combinations the largest positive full-history gain over one recent job was 0.51 percentage points. Under 50% turnover and a 100-action deadline, the full history lost 4.99 points for standalone programs and 3.24 for modules. These are paired development diagnostics. [All contrasts](reports/continual_adaptation.md)
 
+**Learning when to clear state.** Under an equal mixture of four replacement rates, the best motion-triggered rule cleared at every opportunity on short jobs. At 500 actions it lost .51 points against tuned periodic clearing. The same-rate informed scheduler and full remount notification achieved .3813 and .3973 versus .3551 for periodic selection on short jobs. [Results and uncertainty](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
