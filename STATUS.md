@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**One fixed discovery reversed the comparison.** After equal five-way development ranking, fixed feedback won all twelve tests on 128 unseen pairs. Wide-mixture work was 50.14% fixed, 43.46% modular and 41.91% standalone. Four other fixed programs fell below 29%. The result depends on one discovery. [Full results](reports/economic_analysis.md) · [Figure](figures/x24_ranked.png) · [Independent tests](tables/x24_rank_test.csv) · [Research decisions](ROADMAP.md)
+
 **Preparation does more than measure the robot.** Immediate release lost 4.58 points even with exact angular correction. In a 64-device screen, an earlier record beat a peer by 37.27 points but gained only .51 over recalibration. The fixed-timing proposal failed. [Evidence](reports/startup_memory.md) · [Figure](figures/x24_launch.png) · [Open questions](reports/scientific_review.md)
 
 **Can development ranking identify a strong fixed controller?** Five candidates per group ran on a fresh development bank. The best fixed candidate scored .5023. Winners and tests are locked before new evaluation. Twelve extended discovery trajectories are now archived. [Ranking procedure](reports/economic_analysis.md) · [All candidates](tables/x24_ranking.csv) · [Discovery timing](reports/hl_scaling.md)

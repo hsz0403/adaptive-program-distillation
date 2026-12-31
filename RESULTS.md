@@ -118,6 +118,10 @@ The highest development work was .4230 for standalone adaptation, .4354 for a mo
 
 The 64-device development comparison found +.51 points [−1.66, +2.83] for earlier release with the previous estimate over feedback on the noisy gain law. A fixed release after 12 actions beat waiting the same time by 15.59 points. The screen did not qualify. [Report](reports/startup_memory.md) · [All estimates](tables/x24_launch.csv)
 
+### Fair ranking changes the answer
+
+On 128 unseen pairs the selected fixed feedback program won all twelve comparisons against selected adaptive programs. Wide risk work was .5014 versus .4191 standalone and .4346 modular. Mean random fixed work was only .3107. [Adjusted comparisons](tables/x24_rank_test.csv) · [Ranking and sensitivity](reports/economic_analysis.md) · [Figure](figures/x24_ranked.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -116,6 +116,10 @@ All 20,000 development resamples selected the same fixed controller and module w
 
 A 37.27-point loss under a peer record coexisted with only +.51 points [−1.66, +2.83] over a motor that could simply remeasure. The preparation motion also helped with exact correction. [Movement and timing](reports/startup_memory.md)
 
+### Selection can change the sign of a comparison
+
+Mean fixed feedback lost to the adaptive groups, yet the selected fixed motor won all twelve tests. Removing one matched discovery index reversed the wide-mixture result. The credible claim concerns what a development-ranking procedure found among these programs. The chance of another roster containing an equally strong program is unknown. [Evidence](reports/economic_analysis.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 12:28 UTC.** All twelve tests favored the selected fixed program. The conclusion reversed when one matched discovery was omitted. Model pricing remains unknown. Three independent long searches continue. [Results, costs and attribution](economic_analysis.md) · [Independent comparison](../figures/x24_ranked.png)
+
 **December 31, 12:19 UTC.** The startup comparison has a negative result. Shortening preparation helped early contact on some starts but failed against current measurement over the first 100 actions. Development-ranking evaluation and the next three long searches continue. [Timing and motion](startup_memory.md)
 
 **December 31, 12:08 UTC.** Published the new development ranking and committed to testing its winners on 128 new pairs. Twelve extended trajectories are archived and three are running. No scaling performance has been opened for the pending groups. [Ranking](economic_analysis.md) · [Discovery progress](hl_scaling.md)

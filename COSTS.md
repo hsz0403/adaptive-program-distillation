@@ -118,6 +118,10 @@ Each role ranked five candidates on a new development bank. Each candidate used 
 
 Pilot, screen and independent checks used 31,606,400 commands, 1,138.4 CPU seconds and 1,366 allocated core-seconds. No GPU or additional API charges. The earlier motor is inherited. [Support costs](reports/startup_memory.md)
 
+### Ranking and acquisition
+
+Held-out scoring and independent verification used 120,960,000 commands, 4,092.4 CPU seconds and 4,604 allocated core-seconds. Economic analysis including one failed precision check used 1.7 CPU seconds and 10 allocated core-seconds. The 15 searches had already consumed 1,056.0 CPU seconds across shared reservations. The one-search comparison failed the service rule. A scenario with a cost of ten productive jobs would repay a fifth fixed search in 11 sequences of 21 jobs at the wide-mixture point estimate. No inference price is available. [Assumptions and sensitivity](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

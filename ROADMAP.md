@@ -2,7 +2,7 @@
 
 ## Current priorities for January 8
 
-**Current decision at 11:09 UTC.** End the fixed-grasp search. Finish the replacement-risk comparison, test how much history is needed to retain useful behavior, and continue the paired search trajectories. The critical evidence review is due at 16:58 UTC on December 31. The manuscript target is January 8.
+**Current decision at 12:28 UTC.** Independent ranking found an exceptional fixed feedback controller. Prioritize replication across search rosters, distinguish changes in control skill from the value of memory, and continue all hour-long searches. The critical evidence review is due at 16:58 UTC on December 31. The manuscript target is January 8.
 
 ### Earlier decisions in chronological order
 

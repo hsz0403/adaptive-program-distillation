@@ -224,3 +224,48 @@ The twelve primary contrasts compare each adaptive winner with the fixed winner 
 This study cannot infer the value of independently generating a new set of five. To describe what happens with fewer of these candidates, we average the development winner's test performance over all equally sized subsets. Reusing the same five programs introduces dependence. None of these subsets counts as an independent discovery.
 
 The selection and analysis fingerprint is `817596cb2e2dc5a5`. The two-pair software pilot used the four ranking rates. Its role was to test scoring and calculations, including remapping existing columns to exercise all evaluation shapes. It supplies no evidence about the new conditions. Independent recomputation covered 960,000 bootstrap comparisons and 930 subset contributions. The pilot and ranking, with all checks and both cold controls, used 7,560,000 commands, 298.1 CPU seconds and 391 allocated core-seconds, without a GPU or paid API. [Every candidate](../tables/x24_ranking.csv) · [Sample size planning](../tables/x24_ranking_size.csv)
+
+## A single fixed discovery reversed the comparison
+
+On 128 fresh pairs the development-selected robust motor beat both selected adaptive programs in all twelve prespecified contrasts. Every adjusted interval cleared the one-point margin in favor of fixed feedback. Repeating the ranking on resampled development histories gave the same decisions. This fits the hypothesis that the control available for deployment can differ sharply from the average over independent attempts.
+
+![Deployment performance after development selection](../figures/x24_ranked.png)
+
+The wide mixture equally weights replacement probabilities 0, .10, .50 and 1. The interior mixture uses .04, .16, .56 and .84. The homogeneous population uses .40 throughout. Replacement can occur between jobs. Within each population we averaged the rates on both members of a pair, keeping the entire pair together in each of 40,000 bootstrap draws. Each alternative faced the same starts and underlying innovations. The estimates below compare selected adaptive minus selected fixed in percentage points. The intervals adjust for all twelve contrasts. The two objectives have independently locked selections.
+
+| Population | Added charge per miss | Standalone | Module |
+|---|---|---:|---:|
+| Wide | None | −8.23 [−9.03, −7.44] | −6.68 [−7.37, −5.99] |
+| Interior | None | −9.57 [−10.50, −8.68] | −6.77 [−7.47, −6.08] |
+| Same risk | None | −12.93 [−14.39, −11.54] | −6.68 [−7.43, −5.94] |
+| Wide | One job | −5.05 [−7.19, −2.86] | −11.85 [−13.87, −9.83] |
+| Interior | One job | −5.39 [−7.52, −3.24] | −12.03 [−14.07, −9.99] |
+| Same risk | One job | −5.53 [−7.97, −3.18] | −11.57 [−13.89, −9.28] |
+
+In the widest mixture, work was .4191 for the standalone winner, .4346 for the module and .5014 for fixed feedback. The adaptive work winners lost to the fixed one on 95.7% and 95.3% of paired members after averaging rates. Their own clearing controls gave .4257 and .4331. Retention changed these selected programs by −.66 [−1.07, −.28] and +.15 [+.04, +.27] points with pointwise 95% intervals. The selected standalone changed under the additional miss charge. It missed only 1.65 jobs per 21, against 3.06 for the fixed winner, yet lost more work than these avoided misses were worth at this price.
+
+The winner is a feedback controller with rapid within-job calibration and no persistent state. The adaptive contenders have an additional engineered monitor. None received test outcomes or simulator parameters. All 277,776 jobs required to reproduce cold execution matched. An independent calculation from the raw outcomes reproduced 24 interval pairs, 960,000 draws and 930 subset contributions. The held-out comparison used 120,960,000 commands, 4,092.4 CPU seconds and 4,604 allocated core-seconds. No GPU or paid API was used.
+
+[All tests and re-ranking](../tables/x24_rank_test.csv) · [Individual outcomes and latency](../tables/x24_rank_programs.csv) · [Clearing controls](../tables/x24_rank_control.csv) · [All subset sizes](../tables/x24_rank_subsets.csv) · [Selection probabilities](../tables/x24_rank_selection.csv)
+
+### What another search could buy
+
+For work in the wide mixture a uniformly chosen fixed program scored .3107 against .3696 and .3647 in the adaptive groups. Moving from one to five ranked attempts gained 19.07 points [18.76, 19.38] for fixed control. The gains for standalone and modular programs were 4.95 [4.59, 5.29] and 6.99 [6.64, 7.34] points. These intervals quantify physical sampling on the same roster. With two candidates the expected winning fixed score was .3660, with three .4129, with four .4581. A large part of that trend is the probability of including one exceptional solution.
+
+A post hoc check dropped each matched discovery index in turn and followed the original development order. Omitting the second index reversed the wide work comparison. The standalone led by 13.43 points and the module by 14.99. Omitting any other single index left the fixed winner ahead. The next experiment should repeat the selection comparison across independently generated rosters and explicitly matched task horizons.
+
+Our economic scenario, set before reading these test scores, requires expected work of at least .35 and at most five misses per 21 jobs. None of the single-draw expectations qualified. Thus a matched-service payback volume against one random attempt is unavailable, even when a larger pool would perform better. The service rule applies to an expectation over possible acquisitions. It offers no individual deployment guarantee.
+
+**Marginal sensitivity after the failed one-search comparison.** We compared four versus five attempts under the same service rule. For a uniformly drawn subset of four, only one of the five omissions loses the development winner. Therefore the expected incremental utility for one 21-job sequence is 21 times the difference in test utility of the first two programs in development order divided by five. If the fifth discovery and ranking cost K fully productive jobs, repayment requires strictly more than K divided by that positive gain in sequences. K includes unmeasured inference and the additional ranking pass. These values describe a scenario and carry no measured dollar conversion.
+
+| Wide population | Extra jobs earned per sequence | Sequences if K equals 10 | With one additional job lost per miss |
+|---|---:|---:|---:|
+| Standalone | −.008 | No point crossing | 24 |
+| Module | +.152 | 66 | 19 |
+| Fixed | +.910 | 11 | 5 |
+
+For fixed work the gain interval from the two marginal estimates is [.858, .961] jobs, giving 11 to 12 sequences at the assumed price. The union bound on the two pointwise 95% limits gives nominal coverage of at least 90% per gain under the bootstrap assumptions. With an extra miss charge, four marginal intervals give only 80%. These exploratory intervals omit uncertainty over future program pools, market prices, maintenance and deployment transfer. An unseen independent search could find a weaker solution. Estimating the cost of repeated model-assisted rediscovery still requires a comparable service level and an actual inference price.
+
+**Resources.** The 15 original searches consumed 29,588,088 commands, 139,026 resets and 311 requests including one failure. Across the five shared reservations they used 1,056.0 CPU seconds and 11,262 allocated core-seconds. This historical charge already appears in discovery accounting. No division of shared compute by role is implied. Ranking the 15 primary programs required 4,032,000 commands. Ten separate cold checks added 2,688,000. The earlier pilot and the deployment test are research expenses. Mean internal decision time per 100-action job, including setup and updates, was 161 microseconds for the selected standalone, 283 for the module and 138 for fixed feedback, excluding communication and simulation. Persistent numerical payload was 48, 48 and 0 bytes respectively. Economic reanalysis added 1.7 CPU seconds and 10 allocated core-seconds including a failed verification due to decimal export precision. Full-precision export passed 648 integer-crossing checks. No GPU, paid API or new simulator calls were used for this reanalysis.
+
+[Discovery accounting](../tables/x24_acquisition_cost.csv) · [Service and cost frontier](../tables/x24_acquisition.csv) · [Ineligible comparisons](../tables/x24_payback.csv) · [Fifth search](../tables/x24_fifth.csv) · [All price scenarios](../tables/x24_fifth_cost.csv) · [Omission sensitivity](../tables/x24_fifth_omit.csv)

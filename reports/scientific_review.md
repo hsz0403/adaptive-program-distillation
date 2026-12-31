@@ -193,3 +193,7 @@ A comparison of average programs estimates the output of one random search withi
 ## Is eliminating identification the right comparison?
 
 A previous angular estimate beat a peer record by 37 points at a shortened release time. Against current feedback its advantage was uncertain, including on clean devices. Even with exact angular correction, deleting all preparation caused losses. The same physical actions may serve acquisition and positioning at once. A useful next control would cross initial posture with rotor orientation and measure the direction of first contact. Does faster first reward matter if uninterrupted work arrives later? [Mechanism experiment](startup_memory.md)
+
+## Does the baseline depend on what can be afforded?
+
+Under equal five-candidate screening, a fixed motor beat both adaptive groups in twelve prospective tests. A comparison of random single programs favored adaptation on average in the widest risk mixture. The reversal depends on one discovery. Even re-ranking on new development resamples cannot establish its probability of recurring. Repeated independent pools and matched horizons carry more weight than tighter intervals on this roster. Should the main paper report both an expectation over a single discovery and a prospective selection policy, including the cost of screening? [Independent ranking result](economic_analysis.md)

@@ -128,6 +128,10 @@ Three more hour-budget trajectories reached all five archival checkpoints. The n
 
 The new 64-device movement intervention passed its checks and failed its expansion rule. With true angular correction, immediate release still lost 4.58 work points versus ordinary feedback. Fixed timing helped some starts and harmed others. The separate deployment ranking test is in progress. [Analysis](reports/startup_memory.md)
 
+### December 31 · All ranked tests complete
+
+A fresh physical sample confirmed the advantage of the selected fixed program. Independent re-ranking and an omission analysis separate variation in development histories from dependence on the particular discoveries. The declared service floor barred comparison against one random draw. [Main table](tables/x24_rank_test.csv) · [Economics](reports/economic_analysis.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

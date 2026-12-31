@@ -1,0 +1,4 @@
+role,searches,elapsed_sum,commands,resets,requests,failed_requests,marks,ranking_commands
+S,5,1448.71,9647671,50664,112,0,33,1344000
+M,5,1390.65,9973789,43089,86,0,21,1344000
+R,5,1449.77,9966628,45273,113,1,30,1344000
