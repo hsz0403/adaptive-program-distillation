@@ -8,7 +8,7 @@
 
 **New at 13:58 UTC.** A [numerical search audit](reports/hl_scaling.md) found nearly equal simulator budgets supported 708 and 1,170 tongs proposals. Early completion and invalid actions affect the opportunities to improve. [Figure](figures/x24_search_use.png)
 
-**Active at 13:58 UTC.** A separate execution test for recurring jobs reproduced all 42,688 paired evaluations. Three extended discovery sessions are running. Four Spin and two tongs panels have completed under mask. The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC on December 31. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Unresolved questions](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**Active at 14:07 UTC.** Eighteen long searches have produced 90 selections. Two more searches and the first long fixed comparison are running. Four Spin panels and two tongs panels have completed under mask. A third tongs panel is sealed and submitted. The [first job after a return](reports/continual_adaptation.md) showed no clear loss relative to restoring the old record. [Related work](reports/literature_review.md) The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC on December 31. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Unresolved questions](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
 ### Evidence by research question
 

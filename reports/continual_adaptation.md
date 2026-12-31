@@ -1096,3 +1096,9 @@ With original tie priority, exact counting matched all evaluated sequential choi
 [Arithmetic sensitivity](../tables/x24_counts_sensitivity.csv) · [Exact ties and affected histories](../tables/x24_counts_exposure.csv)
 
 Both analyses together, including the failed auditor, used 11.1 CPU seconds and 22 reserved core-seconds. They added no simulated commands, GPU use, paid API calls or solver sessions. The sensitivity audit reconstructed 204,800 decisions. Model costs remain unknown. No prior gate changes. A replication on independently synthesized policies would test whether the same decomposition applies beyond this engineered controller. Should an external comparison with an always-practicing reference count as evidence of forgetting without a matched pause-and-resume control?
+
+### What happens before any relearning on return?
+
+On the first returning job alone, experience during the change versus the restored record gave +.00398 [−.00398, .01320] in useful work. Relative to the group that continued practicing on the original setting, the contrast was +.00016 [−.01758, .01875]. The live controller chose a different launch from the restored controller on 16 of 128 devices. Four devices lost work and nine gained it. The immediate contrast leaves room for a small effect in either direction. Relative to erasing all records, the live program gained .02828 [.00766, .05196], while simply restoring the earlier record gained .02430 [.00250, .04828].
+
+These are descriptive paired device intervals on the same development cohort, with no new simulation cost or multiple-testing correction. Subsequent work averages in further updates. The immediate comparison gives little evidence of destructive interference. [First-job contrasts](../tables/x24_rewind_terms.csv) · [Related measures](literature_review.md)

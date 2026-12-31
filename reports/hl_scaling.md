@@ -240,3 +240,19 @@ These are exact counts for four trajectories chosen for a software check, with o
 This pilot reused existing simulations. The new checks took 3.15 CPU seconds and 15 reserved core-seconds. The underlying searches used 20,249 CPU seconds and 20,581 reserved core-seconds. No new inference calls by the policies, GPU time or paid API. Offline model costs remain unknown.
 
 [Additional expenditure in each interval](../tables/x24_num_v_window.csv) · [Complete cumulative accounts](../tables/x24_num_v_cumulative.csv) · [Fractions and denominators](../tables/x24_num_v_shares.csv)
+
+## Eighteen completed long searches at 14:07 UTC
+
+The first 18 independent attempts with a one-hour allowance produced 90 time-stamped selections. All had an eligible file. The [search clocks](../tables/x24_search_clock.csv) now include five standalone attempts per task and four inherited-motor attempts per task. The additional fixed controls will be identified separately. A path contributes five correlated files. A mark records a submission and may repeat an earlier file.
+
+| Newly archived search | Actual seconds | Submissions | Distinct files | Commands | Commands completed after last selection | Failed requests |
+|---|---:|---:|---:|---:|---:|---:|
+| Spin standalone | 3,583 | 29 | 28 | 23,999,960 | 5,400 | 0 |
+| Tongs standalone | 3,406 | 16 | 16 | 1,199,732 | 238,390 | 1 |
+| Tongs inherited | 3,494 | 10 | 10 | 1,199,998 | 245,887 | 1 |
+
+The last selected tongs versions in these two searches were both submitted around minute 39. About one fifth of the total commands returned later. Selections can persist during validation or unsuccessful revisions. Equating all work done before a deadline with information available to the selected program would overstate its development exposure. The number of proposals reported by the solvers also uses different counting conventions. We use metered commands for the numerical comparisons.
+
+An automated check rejected the name of a local scalar in three tongs versions. The only uses were assigning a measured value and multiplying by a number. Review was restricted to those three exact file digests. No access to a file, imported function or simulator was involved. All policies were retained byte for byte. No masked outcomes were used in this decision.
+
+The third tongs panel is sealed and submitted. Four Spin panels and two tongs panels have completed simulation. Each task requires five panels plus independent checks before interpretation. These are process counts, so there is no sample estimate of policy quality here. [Full development ledger](../tables/x24_discovery.csv) · [Version counts](../tables/x24_effort.csv) · [Matched numerical branches](../tables/x24_numeric.csv)

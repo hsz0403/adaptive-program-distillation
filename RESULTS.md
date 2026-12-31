@@ -162,6 +162,8 @@ The [restoration control](reports/continual_adaptation.md) on the same developme
 
 Four development branches attempted 14,603 new programs. There were 525 invalid proposals and 3,365 valid ties with the incumbent. The two tongs branches attempted 708 and 1,170 proposals with almost identical command limits. [Exact breakdown and limitations](reports/hl_scaling.md) · [Figure](figures/x24_search_use.png)
 
+At 14:07 UTC, 18 one-hour searches had supplied all 90 checkpoints. The held-out comparison remains masked. On the earlier return screen the first job with live history gained 0.40 points [−0.40, +1.32] over the restored record, despite a 2.83-point advantage [0.77, 5.20] over erasure. [Evidence](reports/continual_adaptation.md) · [Clock audit](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

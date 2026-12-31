@@ -164,6 +164,10 @@ Replaying six histories on the previous 128 development devices used 2.53 CPU se
 
 The four audited branches had previously consumed 20,249 CPU seconds and 20,581 reserved core-seconds. Those amounts are included in the campaign ledger once. The new audit took 3.15 CPU seconds and 15 reserved core-seconds. A separate check of the planned recurring study statistics and timing used 4.28 CPU seconds and 14 reserved core-seconds, with no additional physical simulation, GPU or paid API. [Search costs](reports/economic_analysis.md) · [Development logs summarized](tables/x24_num_v_cumulative.csv)
 
+### Nine-hour accounting snapshot
+
+As of 14:01 UTC, 435 closed allocations accounted for 461,290.7 CPU seconds and 653,680 reserved core-seconds. Ongoing jobs are excluded. The aggregate campaign counter showed 17,320,191 tokens near 14:07 UTC. Its coverage and allocation among researchers and solvers remain unknown. No per-program token estimate is inferred from elapsed time. The latest archive adds 26,399,690 metered commands across three search sessions. Two failed requests remain included. GPU allocation and added paid service use remain zero. Model service and institutional compute costs remain unpriced.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

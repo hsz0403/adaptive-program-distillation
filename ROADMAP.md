@@ -136,6 +136,8 @@ On a fresh development cohort, vary which hidden physical quantities are common 
 
 The next independent comparison will isolate matching the encoder error and matching the actuator gain. If and only if both the gain match and live updating meet the locked measured-history thresholds, begin a separate development screen on response sensitivity in Turn Easy. The previous offset and tongs decisions stay closed. [Decision rule](reports/transfer_followup.md)
 
+At 14:07 UTC the two remaining hour-long scaling attempts were in progress alongside the first of five independent fixed controls. Preserve the original test ordering and the separate startup cohort. The next decision is whether recurring starts warrant a new autonomous discovery cohort. The review is due at 16:58 UTC.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

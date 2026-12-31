@@ -172,6 +172,8 @@ Replayed 13,422 return decisions, diagnosed a summation-order disagreement and r
 
 Reconciled all 18,263 numerical trials on four development search branches, including 3,660 repeats of the incumbent. No new simulations or test scores. Verified the proposed recurring assessment on pilot receipts and synthetic arithmetic cases at both planned sample sizes. [Search accounting](reports/hl_scaling.md) · [Interpretation](reports/scientific_review.md)
 
+14:07 UTC. Reconciled 15 more long-search checkpoints and two failed development requests, including a local-scalar false alarm in three otherwise eligible submissions. Submitted a third sealed tongs panel. Started the remaining two long searches for scaling and the first fixed comparison for the extended restart study. Added the first-job contrast and literature on forgetting to the [review](reports/scientific_review.md).
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

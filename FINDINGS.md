@@ -160,6 +160,8 @@ The robot that resumed from its original saved record had also missed the chance
 
 Nearly equal tongs command ceilings funded 708 versus 1,170 new numerical attempts in a development audit. The second branch saved 781,649 commands through early success. Yet 58.8% of scored new proposals there tied the incumbent. This is a four-path accounting pilot. Performance is still masked. [Evidence](reports/hl_scaling.md)
 
+A returning controller can still use past information even when it has fallen behind an uninterrupted reference. In the [first job after the change](reports/continual_adaptation.md), retaining experience and restoring the old record both beat complete erasure. Their difference was uncertain. This cannot establish how an independently synthesized learner will react.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

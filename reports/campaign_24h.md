@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 14:07 UTC.** Eighteen hour-budget searches are archived. First-job contrasts distinguish erasing memory from returning to a saved record. [Search effort](hl_scaling.md) · [Return experiment](continual_adaptation.md) · [Prior work on interference](literature_review.md)
+
 **December 31, 13:58 UTC.** A check of 18,263 archived numerical evaluations revealed a success-dependent cost of trying new programs. The recurrence study passed independent software tests on both planned sample sizes. [Accounting](hl_scaling.md) · [Figure](../figures/x24_search_use.png) · [Methodological review](scientific_review.md)
 
 **December 31, 13:50 UTC.** Restoring the earlier record separated missed practice from a potential adverse effect of new experience. [Result](continual_adaptation.md) · [Figure](../figures/x24_rewind.png) · [Scaling progress](hl_scaling.md)
