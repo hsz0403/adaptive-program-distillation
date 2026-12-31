@@ -295,3 +295,7 @@ The [program and sensor interventions](hl_scaling.md) prompted a new exploratory
 ## Calibration lifetime
 
 A real intervention on the actuator setting resolves an ambiguity left by replay. A frozen value and a successful new estimate can coincide on stationary devices. All five tongs modules held their first setting after the intervention. All five standalone programs changed their record and recovered near-perfect calibration, yet clearing memory was equally effective at completing the task. These are development results. A stationary comparison on matched starts will help measure how much of the penalty is specific to a change. Should the next discovery contract require programs to handle unannounced changes, and what evidence would justify carrying a record when cold feedback already works? [Data and limitations](continual_adaptation.md)
+
+## Two different questions about deployment risk
+
+The [matched history design](continual_adaptation.md) changes only the physical setting used for a prior support job. It will identify the causal effect of that history in the frozen programs, conditional on fixed discovery paths. The separate [record risk calculation](economic_analysis.md) considers what a blind service could expect when the record may have come from an unrelated device. It will use aggregate cells from the sensor comparison. The two studies have different timings and must not be pooled. A result for the second question may be dominated by the unknown frequency of rare incidents.

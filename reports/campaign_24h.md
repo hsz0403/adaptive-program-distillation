@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 15:34 UTC.** Committed a paired test in which only the prior actuator setting differs. A separate economic calculation will ask how reliable stored calibration must be when current readings are interrupted. [Design](continual_adaptation.md) · [Service assumptions](economic_analysis.md)
+
 **December 31, 15:22 UTC.** After the actuator setting changed, keeping the old record cost 105 of 120 successes for tongs modules. The standalone programs updated their state, but reset achieved the same success. [Development stress test](continual_adaptation.md) · [Figure](../figures/x24_remount.png)
 
 **December 31, 15:14 UTC.** A common-input test revealed a pitfall in diagnosing adaptation by replay. All ten final Spin controllers preserved exactly the first record on these stationary starts. [Mechanism and uncertainty](hl_scaling.md) · [Scientific questions](scientific_review.md)

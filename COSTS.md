@@ -192,6 +192,8 @@ X113 and X114 used 1,710.4 measured CPU seconds, 2,006 reserved core seconds, 1.
 
 The development remount challenge used 1,748.1 CPU seconds and 2,051 reserved core seconds. It issued 599,646 simulated commands plus 84,000 actions on archived observations. No new paid API or GPU. These costs exclude the original discovery effort.
 
+At 15:33 UTC, 498 closed scheduler allocations accounted for 543,597.7 CPU seconds and 770,724 reserved core seconds. Active work was excluded. The complete remount preflight, partly included in that snapshot, used 2,215.3 CPU seconds including two failed replay checks. Neither it nor the risk arithmetic used paid APIs or GPUs. The combined campaign token counter reached 19,807,177 at 15:30 UTC. Attribution, caching, marginal price and model-by-model cost remain unknown.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

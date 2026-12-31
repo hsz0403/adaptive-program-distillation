@@ -2,19 +2,13 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
-**An obsolete calibration caused 105 additional failures in 120 tongs starts.** After an unannounced change, all five modules retained the initial record. All five standalone programs revised it. Both groups achieved 120/120 after reset. The 12 development histories deliberately violated the stationary discovery contract. [Results and physical failures](reports/continual_adaptation.md) · [Figure](figures/x24_remount.png)
+**Current work.** Three new hour-budget fixed controllers are in discovery. Four Spin and three tongs scaling panels have finished under mask. The independent [sensor comparison](reports/modular_adaptation.md) is running. A second [128-history test](reports/continual_adaptation.md) will start after verification of this release. The twelve-hour review is due at 16:58 UTC. The manuscript target remains January 8. [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
-**A second experience left the first record unchanged in all ten long Spin discoveries.** That held across 24 stationary development devices. With tongs, replaying readings from a controller that had issued different commands created an apparent memory effect. [History intervention](reports/hl_scaling.md) · [Figure](figures/x24_history_input.png)
+**An obsolete calibration caused 105 additional failures in 120 tongs starts.** After an unannounced change, all five modules retained the initial record. All five standalone programs revised it. Both groups achieved 120/120 after reset. The 12 development histories deliberately violated the stationary discovery contract. [Results and physical failures](reports/continual_adaptation.md) · [Figure](figures/x24_remount.png)
 
 **All 20 one-hour adaptive searches have finished.** They supplied 100 correlated versions at five deadlines. The newest numerical control has no adjustable parameters and carries the original early file forward. The four Spin and three tongs evaluation panels completed so far remain masked. [Search accounting and memory diagnostic](reports/hl_scaling.md)
 
-**What makes prior calibration worthwhile?** With 50 jobs, a charged support lost to a sensor-based wait at a 25% outage rate and won at 50%. These are hypothetical rates on one program. [Scenario figure](figures/x24_fault.png) · [Calculations and limitations](reports/economic_analysis.md)
-
-**A simple delay matched the retained program’s success count on one tongs controller.** With startup readings held and fresh jitter added, a cold start achieved 1/16 at negative offsets. A prior record, a 25-tick delay and a tolerance-based wait each gave 16/16. The first used an additional 350-command support. These are development results. [Figure](figures/x24_jitter.png) · [Outages and physical motion](reports/modular_adaptation.md) · [When does a support pay?](reports/economic_analysis.md)
-
-**What changed.** Exact repeat detection failed under jitter. At positive offsets a wrong-device record harmed six jobs that cold control completed. A separate [numerical failure](figures/x24_limits.png) arose from an invalid action limit. [Earlier progress](reports/campaign_24h.md) · [Related work](reports/literature_review.md)
-
-**Active at 15:22 UTC.** Three more fixed-control agents are working. A prospective calibration-change comparison is being prepared. Four Spin panels and three tongs panels have finished under mask. The independent [tongs outage comparison](reports/modular_adaptation.md) is running on 128 new devices. The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Scientific review](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**Decision pending.** How often is prior calibration helpful when current feedback is unreliable, and what happens if the system loads an unrelated record? The [scenario analysis](reports/economic_analysis.md) separates those risks. Real incident frequencies are unknown.
 
 ### Evidence by research question
 
@@ -30,6 +24,19 @@
 **Limitations and corrections.** The initial fixed Spin archive exceeded its interaction ceiling. The eligible earlier archive was used in the later locked comparisons. Some candidate annotations were cumulative. We retain raw sums and report the [meter audit](reports/hl_scaling.md). A successful replay, feedback dependence or a comparison to exchanged memory alone cannot establish persistent learning.
 
 [Scientific review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Closed transfer decisions](reports/transfer_followup.md) · [Resource assumptions](reports/economic_analysis.md) · [Findings](FINDINGS.md) · [Chronology](RESEARCH_LOG.md) · [Next experiments](ROADMAP.md)
+
+<details>
+<summary>Earlier calibration and reliability studies</summary>
+
+**A second experience left the first record unchanged in all ten long Spin discoveries.** That held across 24 stationary development devices. With tongs, replaying readings from a controller that had issued different commands created an apparent memory effect. [History intervention](reports/hl_scaling.md) · [Figure](figures/x24_history_input.png)
+
+**What makes prior calibration worthwhile?** With 50 jobs, a charged support lost to a sensor-based wait at a 25% outage rate and won at 50%. These are hypothetical rates on one program. [Scenario figure](figures/x24_fault.png) · [Calculations and limitations](reports/economic_analysis.md)
+
+**A simple delay matched the retained program’s success count on one tongs controller.** With startup readings held and fresh jitter added, a cold start achieved 1/16 at negative offsets. A prior record, a 25-tick delay and a tolerance-based wait each gave 16/16. The first used an additional 350-command support. These are development results. [Figure](figures/x24_jitter.png) · [Outages and physical motion](reports/modular_adaptation.md) · [When does a support pay?](reports/economic_analysis.md)
+
+**What changed.** Exact repeat detection failed under jitter. At positive offsets a wrong-device record harmed six jobs that cold control completed. A separate [numerical failure](figures/x24_limits.png) arose from an invalid action limit. [Earlier progress](reports/campaign_24h.md) · [Related work](reports/literature_review.md)
+
+</details>
 
 <details>
 <summary>Earlier milestone notes through December 31 at 12:42 UTC</summary>

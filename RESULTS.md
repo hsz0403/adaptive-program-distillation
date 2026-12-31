@@ -182,6 +182,8 @@ In 24 paired layouts at 11 tongs actuator offsets, retaining memory rescued 56/7
 
 In the [tongs remount pilot](reports/continual_adaptation.md), live modular memory lost 87.5 points [68.3, 100] versus reset on 12 new development histories. Live standalone control and reset both achieved 120/120.
 
+The [matched calibration design](reports/continual_adaptation.md) passed 455 direct replay comparisons on development inputs. Performance for the 128 new histories is unobserved. The [risk analysis](reports/economic_analysis.md) will reuse only the published sensor aggregates.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

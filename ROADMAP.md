@@ -156,6 +156,8 @@ Interpret the history diagnostic alongside real physical re-exposure. Use actual
 
 Carry the development remount failure forward to a new cohort with repeated supports, unchanged dynamics as a control and explicit tests of recovery. Keep the outage comparison and the stationary scaling panels separate.
 
+Compare one and five opportunities for tongs recalibration on a new bank. Keep the analysis of record reliability separate. It will use only aggregate cells audited and published for the sensor study. Leave all transfer stopping rules unchanged.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

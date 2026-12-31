@@ -180,6 +180,8 @@ On all 240 final Spin comparisons the second support left the first record uncha
 
 A good calibration can outlive its usefulness. After the setting changed, every tongs module kept the old value on development histories. Only 15/120 fresh starts succeeded. The record and its removal must both be tested after a change. [Study](reports/continual_adaptation.md)
 
+A stationary test cannot distinguish a program that refuses to revise its record from one that repeatedly measures the same value. The next study changes only the prior actuator setting. [Paired design](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

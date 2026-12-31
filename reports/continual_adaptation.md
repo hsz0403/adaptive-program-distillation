@@ -1139,3 +1139,23 @@ Eleven of twelve histories were worse for modules on average. No history improve
 Simulation and verification used 1,748.1 CPU seconds, 2,051 reserved core seconds, 599,646 physical commands and 84,000 replayed actions. Exact reuse saved 242 of 1,440 logical readouts. The module discovery cost also includes the earlier motor. No new paid API or GPU resources were used. Model inference costs are unknown.
 
 [All ten programs and milestones](../tables/x24_remount_paths.csv) · [Success](../tables/x24_remount_arms.csv) · [Paired contrasts](../tables/x24_remount_effects.csv) · [State diagnoses](../tables/x24_remount_states.csv)
+
+## Prospective test of persistent harm from a prior setting
+
+The [development pilot](../figures/x24_remount.png) raises a causal question. Would the same robot succeed on the same job if its only earlier experience had been at a different setting? We will vary the prior setting, match the entire current plant and all subsequent starts, and allow five genuine opportunities to revise the old record. These programs were discovered for stationary devices. The study evaluates their behavior outside that contract. It cannot show what agents would discover if asked to expect changes.
+
+**Frozen design X116L, commitment b47ebc2fc5d247e5.** Draw 128 independent histories in 64 pairs only after public verification. Two independent finger target biases A and B are each uniform within ±0.15 radians. Compare A followed by B with B followed by B. Every controller receives a prior support, then five 350-command jobs at B. All later starts are identical across branches. No change cue, outcome or hidden parameter enters live control. Assess two additional matched layouts without writes at 0, 1, 2 and 5 post-change supports. The layouts are new relative to all supports and repeated across budgets. The official endpoint is task completion within 1,000 commands. The pilot pair standard deviation of .216 for the modular live versus reset contrast implies a planning standard error of .027 with 64 pairs. The true paired effect includes a stationary control, so its variance can differ.
+
+Let Y(P,B,k) be mean success after the prior setting P and k subsequent jobs at B. Define D(k) = Y(B,B,k) − Y(A,B,k). A common reset term cancels. We test three effects in the fixed cohorts.
+
+1. The modular penalty D(1) after one opportunity to revise.
+2. The difference between the modular and standalone penalties at one job.
+3. The modular penalty D(5) after four additional opportunities.
+
+A lower simultaneous limit above ten percentage points indicates a meaningful penalty. Use 50,000 whole-pair resamples and two-sided 98.333% Bonferroni intervals over the three effects. Also show pointwise 95% intervals crossing pair and whole-program resampling, individual estimates and adverse outcomes. Five programs per role support limited inference about new discoveries.
+
+**Controls and costs.** Include all ten one-hour programs, all five five-minute fixed controls, D4 unchanged, D4 with observation-based calibration, and D4 with evaluator-only correction. These references have different discovery costs. Count actual successes during support, including any failures on calibration jobs. Freeze at the prior or after one subsequent job, clear each job, clear once with an informed change cue, or exchange records within pairs. Invalid consumed histories lose downstream credit. Record state revisions, action changes, recovery, delay and failures. Stop at the planned sample without adding favorable devices. Only verified complete results may be opened.
+
+**Preflight.** The first raw replay requested an update from a fixed policy. The second wrote into an array shared with the classical probe. Both validation attempts failed. Using the correct read-only finish and copying the command before applying physical offsets reproduced 363 trajectories and 133,224 commands against the original records. Independent scoring reproduced 588 supports and 408 evaluations on six development histories. A further check covered the two policies whose initial memory is nonempty. The test devices were still undrawn. The conditional question is whether restoration after five jobs can outperform resetting at every start and whether any new intervention has to know when the device changed.
+
+The nonempty initializers passed 92 additional direct replays over 28,915 commands. The complete development preflight used 2,215.3 CPU seconds and 3,713 reserved core seconds including failed checks. No paid API or GPU was used. The two fixture banks contribute no independent results.
