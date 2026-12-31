@@ -16,6 +16,8 @@
 
 The one Spin program with a net loss remained worse even with perfect sensor correction. Restoring part of its initial motion removed the loss in a movement grid. A prospective 256-device test now attributes 46.96 steps of benefit to preparation relative to equal waiting, but only 12.48 versus immediate warm operation. It recovered cold performance. [Mechanism and protocol](reports/startup_memory.md)
 
+**Renewal follow-up.** Periodic recalibration recovered much of the lost work. Its advantage over reset was small and sensitive to the discovery sampled. [Inspect the change and return](reports/continual_adaptation.md). A separate changing-environment development simulator passed parity checks. Tongs work now tests whether tiny state changes merely flip contact outcomes.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

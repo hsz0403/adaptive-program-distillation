@@ -40,3 +40,7 @@ The primary alternative explanations are strong within-episode feedback, a singl
 ## Operational follow-up
 
 [Six clean-distribution discoveries](continual_adaptation.md) each lost to reset when dynamics drifted or switched, yet beat their swapped controls. This makes trading off renewal cost and useful work a priority. The study is an exploratory test of previously frozen programs on eight new development streams per setting.
+
+## Renewal and operational alternatives
+
+Frequent recalibration recovered most of the lost work. The gain relative to each-episode reset was only .0055 on switches and was sensitive to one discovery. One of two fixed discoveries outperformed the renewal averages. [Controls, variability and costs](continual_adaptation.md)

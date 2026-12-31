@@ -6,6 +6,8 @@ Separate motor acquisition from learning, test continued updates against freezin
 
 The first prospective replication is complete. Test nonstationary adaptation against freezing at one and an improved classical probe. Continue the long discovery trajectories. Replicate both motor pathways before drawing reliability conclusions. Keep the closed transfer studies separate.
 
+Next compare observation-driven renewal to equally frequent unrelated renewal. On tongs, distinguish tiny contact perturbations from a directed improvement in the estimate. Check new discoveries against the robust alternatives as well as first-only memory.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

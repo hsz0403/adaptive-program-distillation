@@ -112,3 +112,36 @@ The next mechanism test compares intermittent and observation-triggered renewal 
 [All contrasts](../tables/x24_online_controls.csv) · [Programs and curve areas](../tables/x24_online_summary.csv) · [Online work, failures and latency](../tables/x24_online.csv) · [Fresh readouts](../tables/x24_online_readout.csv) · [Changes and recovery](../tables/x24_online_change.csv)
 
 In these tables S, M and T denote standalone, inherited-motor and two-stage discoveries. R denotes fixed, H the historical motor. For H, same means every support is dedicated to calibration, one means only the initial support is spent on it, and known uses the underlying offset and gain. The 20% event-rate failure cutoff is descriptive. It differs from the 80% discovery competence criterion. Recovery requires two consecutive episodes at or above 80% within ten opportunities, with 11 assigned to unresolved trajectories. Curve area uses trapezoids divided by 50 across the stated readout budgets. A blank denotes an inapplicable comparison or an unavailable full timing measurement.
+
+## Productive renewal as an alternative explanation, X15A
+
+The stale-state loss suggested two explanations. Work may require a sophisticated update, or simply a way to decide when to start cold again. We added external renewal schedules to the same six frozen discoveries on 16 new development trajectories per setting. These are researcher interventions. They preserve the original controller, use only observable motion during operation, and count time spent restarting. Each stream has 50 episodes of 500 actions. One monitor acts on the next episode, another can restart the motor during a poor episode. Neither gets an outcome or device label. The comparison includes both robust programs and the informed historical motor.
+
+| Mean work over 50 episodes | Clean | Drift | Switch | Switch with gain |
+|---|---:|---:|---:|---:|
+| Preserve the initial state | .891 | .652 | .579 | .552 |
+| Reset each time | .858 | .852 | .852 | .803 |
+| Renew every two episodes | .876 | .869 | .857 | .806 |
+| Renew every five | .887 | .869 | .821 | .774 |
+| Renew every ten | .890 | .842 | .757 | .718 |
+| React next episode | .886 | .847 | .845 | .805 |
+| Restart during episode | .861 | .844 | .846 | .802 |
+| Fixed discovery 1 | .825 | .767 | .769 | .694 |
+| Fixed discovery 2 | .897 | .898 | .898 | .891 |
+| Informed historical motor | .853 | .834 | .835 | .710 |
+
+Under drift, renewing every two episodes gained .0170 [.0143, .0196] over reset. Under switching the gain was only .0055 [.0006, .0101]. Under changes in both gain and offset, it was .0028 [−.0026, .0087]. These are exploratory 95% intervals from 10,000 paired resamples of 16 complete trajectories, conditional on the six programs. The programs varied considerably. Omitting just the first standalone discovery in a sensitivity check changed the switch estimate to −.0047. That program remained in all primary averages. The largest simple alternative was the second fixed program, established here only as an observed competitor. The grid received no multiplicity correction.
+
+### Recovery and forgetting
+
+On the first remount, the original program average fell from .884 to .204. It recovered to .889 immediately on return, because it had never changed. The next-episode monitor reached .267 on the switch and .844 one episode later. On return it fell to .276 before reaching .861. A recovery that looks effective after one change can create another large failure. Restarting during the episode preserved .696 at the first switch and .701 on return. Resetting every time achieved .846 and .855 respectively. A faster rescue did not yield greater total productivity.
+
+A trajectory check verified 186 early velocity windows on two prespecified schedules per dynamic family inspected. One illustrative inherited-motor run spent most of the post-switch episode stalled, scoring .016. With a restart, its median later rotor speed reached about −19.5 rad/s and its score rose to .816. A different inherited-motor run on return scored .946 with the original state and .474 with the intervention. It failed to trigger a restart. These examples explain why both average work and the transition episodes matter.
+
+The run used 103,875 episodes and 51,937,500 commands. The simulation and audit consumed 1,483.1 CPU seconds and 1,590 reserved core seconds. No paid API or GPU was used. Inference expenses cannot be recovered from these measurements. [Program-level results](../tables/x24_renewal.csv) · [Change-aligned means](../tables/x24_renewal_event.csv)
+
+The next question is whether detecting poor motion adds value beyond spending the same number of recalibrations at unrelated times. Equal-frequency schedules and genuinely independent discovery under change are needed before interpreting renewed work as learned adaptation. For scientific review, should the primary target be sustained work or a bound on losses during the first changed episode?
+
+### Independent discovery environment check
+
+A separately instrumented simulator for future searches was checked against the supervisor environment for all 40 development devices at three different epochs. All 19,200 commands agreed on all observation entries and task events. The exposed model retained nominal gains. There were only nine qualifying events under random commands. This check tests agreement on these cases. The earlier benchmark check and scored policies remain necessary. No independent changing-environment discovery is counted by this check.

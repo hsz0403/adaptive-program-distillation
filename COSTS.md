@@ -16,6 +16,8 @@ The prospective movement intervention used 7,296,000 commands and 203.4 CPU seco
 
 The 50-episode operational pilot, failed attempt and aggregation used 538.6 CPU seconds in 788 reserved core seconds. The second five-minute discovery wave used 10,197,242 simulated commands. Four independent one-minute searches used 479,470. [All recorded sessions](tables/x24_discovery.csv)
 
+The renewal test and its trajectory audit used 1,483.1 CPU seconds, plus 4.2 seconds for development-simulator parity. No task knowledge was transferred to new solver contexts.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

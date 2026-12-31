@@ -18,6 +18,8 @@ X11A compared classical estimators across six schedules. X12A retested an unfavo
 
 **P08 · The swap contrast reversed the operational conclusion.** All six stationary discoveries froze after one episode. In drift and remount tests every one benefited relative to a peer but lost to its own reset. New development work compares cheap renewal rules. Archived second-wave and independent short-search resource totals. [Full measurement](reports/continual_adaptation.md)
 
+**P09 · Cheap renewal.** Tested five ways to refresh existing state against its original behavior, hard reset, robust fixed and informed controls. An independent simulator check covered 120 episodes. Two pre-submission module-resolution errors in that check were corrected before any rollout. Initiated a separate tongs contact-sensitivity study. [Renewal results](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

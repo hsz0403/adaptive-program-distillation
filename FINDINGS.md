@@ -16,6 +16,8 @@ The [movement control](reports/startup_memory.md) explains one adverse result. M
 
 An [operational swap test](figures/x24_comparators.png) reversed the practical conclusion under changing dynamics. Retaining an obsolete calibration still hurt less than using another device's calibration. Starting cold was better than both in each of six programs.
 
+A program can [recover on return](tables/x24_renewal_event.csv) by never having updated. The original six averaged .204 at a remount and .889 at return. Updating in response to observed failure improved intermediate work but created a second exposure to loss. Measure both transitions.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

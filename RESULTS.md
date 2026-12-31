@@ -16,6 +16,8 @@ In the first [paired pilots](tables/x24_pilot.csv), keeping state gained .064 fo
 
 [Online Spin work](reports/continual_adaptation.md) over 50 episodes averaged .893 retained versus .856 reset under clean offsets. The advantage reversed to −.172 under drift and −.255 under switching. Both swap contrasts stayed positive. Six programs, eight development streams per condition. [Individual paired controls](tables/x24_online_summary.csv)
 
+[Renewal experiment](tables/x24_renewal.csv) on 16 new 50-episode trajectories per condition. Recalibrating every other episode gained .0170 over reset under drift, .0055 under switching and .0028 with switching and gain uncertainty. One robust policy outperformed all six-program renewal averages.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
