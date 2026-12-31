@@ -24,6 +24,8 @@ Better numerical estimation did not ensure better manipulation in the [24-device
 
 **Swap advantage can coexist with harm.** The prospective remount study showed both effects with familywise uncertainty control. Choosing when to restart helped against a matched peer schedule, yet ordinary reset performed better. [Evidence and limitations](reports/continual_adaptation.md)
 
+The first longer searches reached high reset performance by minute 15. The standalone tongs search even succeeded on every development start after swapping memory. This raises a ceiling concern for absolute gains. [Development curves](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -12,6 +12,8 @@ Two prespecified studies follow the pilots. The [128-device timing study](report
 
 Next milestones are five independent realizations per stationary discovery method and a separate set of searches trained on changing environments. Test the selected short classical measurement on fresh streams. Keep the January 8 manuscript target. [Latest decisions](reports/scientific_review.md)
 
+Continue replicating long-budget paths and distinguish motor competence thresholds from persistent memory gains at every checkpoint. Reconstruct fixed-structure controls under the observed simulator budgets. [First curves](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

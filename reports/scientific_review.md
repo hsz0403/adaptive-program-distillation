@@ -35,3 +35,7 @@ The tongs study rejects a simple monotonic account of information retention on t
 ## Decision after prospective hidden remounts
 
 Retain two separate estimands. Matching versus a peer measures device specificity. Retention versus reset measures the incremental value of history. A third test against freezing after one measures continued updating. In the new 128-device experiment the first was positive, the second negative and the third exactly zero. This rules out a claim of adaptive deployment value for these six programs under the tested schedules. The immediate rebound on return is consistent with stale calibration. A fixed discovery and a short online classical measurement are necessary competitors for the next study. The main open question is what changes if a solver encounters nonstationarity during development. [Full comparisons](continual_adaptation.md)
+
+## Early scaling interpretation
+
+Each of two long standalone searches found a competent controller by minute 15. Their final development advantage over reset was .0073 on Spin and zero on tongs. We cannot estimate reliability or separate discovery time from interaction budget from a single path. The immediate priority is multiple independent trajectories with unselected attempts preserved. Even a perfect reset score is evidence about motor competence only. The role of memory needs a population with recoverable loss. [Development data](hl_scaling.md)

@@ -10,7 +10,7 @@
 
 **Where motor control fails.** The same tongs program succeeded on 17 of 24 middle-height starts and none at either extreme. The two extremes produced different failures. All 384 earlier precision replays agreed, but small changes in numerical precision flipped outcomes. [Tongs diagnosis](reports/modular_adaptation.md)
 
-**In progress.** Replicating the five-minute searches on both tasks and auditing the first hour-budget searches. A classical approach now fits measurement and work in the same episode. New solvers will face changing conditions during discovery. The transfer gate remains closed. [Compute comparison](reports/hl_scaling.md) · [Transfer](reports/transfer_followup.md)
+**In progress.** Replicating the five-minute searches on both tasks. The first [three hour-budget paths](reports/hl_scaling.md) reached high reset scores. Both standalone discoveries crossed competence by minute 15 on a separate development bank. A classical approach now fits measurement and work in the same episode. New solvers will face changing conditions during discovery. The transfer gate remains closed. [Compute comparison](reports/hl_scaling.md) · [Transfer](reports/transfer_followup.md)
 
 **For review.** Does a memory method need to beat both per-episode reset and a strong fixed feedback controller to justify deployment? How representative is a sudden remount? [Scientific review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
 

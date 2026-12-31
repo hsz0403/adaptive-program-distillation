@@ -26,6 +26,8 @@ In the first [paired pilots](tables/x24_pilot.csv), keeping state gained .064 fo
 
 **Confirmed comparison reversal.** [Six programs on 128 new streams](reports/continual_adaptation.md) achieved .565 with retention or freezing after one, .206 after swapping and .855 with reset. The informed historical controller scored .843. A fixed program reached .899. The new [tongs height test](reports/modular_adaptation.md) split failure into missed lifts and failed pinch sequences.
 
+**First hour-budget searches.** On separate development starts, both standalone programs crossed competence by minute 15. At the last checkpoint Spin gained .0073 [.0052, .0101] over reset. Both tongs programs scored 16/16 with or without memory. These are three independent trajectories, not fifteen independent searches. [Search evidence](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

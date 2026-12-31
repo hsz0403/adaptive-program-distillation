@@ -28,6 +28,8 @@ X11A compared classical estimators across six schedules. X12A retested an unfavo
 
 **06:39 UTC.** The prospective timing study and separate numerical audit closed. All four contrasts passed. Added controlled tongs heights, direction-matched magnitude comparisons in Spin and a short classical measurement baseline. The third series of independent searches has begun. [New results](reports/continual_adaptation.md)
 
+**06:47 UTC.** The first three hour-budget paths and both developmental checks closed. Each retained all five submissions. One preflight stopped on a benign local variable. An exact-source review resolved it before drawing the Spin development bank. Independent numerical reconstructions now cover eight earlier five-minute paths. [Methods and limitations](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

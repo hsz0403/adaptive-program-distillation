@@ -56,3 +56,7 @@ A new [command-precision audit](modular_adaptation.md) exactly reproduced all 38
 ## Second cycle of mechanism tests
 
 [The prospective hidden-change study](continual_adaptation.md) confirmed that matched memory can beat swapped memory while reducing useful work relative to reset. [The tongs height experiment](modular_adaptation.md) separated failure to lift from failure to finish pinching. [Directional preparation](startup_memory.md) also survived a matched command-magnitude comparison. The next cycle tests independent replication of the search methods and fresh discovery in changing conditions.
+
+## First hour-budget searches
+
+All three initial hour-budget paths closed near their command ceilings. Both standalone discoveries crossed competence by minute 15 on a separate development bank. At final selection both tongs policies achieved 16/16 at reset. Keeping or swapping memory distinguished the two controllers, while retaining memory had no observed advantage over reset. [Effort and first learning curves](hl_scaling.md)
