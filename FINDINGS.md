@@ -186,6 +186,8 @@ Simulation requests occupied 16.8% of observed Spin time and 80.1% of tongs time
 
 A matched command offer does not ensure equal exposure to useful alternatives. Testing valid new proposals accounted for 183.47 million of 256.70 million commands in the Spin numerical control. [Where the allowance went](figures/x24_num_a_exposure.png)
 
+In two Spin continuations, limiting an illegal command at execution recovered much of the lost development credit. The one-minute program remained competitive. Both primary failures stand. [Diagnosis](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

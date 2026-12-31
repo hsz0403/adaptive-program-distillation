@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 15:50 UTC.** Two stopped numerical searches exceeded a public action limit almost immediately after a restart. The original controllers were valid on all 39 settings per branch. [Mechanism and control intervention](hl_scaling.md)
+
 **December 31, 15:45 UTC.** The first full accounting of the Spin numerical control found two interrupted branches. All five independent Spin panels have now completed simulation. [Where the command budget went](hl_scaling.md) · [Figure](../figures/x24_num_a_exposure.png)
 
 **December 31, 15:39 UTC.** The final controller first appeared after minute 30 in all twenty hour-budget adaptive sessions. New experiments continued through the last quarter, with far more elapsed time inside simulation requests on tongs. [Timing evidence](hl_scaling.md) · [All paths](../figures/x24_occupancy.png)

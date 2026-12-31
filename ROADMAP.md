@@ -162,6 +162,8 @@ Audit how much of any improvement at late checkpoints is already visible on rese
 
 Check both stopped Spin alternatives on their original development conditions. Separate the effect of a changed submission on actions from its effect on task credit. Keep the original missing-program rule and the earlier fallback analysis.
 
+Test an output safeguard with and without continued numerical search using only the previously unspent allowance. Preserve the cost of rejected trials. Study all qualifying interrupted paths on new evaluation settings.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

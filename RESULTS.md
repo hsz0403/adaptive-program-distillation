@@ -188,6 +188,8 @@ The [discovery audit](reports/hl_scaling.md) found that the final source first a
 
 [Numerical Spin development](reports/hl_scaling.md) issued 229,802,654 commands in 15,447 rounds and selected 9,132 proposals. Two of twenty branches stopped on an invalid incumbent. No independent score is inferred from the training criterion.
 
+A single coefficient change caused illegal actions in 12/39 and 17/39 Spin development settings. Reverting it in isolation removed every observed violation. [Limits and paired intervals](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

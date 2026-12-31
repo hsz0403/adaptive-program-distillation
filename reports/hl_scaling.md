@@ -414,3 +414,30 @@ Before opening the scaling panels we fixed X119L, commitment a71bf1b47a234328. T
 Use all ten one-hour adaptive paths per task. Compare each adjacent pair of submitted versions and each final program with its first-minute and 15-minute versions. Compare nominal starts, fresh shifted starts after reset and fresh shifted starts after a matched support. Within each version also compare retained control with reset and with exchanged memory. Require exactly matched physical starts and current settings for each comparison. Every program executes on its own trajectory with its own support. A different first action is evidence before any within-job feedback arrives. Later differences may include feedback amplification.
 
 For every comparison count exact changes in requested actions, an initial component change above 0.0001, differences in score and in time to first event, gains, losses and tied scores. The threshold is a within-task check because tongs action units differ. Exact byte changes can be tiny. Score ties can hide different completion times. Separate failures in the preceding support and retain missing comparisons as unavailable. Report all five paths per task and role with pointwise intervals over whole paths. Focus on the final half hour. Two independent computations will check the counts. Earlier instrumentation fixtures passed 84 comparisons covering 1,568 paired visits. No additional simulations or model calls are needed.
+
+## A small action violation can stop a long search
+
+Why did two Spin numerical continuations end with an invalid incumbent? The hypothesis in X120 was that a change to one numerical coefficient produced legal actions on the selection layouts but could exceed the public actuator limit on another start. We replayed each successful comparison, the subsequent failure and a fresh layout pair for each of that path’s 39 development settings. Each pair comprised a 500-command support and a 1,000-command readout. Neither branch was used to select a controller for an independent test.
+
+| Development comparison | Five-minute branch AM03 | Hour-budget branch AM81 |
+|---|---:|---:|
+| Earlier versus selected development objective | 2.628 → 2.694 | 2.643 → 2.653 |
+| First rejected command on the next failing support | 1 | 5 |
+| Prior version, settings with any violation | 0/39 | 0/39 |
+| Selected version, settings with any violation | 12/39 | 17/39 |
+| Peak excess over the unit limit | 0.000040 | 0.001221 |
+| Mean retained score with zero credit for a violation | .634 | .520 |
+| Mean retained score with an added output projection | .916 | .931 |
+| Original one-minute program | .944 | .932 |
+
+The development objective is a sum across two conditions, each weighting the support fraction by one half and the readout fraction by one. It can reach three. All first violations were negative commands on the first actuator in the first 50 steps. The same coefficient change alone reproduced all 17 failures on the hour-budget branch. Its accompanying change alone produced none. In the five-minute branch only that coefficient changed in the last accepted update. Reverting it in isolation reduced failures by 30.8 points [17.9, 46.2] and 43.6 points [28.2, 59.0], respectively. These are pointwise 95% intervals from 50,000 paired resamples of 39 development settings per branch.
+
+Limiting only illegal commands externally allowed the trajectory to continue. Compared with the version without the suspect change, projected retained performance changed by +.0017 [−.0121, .0162] and +.0179 [−.0038, .0458]. Neither point estimate surpassed the original one-minute file. This is a small, selected diagnostic of two interrupted searches. The projection is a researcher intervention. Both original failures stand in the main results.
+
+The first verification expected a completed first pair’s action hashes to be retained when the next pair failed. The archive had only a command count for that interrupted evaluation. Direct execution without projection then reproduced every request up to and including the rejected command, and the original stop after 1,500 or four completed commands. The study used 516,000 commands and 1,504 further successful replay steps, 42.0 measured CPU seconds and 73 reserved core seconds including the failed check. No paid API or GPU.
+
+[All variants](../tables/x24_spin_bounds_arms.csv) · [Paired effects](../tables/x24_spin_bounds_effects.csv)
+
+## A stronger counterfactual for the failed branches
+
+X121P, design commitment 805895592004ecd9, was recorded before the scaling scores were inspected. Enroll every terminal numerical branch stopped by an invalid incumbent in the original 40-path roster. Compare spending no additional search effort beyond protecting the last incumbent with continuing the same numerical search under the public action constraints. Charge the failed rounds and preserve the remaining interaction ceilings. Include the original agent, the first file and the last saved valid numerical alternative. Test on a new paired sample after the full roster and software checks, with 128 Spin and 64 tongs devices or more. Compare post-support success against falling back to the first file, using whole-device-pair uncertainty for each affected path. The central question is whether unused search capacity can buy anything beyond the earlier valid controller. Any benefit is conditional on these particular interrupted paths.

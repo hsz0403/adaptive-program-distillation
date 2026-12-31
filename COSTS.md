@@ -198,6 +198,8 @@ The audit of 2,916 simulator requests required 14.7 CPU seconds and 27 reserved 
 
 The Spin numerical accounting and its independent validation used 9.55 CPU seconds and 42 reserved core seconds. The separate behavioral fixture used 0.51 CPU seconds and three reserved core seconds. The long Spin numerical continuations with their checks used 17,182.2 CPU seconds. See [the breakdown](reports/hl_scaling.md) before adding any shared short allocations. No GPU or paid API.
 
+Diagnosing two interrupted numerical searches used 42.0 CPU seconds and 73 reserved core seconds. This includes an interrupted check, 516,000 simulated commands and 1,504 more steps during direct verification. No paid API or GPU. Earlier discovery and failed searches remain charged.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
