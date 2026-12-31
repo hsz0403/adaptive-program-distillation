@@ -155,3 +155,37 @@ Recorded before drawing the independent cohort. The focus is the six already fro
 **Predeclared analysis.** Let W be the mean of 25,000 task events scored as zero or one per device, averaged equally over the six discoveries. Four signed contrasts form one Bonferroni family. Require W(retained) minus W(swapped) and W(reset) minus W(retained) to each exceed .05, with positive simultaneous lower bounds, to support a practical reversal. For each observation-based timing rule require a gain over the matched-frequency peer schedule above .01 with a positive lower bound. Use 20,000 whole-pair bootstrap draws and two-sided 98.75% intervals. Sensitivity resamples discoveries within each role. All other estimates are descriptive. Four pilot pairs gave a swap half-width around .14. Sixty-four pairs target roughly .035 before adjustment if dispersion remains similar. No interim stopping, policy changes or removal of failures. The primary test is conditional on these six programs.
 
 A gain from the timing rule need not beat the simpler option of resetting unconditionally. Both comparisons are essential. This mechanism test cannot open a transfer cohort.
+
+## New prospective results on 128 hidden remounts
+
+**Changing the comparison changes the conclusion.** Matched memory beat a peer's memory by .359, yet clearing memory on every episode was better than retaining it by .290. Both requirements for a reversal passed. Each of the six programs showed a deficit relative to reset. Averaging the programs within each device, 127 of 128 trajectories lost work under retention. These are the six prespecified clean-environment programs. The study estimates their behavior under a new distribution of streams.
+
+![Stream work and hidden switch response](../figures/x24_memory_timing.png)
+
+| Signed comparison in rewarded fraction | Difference | Simultaneous interval | Crossed sensitivity |
+|---|---:|---:|---:|
+| Matched minus swapped | +.359 | [.315, .401] | [.305, .403] |
+| Reset minus matched | +.290 | [.269, .312] | [.262, .321] |
+| Own next-episode trigger minus peer timing | +.135 | [.116, .153] | [.094, .180] |
+| Own within-episode trigger minus peer timing | +.078 | [.070, .086] | [.064, .093] |
+
+All four comparisons passed the predeclared thresholds. Each primary interval uses 98.75% coverage for familywise 95% coverage. Crossed estimates also resample the two discoveries within each role. The latter check has weak resolution with so few discoveries. A second implementation read the saved outcomes and reproduced each point estimate to rounding, with bootstrap endpoint differences below .0007.
+
+**What the program did.** Matching and freezing after episode one gave identical work (.565) and action sequences on all 36,864 paired work episodes checked from the third through the last. No later persistent state change was found. The first remount cut work from .886 to .174. It remained .173 over post-change episodes three through ten. In 91.1% of program-device pairs the program failed to reach two successive episodes at or above .80 within ten episodes. When the original setting returned, work jumped from .172 to .883 immediately. The old calibration became useful again without any evidence of relearning.
+
+**What the timing experiment identifies.** The audit matched 4,725 next-episode and 11,786 within-episode restarts to their respective peers across the pairs and calendar. Timing mattered at those matched counts. The within-episode monitor preserved .700 on the first changed episode compared with .240 for the delayed monitor. Both still lost to ordinary reset in overall work, by .0076 and .0069 respectively. A periodic restart every two episodes differed from reset by +.0003 [−.0021, .0026]. The two independent fixed programs scored .770 and .899. A4 with the known device correction scored .843. Selecting the better fixed program on these observations would bias a future comparison. The next study must retain every discovery and lock the fixed baseline before evaluation.
+
+**Interpretation and review.** An observation-driven restart can be better timed than the same number of restarts assigned by another device. This intervention was designed by the researchers. It does not establish autonomous discovery of continual adaptation. An advisor should assess whether benefit beyond a fresh start and beyond a strong fixed policy should both be required for a deployment claim, and how often a remount occurs in the intended setting.
+
+[Four tests](../tables/x24_timing_effects.csv) · [All work and failures](../tables/x24_timing_work.csv) · [Programs and action latency](../tables/x24_timing_programs.csv) · [Fresh readouts](../tables/x24_timing_windows.csv) · [Change and return](../tables/x24_timing_change.csv)
+
+Simulation executed 162,186,500 commands in 299,231 episodes, reusing 113,185 exact matches across 412,416 logical episodes. Simulation and two analyses used 7,588 CPU seconds and 7,928 allocated core-seconds. No GPU time or added paid calls. Model reasoning costs remain unknown. A stream failure means fewer than 20% rewarded actions in one episode. The figure compares the prior three episodes, the first two after a transition separately and the next eight together.
+
+
+## Classical calibration inside a working episode
+
+Can one obtain a useful estimate without giving up a whole support episode? We compared seven observation-only measurement schedules on the same historical motor, retaining all outcomes. A new development set comprised 64 noisy stationary devices and 64 combined-shift devices with two starts each. Work counts the first 500 actions including acquisition. We rank by the mean of the two regime scores. Privileged correction, movement alone, fixed feedback and a constant population correction are diagnostic controls.
+
+The velocity-gated measurement ranked first at .797 averaged over regimes. It took about 24 actions. Conditional 95% device bootstrap intervals were .824 [.809, .837] in noisy conditions and .771 [.728, .809] with combined changes. The 40-action schedule scored .769 on average. Very short measurements failed. A 12-action schedule had offset errors above .05 on roughly 85% of starts. The selected schedule had none observed, yet trailed fixed program two by .078 and .130 in the respective regimes. Reliable measurement alone cannot recover lost work when the motor remains sensitive to other shifts.
+
+This is a researcher-designed alternative with no between-episode memory. Selection used these development outcomes, so we reserve a prospective comparison against continual discoveries on new streams. Should practical deployment credit a small memory advantage when a fixed policy already achieves higher work? [All schedules and controls](../tables/x24_short_identification.csv). The study ran 3,584 episodes and 3,584,000 commands in 195 CPU seconds and 240 allocated core-seconds, without a GPU or paid calls. The cost of model reasoning is unavailable.

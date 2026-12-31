@@ -22,6 +22,8 @@ Better numerical estimation did not ensure better manipulation in the [24-device
 
 [Repeated execution](tables/x24_precision.csv) matched exactly. Slightly different commands still produced divergent outcomes. Quantizing the command eliminated most differences at the smallest perturbation scale, while changing the reference outcome itself on 20 of 96 starts across the two programs.
 
+**Swap advantage can coexist with harm.** The prospective remount study showed both effects with familywise uncertainty control. Choosing when to restart helped against a matched peer schedule, yet ordinary reset performed better. [Evidence and limitations](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

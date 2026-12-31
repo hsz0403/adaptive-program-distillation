@@ -10,6 +10,8 @@ Next compare observation-driven renewal to equally frequent unrelated renewal. O
 
 Two prespecified studies follow the pilots. The [128-device timing study](reports/continual_adaptation.md) separates renewal timing and frequency. The [stationary comparison](reports/modular_adaptation.md) fixes five discovery pathways, 256 Spin devices and 128 tongs devices. Reassess the allocation at 16:58 UTC on December 31. These are design commitments, with outcomes pending.
 
+Next milestones are five independent realizations per stationary discovery method and a separate set of searches trained on changing environments. Test the selected short classical measurement on fresh streams. Keep the January 8 manuscript target. [Latest decisions](reports/scientific_review.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

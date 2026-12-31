@@ -24,6 +24,8 @@ In the first [paired pilots](tables/x24_pilot.csv), keeping state gained .064 fo
 
 [Initial scaling controls](reports/hl_scaling.md) favored the five-minute standalone agents over restricted tuning on both tasks in one path each. A tongs module already saturated this small panel at one minute. The standalone tongs result survived memory exchange.
 
+**Confirmed comparison reversal.** [Six programs on 128 new streams](reports/continual_adaptation.md) achieved .565 with retention or freezing after one, .206 after swapping and .855 with reset. The informed historical controller scored .843. A fixed program reached .899. The new [tongs height test](reports/modular_adaptation.md) split failure into missed lifts and failed pinch sequences.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

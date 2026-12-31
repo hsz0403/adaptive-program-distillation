@@ -1,28 +1,18 @@
 # Advisor briefing
 
-## [Adaptive HL research campaign](reports/campaign_24h.md) · December 31, 2026
+## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
-**New operational result.** Six independent clean-task programs all beat swapped memory while losing to reset under both drift and switching. Their states stopped changing after one episode. See [paired controls, costs and limitations](reports/continual_adaptation.md) and [individual results](tables/x24_online_summary.csv).
+**Main finding.** Six programs on 128 unseen Spin devices beat swapped memory by .359 [.315, .401] yet lost .290 [.269, .312] to reset after an unannounced remount and return. These simultaneous intervals passed both prespecified criteria. Retaining state never changed the first calibration. [Protocol and independent audit](reports/continual_adaptation.md) · [All four primary tests](tables/x24_timing_effects.csv)
 
-**Prospective replication passed.** On 256 unseen devices, one support episode added 16.76 rewarded Spin actions in the first 100 [15.86, 17.66]. Both co-primary tests passed. Early actions accounted for 84.3% of the net gain. One of five programs lost reward by the final deadline. A second implementation verified the estimates. [Protocol and outcomes](reports/startup_memory.md) · [Decisions](tables/x24_startup_primary.csv)
+![Reward through a hidden change and return](figures/x24_memory_timing.png)
 
-![Paired startup benefit and work rates including setup](figures/x24_startup.png)
+**Where memory helps.** On stationary devices a separate prospective replication found +16.76 rewarded actions in the first 100 [15.86, 17.66]. Early actions explained 84.3% of the net gain. Restoring the initial movement helped one program. Direction mattered even at matched command magnitude. [Startup replication](reports/startup_memory.md)
 
-**Why the qualification matters.** This is a result about initial calibration. The first three new adaptive Spin policies stopped updating after one support. A tongs module scored 11/12 at reset and 11/12 with correct memory. A new probe diagnosis found 29 large errors on 512 nominal starts and none for two alternatives. [Motor evidence](reports/modular_adaptation.md) · [Calibration failures](reports/continual_adaptation.md)
+**Where motor control fails.** The same tongs program succeeded on 17 of 24 middle-height starts and none at either extreme. The two extremes produced different failures. All 384 earlier precision replays agreed, but small changes in numerical precision flipped outcomes. [Tongs diagnosis](reports/modular_adaptation.md)
 
-**Now running.** Three independent hour-budget searches began on Spin and tongs. [Discovery accounting](reports/hl_scaling.md) distinguishes available budget from completed work. Next are hidden change schedules, a stronger classical comparison and independent replications. [Scientific review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
+**In progress.** Replicating the five-minute searches on both tasks and auditing the first hour-budget searches. A classical approach now fits measurement and work in the same episode. New solvers will face changing conditions during discovery. The transfer gate remains closed. [Compute comparison](reports/hl_scaling.md) · [Transfer](reports/transfer_followup.md)
 
-**Two new mechanism checks.** Under gradual drift a classical tracker scored .901 versus .517 with a frozen first estimate. On return to a previous regime the tracker briefly lost nearly all reward. The calibration probes themselves earned almost no useful work. [All change controls](reports/continual_adaptation.md)
-
-The one Spin program with a net loss remained worse even with perfect sensor correction. Restoring part of its initial motion removed the loss in a movement grid. A prospective 256-device test now attributes 46.96 steps of benefit to preparation relative to equal waiting, but only 12.48 versus immediate warm operation. It recovered cold performance. [Mechanism and protocol](reports/startup_memory.md)
-
-**Renewal follow-up.** Periodic recalibration recovered much of the lost work. Its advantage over reset was small and sensitive to the discovery sampled. [Inspect the change and return](reports/continual_adaptation.md). A separate changing-environment development simulator passed parity checks. Tongs work now tests whether tiny state changes merely flip contact outcomes.
-
-**Locked next questions.** See the [paired timing intervention](reports/continual_adaptation.md) and [stationary discovery comparison](reports/modular_adaptation.md). These protocols precede independent draws. The three long searches have crossed their 30-minute checkpoints. Final duration, availability and competence remain to be evaluated separately.
-
-**Tongs counterexample.** In [a new development study](reports/modular_adaptation.md), one program more than halved its calibration error but dropped from 28/48 to 22/48 successes. Both programs were sensitive to a one-microradian memory change. A separate precision audit is underway. The 128-device prospective switch test has been submitted. The first four [numerical branches](tables/x24_numeric.csv) have been independently reconstructed.
-
-**Reproduction and search.** All 384 tongs replays matched. Rounding changed outcomes on its own. [Precision evidence](reports/modular_adaptation.md) · [First compute comparison](reports/hl_scaling.md). The one-path pilots favored unrestricted standalone continuation, but the tongs success advantage persisted after swapping memory. No scaling law or independent adaptation conclusion is warranted.
+**For review.** Does a memory method need to beat both per-episode reset and a strong fixed feedback controller to justify deployment? How representative is a sudden remount? [Scientific review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
 
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)

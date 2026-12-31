@@ -26,6 +26,8 @@ X11A compared classical estimators across six schedules. X12A retested an unfavo
 
 **P12 · Independent arithmetic and command-precision checks.** A separate allocation reproduced all 384 intended command histories and outcomes. The rounding variant changed the reference as well. Compared short sessions, nested choices and fixed-structure continuations in a development-only scoring pilot. Added primary sources on contact simulation and task-dependent model error.
 
+**06:39 UTC.** The prospective timing study and separate numerical audit closed. All four contrasts passed. Added controlled tongs heights, direction-matched magnitude comparisons in Spin and a short classical measurement baseline. The third series of independent searches has begun. [New results](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

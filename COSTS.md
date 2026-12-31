@@ -22,6 +22,8 @@ The tongs sensitivity allocation used 9,032 CPU seconds over 1,194,996 commands.
 
 Precision checks and the short-budget instrumentation panel used another 3,662.4 measured CPU seconds, 4,722 reserved core seconds and 1,333,315 simulator commands. These are evaluation costs. They are excluded from all discovery budgets.
 
+The 128-device timing study and its audits used 7,588 CPU seconds in 7,928 allocated core-seconds. The movement direction, tongs height and brief calibration diagnostics used 1,535 CPU seconds in 1,772 allocated core-seconds. Model inference prices remain unavailable. [Cost interpretation](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

@@ -31,3 +31,7 @@ The [online development test](continual_adaptation.md) provides a concrete failu
 ## Better estimates and worse control
 
 The tongs study rejects a simple monotonic account of information retention on the two development programs. The first one lowered mean absolute calibration error by more than half after a second support and lost six net successes on 48 paired starts. Tiny state perturbations produced changes in both directions. Replication on another allocation and explicit command precision checks have priority over attributing this sensitivity to contact mechanics. The [score and diagnostic tables](modular_adaptation.md) include the uninformative action-sequence hybrids.
+
+## Decision after prospective hidden remounts
+
+Retain two separate estimands. Matching versus a peer measures device specificity. Retention versus reset measures the incremental value of history. A third test against freezing after one measures continued updating. In the new 128-device experiment the first was positive, the second negative and the third exactly zero. This rules out a claim of adaptive deployment value for these six programs under the tested schedules. The immediate rebound on return is consistent with stale calibration. A fixed discovery and a short online classical measurement are necessary competitors for the next study. The main open question is what changes if a solver encounters nonstationarity during development. [Full comparisons](continual_adaptation.md)

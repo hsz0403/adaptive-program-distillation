@@ -52,3 +52,7 @@ The [tongs sensitivity experiment](modular_adaptation.md) failed to repeat the e
 ## Reproducibility and search controls
 
 A new [command-precision audit](modular_adaptation.md) exactly reproduced all 384 repeated trials, even though small changes in state can reverse outcomes. The [short-budget pilot](hl_scaling.md) found substantial progress from additional standalone search, with little headroom in an inherited-motor comparison. Each result concerns one search path per role and task.
+
+## Second cycle of mechanism tests
+
+[The prospective hidden-change study](continual_adaptation.md) confirmed that matched memory can beat swapped memory while reducing useful work relative to reset. [The tongs height experiment](modular_adaptation.md) separated failure to lift from failure to finish pinching. [Directional preparation](startup_memory.md) also survived a matched command-magnitude comparison. The next cycle tests independent replication of the search methods and fresh discovery in changing conditions.

@@ -172,3 +172,15 @@ The intervals keep all starts and both signs together within 12 paired-device bl
 The audit consumed 672 rollouts, 510,875 commands, 1,973.3 CPU seconds and 2,618 reserved core seconds. Additional paid API and GPU use were zero. A key review question is whether success effects survive realistic, individually specified sensor and actuator precision. A new hardware-informed distribution would require evidence about the device before testing. Keep the original benchmark intact.
 
 [Replay checks](../tables/x24_precision.csv) · [Perturbation sensitivity](../tables/x24_precision_events.csv) · [Direct cost of rounding](../tables/x24_precision_change.csv)
+
+## Tongs failure at opposite ends of the table range
+
+Does weak nominal competence arise from tuning to one height? We froze the first two independent standalone and nominal discoveries, along with D4. At each of 24 new development locations we applied the official reset at three controlled table rises and at the naturally drawn height. Object and table moved together. The controller received only its ordinary observations. We measured the official task outcome and physical milestones, pairing by location. These are exploratory pointwise 95% location bootstrap intervals for fixed controllers.
+
+![Pinch completion, lift and success by table height](../figures/x24_failure_modes.png)
+
+The second nominal discovery achieved 17/24 at the middle height and 0/24 at either end. Its middle advantage over the average extreme was .708 [.542, .875]. At 5 mm it completed three pinches 16 times, yet never lifted. At 45 mm it lifted 23 times but never completed three pinches. The historical D4 achieved 21/24, 22/24 and 24/24. Its middle advantage was −.021 [−.146, .083]. A zero-width empirical interval at a floor or ceiling reflects a constant sample, with substantial uncertainty remaining about the population rate.
+
+Wrist position at action 126 responded to table height with a slope of .870 [.833, .902] for D4 and .904 [.862, .945] for standalone discovery two. The latter succeeded only 5, 11 and 3 times. A single wrist measurement does not identify a competent strategy. The next diagnostic should separate grasp timing from surface tracking across independent programs. Review whether phase alignment is needed before comparing common-clock kinematics.
+
+[All 20 cells](../tables/x24_height_grid.csv) · [Paired differences and wrist response](../tables/x24_height_response.csv). The 480 development episodes required 334,448 commands, 1,288 CPU seconds and 1,452 allocated core-seconds. No GPU allocation or paid API calls.
