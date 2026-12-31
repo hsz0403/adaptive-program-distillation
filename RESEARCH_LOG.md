@@ -156,6 +156,10 @@ All 64 blocks passed the execution and independent statistical checks. We releas
 
 Three more independent searches completed with all five submissions. The fixed-structure controls continue. We retained two software failures in the new two-block pilot. All 9,456 motor replays subsequently matched. [Exposure](reports/hl_scaling.md) · [Pilot and public lock](reports/continual_adaptation.md)
 
+### December 31, 13:26 UTC
+
+Reproduced the effect of updating after calibration on a fresh crossed sample. Checked all eight physical contrasts and their decomposition into time windows, decisions and misses. Closed the conditional target route based on the measured actuator comparison. Verified a development simulator for possible independent discovery at recurring starts. [Effects and failures](reports/continual_adaptation.md) · [Conditional decision](reports/transfer_followup.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

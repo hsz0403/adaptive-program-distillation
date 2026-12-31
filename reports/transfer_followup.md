@@ -31,3 +31,9 @@ If the new source comparison finds both a practically useful post-calibration ga
 The development screen would use 32 independent devices with three paired starts each. We would hold the angle calibration constant and compare the original Turn motor at nominal strength, after the strength change and with bounded, informed compensation. Both the nominal drop and the recovery must exceed five points with positive pointwise 95% lower limits, resampling devices. Any failure stops the study. We will keep the target task and range fixed. This screen would measure sensitivity only. If it passes, a new engineered readout must be fitted solely on source data and publicly frozen before any independent target sample. All zero-shot comparisons must have no target support, with direct calibration separate.
 
 The protocol fingerprint is `f72b370168e06f0d`. This question concerns reusable information in a researcher-designed record. It cannot establish autonomous discovery of a transfer interface. [Physical match experiment](continual_adaptation.md)
+
+## Decision at 13:23 UTC on December 31
+
+**Closed before target sampling.** In the [new independent source test](continual_adaptation.md), measured updating gained .02807 [.02055, .03630] against holding the initial record. Matching actuator gain gained .00937 [.00543, .01380] against an independently collected mismatched record. The latter point estimate was below the .01 minimum despite a positive adjusted lower bound. The gain criterion passed in the separate evaluator-informed run. This cannot authorize a deployed intervention.
+
+We did not draw any Turn devices or run any target simulations for this route. We have no estimate of a transfer effect from this study. The result is a failure to advance, with a source interval still spanning the practical threshold. Previous target cohorts and earlier stopping decisions remain closed. No additional target compute was incurred.

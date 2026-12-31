@@ -2,11 +2,11 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
-**New evidence at 13:02 UTC.** On 128 unseen devices and 128 layouts, updating after calibration gained 3.26 points on tightly recurring starts and essentially zero on independent starts. With layout held fixed, a history from the same physical device added 1.14 points. With device held fixed, a matching layout added 3.00 points. [Eight adjusted comparisons](reports/continual_adaptation.md) · [Figure](figures/x24_fixture.png)
+**New evidence at 13:26 UTC.** On 128 independent blocks of tightly recurring jobs, continuing to update improved work by 2.81 points. Matching actuator gain added 0.94 points, below the one-point threshold. Matching encoder offsets added only 0.08 points after calibration. The [new target screen closed](reports/transfer_followup.md) before any Turn sampling. [Failure analysis](reports/continual_adaptation.md) · [Eight adjusted comparisons](figures/x24_property.png)
 
 **Scope of the result.** Researchers added this learning rule to one independently discovered feedback motor. The robot could measure the objective from its velocity sensor. The benefit of averaging more observations per local choice fell below our development threshold. [Choice of motor](reports/economic_analysis.md) · [Role of offline information](figures/x24_offline.png)
 
-**Active at 13:13 UTC.** The actuator and encoder study passed its software pilot and is locked for independent testing. Three extended discovery sessions are running. Three Spin and two tongs panels have completed under mask. The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC on December 31. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Unresolved questions](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**Active at 13:26 UTC.** The recurring-start development simulator passed 24,000 observation checks. Three extended discovery sessions are running. Three Spin and two tongs panels have completed under mask. The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC on December 31. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Unresolved questions](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
 ### Evidence by research question
 

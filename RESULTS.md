@@ -146,6 +146,10 @@ The locked comparison on 128 devices and 128 layouts found +3.26 points [2.40, 4
 
 All 15 archived long searches have been checked at every deadline. Independent performance remains sealed. A new physical match pilot reproduced every chosen launch. [Exposure by cutoff](reports/hl_scaling.md) · [Pilot audit](reports/continual_adaptation.md)
 
+### What does a matched history contribute?
+
+[Independent factorial replication](reports/continual_adaptation.md) on 128 blocks found .57856 work with continuing updates versus .55050 after freezing the initial state. The paired improvement was .02807 [.02055, .03630]. Matching actuation yielded .00937 [.00543, .01380]. Matching the donor's encoder bias yielded .00077 [−.00073, .00248]. Intervals account for eight comparisons. These results describe one researcher-designed learner on tightly recurring starts. The [Turn gate closed](reports/transfer_followup.md). [Figure](figures/x24_property.png) · [All estimates](tables/x24_property_tests.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

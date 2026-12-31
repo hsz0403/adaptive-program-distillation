@@ -144,6 +144,10 @@ Holding the robot's first calibration fixed, an independent history from the sam
 
 Across 15 extended searches the median commands available at final selection were 22.73 million on Spin and .98 million on tongs. The median number of numerically masked source structures was 24 and 11. Counts cannot identify the number of reasoning steps or independent algorithms. [Exposure table](reports/hl_scaling.md)
 
+### 13:26 UTC · Similar rates of changed actions can hide different utility
+
+Matching actuator response and continuing to update both changed about 22% of launch choices. Conditional on a change, their average work differences were .043 and .130 respectively. Changing only the donor's encoder offsets altered 17.6% of launches while yielding a practically negligible mean difference. These branches diagnose observed behavior. They cannot establish a general advantage for any specific timing choice. [Paired results and examples](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

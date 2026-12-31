@@ -146,6 +146,10 @@ The locked comparison ran 900,608 paid or counterfactual simulated jobs of 100 a
 
 The accounting snapshot covered 391 closed reservations, 444,373.6 measured CPU seconds and 620,755 reserved core-seconds. Ongoing jobs were excluded. The next completed search reservation used 7,419 CPU seconds and 22,554 reserved core-seconds. The physical match pilot including failed checks used 120.7 and 145 respectively. No GPU or paid API. Model reasoning cost is unknown. [Search exposures](reports/hl_scaling.md)
 
+### Physical attribution on 128 new blocks
+
+Main test and verification used 60,518,400 commands, 3,185.5 CPU seconds and 3,283 reserved core-seconds. Examining onset and failure mechanisms used 4.7 CPU seconds and eight reserved core-seconds with no further simulation. A new development-interface parity check used 48,000 commands, 5.2 CPU seconds and eight reserved core-seconds. No target simulations, GPU or paid API. Model costs are unavailable. [Latency and payload](tables/x24_property_methods.csv)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
