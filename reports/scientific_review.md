@@ -57,3 +57,7 @@ The [new-device budget sensitivity](economic_analysis.md) shows that the earlier
 ## What information does a frozen motor retain?
 
 A program can reset perfectly on every new device yet remain vulnerable to changes while it acts. X32A found this failure and X33A showed that present observations alone can repair abrupt sensor shifts. The intervention also produced a negative result. Restarting after a short-lived disturbance left both programs worse off in every device pair. Physical velocity and angle together provide redundant information about bias. How much improvement would survive if the observation channels drifted together or if actuator dynamics changed? Testing this alternative matters before generalizing from simulated sensor changes. [Details](continual_adaptation.md)
+
+## Sensor assumptions limit apparent adaptation
+
+On two selected motors, coupling velocity and angle errors reversed most of the recovery from a discrepancy-based correction. The unmodified programs showed only small changes between these measurement models. We should specify how simulated velocity is observed whenever we report a calibration benefit. The next question is whether an actual change in actuator strength can be identified and usefully corrected when bounded control may be saturated. [Matched tests](continual_adaptation.md)

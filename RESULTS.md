@@ -36,6 +36,8 @@ In the first [paired pilots](tables/x24_pilot.csv), keeping state gained .064 fo
 
 A change during movement cut a fixed motor's late rewarded fraction from 1.000 to .352. A separate 32-device screen recovered jump performance with live sensing. The same correction was ineffective on a gradual change. [Paired comparisons](reports/continual_adaptation.md) · [All results](tables/x24_observer.csv)
 
+On 32 more Spin development devices the reward gain from a sensor correction fell by .347 [.283, .412] and .343 [.301, .387] when velocity inherited angle error. These are paired differences in gains for two motors. [Measurement model test](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

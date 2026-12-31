@@ -86,3 +86,5 @@ Report calibration gain, exchange harm, absolute scores, competence counts, time
 ## Numerical effort and audit progress
 
 The first completed long numerical branch changed only three eligible constants in its one-minute program. The verified history comprises 7,992 candidate evaluations, including 6,392 new proposals and 1,086 accepted updates. It executed 23,976,000 of 23,977,121 available incremental commands. The search and verification used 1,410 CPU seconds and 1,446 allocated core-seconds. The branch cannot add new observations or state. A second development comparison will allow a later, richer starting structure before restricting edits to numeric constants. Neither comparison isolates model reasoning alone. [All numerical archives](../tables/x24_numeric.csv) · [Spin audit](economic_analysis.md)
+
+**Audit update.** The initial accounting replay is complete for successful requests. Neither confirmed correction affected an ancestor of the numerical branches. Distinct search effort and the original meter totals remain available in the [effort table](../tables/x24_effort.csv) and the [reconciliation](../tables/x24_accounting_audit.csv).

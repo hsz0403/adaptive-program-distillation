@@ -34,6 +34,8 @@ Useful early knowledge did not protect one standalone tongs controller against s
 
 A single restart can hurt when a shift reverses. On new development devices both tested Spin motors lost work in every one of 16 device pairs on a 100-action disturbance. Directly checking sensor continuity helped with abrupt changes, but had little effect under gradual drift.
 
+The strongest abrupt correction depended on the second sensor channel. Giving velocity readings the corresponding rate error removed most of the gain. Accumulating small discrepancies was unsafe even under unchanged settings in simulation. These results apply to researchers' controls and two selected motors.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

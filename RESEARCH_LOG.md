@@ -38,6 +38,8 @@ X11A compared classical estimators across six schedules. X12A retested an unfavo
 
 X32A challenged within-run robustness on 64 development devices. X33A tested correction, restart and peer-matched timing on 32 others. The accounting audit replayed 988 successful requests from the first 39 searches. Every tongs count matched. Fifth independent five-minute attempts are ongoing.
 
+The stationary series is sealed. All 50 attempts and the 20 inherited motor links passed qualification. Both evaluation cohorts were drawn after freezing. X34A measured sensitivity to correlated sensor errors and reduced actuator effectiveness. Two attempts to improve gradual tracking performed poorly on unchanging devices.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

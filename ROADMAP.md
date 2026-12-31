@@ -20,6 +20,8 @@ Test whether unexpectedly stable Spin scores reflect fast within-episode compens
 
 Challenge sensor-only correction with actual actuator changes and slower drift. Assess persistent memory in the predeclared five-discovery comparisons independently of these exploratory diagnostics.
 
+Evaluate weaker actuation with precisely matched and known-parameter correction, checking how much of the loss is recoverable with bounded actions. Keep the independent stationary and nonstationary comparisons separate from these new mechanism studies.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

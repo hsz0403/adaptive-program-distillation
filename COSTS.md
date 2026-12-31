@@ -36,6 +36,8 @@ Spin discovery accounting now includes both verified corrections. The replay cos
 
 X32A and X33A used 12,864,000 simulated actions, 373.9 CPU seconds and 564 allocated core-seconds. The early tongs accounting replay cost an additional 9,887.7 CPU seconds. These checks are research overhead. No extra paid service was used. [Audit](reports/economic_analysis.md)
 
+X34A used 168.4 CPU seconds and 216 allocated core-seconds. The stationary discovery series used 51,379,826 commands across 50 five-minute attempts including development after the selected submission. These counts overlap earlier milestones. [Audit and design](reports/modular_adaptation.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

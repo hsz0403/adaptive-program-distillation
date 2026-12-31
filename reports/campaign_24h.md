@@ -72,3 +72,7 @@ The [Spin audit](economic_analysis.md) reproduced every previously successful re
 ## When change timing matters
 
 [Two new development interventions](continual_adaptation.md) explain how strong feedback can tolerate offset changes at restart and fail during movement. Live sensor correction can reverse abrupt losses, but performed poorly under gradual drift. The early [meter audit](economic_analysis.md) has now covered all originally successful requests on both tasks.
+
+## Motor comparison and sensor assumption checks
+
+The main stationary evaluations were submitted after all 50 eligible programs and 20 inherited motors passed [preflight](modular_adaptation.md). The [shared sensor error intervention](continual_adaptation.md) found little benefit from live correction when measured speed inherited a change in the angle offset. A 15% loss of motor strength hurt the hour-budget program more than the fixed motor. We will check physical recoverability before spending synthesis effort.

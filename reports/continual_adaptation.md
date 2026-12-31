@@ -232,3 +232,24 @@ Reactive restart beat paired timing on jumps by .196 [.162, .226] and by .165 [.
 These exploratory intervals use 10,000 bootstrap draws of whole pairs, pointwise across the comparisons. The two motors are selected examples. The next test should distinguish slowly changing bias from real acceleration and challenge the measurement assumption with actuator changes. Would a persistent learner still improve on a strong observation-only correction when the latter can act immediately? [Every comparator, delay and activation rate](../tables/x24_observer.csv) · [Effect intervals and harm rates](../tables/x24_observer_effects.csv)
 
 X32A used 6.72 million simulated actions, 199.3 CPU seconds and 276 allocated core-seconds. X33A used 6.144 million actions, 174.6 CPU seconds and 288 allocated core-seconds. Neither required a GPU or paid API purchase. Model and institutional costs are unpriced.
+
+## Does the correction require an independent velocity reading?
+
+The success of the live correction suggested that a second sensor was giving away the shift. X34A challenged that explanation on 32 further development devices with two paired starts each. We kept the physical state continuous and compared two measurement models. In the first, an angle error leaves velocity readings unchanged. In the second, a fraction corresponding to the change in angle error per unit time also enters the measured joint speed. If the angle error at frame t is b(t), this adds [b(t) − b(t−1)] / .02 to velocity. No initial offset step was added. A jump can therefore produce an extreme apparent speed for one frame. This is a limiting sensor model. Real encoders can filter the signal differently.
+
+![When joint speed shares the angle error](../figures/x24_sensor_coupling.png)
+
+| Change in fraction rewarded over 1,000 actions | Fixed motor 2 | Hour-budget standalone |
+|---|---:|---:|
+| Correction gain with independent speed | +.355 [.291, .420] | +.343 [.303, .385] |
+| Correction gain with coupled speed | +.008 [−.010, .030] | +.000 [−.011, .010] |
+| Paired difference of gains | +.347 [.283, .412] | +.343 [.301, .387] |
+| Coupling effect on the unmodified motor | .000 [.000, .000] | +.007 [−.002, .021] |
+
+This interaction makes a general deterioration in motor control a poor explanation for most of the effect. A sudden change in measured position looks more like a plausible movement when the measured speed also changes. The correction then loses the signal it depends on. Exact removal of the imposed interference restored mean work to .951 and .972 respectively. That reference used privileged information. All deployable responses were researcher-designed observation-only controls without persistent state. The same two motors were retained across these diagnostic studies.
+
+**Failed alternatives.** Integrating discrepancies to recover gradual drift lost .349 [.285, .411] and .200 [.183, .221] on unchanged devices. Restricting integration to short windows also lowered the unchanged means to .704 and .755. The accumulated measurement error under unchanged sensing alone was large. These alternatives fail the stationary preservation check, so we will not expand either as a deployment candidate.
+
+**Actual actuation changes.** We also changed motor strength during movement to either 85% or 115% of nominal. With the weaker setting the unmodified fixed motor lost .073 [.069, .077] and the standalone motor lost .414 [.388, .440]. With the stronger setting the corresponding losses were .000 and .043. This split is exploratory, on 23 and 24 devices with at least one start in each setting, with overlap between subsets. Correcting only the sensor jump does not compensate a weak actuator. The next question is whether a feasible command correction can restore this lost work when the robot already uses most of the available torque.
+
+Intervals are pointwise 95% paired bootstrap estimates over devices with starts averaged first. We verified 6,156 trajectory and prefix identities, including restoration of the uncorrupted observation stream with the same actuator gain. The 5,120 episodes cost 5,120,000 simulator commands, 168.4 CPU seconds and 216 allocated core-seconds. No GPU or additional paid calls. [Outcomes and errors](../tables/x24_residual.csv) · [Contrasts](../tables/x24_residual_effects.csv) · [Paired interactions and gain subgroups](../tables/x24_residual_interaction.csv)

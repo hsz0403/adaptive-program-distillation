@@ -224,3 +224,18 @@ Each cell counts successes out of 16. Startup hold repeats the initial packet fo
 **What survived the change of intervention.** With the startup hold, the retention advantage for the standalone program was .375 [0, .750]. Its advantage over exchange was .188 [0, .375]. Under sustained delays, retention and reset had identical aggregate success in every cell. Both lost over half of their successes by 40 ms. The module remained at the ceiling with both retention and reset. These results narrow the interpretation. A stored record may bridge a gap at startup, while delayed feedback can impair subsequent manipulation even with a correct estimate. Four independent pairs give little precision. Equal totals can hide individual reversals. Neither effect establishes post-deployment updating beyond the first episode.
 
 **Next test and scientific review.** A defensible replication would distinguish early packet loss from ongoing delay using new discoveries and paired starts. How often do such outages occur, and should the practical question be robustness to missing information rather than benefit under continuous sensing? The study used 1,300 episodes, 694,182 commands, 2,010 CPU seconds and 2,500 allocated core-seconds. No GPU allocation or new paid service. [Every cell and milestone](../tables/x24_packet_timing.csv) · [Paired effects and uncertainty](../tables/x24_packet_effects.csv)
+
+## Stationary main comparison sealed
+
+All 50 five-minute attempts yielded eligible programs. We independently verified the 20 inherited motor links, eligibility times and the previous correction to the first fixed Spin program. No chosen version was marked while a simulator request was still running. The 50 attempts consumed 51,379,826 commands after correction, of which 47,965,132 had been completed at the corresponding selected submissions. Totals include work after the last mark. Seven simulator requests failed during the searches. In the 18 stationary sessions using the revised meter, every local worker file was re-counted. We could also cross-check a duplicate final receipt for 226 of 352 workers. Some multiprocessing workers do not run the normal exit handler.
+
+We sealed both studies and submitted evaluation and independent recomputation together. The independent draws follow source and analysis commitments. Each digest prefix below identifies a private record for future reproducibility checks. No program or device identifier can be recovered from the table.
+
+| Study | Unseen devices | Readout starts per condition | Source and design commitment | Draw commitment |
+|---|---:|---:|---|---|
+| Spin | 256 | 3 | 01726a93c157645b | 6ede9436f50555fd |
+| Tongs | 128 | 2 | c060a6a94b5992bd | 8e57f83da61b4f00 |
+
+Sessions cross two tasks and five contracts, five per cell. Each paired two-stage method consumes two linked searches. There are no 50 independent repetitions of any single method. Each task remains blinded until it completes both checks. We will report nominal competence first, then outcomes with matching, reset, frozen and exchanged memory and the robust and classical alternatives. [Conditional transfer rule](transfer_followup.md)
+
+[Eligibility, failed requests and counts at selection for all 50 attempts](../tables/x24_eligibility.csv). The original first fixed Spin search was the only total above its ceiling. The eligible archived version is used in this study.
