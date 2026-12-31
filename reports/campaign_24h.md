@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 11:56 UTC.** Matched-risk decisions transferred between independent histories. Incorrect numerical calibration hurt. Gains over reset changed sign between populations with equal mean turnover, and even the favorable setting incurred more missed deadlines. The predeclared analysis and independent review both passed. [Evidence and alternative explanations](continual_adaptation.md) · [Relevant literature](literature_review.md)
+
 **December 31, 11:39 UTC.** Short jobs passed the development screen for agreement between early calibrations. A decision borrowed from another history with the same risk worked about as well. The next test separates decision exchange from numerical state exchange. Three extended searches continue. [Study](continual_adaptation.md) · [Search audit](hl_scaling.md)
 
 **December 31, 11:33 UTC.** A simple motion rule failed against the tuned calendar. We are testing whether several early calibration records reveal enough about the likelihood of future replacements to change the decision. [Mechanism and stopping rule](continual_adaptation.md)

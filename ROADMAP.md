@@ -88,6 +88,10 @@ End the speed-only comparison after failure against the calendar. Verify an inte
 
 Carry forward only the short horizon and test all ten existing programs on fresh histories. Separate the turnover rate from the current physical setting, then examine whether a single comparison suffices. Keep the search-cohort scaling data masked. Review the campaign at 16:58 UTC on December 31.
 
+### After the matched-risk comparison
+
+Check additional failure charges and the value of reconsidering a decision midstream. A fixed motor had an unusually high individual score in the independent comparison. A fair follow-up requires development-only selection in every role and a fresh evaluation. Continue unbroken one-hour searches and their fixed-structure comparisons. The transfer stop rules still apply.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

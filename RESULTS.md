@@ -102,6 +102,10 @@ Eight memory-free movement adjustments failed to improve the original tongs cont
 
 Across ten programs and 24 paired development settings, a monitor gained 1.38 points of useful work over tuned resetting, with .37 additional missed jobs per 21. Transplanting only the decision from a history with the same turnover probability changed mean work by less than .1 point. The longer deadline failed the development rule. [Paired estimates](tables/x24_readout_effects.csv) · [Study](reports/continual_adaptation.md)
 
+### Equal average turnover can give opposite conclusions
+
+On 128 fresh pairs, the short-job monitor gained 1.42 points [1.13, 1.70] over reset with wide differences in replacement risk. Uniform 40% risk instead lost 2.03 points. The difference of these effects was 3.45 [2.98, 3.92]. The monitor and a same-risk donor decision met equivalence within one point. Exchanging actual calibration values cost 8.55 points. All intervals above are adjusted for ten comparisons and conditional on the fixed program portfolio. [Discovery sensitivity](tables/x24_regime_tests.csv) · [Figure](figures/x24_regime.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

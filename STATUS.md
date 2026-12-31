@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Independent result on 128 new pairs.** With 40% mean replacement risk, using early calibration agreement gained 1.42 points over resetting in a highly varied population and lost 2.03 when everyone faced the same risk. A decision borrowed at the same risk met equivalence. Exchanging numerical records cost 8.55 points. The engineered monitor missed more jobs, and its advantage over reset remains uncertain across independent discoveries. [Ten tests](tables/x24_regime_tests.csv) · [Figure](figures/x24_regime.png) · [Explanation and controls](reports/continual_adaptation.md)
+
 **Can the robot infer when to start over?** In development, early agreement between calibrations predicted when retaining them would help. The 100-action monitor gained 1.38 points over resetting, with .37 more missed jobs per 21. The 500-action rule failed. We locked a fresh test of what information matters. [Evidence and next test](reports/continual_adaptation.md) · [Figure](figures/x24_agreement.png) · [Search failures](reports/hl_scaling.md)
 
 **Reset timing.** A rule using motion signals tied tuned periodic clearing at 100 actions and lost .51 points at 500. Knowing the actual change time helped by 4.21 points on short jobs. No deployed program received that information. [Full comparison](reports/continual_adaptation.md) · [Figure](figures/x24_clear.png)

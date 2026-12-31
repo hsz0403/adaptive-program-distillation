@@ -100,6 +100,10 @@ More third pinches and more lifts can accompany fewer successful holds. By delay
 
 At the short deadline, a reset decision borrowed from another history performed similarly if that history had the same likelihood of future changes. Only the decision was transferred. A same-risk donor could have useless calibration values for the receiving robot. A prospective experiment separates these mechanisms. [Data](reports/continual_adaptation.md)
 
+### Transfer the decision or the value?
+
+Controllers at the same replacement risk could exchange a binary clearance decision with little cost. Exchanging the underlying numerical state harmed work by 8.55 points in the wide mixture. The gain over reset was only 1.42 points and did not generalize reliably over discovery resamples. This engineered intervention makes no claim about autonomous discovery or cross-task transfer. [Evidence](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

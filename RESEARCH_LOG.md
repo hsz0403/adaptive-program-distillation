@@ -110,6 +110,10 @@ A path validation error in the first causal execution pilot stopped it before a 
 
 The calibration-consistency study passed the short development gate and failed at 500 actions. All 3,840 causal deployment checks agreed. We locked a separate test comparing three populations with the same average replacement rate. A short numerical search audit also found 58 invalid tongs proposals, all charged. [Evidence and new test](reports/continual_adaptation.md)
 
+### December 31, 11:56 UTC
+
+The independent comparison of replacement distributions completed. A second analysis from raw histories reproduced 20 uncertainty intervals and 492 summary rows. Borrowing only the decision at the same risk met equivalence, whereas borrowing the numerical value substantially hurt performance. Mean work improved over reset only for the wide mix at the stated margin, with more misses. [All ten comparisons](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

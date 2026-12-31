@@ -704,3 +704,54 @@ At 100 actions, mean work was .3689 vs .3551 for the tuned period. One of ten pr
 The design was frozen before any new draws, fingerprint `3e33be9eccc9f1e2`. Test the short-job monitor using the first three paid cold jobs and the same ten frozen programs. The mean turnover probability is .4 in all three populations. One evenly mixes rates 0, .1, .5, 1. The second mixes .04, .16, .56, .84. The last assigns .4 to every history. Use 128 independent pairs with 21 fresh starts per member, conditional on a separate two-pair software pilot. The development SD across pairs was .0102 for the locked work contrast with reset. A planning half-width at 99.5% is .0025. The much larger .0189 standard deviation across programs limits generalization.
 
 Ten paired tests use 40,000 whole-pair bootstrap draws with Bonferroni protection. The primary population of programs is fixed. Separately resample discoveries within role. For the widest mixture test superiority over reset, unrelated-rate decisions, numerical state exchange, a single comparison and robust fixed feedback, plus equivalence to a same-rate donor decision. Test superiority over reset and unrelated timing on interior rates. Test the change in advantage over reset between the widest and constant populations, and equivalence to a donor decision at constant risk. Require the lower bound above one point for material superiority, or the full interval within ±1 point for equivalence. Report work and missed jobs separately. Is an advantage in mean work worth pursuing when more jobs fall below the minimum useful threshold?
+
+### Verification before the prospective draw
+
+The design went public before the independent sample was generated. Two separate pilot pairs required 46,895 simulator runs of 100 actions, including 7,560 jobs under live observation-only decisions. We validated all live decisions, action sequences and record updates, and separately reconstructed 168 condition summaries, 324 program summaries and 20 adjusted intervals. The estimate of 16.1 minutes on 20 CPU cores met the 100-minute criterion. We sealed the programs, measurements and analysis at fingerprint `83b9f59fa9a2b063`. The pilot contributes no test observations.
+
+### Reading the decision contrasts
+
+Let S equal one if the robot keeps the third record and zero if it continues to clear. Let D be the difference between keeping and clearing, averaged over all 21 jobs, including the first three. H denotes the rate of replacement. For one frozen program the expected work gain is
+
+$$
+E[SD] = E[S] E[D] + \operatorname{Cov}_H(E[S|H],E[D|H]) + E_H[\operatorname{Cov}(S,D|H)].
+$$
+
+An independent donor at an unrelated rate estimates the first term. Using a donor at the same rate adds the second term. Using the robot's own decision adds the third. Conditional independence of the two physical histories at a fixed rate and for a given program is essential. The two decisions use separate measurements. We compute these comparisons within each program before averaging. This is the law of total covariance. It gives no assurance that the program represents a probability.
+
+A separate secondary analysis was fixed while scores were still masked, fingerprint `a971d7a795a15b48`. It examines both work and missed jobs, including scenarios in which another miss costs the equivalent of up to two fully productive jobs. Such costs are assumptions. [Closest related work](literature_review.md)
+
+## Independent result on 128 fresh pairs
+
+**The decision transferred across devices with the same risk. The numerical record needed a closer match.** In the widest mixture, borrowing only the retain-or-clear decision cost 0.08 percentage points of useful work. The entire adjusted interval lay inside the ±1 point equivalence band. Keeping the local decision and transplanting the other device's numerical estimate instead cost 8.55 points. That second contrast measures sensitivity to a wrong record. The gain over clearing every time was considerably smaller.
+
+![Three equal-mean populations and all ten prospective comparisons](../figures/x24_regime.png)
+
+All numbers below are percentage points of work over 2,100 paid actions. Positive values favor the engineer-designed monitor. Each interval family uses 40,000 paired resamples and two-sided 99.5% intervals for ten comparisons. The primary family keeps all ten adaptive and five robust discoveries fixed. The sensitivity family also resamples independent discoveries within each role. Its small number of unique programs limits coverage. Rates and jobs within a pair stay together.
+
+| Population and comparison | Difference | Adjusted interval, fixed programs | Adjusted interval, resampled discoveries |
+|---|---:|---:|---:|
+| Wide, reset | +1.42 | [1.13, 1.70] | [−0.00008, 3.01] |
+| Wide, unrelated-rate decision | +3.07 | [2.90, 3.24] | [1.29, 4.58] |
+| Wide, same-rate decision | +0.08 | [−0.04, 0.21] | [−0.08, 0.27] |
+| Wide, numerical transplant | +8.55 | [7.93, 9.16] | [3.64, 12.86] |
+| Wide, single comparison | +0.31 | [0.09, 0.56] | [−0.09, 0.85] |
+| Wide, robust fixed portfolio | +5.89 | [5.40, 6.36] | [−8.87, 15.05] |
+| Interior, reset | +0.35 | [−0.02, 0.72] | [−1.10, 1.86] |
+| Interior, unrelated-rate decision | +2.18 | [1.94, 2.41] | [0.92, 3.26] |
+| Uniform risk, same-rate decision | +0.03 | [−0.27, 0.32] | [−0.40, 0.48] |
+| Advantage over reset, wide minus uniform risk | +3.45 | [2.98, 3.92] | [1.41, 5.57] |
+
+The rate explanation cleared all three of its tests in both analyses. The extra early comparison did not clear one point. Neither the gain over robust control nor the gain over reset cleared the threshold when resampling discoveries. The barely negative endpoint on reset is sensitive to Monte Carlo variation around zero. It is well below the required one point. We do not infer a reliable advantage across new coding sessions.
+
+**Why the mixture matters.** The wide, interior and uniform populations each replace the assembly with probability .4 on average. The monitor earned .3704, .3598 and .3367. Reset earned .3562, .3563 and .3569. With uniform risk the monitor lost 2.03 points [−2.45, −1.62], a secondary pointwise interval. With zero turnover, 97.5% of decisions favored retention and the monitor gained 6.24 points over reset. At half turnover it still chose retention 29.5% of the time and lost 2.14 points. The early decision may be useful when replacement risks vary widely across runs. These distributions give no estimate of that variation at a real installation.
+
+**What failed.** Even in the widest mixture, the monitor averaged 6.09 missed jobs versus 5.67 with reset. The increase was .42 [.33, .50] per 21, using a pointwise pair interval. After averaging programs and rates within each history, 14.8% of histories lost work and 67.6% had more misses. Nine of ten programs gained mean work over reset, with program differences ranging from −1.18 to +4.99 points. The monitor changed 38.7% of action sequences. The three initial jobs used identical cold actions and were fully charged.
+
+**Strong alternatives.** Full continuous updates earned .3203. Freezing after the first job earned .2845. Historical raw, classical online calibration and known-parameter correction earned .1031, .2585 and .3480. Announcement of each actual change earned .3988. Different motor bases preclude attributing all gaps to information. The fixed portfolio averaged .3116. Its highest individual score was .4978, above every monitored program in this study. This hindsight comparison cannot be used to select a program on the same bank. It motivates a new comparison selected exclusively on development, with independent validation. The 100-action deadline was outside the original discovery contract.
+
+**Audit and cost.** We froze the analysis and software before the new draws. The 2,048 receipt blocks covered 483,840 live monitored jobs, with 2,924,261 actual executions across all branches. Identical inputs within an execution were reused. All 20 adjusted interval calculations, 168 condition summaries and 324 program summaries were reproduced independently. The monitor used 48 to 64 numerical bytes of persistent memory, averaging 2.05 microseconds per action and 2.70 per update in the wide mixture. Timings exclude simulation and transport. The pilot, test and audits used 297,115,600 physical commands, 10,196.0 CPU seconds and 11,888 allocated core-seconds. GPU use and additional paid API spend were zero. Inference prices remain unavailable. No previously closed study or transfer decision changed.
+
+[All ten tests](../tables/x24_regime_tests.csv) · [Conditions](../tables/x24_regime.csv) · [Effects and harm](../tables/x24_regime_effects.csv) · [Individual discoveries](../tables/x24_regime_programs.csv) · [Discovery roles](../tables/x24_regime_roles.csv)
+
+The retain column denotes the binary decision for the monitor and its decision exchanges. Other arms use their stated schedules. An announcement or a fixed motor does not estimate this binary choice. The memory columns describe numerical payloads, with program peaks averaged across histories. Review should address which estimand matters more for deployment, average discovery performance or the ability to select one strong controller on a separate development bank.

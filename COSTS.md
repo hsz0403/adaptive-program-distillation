@@ -102,6 +102,10 @@ Each family of 21 reset schedules scored 80,640 program-history combinations by 
 
 Cold measurements and actual causal deployment checks, including pilots, used 39,936,000 commands and 1,731.9 CPU seconds against 2,076 allocated core-seconds. Includes 132.1 CPU seconds for a stopped worker-initialization attempt. No GPU or new API spending. Reused history costs remain assigned to the earlier study.
 
+### Independent test of calibration retention
+
+The test used 292,426,100 commands on fresh histories. Pilot and test together used 297,115,600 commands, 10,196.0 CPU seconds and 11,888 allocated core-seconds, including audits. The main simulation took 568 seconds on 20 CPU cores. No additional API charges or GPU allocation. These are evaluation and verification costs, separate from offline motor synthesis. [Measured deployment costs](reports/continual_adaptation.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

@@ -175,3 +175,9 @@ A tuned motion threshold offered no benefit over the simpler calendar in the equ
 ### Which information needs to be specific to the current device?
 
 A development test suggests one answer for deciding when to clear and a different answer for the numbers kept. Either robot may be able to infer a shared turnover rate. Numerical records may require a much closer match. Test these separately while holding mean turnover constant. Early clearance decisions could increase the probability of failures even when they improve mean work. This is a substantive objective choice for review. [Predeclared contrasts](continual_adaptation.md)
+
+### Independent evidence separates timing and numerical matching
+
+With uniformly shared risk, the monitor earned less than reset. At the same mean risk with strong heterogeneity the point estimate changed sign, and the adjusted difference remained above one point even with resampled discoveries. Same-risk decisions met equivalence. The numerical state needed matching. These results support a distinction between the value of an operating decision and that of a device-specific record. They do not establish a learned probabilistic representation or repeated improvement.
+
+Two limitations could overturn a deployment recommendation. Reset avoided .42 misses per 21 even in the favorable mixture. One of five independent robust controls scored .4978, while the monitored programs ranged from .2421 to .4322. The strongest fixed controller was identified on the test bank in this descriptive comparison. Do separate development scores identify similarly strong controls on new settings? Which practical failure penalty changes the decision? [Prospective results and limitations](continual_adaptation.md)
