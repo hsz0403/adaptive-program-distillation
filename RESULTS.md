@@ -10,6 +10,8 @@ In the first [paired pilots](tables/x24_pilot.csv), keeping state gained .064 fo
 
 **Prospective result.** Retaining a first calibration gained 16.76 rewarded actions by step 100 and 19.88 by step 1,000 across 256 unseen devices. Both co-primary tests passed. One of five programs was worse by step 1,000. [Full uncertainty and controls](reports/startup_memory.md)
 
+[Changing dynamics](reports/continual_adaptation.md) revealed large gains from renewed identification over a frozen first estimate under drift. The latest observation alone matched a more complex recency rule after abrupt changes. These are engineered baselines. [The startup counterexample](reports/startup_memory.md) persisted under exact correction on new devices.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

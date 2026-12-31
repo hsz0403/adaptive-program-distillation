@@ -10,6 +10,8 @@ The first module on tongs succeeded 11/12 with correct memory and 11/12 with res
 
 The [independent startup test](reports/startup_memory.md) located 84.3% of the net gain in the first 100 actions. The chance of at least one event by 100 barely changed. The chance of sustaining 20 events by then rose from 40.5% to 60.4%. One of five programs and 24.6% of device means lost over the full horizon. An improved calibration motion removed large errors in a [separate nominal diagnostic](reports/continual_adaptation.md).
 
+An exploratory intervention suggests calibration can have a second function as physical preparation for the motor. For one policy the loss persisted despite perfect corrected observations. Calibrating history can also hurt after a reversal. The recency baseline scored .026 when an old condition returned while the first frozen estimate scored .932 that instant. The most recent calibration alone was competitive with the more complex rule on average.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -10,6 +10,10 @@
 
 **Now running.** Three independent hour-budget searches began on Spin and tongs. [Discovery accounting](reports/hl_scaling.md) distinguishes available budget from completed work. Next are hidden change schedules, a stronger classical comparison and independent replications. [Scientific review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
 
+**Two new mechanism checks.** Under gradual drift a classical tracker scored .901 versus .517 with a frozen first estimate. On return to a previous regime the tracker briefly lost nearly all reward. The calibration probes themselves earned almost no useful work. [All change controls](reports/continual_adaptation.md)
+
+The one Spin program with a net loss remained worse even with perfect sensor correction. Restoring part of its initial motion removed the loss in a movement grid. A new prospective test separates movement from the passage of time. [Mechanism and protocol](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -10,6 +10,8 @@ Ten initial discovery sessions used 10,210,587 simulation commands. Through the 
 
 The 256-device startup replication and two analyses used 1,276.4 CPU seconds and 1,430 reserved core seconds. The probe diagnosis added 18.5 CPU seconds and 48 reserved core seconds. [Work-rate scenarios](tables/x24_startup_work.csv)
 
+X11A and X12A added 77,224,000 simulated commands. Full identifications can consume 500 nonproductive actions per support. Evaluate online work before comparing their readout benefit to a robust executable.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

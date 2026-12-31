@@ -57,3 +57,26 @@ In 24 of the 29 large errors, the simulator detected contact during at least one
 The 2,688 rollouts consumed 1,344,000 commands and 17.6 worker CPU seconds in 2.6 seconds elapsed. There was no additional paid API or GPU cost. This is a mechanism check under nominal physics. The first classical baseline was vulnerable to poor excitation. Subsequent tests will retain it for comparability and add a stronger alternative. Does continued updating still help when one clean observation sequence identifies the device accurately?
 
 [Probe error and contact table](../tables/x24_probes.csv)
+
+## X11A · When should the controller forget a calibration?
+
+We used the stronger classical probe from the nominal diagnostic as a common source of observations. This development experiment isolates the update rule. Each row has 16 device schedules in eight pairs. Each device contributed 50 support episodes of 500 actions and 51 fresh 1,000-action readouts. The table averages the post-support readouts at budgets 1 through 50. Last uses the latest calibration. Mean weights all measurements equally. Recent uses recency weighting and discounts the previous estimate after a large discrepancy. Fixed averages all five robust control programs. All estimates are paired within schedule. Only the informed reference can use the true persistent bias and gain.
+
+| Physical condition | First only | Last | Mean | Recent | Fixed | Informed | Recent minus first [95%] |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| B0 Clean | .928 | .928 | .928 | .928 | .883 | .927 | .000 [−.001, .001] |
+| B1 Noisy stationary | .909 | .908 | .914 | .910 | .858 | .915 | .001 [−.012, .012] |
+| B2 Gradual drift | .517 | .905 | .682 | .901 | .859 | .914 | .383 [.296, .486] |
+| B3 Change and return | .575 | .877 | .436 | .877 | .859 | .914 | .302 [.245, .360] |
+| B4 Change with uncertain gain | .475 | .767 | .391 | .766 | .759 | .795 | .291 [.224, .363] |
+| B5 Extrapolation stress | .492 | .769 | .299 | .768 | .663 | .794 | .275 [.171, .380] |
+
+B1–B5 share restart and measurement standard deviations of .008 and .004 radians. In B2 each axis followed a bounded sinusoid with random starting phase, amplitude .04 to .10 radians and period 50 to 90 episodes. In B3 a new offset appeared between budgets 9 and 17. The first offset returned between 31 and 40. B4 also varied gain within ±6%. B5 moved offset magnitudes outside the original range to .35 through .4725. Schedules change at resets. These are engineering stress tests. Columns within and across rows share underlying random draws. Intervals resample the eight whole pairs within a condition 10,000 times and are exploratory.
+
+**A moving estimate can be actively harmful at a reversal.** In B3 the recent method fell from .924 immediately before the change, averaged over three readouts, to .145 on the first new state. One probe later it reached .897. When the original state returned the recent method scored .026 immediately, versus .932 for the original frozen calibration. Its next readout reached .890. Averaging all past samples did worse than freezing on B3. The latest sample alone matched a more complicated filter over the full stream. These results support reacquisition following a shift. They do not establish a benefit from accumulating increasingly long histories.
+
+The probe itself earned about .0001 of available support reward. Its deployment cost can overwhelm a readout advantage of .042 versus fixed feedback on drift or .019 on abrupt changes. This is a deliberately separated calibration diagnostic. No agent discovered these baseline update rules. The next experiment must score genuine work during adaptation, compare resetting, freezing after one, swapping memory and retaining it, and check whether existing static discoveries cope with change.
+
+X11A used 71,752 episodes and 69,352,000 commands, 944.6 worker CPU seconds and 61.3 seconds of elapsed work. No GPU or paid API was used. [All controls](../tables/x24_stream.csv) · [Readout curves](../tables/x24_stream_windows.csv) · [Change and return](../tables/x24_stream_change.csv)
+
+The recovery diagnostic counts readouts until the second of two consecutive scores of at least .80 over ten opportunities. Unrecovered runs are coded 11. Failure to meet .80 can reflect motor quality as well as adaptation speed. For review, how should a study value returning to an earlier regime when the controller receives no explicit cue that a change has occurred?

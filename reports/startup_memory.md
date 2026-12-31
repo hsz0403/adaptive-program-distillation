@@ -71,3 +71,26 @@ The study executed 47,627 episodes and 46,859,000 commands. Exact reuse saved 24
 This establishes a reproducible startup effect conditional on the five programs and this offset distribution. It leaves open whether independent new discoveries reproduce the effect, whether better feedback removes it, and whether useful work remains after genuine drift. Those questions require separate cohorts. There is no new transfer authorization.
 
 [Primary decisions](../tables/x24_startup_primary.csv) · [All windows](../tables/x24_startup.csv) · [Paired differences by program](../tables/x24_startup_effects.csv) · [Work-rate scenarios](../tables/x24_startup_work.csv)
+
+## X12A · Why did one program lose reward?
+
+The fifth program's negative full-horizon result motivated a separate development intervention. On 128 new devices with two paired starts, we compared the original reset and retained executions with perfect evaluator-side sensor correction in the branch that uses stored state. We then reintroduced part of the preparation movement and restarted the motor's timer, charging all commands to the same 1,000 actions. These are supervisor-designed interventions on a fixed controller.
+
+| Condition for program 5 | Rewarded actions | Gain over reset [95%] | Late stalls |
+|---|---:|---:|---:|
+| Reset | 915.72 | Reference | 0/256 |
+| Retained | 896.29 | −19.43 [−28.29, −10.93] | 11/256 |
+| Exact sensor correction, warm branch | 894.13 | −21.59 [−30.49, −12.93] | 7/256 |
+| Restored 20 preparation actions | 909.50 | −6.23 [−13.12, .21] | 5/256 |
+| Restored 30 preparation actions | 916.01 | .29 [−4.13, 4.76] | 0/256 |
+| Restored 45 preparation actions | 901.74 | −13.98 [−17.62, −10.43] | 0/256 |
+
+A late stall requires 100 consecutive misses after the first 100 actions. In one stalled trajectory the retained run earned 765 steps, reset earned 921, perfect sensor correction earned 695 and 30 actions of renewed preparation yielded 903. The 45-action intervention avoided the stalls but spent too long preparing. Sensor accuracy alone failed to explain the loss. The movement and the motor's internal clock remain confounded. The grid was exploratory. Intervals use 10,000 paired resamples of devices, with both starts kept together.
+
+On the separate historical A4 motor, upgrading the classical probe improved the average by 19.24 rewarded actions [1.01, 42.93]. Its score was .927, close to .927 for informed correction. A comparison with only the first classical baseline would overstate the need for a learned estimator. [Every program and movement length](../tables/x24_startup_diagnosis.csv)
+
+The intervention ran 8,320 episodes, 7,872,000 commands and 169.0 parent-worker CPU seconds in 34.2 seconds elapsed. No GPU or paid API was used.
+
+### Next causal test, recorded before the draw
+
+X14A is a new test conditional on program 5. Cross 30 preparation actions versus 30 zero-input actions with a freshly reset versus advanced motor clock. Both arms use the same stored state. Each costs 30 of 1,000 actions. Test 256 new devices with four paired starts each and one support. Report the preparation effect averaged equally over timers and the timer effect averaged over movements. Bootstrap 20,000 whole devices and require each absolute estimate to exceed ten actions with a two-sided 97.5% interval excluding zero. The directional preparation claim requires a positive gain. Report the interaction and simple effects separately. No optional stopping or controller retuning. This tests the mechanism within one program, with no inference about its prevalence across discoveries.

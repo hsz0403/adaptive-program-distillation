@@ -12,6 +12,8 @@ The independent startup test was specified prospectively for 256 devices, four r
 
 X09A completed after the protocol publication in c4a1c59. The two co-primary outcomes passed. A second analysis independently rebuilt all 5,120 matched differences. X10A exposed rare physical contact failures in the original calibration protocol. Three extended coding-agent searches have begun. No claim about completed one-hour reasoning is made at this stage.
 
+X11A compared classical estimators across six schedules. X12A retested an unfavorable startup outcome on fresh devices. X14A's factorial preparation and timer contrast was specified before the independent draw. Independent one-hour searches are active.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -32,3 +32,7 @@ The primary alternative explanations are strong within-episode feedback, a singl
 ## Independent startup replication
 
 [The prospective study](startup_memory.md) gained 16.76 rewarded Spin actions in the first 100, with 97.5% interval [15.86, 17.66]. The early benefit exceeded the gain per 100 later actions by 16.41 [15.54, 17.29]. This is evidence of faster setup after a single support for a fixed set of programs. Continued learning remains open. [A separate mechanism check](continual_adaptation.md) found a weakness in classical calibration, motivating a stronger competitor.
+
+## First changing-dynamics evidence
+
+[Repeated identification](continual_adaptation.md) beat freezing at one under drift and change. The latest measurement was highly competitive. The baseline spends almost every support step on calibration. Useful work during adaptation is now central. A [separate movement test](startup_memory.md) will check why keeping memory impaired one of the five programs.
