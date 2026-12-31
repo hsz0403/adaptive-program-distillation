@@ -32,7 +32,11 @@ The startup effect replicated on new devices. Short jobs under changing dynamics
 
 **Continuing three stopped numerical searches made all three worse on fresh devices.** Retained work fell by 4.05 and 69.54 points on Spin and 30.47 on tongs relative to the first minute. These three searches had already failed command checks. [Paired estimates](reports/hl_scaling.md) · [When the setup cost pays back](reports/economic_analysis.md) · [Workload figure](figures/x24_wait_risk.png)
 
-**Current work.** Independent recurring-start searches continue. The sensor-origin and short-switch results have reached verification. Physical contact and deadline comparisons are in progress. The next tongs confirmation has a public commitment for 128 new devices. Three new diagnostic analyses examine why numerical tuning lost work.
+**A familiar device can look easier even when carrying memory costs work.** Across 256 fresh Spin triples, ten standalone short-job programs gained 10.13 points on return versus a different history. Clearing memory at both jobs earned 6.17 more points across switch and return together. Three of four groups passed the primary rule. Only one passed both sensitivity checks. [Return study](reports/continual_adaptation.md) · [Figure](figures/x24_switch_replication.png)
+
+**One well-timed reading was enough in two tongs outages.** On 64 new device pairs a stale same-device measurement raised completions from 12 to 255 and 70 to 256 per 256 attempts. Giving fresh information one action too early changed no action. [Sensor experiment](reports/modular_adaptation.md) · [Figure](figures/x24_reading_age.png)
+
+**Current work.** Independent recurring-start searches continue. The new tongs sign-pattern study is committed and submitted. Physical sensitivity and numerical-search diagnostics are in verification and analysis. A development test is comparing short startup measurements with an entire prior support.
 
 **For advisor review.** Should evidence for learning require an advantage over the first encounter with *each* distinct start? Should we assess a typical search or the outcome of a development tournament? Our proposed tests separate these objectives.
 

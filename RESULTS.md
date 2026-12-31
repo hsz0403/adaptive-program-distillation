@@ -2,6 +2,10 @@
 
 ## Current findings
 
+**A familiar device can look easier even when carrying memory costs work.** Across 256 fresh Spin triples, ten standalone short-job programs gained 10.13 points on return versus a different history. Clearing memory at both jobs earned 6.17 more points across switch and return together. Three of four groups passed the primary rule. Only one passed both sensitivity checks. [Return study](reports/continual_adaptation.md) · [Figure](figures/x24_switch_replication.png)
+
+**One well-timed reading was enough in two tongs outages.** On 64 new device pairs a stale same-device measurement raised completions from 12 to 255 and 70 to 256 per 256 attempts. Giving fresh information one action too early changed no action. [Sensor experiment](reports/modular_adaptation.md) · [Figure](figures/x24_reading_age.png)
+
 **Matching the size of the error did not preserve tongs success.** On a development screen the eight frozen programs completed 64/64 jobs with a common offset, 20/64 with opposite signs across fingers, and 15/64 with different signs inside each finger. D4 with sixteen estimates recovered 6/8 and 7/8. Only four exchange pairs. [Pilot and independent protocol](reports/modular_adaptation.md)
 
 **Continuing three stopped numerical searches made all three worse on fresh devices.** Retained work fell by 4.05 and 69.54 points on Spin and 30.47 on tongs relative to the first minute. These three searches had already failed command checks. [Paired estimates](reports/hl_scaling.md) · [When the setup cost pays back](reports/economic_analysis.md) · [Workload figure](figures/x24_wait_risk.png)

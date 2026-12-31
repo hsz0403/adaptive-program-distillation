@@ -1013,3 +1013,29 @@ Both interventions passed the development rule. A ten-point retained loss or ten
 4. D4 per-axis minus common estimation under that law.
 
 Use 50,000 paired resamples, keeping the entire exchange pair together, with two-sided 99.375% intervals for eight comparisons. Require a point gain of at least five points in the predicted direction and a positive lower limit. Require both memory comparisons to support device-specific value. Show bounded sensitivity limits using Bernoulli divergence on the rescaled paired differences, with tail probability .05/16. The pilot projected simultaneous half-widths of roughly 3.0 and 5.9 points for the two pooled losses and 16.4 points for the two classical comparisons. Audit the first, middle and last pairs through the official task driver. No interim selection, tuning, rank changes or transfer decision. This tests distributional sensitivity on a fixed roster. A subsequent discovery study could ask whether providing the richer development law closes the gap. Which physical offset correlations should be considered plausible outside simulation?
+
+## One measurement can rescue a controller, depending on its source and timing
+
+The earlier pilot suggested that a cold controller could recover from an interrupted encoder stream using a stale reading. We asked whether the device that generated the reading matters more than its age. We kept the pilot's two chosen motors and every intervention fixed. In each of 64 new pairs, two independent actuator offsets uniform within ±.15 radian were crossed with two randomized layouts. Each motor contributes 256 assigned readouts per intervention. Official completion within 1,000 commands was the primary outcome. Each invalid job counts as a failure.
+
+DM83 received its first finger vector for 30 extra commands and DM85 for 18. The wrist reading remained current. We changed one vector at index 25 or 15, respectively. Neither motor received a fault indicator. The current substitute and the older substitute were both measured while the motor was operating under the outage. A measurement from a different job is an evaluator intervention unavailable to the deployed motor.
+
+![Tongs completion for measurements taken at different times and from different devices](../figures/x24_reading_age.png)
+
+| Comparison in percentage points | DM83 | DM85 |
+|---|---:|---:|
+| Current reading versus continued outage | +94.92 [90.23, 98.44] | +72.66 [63.28, 81.64] |
+| Same versus other device, both on the other layout | +82.42 [71.48, 91.80] | +80.08 [69.14, 89.84] |
+| Reading from index 10 versus continued outage | +94.92 [89.84, 98.83] | +72.66 [63.28, 81.64] |
+
+All six passed the five-point threshold and the simultaneous direction test. Intervals use 50,000 paired resamples of 64 intact pairs at 99.1667% per comparison. The weakest of the six conservative bounded-outcome lower limits was +36.99 points. The figure gives descriptive 95% intervals. A different layout on the same device produced the identical reading in 512/512 cases. The spatial intervention therefore provides no evidence about robustness to an actual change in the reading.
+
+**Sampling time and delivery time mattered differently.** An older same-device measurement at index 10 yielded 255/256 and 256/256 completions, the same totals as a current measurement. For DM83 that older measurement rescued 244 failures and caused one failure relative to outage. The current measurement rescued 243 and caused none. Offering fresh information one action before the decision left every command unchanged. The unrepaired motors completed 12/256 and 70/256. Data from the other device on the other start gave 44/256 and 51/256. A healthy 350-command support before the interruption gave 256/256 in each case. A single well-timed measurement can therefore account for much of the apparent advantage of preparation in this particular fault.
+
+### What actually failed?
+
+On both devices of each of the first two pairs we replayed all 14 conditions on the first layout in the official simulator. All 112 observation and command histories, outcomes and end times agreed. All 68 successes and 34 of the 44 failures maintained at least two digits in contact with the tool elevated 2 cm for 25 consecutive measurements. Only two failures reached three closures. On the first DM83 example a foreign reading produced a 17.1 cm lift and a single closure. The older local measurement gave three closures and completion. A high or stable grasp can coexist with failure to operate the tool. Peak simulated overlap reached 13.71 mm on failures and 8.23 mm on successes, motivating a separate physical sensitivity audit. This fixed subset estimates neither population failure frequencies nor hardware safety.
+
+The main test used 7,168 readouts and 256 paid support episodes. The independent driver also re-executed 336 readouts and 12 supports. The next question is whether a short measurement before motion works for less correlated perturbations. How should a robot detect that the information it needs has arrived if the decision time itself is uncertain?
+
+[All conditions](../tables/x24_reading_cells.csv) · [All effects and adverse counts](../tables/x24_reading_effects.csv) · [Physical audit](../tables/x24_reading_main_audit.csv) · [Resource accounting](../COSTS.md)

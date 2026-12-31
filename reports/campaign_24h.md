@@ -1,5 +1,9 @@
 # Can a frozen robot program keep learning?
 
+### Two independent checks of a memory advantage
+
+The [switch study](continual_adaptation.md) confirmed useful familiarity and a switch cost in three of four discovery groups. The [one-reading intervention](modular_adaptation.md) replicated all six predictions. A matching history can help relative to the wrong history even when alternatives with much less preparation earn more work.
+
 ## December 31, 19:05 UTC
 
 A development-only tongs screen broke the common-offset assumption while preserving all per-coordinate error magnitudes. The eight frozen controllers lost 68.75 and 76.56 points of completion for two sign patterns. A fresh confirmation is locked. All three independently evaluated numerical continuations reduced performance relative to their first files. For one tongs motor with equal empirical success, retaining a healthy record instead of always waiting for an outage to pass recovers its action cost on job 12.

@@ -234,6 +234,10 @@ The magnitudes of actuator errors alone did not predict how difficult tongs beca
 
 Making numerical search outputs legal did not make the continued choices useful. The stopped files already recovered most of the early competence. Further optimization lost ground on all three preselected paths, with paired intervals below zero. These conditional losses cannot establish the reliability of unconstrained program search.
 
+### Memory and the cost of switching
+
+[Spin](reports/continual_adaptation.md) shows how a gain over a different device history can coincide with harm over a full transition. [Tongs](reports/modular_adaptation.md) shows that a measurement need only contain the right information when consumed. It can already be 300 ms old in one of these programs. Supplying a newer reading one action earlier had no effect. Neither result establishes a general advantage from continual learning.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

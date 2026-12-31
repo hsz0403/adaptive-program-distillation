@@ -264,6 +264,12 @@ The pilot used 512,498 commands, including 216 supports and 744 readouts. Offici
 
 Six further recurring searches used 1,095.13 recorded CPU seconds in 12,246 allocated core seconds, including a worker memory failure. Across all [183 concluded searches](tables/x24_discovery.csv), there were 39.75 offered and 38.68 recorded hours, 661,338,146 commands, 8,881,049 resets, and 79 failed requests among 7,392. No additional API purchase or GPU use. Agent inference cost and per-session tokens are unknown.
 
+### Return replication and sensor substitution
+
+- Spin replication used 4,123.55 CPU seconds and 5,346 reserved core seconds for evaluation and checks. Of 508,160 logical jobs, 45,829 reused a verified identical prefix or job, leaving 46,233,100 executed actions. Independent replay added 397,000 actions. The 60 discovery sessions are charged in the existing ledger.
+- Tongs measurement study and audits used 13,835.94 CPU seconds and 15,065 reserved core seconds. Counts were 3,643,277 primary actions plus 172,960 independent replay actions and 59,485 for the physical audit.
+- Both studies used CPU simulation. The offline generation bill remains unknown. No new paid model services were used. Foreign sensor readings and evaluator retrieval are counterfactuals, with simulated costs distinct from a deployable method.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

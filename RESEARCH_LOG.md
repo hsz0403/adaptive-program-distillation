@@ -250,6 +250,10 @@ Verified the evaluation of all three interrupted numerical searches, including t
 
 The first pilot reduction merged two uncertainty labels, then a new launcher checked a stale filename. Both stopped before result access. A third, versioned reduction distinguished reset from exchange and passed independent reconstruction on the same trials. Two other exploratory analyses stopped on accounting checks when zero counts were omitted in sparse totals. They retain their failed receipts and use the original observations for verification. A development worker exhausted memory while preparing many instances. All nine timed files across its three-session group were sealed, and the failed request produced no metered commands or data. We retained the failed request, costs and all three discoveries.
 
+### December 31 · Independent tests of history and sensing
+
+Verified the short-switch replication across all 60 deadline searches and 256 independent triples. Verified all 34 sensor contrasts on 64 new pairs, with official replay and a separate contact audit. The preregistered 128-device offset study was submitted after independent verification of the previous dashboard version. A separate pilot stopped on an input logging error. The original controllers and exact development cases were retained for the retry.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

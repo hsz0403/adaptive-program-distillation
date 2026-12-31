@@ -1227,3 +1227,34 @@ After the 60 deadline assignments we began the separate thirty-session study wit
 One physical device has two constant encoder offsets and a shared actuator gain. Observation noise and restart scatter are independent. Each sequence contains 51 paid jobs of 100 actions. After a first ordinary start, subsequent poses recur around four device-specific settings with .01 radian jitter. The comparison with independent starts, exchanges of layout and gain, freezing after one and periodic erasure will test what any advantage depends on. No hidden setting, success flag or task identity beyond the original Spin contract reaches the programs. The measured velocity can reveal whether a movement was fast enough.
 
 A researcher-designed controller already benefited under this deliberately narrow start distribution. Can agents find a useful policy without seeing that solution? Even a positive result would need controls for identification during the first job and reuse of an initial pose. This is a new capacity test conditional on the benchmark design. It does not estimate how often physical applications repeat starts.
+
+## Replication across sixty new programs
+
+Can familiarity with a device help on return while costing more work over the switch as a whole? Two earlier, selected programs showed this pattern. We tested all 60 five-minute discoveries from the new deadline study, ten each in three roles at two discovery horizons. Each of the 40 adaptive programs was compared to itself. Twenty independent fixed-feedback alternatives, historical A4 and its classical and informed corrections were separate controls. The 500-action discovery groups face a shortened execution horizon here. The 100-action groups were explicitly developed for short jobs. The brief change schedule is deliberately unusual for both.
+
+Each of 256 independent triples consists of three physical settings. Each has two independent angle biases uniform within ±.35 radian and motor multiplier uniform from .94 to 1.06, with restart and reading noise of .008 and .004 radian. Run five jobs on A or C, one job on B, and return to A or C for a fresh non-updating job. Every job has 100 actions. Starts and sensor innovations are shared across the paired histories. Average both return directions and two alternative return starts. Each physical trajectory gets credit for one return, regardless of how many readouts the evaluator executes.
+
+The **familiarity effect** compares the returning score after starting on that device with the score after starting on the other device. Both histories passed through the same B job. The **reset advantage** compares mean work on B and return when clearing at both jobs against carrying the familiar record through both. A positive value on the second measure means that preserving memory reduced total work.
+
+![History helps on return but can hurt on the intervening job](../figures/x24_switch_replication.png)
+
+| Discovery role and horizon | Familiarity, points | Reset advantage, points | Both passed | Holm sign probabilities |
+|---|---|---|---|---|
+| Standalone 100 | +10.13 [3.85, 16.67] | +6.17 [2.64, 10.18] | Yes | .035, .016 |
+| Standalone 500 | +14.61 [4.31, 26.30] | +7.44 [.83, 14.97] | Yes | .027, .094 |
+| Module 100 | +.30 [−.78, 1.93] | +.76 [−.68, 2.54] | No | .828, .344 |
+| Module 500 | +13.14 [2.54, 26.22] | +10.68 [3.29, 18.40] | Yes | .063, .059 |
+
+Per the preassigned rule, both point estimates must exceed two points with both lower endpoints above zero. The eight two-sided 99.375% intervals use 50,000 shared resamples of ten complete discovery blocks and 256 whole triples. As a sensitivity test, exact flips of ten block signs under symmetry give Holm-adjusted probabilities. **Only the standalone 100 group also clears both sign checks at .05.** Common scheduling or model effects may further limit the independent replication unit. One of ten programs in this group had an adverse mean familiarity effect. None had an adverse mean reset advantage. Two of 256 triple averages had an adverse familiarity effect and 17 had an adverse reset advantage.
+
+### What survived the switch?
+
+For the standalone 100 group, carrying a familiar record lost 13.50 points on B compared with clearing. It gained just 1.15 points [−1.46, 3.61] on return relative to clearing. Return work was .378 with familiar history, .276 with the other history and .366 with no history. The large first comparison can arise when the competing history is actively harmful. Jobs with fewer than 20 rewarded actions accounted for 40.01% of the two-job workload with memory and 22.42% with reset.
+
+An unchanged fifth warm record accounted for 5.56 points of the 10.13-point familiarity effect and occurred on 22.27% of these trials. The remaining contribution came from trials with changed records. This partition is descriptive because the record change depends on the trajectory. Returning with the first warm record would have gained 6.29 points over the live return [3.62, 9.25]. Giving the evaluator the power to retrieve the fifth matching record without letting B alter it gained 7.64 points [4.90, 10.22] over return from reset. This last intervention requires knowledge of device identity.
+
+All four groups scored worse on return than with the first warm record. The module 100 group changed its record on every B job and carried almost no measured familiarity advantage. Its two-job work of .450 nevertheless beat the mean independent fixed feedback by 12.63 points [6.53, 19.06]. Those modules inherit an extra motor. The corresponding standalone 100 difference was −1.88 points [−8.08, 6.04]. Historical A4, its classical calibration and its informed correction reached .100, .248 and .343 over the two jobs. Secondary comparisons use pointwise 95% intervals.
+
+The new data support a distinction between influence of earlier history and useful handling of a change. A credible next question is whether the program can select the right saved record without being told which device has returned. In deployments where a switch is announced, should a reset or an externally addressed memory bank be the main baseline?
+
+[Primary family](../tables/x24_replica_tests.csv) · [Per-discovery comparisons](../tables/x24_replica_blocks.csv) · [Work and record components](../tables/x24_replica_components.csv) · [All programs](../tables/x24_replica_paths.csv) · [Additional controls](../tables/x24_replica_alternatives.csv) · [Resource accounting](../COSTS.md)

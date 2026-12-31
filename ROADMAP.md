@@ -205,6 +205,10 @@ Repeat the paired reading substitutions on 64 new pairs under the [fixed protoco
 
 Confirm heterogeneous actuator errors without changing any of the eight frozen discoveries. Separate the effects of record acquisition, record interpretation, calibration start and deployment start in the two interrupted Spin paths. Verify the fresh-device pulse and encoder intervention results before drawing any general conclusions from old records.
 
+### From information to useful work
+
+Test a fixed short probe against the value of a record collected during a previous episode on tongs. Compare ongoing learning against retrieval of the first record on recurrent Spin starts. Keep the cost of the intervening job in every assessment of a return.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
