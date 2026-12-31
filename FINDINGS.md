@@ -202,6 +202,8 @@ A saved record can insure against a startup loss but unrelated records are costl
 
 **Memory can be sensitive and dispensable at once.** Three of four hour-long groups lost over 75 points when receiving a peer record. None gained one point from retaining a correct record over starting fresh. The memory increment from the first to last minute changed by −.16 points in each tongs group. [Review and limitations](reports/scientific_review.md).
 
+**Faster control survived clearing memory.** The last half hour of standalone tongs search saved 36.43 actions per attempt with a record and 37.50 without it. At a shorter deadline most of the gains and reversals were attributable to individual searches. Avoid projecting the pooled speed advantage onto every controller.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

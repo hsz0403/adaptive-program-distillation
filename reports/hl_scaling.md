@@ -611,3 +611,42 @@ The same five development paths per role and 320 devices from the original hourl
 ## Halfway decision on independent resource offers
 
 Proceed conditionally with X106L **e9be50b3c538becc**, three balanced rounds with nine development blocks per task. Compare 300 versus 900 seconds and two independent command limits per task. All 72 assignments get fresh standalone contexts. The independent variable is the offered resource, including the deadline announcement. Actual command counts and model reasoning are distinct. Earlier design and inference rules remain unchanged. No block may be dropped after inspection. We will defer the entire study if the full design and verification cannot fit before the stop or first activation would be at or after 21:40 UTC. Analyze shared timing rounds in addition to the nine blocks. All comparisons stay masked until the final receipts pass. The two roles in the preceding recurring-start study that can use memory are separate assignments from this time comparison.
+
+## When late discovery buys speed
+
+![Cumulative tongs completions at each earlier deadline](../figures/x24_service_deadlines.png)
+
+**Does the second half hour matter at a shorter deadline?** The original terminal comparison suggested substantial changes in timing. This exploratory analysis uses all five one-hour tongs searches per role at 15, 30 and 60 minutes, with the original 320 devices, two new starts per device and every memory control. We compared each algorithm with its own earlier versions. The evaluator charges elapsed commands through the first qualifying completion or 1,000 on a timeout. An independent event reconstruction matched 11,520 readouts and all 18,000 aggregate deadline counts. We checked paired gains and reversals separately for all 12,000 potential comparisons. The displayed extrema were chosen retrospectively and have no confirmatory significance.
+
+| Change from 30 to 60 minutes | Standalone | Module |
+|---|---:|---:|
+| Successes with retained state at 1,000 | 638 to 638 | 638 to 639 |
+| Faster / slower, counting failures last | 352 / 81 | 251 / 188 |
+| Commands saved per attempt | 36.43 [0.05, 82.57] | 0.33 [−0.82, 1.69] |
+| Saved with the record reset | 37.50 [1.18, 84.72] | −0.87 [−7.99, 5.27] |
+| Per-search range, retained | −0.09 to 115.39 | −1.54 to 2.74 |
+
+**A shorter deadline can reverse the ranking.** In the pooled standalone cohort every deadline favored the later file or tied. Only two individual searches showed that pattern. By action 276 there were 135 gains and one loss. One search supplied 128 of these gains. Modules gained 80 and lost 13 at command 229. By command 255 they gained two and lost 96. All 96 losses came from the same search. Across those delayed jobs the interval from first to third pinch expanded by 832 commands in total, accounting for most of the net 1,000-command delay. The final 1,000-action criterion hides this reversal.
+
+**What shortened execution?** The standalone programs saved 28.16 actions before the first pinch, 3.01 from first to third, 5.27 from third to first attainment of both the pinch and height milestones and zero in the remaining phase. These phase differences are means including failed jobs. Of 36.43 actions saved, 35.90 came from the 636 jobs in which both versions succeeded, measured against the full 640 denominator. For modules, the later version was slightly slower on the 638 joint successes. The two jobs involving a failure account for the apparent mean saving. The last phase includes any interruption before the mandatory hold completes. The timing pattern cannot identify which program edit produced the effect.
+
+**Uncertainty and next test.** Pointwise 95% intervals enumerate all 3,125 resamples of the five complete paths. Removing any one standalone search leaves a pooled saving of 16.70 to 45.57 actions. Two paths account for almost all of it. A fresh study could compare a predefined deadline and mean cost with memory cleared. Does the application need fast completion, or only reliable completion by a long deadline? The answer changes the value of the search. [Cost analysis](economic_analysis.md). Analysis and checks took 7.9 CPU seconds and 20 allocated core seconds, with no further simulator calls, GPU time or paid services.
+
+[Timing](../tables/x24_service_comparisons.csv) · [All deadlines](../tables/x24_service_curves.csv) · [Gains and losses](../tables/x24_service_switches.csv) · [Search paths](../tables/x24_service_paths.csv) · [Dominance](../tables/x24_service_directions.csv) · [Milestones](../tables/x24_phase_absolute.csv) · [Paired phases](../tables/x24_phase_deltas.csv) · [Extreme deadlines](../tables/x24_phase_switches.csv)
+
+## A validation reserve helped one modular path most
+
+We tested all ten Spin paths with a common block of 128 new devices. The numerical search starts at the agent's first minute. One alternative sets aside commands to independently score earlier files on development settings and keeps the chosen incumbent. A second simply uses the last available file. Neither sees these new starts. The audit covered 50 assignments including 14 exact repeat copies and 280 paired estimates. All comparisons remain descriptive.
+
+| Post-support Spin work | Minute 1 | Last numerical | Last available | Validation | Hour agent |
+|---|---:|---:|---:|---:|---:|
+| Standalone | .1113 | .1726 | .1726 | .1713 | .9800 |
+| Module | .9277 | .5495 | .7349 | .9301 | .9725 |
+
+The standalone validation result differed from the last available file by −.0013 [−.0295, .0283]. Three of five searches became worse. The module difference was +.1951 [.0032, .5623]. One search supplied .9263 of the summed .9756 gain across five paths. Omitting it reduces the mean difference to .0123. Validation restored the performance of a competent starting motor after an extreme regression. Its improvement over that original motor was only .0023 [.0000, .0078].
+
+All five hour-agent files in each role beat validation. Their advantages were .8087 [.7523, .8787] standalone and .0424 [.0342, .0510] modular. The validated standalone versions had the same mean performance with matched and peer records, while validated modules fell from .9301 to .1025 on exchange. The differences in offline motor quality should be separated from the benefit of storing information.
+
+Intervals use 50,000 paired resamples of discovery indices and device pairs, preserving starts. This was an independent panel for a follow-up prompted by a previous failure. Selection cannot add a motor strategy absent from the candidate pool. It also changes who receives simulation time. Evaluation and verification used 1,171.0 CPU seconds and 1,480 allocated core seconds. No new discovery agent, GPU or paid service. The matched tongs assessment is underway. How much of the advantage over local tuning comes from avoiding a regression rather than finding a new motor?
+
+[Every file](../tables/x24_validation_a_outcomes.csv) · [Contrasts and harm](../tables/x24_validation_a_effects.csv) · [Whole groups](../tables/x24_validation_a_groups.csv)

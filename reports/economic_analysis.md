@@ -382,3 +382,20 @@ Measuring tongs checkpoints and auditing all interventions used 130,003.1 CPU se
 **Measured use through 16:54:04 UTC.** The scheduler had closed 604 allocations, with 566 completed, 25 failed and 13 cancelled. They used 737,090.2 CPU seconds (204.75 hours) and reserved 1,003,031 core seconds (278.62 hours) with zero GPU seconds. Active allocations were excluded. Failures include checks, infrastructure and replaced measurement attempts. These are scheduler states, not a count of failed robot discoveries.
 
 The current [discovery ledger](../tables/x24_discovery.csv) covers 139 concluded sessions. They were offered 32.25 agent hours in parallel and used 31.34 hours between activation and closure, including experiment time. They issued 5,645 requests with 52 failures. Sum each session only once for 487,068,113 recorded commands. Counts include realized requests. The previously corrected budget overrun remains in the [audit](hl_scaling.md). Receipt before activation, aggregate supervisor work and the service's own scheduling are outside each search clock. Token attribution, model cost by discovery, hardware depreciation and institutional prices are unavailable. No new paid service was used.
+
+## What would repay an extra half hour of tongs discovery?
+
+Use a stable device, independent fresh starts and a fixed record from one measurement. Require terminal success of at least 95% on each side. At 50 commands per simulated second, the expected charged seconds per success equal the sum of mean capped duration, reset overhead and expected failure penalty in commands divided by 50 times success probability. In this scenario a serialized second of discovery costs the same as a simulated second of operation. For incremental setup time F and a saving s per expected success, the strict crossover is the first integer greater than F/s when s is positive. A 350-command calibration costs seven seconds before any overhead. In the search comparison this initial cost is common. Price, energy, idle capacity, physical wear and actual inference bills remain unknown.
+
+| Change | Seconds saved per success [95%] | Extra seconds | Successful jobs to repay |
+|---|---:|---:|---:|
+| Standalone 30 to 60 min, retained | .731 [.001, 1.642] | 1,800 | 2,463 |
+| Standalone 30 to 60 min, reset | .761 [.032, 1.702] | 1,800 | 2,366 |
+| Module 30 to 60 min, retained | .014 [.002, .035] | 1,800 | 128,438 |
+| Module 30 to 60 min, reset | −.018 [−.186, .127] | 1,800 | None |
+| Standalone at 60 min, keep versus reset | −.029 [−.093, .001] | 7 | None |
+| Module at 60 min, keep versus reset | .064 [.001, .190] | 7 | 110 |
+
+Baseline here means no extra charge per reset or failure. The [completion study](hl_scaling.md) uses five discovery paths per role. Columns summarize ratios of expectations in that mixture. They do not predict the experience of a particular robot. Of 3,125 whole-path resamples, only 31 repaid the standalone extension with retained state by 1,000 successful jobs, versus 2,882 by 10,000. For module calibration, 821 crossed by 100 and 2,101 by 1,000. Resampling frequencies describe sensitivity to this limited roster. With 500 reset and 1,000 failure commands added, the module calibration point estimate moved to 108 completions. Standalone calibration had no crossover in any of the six point scenarios. Offline delay could be amortized across a fleet. Calibration may recur separately per device. When devices change, obsolete records can sharply raise failure cost and invalidate these projections.
+
+[All 36 scenarios](../tables/x24_service_value.csv) · [Uncertainty and volume sensitivity](../tables/x24_service_sensitivity.csv) · [Search costs](../tables/x24_discovery.csv)

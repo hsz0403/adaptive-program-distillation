@@ -216,6 +216,8 @@ Tongs discovery evaluation and checks consumed 130,003.1 CPU seconds, 135,349 re
 
 The current [discovery ledger](tables/x24_discovery.csv) covers 139 concluded sessions. They were offered 32.25 agent hours in parallel and used 31.34 hours between activation and closure, including experiment time. They issued 5,645 requests with 52 failures. Sum each session only once for 487,068,113 recorded commands. Counts include realized requests. The previously corrected budget overrun remains in the [audit](reports/hl_scaling.md). Receipt before activation, aggregate supervisor work and the service's own scheduling are outside each search clock. Token attribution, model cost by discovery, hardware depreciation and institutional prices are unavailable. No new paid service was used.
 
+**Discovery time and service time.** The [tongs time calculation](reports/economic_analysis.md) compares 36 deployment scenarios using actual completions, including failures. An extension from 30 to 60 minutes would recover its delay at 2,463 successful jobs for the pooled standalone group if discovery delay and simulated operational time were equally costly and reset were instantaneous. Clearing the record gave a similar 2,366. These are conditional projections. The time analysis used 7.9 CPU seconds. The separate Spin validation panel used 1,171.0 CPU seconds. Together they reserved 1,500 core seconds and used no GPU or paid API. Inference cost remains unknown.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

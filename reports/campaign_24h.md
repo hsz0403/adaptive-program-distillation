@@ -1,5 +1,11 @@
 # Can a frozen robot program keep learning?
 
+**More discovery time saved actions on tongs, even after clearing memory.** The last half hour saved 36.43 actions per attempt with the correct record and 37.50 with no record. Most of the gain preceded the first pinch. Two searches drove almost all of the change. The short-deadline result for modules depended sharply on the deadline. [Timing and reversals](hl_scaling.md) · [Figure](../figures/x24_service_deadlines.png) · [Cost sensitivity](economic_analysis.md)
+
+**Validation protected a strong starting motor.** On 128 new Spin devices, numerical search with a validation reserve reached .930 in modules and .171 standalone. Hour-long searches reached .972 and .980. One avoided collapse explained almost the entire modular improvement over simply using the last available file. [Paired comparisons](../tables/x24_validation_a_groups.csv)
+
+**Current work.** The final two hour-long searches have closed. The 15-program startup replication will draw new devices after public verification. Fresh five-minute searches are testing whether developing for shorter deadlines changes the later value of memory. Independent tongs checks continue.
+
 ## Twelve-hour review · 16:58:20 UTC on December 31
 
 The campaign started at 04:58:18 UTC. We will use the remaining time through January 1 at 04:58:18 UTC to test learning on recurring starts and separate the value of discovery time from the simulator allowance. The first 139 closed sessions include 24 hour-long searches. Two more are in progress. Feedback can substitute for saved calibration on both tasks. A new target campaign has lower priority because the required source and sensitivity tests have not passed together. [Scientific review](scientific_review.md) · [Allocation](../ROADMAP.md) · [Discovery record](../tables/x24_discovery.csv)

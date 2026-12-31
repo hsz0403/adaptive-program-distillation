@@ -10,7 +10,11 @@ An hour of search produced competent standalone controllers on both tasks. Corre
 
 The startup effect replicated on new devices. Short jobs under changing dynamics also showed gains over freezing after one and over reset. The remaining questions are whether agents discover useful learning across repeated starts, and whether the expected adaptive program justifies its cost against a strong fixed alternative.
 
-**Current work.** The last pair of long startup searches and independent tests of outage protection and numerical validation are underway. Thirty fresh short searches are next. The review authorized a recurring-start study and a separate randomized comparison of discovery budgets, subject to capacity.
+**More discovery time saved actions on tongs, even after clearing memory.** The last half hour saved 36.43 actions per attempt with the correct record and 37.50 with no record. Most of the gain preceded the first pinch. Two searches drove almost all of the change. The short-deadline result for modules depended sharply on the deadline. [Timing and reversals](reports/hl_scaling.md) · [Figure](figures/x24_service_deadlines.png) · [Cost sensitivity](reports/economic_analysis.md)
+
+**Validation protected a strong starting motor.** On 128 new Spin devices, numerical search with a validation reserve reached .930 in modules and .171 standalone. Hour-long searches reached .972 and .980. One avoided collapse explained almost the entire modular improvement over simply using the last available file. [Paired comparisons](tables/x24_validation_a_groups.csv)
+
+**Current work.** The final two hour-long searches have closed. The 15-program startup replication will draw new devices after public verification. Fresh five-minute searches are testing whether developing for shorter deadlines changes the later value of memory. Independent tongs checks continue.
 
 **For advisor review.** Should evidence for learning require an advantage over the first encounter with *each* distinct start? Should we assess a typical search or the outcome of a development tournament? Our proposed tests separate these objectives.
 

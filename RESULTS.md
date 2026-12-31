@@ -1,6 +1,12 @@
 # Results
 
-## Twelve-hour evidence summary
+## Current findings
+
+**More discovery time saved actions on tongs, even after clearing memory.** The last half hour saved 36.43 actions per attempt with the correct record and 37.50 with no record. Most of the gain preceded the first pinch. Two searches drove almost all of the change. The short-deadline result for modules depended sharply on the deadline. [Timing and reversals](reports/hl_scaling.md) · [Figure](figures/x24_service_deadlines.png) · [Cost sensitivity](reports/economic_analysis.md)
+
+**Validation protected a strong starting motor.** On 128 new Spin devices, numerical search with a validation reserve reached .930 in modules and .171 standalone. Hour-long searches reached .972 and .980. One avoided collapse explained almost the entire modular improvement over simply using the last available file. [Paired comparisons](tables/x24_validation_a_groups.csv)
+
+### Twelve-hour evidence summary
 
 [The twelve-hour review](reports/scientific_review.md) separates initial competence, reusable calibration and the value of continuing to update. The programs run without model calls. Under a stationary device, replacing a correct record can be disastrous even when clearing it is harmless.
 
