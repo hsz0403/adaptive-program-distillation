@@ -427,3 +427,9 @@ A complete failure of numerical search on tongs concealed partial closure in 71 
 ### A failure can occur after the grasp
 
 Of 29 failures in a prespecified 112-trial subset, 15 nevertheless met a sustained two-digit grasp proxy. No failure reached three closures. All 83 successes involved sustained multi-digit contact and elevation, but the maximum measured contact overlap in successful trials exceeded 8 mm. The [physical check](modular_adaptation.md) supports a manipulation interpretation within simulation and motivates checking sensitivity to compliant contact. No claim about real hands follows from official completion.
+
+## Sensitivity to the control horizon and the physics model
+
+On the new Spin development panel the 100-action assignment improves short-job means, but the standalone advantage reversed in the second batch. Altering the assignment also more than doubled the number of development resets across equal-budget groups. We can identify the effect of the whole discovery contract. Attributing it to reasoning about urgency alone would require controlling exposure to starts.
+
+The tongs physical audit shows that overlap can fall considerably while every observed job still succeeds. A changed collision response affects several contacts at once. Program-level failures under a slower response justify reporting physical interventions separately from clean nominal performance. The larger panel will condition on the original eight discoveries, with D4 as a separate reference. An important reviewer question is which physical calibration evidence would be necessary before extrapolating to a real hand.

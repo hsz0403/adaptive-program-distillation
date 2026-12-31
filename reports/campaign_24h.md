@@ -1,5 +1,13 @@
 # Can a frozen robot program keep learning?
 
+## December 31, 18:24 UTC
+
+The deadline study has moved from discovery to evaluation. All sixty eligible versions were assessed on separate development devices. Shorter assignments improved short-job means in every role, with substantial uncertainty. On long jobs, fixed feedback and standalone controls developed for shorter jobs lost over 17 points each. [Ranking, uncertainty and commitments](hl_scaling.md)
+
+In a separate physical audit, full control traces and sampled contact depth reproduced on 288 tongs jobs. Substep replay resolved two timing discrepancies. The custom contact variant with moderately reduced overlap preserved all 64 successes among eight one-hour discoveries. Another variant exposed a concentrated failure. [Physical audit and independent test](modular_adaptation.md) · [Model assumptions](literature_review.md)
+
+The public commitments precede all new independent draws in these panels and the separate guarded numerical study. The current adaptive investigation and the queued state-based benchmark keep distinct goals, observation sets and study clocks.
+
 ### December 31, 18:10 UTC
 
 After a 448-job pilot we verified 34 paired contrasts and replayed all 112 archived examples through the official environment. Switching the device that supplied a finger measurement changed outcomes. A packet from another start on the same device was identical to the local one in all 32 comparisons. The next 64-pair study holds all interventions fixed. The planned stage audit will also examine negative contact distances on successfully completed jobs. The prior deadline qualification and the next campaign's queue remain unchanged.

@@ -240,6 +240,12 @@ The [cumulative ledger](tables/x24_discovery.csv) now covers 171 concluded searc
 
 The 448 assigned readouts, 16 supports and independent raw replay cost 1,297.17 CPU seconds including two failed arithmetic guards. Official replay of all 112 stored examples added 321.57 seconds. Total reservation was 1,952 core seconds. Main, verification and native audit respectively executed 215,793, 175,130 and 47,687 simulator commands. No new coding-agent search, paid API or GPU. Historical one-hour discovery and motor acquisition are additional costs. [Pilot](reports/modular_adaptation.md)
 
+### Ranking, interrupted searches and contact audit
+
+The sixty-file development comparison and its references required 959,424 logical jobs and readouts. Reusing 151,029 identical branches left 808,395 simulations with 243,501,900 commands. An uncached replay of 119,928 jobs added 35,978,400 commands. Ranking, verification and physics together cost 11,364.38 CPU seconds and 12,136 reserved core seconds. The sampling rule used 12,123 reserved core seconds before the selection and rank check. With the 1.4 allowance it projects 135,778 core seconds for 128 devices.
+
+The three resumed numerical searches added 26,405,131 commands in 9,626 trials. Preparation, continuations and checks together consumed 9,616.78 CPU seconds and 9,764 reserved core seconds. The contact screen took 81,230 commands, with a full second pass at integration resolution and 9,671 additional commands for a separate compiled-model check. The entire screen used 606.15 CPU seconds and 820 reserved core seconds including one failed check. One dependent cancellation used no cores. No additional API payments or GPU allocations. Agent inference price remains unknown.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

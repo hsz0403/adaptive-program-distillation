@@ -689,3 +689,40 @@ All rates count five searches per role, 32 device pairs and two retained starts 
 [Failure categories by search](../tables/x24_stage_numeric_files.csv) · [Totals](../tables/x24_stage_numeric_group.csv) · [Paired changes](../tables/x24_stage_numeric_effects.csv)
 
 **Review question.** Should a future development objective credit partial closure when no complete success occurs? Counting lift by itself could instead reward accidental movement. A fair test needs a fresh development choice and fresh devices.
+
+## Does a short discovery objective buy useful work?
+
+We closed all sixty five-minute Spin searches. Each of ten development banks supplied six separate sessions, crossing a 100- or 500-action objective with standalone learning, an inherited motor plus memory, or fixed feedback. Each had two cores and a ceiling of two million commands. The inherited motor has additional historical cost. Changing job length can change the number of starts seen during search.
+
+Sixteen separate development devices yielded these rankings. Entries are percentages of all available actions earning reward across 50 consecutive jobs per law. A short assignment raised average work on short jobs in each role. On longer jobs the two groups without an inherited motor lost work. The standalone short-job change was +18.27 points in the first five blocks and −3.57 in the last five, a warning against drawing conclusions from the first batch.
+
+| Family | Job length | Assigned 100 | Assigned 500 | Difference in points, exploratory 95% CI | Blocks worse |
+|---|---|---|---|---|---|
+| Standalone | 100 | 41.87 | 34.52 | +7.35 [−4.57, 19.27] | 4/10 |
+| Standalone | 500 | 59.23 | 76.49 | −17.26 [−29.73, −4.79] | 8/10 |
+| Module | 100 | 49.04 | 41.48 | +7.57 [−0.67, 15.80] | 3/10 |
+| Module | 500 | 84.57 | 84.72 | −0.15 [−2.90, 2.60] | 5/10 |
+| Fixed | 100 | 33.19 | 31.63 | +1.55 [−7.91, 11.01] | 4/10 |
+| Fixed | 500 | 55.09 | 77.36 | −22.27 [−39.16, −5.38] | 8/10 |
+
+Pointwise paired t intervals use ten complete discovery blocks and condition on the development devices. These raw work comparisons mix motor ability and memory. The fresh deployment comparison isolates retention within each program. Inspect the [development rankings](../tables/x24_horizon_rank.csv) for both batches and pooled choices. Every search supplied an eligible final version. We selected by mean work, then fewer jobs below 20% reward, smaller complete executable, and earlier block. Each assignment and job length has its own choice. All-attempt estimates remain primary.
+
+The independent reconstruction agreed on all ranks and the maximum pair standard deviation of 0.03203 over the twelve planned contrasts. The projected physical-only half-width at 64 pairs is 0.01147, below 0.02. That fixes **128 new devices**. More devices cannot replace additional independent searches. The frozen decision has digest **d1cd4116f8faa806**, the rankings **aebef961861efd6f**, and the separate return study **9e7bdf8c77a1e4d0**. No hidden outcomes entered these choices.
+
+### Paired deployment and pulse tests
+
+The full roster compares standalone adaptation, adding memory to a frozen historical motor, and robust fixed control. Ten independent development banks supplied all six combinations of these roles with 100- or 500-action discovery objectives. The test uses separate devices, pairing all arms, starts and noise. Every controller is scored at both lengths over 50 consecutive jobs and on fresh non-updating starts after 0, 1, 2, 5, 10, 20 and 50 jobs. The two equally weighted laws include drift and combined changes. All work spent measuring or exploring counts. Every attempt stays in the assigned denominator.
+
+At 100 actions per job compare both short-trained adaptive roles with reset, frozen after the first job, same-time peer, matched robust fixed and erasure before every fifth job. Also compare the retention advantage over reset between the two discovery objectives. These twelve primary comparisons use crossed 50,000-draw intervals at 99.5833% apiece over whole search blocks and complete physical pairs. Require more than one point in the estimate and a positive adjusted lower bound. Report exact whole-block signs with Holm adjustment under symmetry, batch stability, conditional bounds, misses, downsides and timing. A coherent advantage over the first four baselines is required for a deployment claim. Clearing less often than five jobs must also help before claiming longer history is valuable.
+
+A separate test puts one intervening 100-action job on another device between warm use and return. Across 256 independent physical triples and all sixty programs, pair the benefit of a familiar earlier history on return with the advantage of resetting on both short jobs versus carrying the matched record. Test the joint pattern in each of two adaptive roles and two discovery contracts. Require both gains above two points with positive 99.375% lower limits, using 50,000 whole-block and triple draws for eight comparisons. This is a stress scenario. A gain on return can coexist with a net loss over the whole switch. Neither study can authorize transfer.
+
+### What can a public action safeguard rescue?
+
+All three interrupted numerical paths have now used the feasible remainder of their original allowances under a researcher-supplied action safeguard. They consumed 1,737,000, 23,923,500 and 1,192,433 commands in total, including the original attempts. Resuming added 469, 7,951 and 1,206 trial evaluations. The guard intervened on 336, 6,983 and 373 of those trials respectively. Conversion into valid commands alone is insufficient evidence of control competence.
+
+Commitment **80aa57eb0436b386** fixes the test on 128 fresh Spin devices and 64 for tongs. Compare each stopped file with a guard, its continued guarded variant, the one-minute version, the last available fallback and the final agent submission. Include two nominal starts and two shifted starts with one paid support, reset, matched and exchanged records. Report retained work after continued search minus the one-minute score, with pointwise 95% intervals over 50,000 resamples of whole exchange pairs. Repeated files retain their slots. Every comparison conditions on the interrupted path. Inspect the stopped guarded alternative before crediting further search. No original score changes.
+
+[Cost and failure accounting](../COSTS.md)
+
+**For review.** Does a controller that has to be corrected on most development trials belong in a separate deployment category? How should results at the intended horizon and at the other horizon be weighted for an operator facing a mixture of job lengths?

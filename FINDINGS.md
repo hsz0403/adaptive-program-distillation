@@ -218,6 +218,12 @@ A sensor held just one extra command reversed every paired outcome of the select
 
 **What does one measurement carry?** In a four-pair tongs pilot, two interrupted motors completed 2/16 and 6/16 jobs. Providing a reading from earlier in the same trajectory at the decision time restored 16/16 each. Measurements from another device gave 0/16 and 4/16. Conservative bounds still include zero. [Interventions and physical audit](reports/modular_adaptation.md) · [Paired uncertainty](tables/x24_reading_pilot_effects.csv)
 
+### Development evidence on deadlines and contact
+
+In both five-block batches, assigning the shorter objective reduced long-job work in fixed and standalone Spin. On short jobs the standalone change reversed sign across batches. [Development comparisons](reports/hl_scaling.md)
+
+All eight one-hour tongs discoveries finished on all eight native development starts without stored support. A custom change to finger contact response reduced peak overlap by 2.91 mm [2.52, 3.24] without observed loss. Making the response slower exposed failure in two programs. Success after the change cannot establish equivalence or physical validity on a real hand. [Diagnostic results](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -24,7 +24,9 @@ The startup effect replicated on new devices. Short jobs under changing dynamics
 
 **What does one measurement carry?** In a four-pair tongs pilot, two interrupted motors completed 2/16 and 6/16 jobs. Providing a reading from earlier in the same trajectory at the decision time restored 16/16 each. Measurements from another device gave 0/16 and 4/16. Conservative bounds still include zero. [Interventions and physical audit](reports/modular_adaptation.md) · [Paired uncertainty](tables/x24_reading_pilot_effects.csv)
 
-**Current work.** The 64-pair confirmation of measurement origin is locked and awaits its public release. The separate interruption-duration test, deadline ranking and independent searches on recurring starts are underway. No deadline test sample has been drawn.
+**Tongs often completed with less overlap.** On eight paired development starts, eight cold programs completed 64/64 jobs at native settings and 64/64 with a faster contact response. Mean peak collision overlap fell from 7.56 to 4.65 mm. A slower response gave 56/64. Two programs accounted for all eight losses. [Physical checks and new test](reports/modular_adaptation.md) · [Pilot estimates](tables/x24_compliance_pilot_effects.csv)
+
+**Current work.** Sixty Spin discoveries have fixed their [development choices](reports/hl_scaling.md). The short-assignment gain on short jobs reversed between batches for standalone programs. We have locked the independent 128-device test, a separate 256-triple switch study, the action safeguard comparisons and the 128-start tongs contact panel. Tongs interruption tests and recurring-start discovery continue.
 
 **For advisor review.** Should evidence for learning require an advantage over the first encounter with *each* distinct start? Should we assess a typical search or the outcome of a development tournament? Our proposed tests separate these objectives.
 

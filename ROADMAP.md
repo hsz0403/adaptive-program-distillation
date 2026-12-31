@@ -2,9 +2,9 @@
 
 ## Current priorities for January 8
 
-The tongs interruption study uses the original development choice and longer faults. It tests whether restoring one reading changes the outcome. Independent recurring-start and resource studies follow.
+Test measurement origin and interruption length on tongs. Separately check contact response across 128 fresh starts. Keep the latter custom simulations separate from native scores.
 
-1. The startup replication has closed. Finish the second wave of short discovery attempts. After the resource studies, run the [deadline specialization challenge](reports/startup_memory.md) only if all 48 assignments plus verification fit.
+1. The startup replication has closed. All sixty deadline discovery attempts are frozen. Evaluate work on 128 new devices and return after a switch on 256 fresh physical triples. After the resource studies, run the [deadline specialization challenge](reports/startup_memory.md) only if all 48 assignments plus verification fit.
 2. Run ten independent blocks of recurring Spin discovery. Use standalone, modular and robust roles with 15 minutes per search. Compare to the first record held fixed, resetting, distinct donors and the separately acquired fixed program.
 3. Retain the complete nine-block resource comparison for each task only if all 72 sessions, checks and reporting can finish by the deadline. Begin by 21:40 UTC or defer. Distinguish the effect of offering more time from the effect of permitting more simulated actions.
 4. Validation reserve tests have closed on both tasks. Finish the guarded numerical comparisons on fresh devices. Measure the value of time saved when task completion saturates. Keep original tests closed. Trigger the additional first-visit comparison only on the full preregistered criteria.

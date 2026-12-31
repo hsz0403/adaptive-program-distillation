@@ -905,3 +905,26 @@ Commitment **4c0c8f2c817f5afe** keeps both motors, every intervention and the sa
 Require a five-point improvement and a positive simultaneous lower endpoint by the preassigned whole-pair bootstrap (50,000 common replicates at 99.1667% per comparison). Display bounded sensitivity by inverting n KL on the rescaled paired difference at log(240). Application to six two-sided comparisons gives at least 95% simultaneous coverage under independent pairs. Treat any disagreement as evidence of uncertainty. A pair-level standard deviation of .25 gives a planning half-width near .082. No increase after observing results and no claim of equivalence. Each motor was selected for its sensitivity to a specific interruption. These two do not establish a discovery rate.
 
 **Review question.** Does a helpful earlier measurement suggest a cheaper observation-only calibration method? Establishing that would require testing the cost of acquiring it. Injecting an otherwise unavailable packet at the right time is a mechanism test.
+
+## Can tongs succeed with less contact overlap?
+
+The preliminary replay audit raised a physical validity question. Some successful grasps showed over 8 mm of finger and tool collision overlap. If that overlap were essential, reducing it should make even healthy cold starts fail. We tested all eight one-hour adaptive discoveries from reset and the historical D4, with healthy sensing, no support and no additional tuning. Each saw the same eight new development starts. Only the 20 ms row uses the native model. Custom rows change the positive contact reference time of the 20 colliding finger links. The [solver convention](literature_review.md) and measured contacts give the mixed response times below. All other task rules stay fixed.
+
+| Finger setting | Mixed response | Complete jobs, eight discoveries | Mean peak overlap | Native minus modified success, points | Native minus modified peak, mm |
+|---|---|---|---|---|---|
+| 20 ms | 10.5 ms | 64/64 | 7.56 mm | reference | reference |
+| 12 ms | 6.5 ms | 64/64 | 4.65 mm | 0 [0, 0] | +2.91 [2.52, 3.24] |
+| 8 ms | 4.5 ms | 62/64 | 2.84 mm | +3.13 [0, 7.81] | +4.71 [4.41, 4.92] |
+| 30 ms | 15.5 ms | 56/64 | 11.65 mm | +12.50 [4.69, 20.31] | −4.10 [−4.74, −3.29] |
+
+These exploratory intervals use 50,000 matched resamples of eight starts with all programs linked and 99.1667% coverage per contrast. They cannot establish equivalence, particularly at a ceiling. Historical D4 achieved 8/8 on native starts and 7/8 at each custom setting. All eight losses at 30 ms came from two standalone discoveries. One of those succeeded twice and averaged an uninterrupted 270 actions above 5 mm overlap on its longest such run. At 8 ms only one module lost successes. Every job at 12 ms still completed in the eight-discovery group even with markedly less overlap. Other finger contacts change too, so the effect of overlap in isolation remains unknown.
+
+### Timing check and independent confirmation
+
+We initially assumed that the first contact visible at a 20 ms boundary preceded any divergence. The analysis stopped when this check failed. Replaying all 288 jobs at 2 ms resolution located a constraint at integration step 605 in the affected case, before differing commands after 61 steps. The next visible boundary contacts came later. All recorded control samples and commands reproduced. An independent compiled-model replay also matched 36/36 jobs. We kept the failed check and its dependent cancellation. We still define the primary peak by the maximum sampled negative contact distance at control boundaries. That peak can underestimate the integration-step maximum.
+
+The five-point success or one-millimetre overlap screen passed. Commitment **9080d9b27d40f6ca** fixes all nine programs and 128 fresh matched starts before sampling, 4,608 jobs. Repeat the six comparisons above, each over whole starts and the same eight files. Require a sign-consistent adjusted interval and an absolute change of five points or one millimetre respectively for practical importance. Check every trajectory against the physical sequence, independently rerun three fixed starts for each version and setting, and inspect integration steps on those starts and every apparent timing discrepancy. No interim selection. The study tests sensitivity within a simulator. It cannot demonstrate real grasp safety or continued learning.
+
+[All 48 cells](../tables/x24_compliance_pilot_cells.csv) · [All 72 contrasts](../tables/x24_compliance_pilot_effects.csv) · [Measured costs](../COSTS.md)
+
+**For review.** Would a real-world interpretation require calibrated contact materials or force measurements even if official success survives lower overlap?
