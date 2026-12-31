@@ -156,6 +156,10 @@ In a developmental comparison of identical visit histories with and without a te
 
 The robot that resumed from its original saved record had also missed the chance to practice at the original strength. Its return work was close to the robot that had continued to learn elsewhere. The larger difference was against a robot that had practiced at the original strength throughout. [Explanation and sensitivity checks](reports/continual_adaptation.md)
 
+### Search opportunities can depend on early success
+
+Nearly equal tongs command ceilings funded 708 versus 1,170 new numerical attempts in a development audit. The second branch saved 781,649 commands through early success. Yet 58.8% of scored new proposals there tied the incumbent. This is a four-path accounting pilot. Performance is still masked. [Evidence](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

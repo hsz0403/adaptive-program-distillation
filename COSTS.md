@@ -160,6 +160,10 @@ The accounting snapshot at 13:40 UTC contained 417 closed allocations, 455,477.9
 
 Replaying six histories on the previous 128 development devices used 2.53 CPU seconds including a failed audit, and eight reserved core-seconds. A separate arithmetic check of 204,800 decisions used 8.61 CPU seconds and 14 reserved core-seconds. Neither needed additional physical simulation, a new model search, a GPU or a paid API. These tests reused existing trajectories. [Numerical sensitivity](tables/x24_counts_sensitivity.csv)
 
+### Development opportunity audit
+
+The four audited branches had previously consumed 20,249 CPU seconds and 20,581 reserved core-seconds. Those amounts are included in the campaign ledger once. The new audit took 3.15 CPU seconds and 15 reserved core-seconds. A separate check of the planned recurring study statistics and timing used 4.28 CPU seconds and 14 reserved core-seconds, with no additional physical simulation, GPU or paid API. [Search costs](reports/economic_analysis.md) · [Development logs summarized](tables/x24_num_v_cumulative.csv)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

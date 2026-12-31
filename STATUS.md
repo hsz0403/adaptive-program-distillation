@@ -2,11 +2,13 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
-**New evidence at 13:50 UTC.** Missing practice on the original actuator explains much of the apparent return loss. In a replay of 128 development histories, keeping intervening experience versus resuming the earlier record changed work by −0.09 points [−0.51, +0.33]. Missing practice at the original setting cost 0.61 points [0.22, 1.02]. [Decomposition and numerical audit](reports/continual_adaptation.md) · [Figure](figures/x24_rewind.png)
+**Return analysis at 13:50 UTC.** Missing practice on the original actuator explains much of the apparent return loss. In a replay of 128 development histories, keeping intervening experience versus resuming the earlier record changed work by −0.09 points [−0.51, +0.33]. Missing practice at the original setting cost 0.61 points [0.22, 1.02]. [Decomposition and numerical audit](reports/continual_adaptation.md) · [Figure](figures/x24_rewind.png)
 
 **Scope of the result.** Researchers added this learning rule to one independently discovered feedback motor. The robot could measure the objective from its velocity sensor. Earlier [source attribution](figures/x24_property.png) fell below the [Turn threshold](reports/transfer_followup.md). [Choice of motor](reports/economic_analysis.md) · [Role of offline information](figures/x24_offline.png)
 
-**Active at 13:50 UTC.** A separate execution test for recurring jobs reproduced all 42,688 paired evaluations. Three extended discovery sessions are running. Four Spin and two tongs panels have completed under mask. The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC on December 31. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Unresolved questions](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**New at 13:58 UTC.** A [numerical search audit](reports/hl_scaling.md) found nearly equal simulator budgets supported 708 and 1,170 tongs proposals. Early completion and invalid actions affect the opportunities to improve. [Figure](figures/x24_search_use.png)
+
+**Active at 13:58 UTC.** A separate execution test for recurring jobs reproduced all 42,688 paired evaluations. Three extended discovery sessions are running. Four Spin and two tongs panels have completed under mask. The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC on December 31. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Unresolved questions](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
 ### Evidence by research question
 

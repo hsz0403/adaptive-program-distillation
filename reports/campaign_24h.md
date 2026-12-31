@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 13:58 UTC.** A check of 18,263 archived numerical evaluations revealed a success-dependent cost of trying new programs. The recurrence study passed independent software tests on both planned sample sizes. [Accounting](hl_scaling.md) · [Figure](../figures/x24_search_use.png) · [Methodological review](scientific_review.md)
+
 **December 31, 13:50 UTC.** Restoring the earlier record separated missed practice from a potential adverse effect of new experience. [Result](continual_adaptation.md) · [Figure](../figures/x24_rewind.png) · [Scaling progress](hl_scaling.md)
 
 **December 31, 13:42 UTC.** On 128 devices we compared the live robot with its own continuously updated history from a simulation without a change. The advantage reversed on return. Two revisions failed, and the next autonomous comparison passed a timing and integrity pilot. [Results, failures and prospective test](continual_adaptation.md) · [Figure](../figures/x24_switchback.png)

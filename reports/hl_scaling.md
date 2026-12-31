@@ -215,3 +215,28 @@ Median command counts are rounded to the nearest whole action. The same calendar
 At 13:50 UTC the fourth independent Spin panel had completed all 1,664 paired program-by-device blocks with no recorded execution errors. We have kept outcomes masked until all five panels and the independent analyses for this task finish.
 
 Two completed one-hour numerical branches for this replication used 22,904,555 and 23,427,002 actual development actions under limits of 23,945,726 and 23,777,767. The branches generated 6,384 and 6,341 new candidate programs, including 348 and 119 invalid proposals respectively. With full charges for invalid attempts, total debits were 23,943,000 and 23,776,500 actions. Neither branch received coding-agent updates after the first minute. The two searches shared an allocation of 4,780 core-seconds and used 4,596 CPU seconds. Their matched command ceilings do not imply equal wall or model computation.
+
+## How much of an equal simulator allowance reaches a new candidate?
+
+**Development accounting pilot.** Two numerical searches on DexJoCo pinch_tongs received ceilings differing by 684 commands out of almost 1.2 million. One attempted 708 new proposals. The other attempted 1,170. Early completion in the second search saved 781,649 commands across valid trials. Equal command ceilings can support different numbers of opportunities to improve, even with the same numerical search rule.
+
+![Command allowance used for proposals, incumbent checks and failed attempts](../figures/x24_search_use.png)
+
+We checked four branches continued from a one-minute program with the syntax held fixed. Only the development records were examined. The inherited module receives a frozen motor that has an unmatched acquisition cost. Within each numerical round, proposals compete against the current best program on identical new physical draws. One scored Spin trial runs a 500-command support and a 1,000-command readout per condition. Tongs uses 350 commands of support and up to 1,000 more commands, stopping at task completion. A failed trial is charged at its full planned length. The second accounting implementation regrouped all 18,263 evaluations independently.
+
+| Starting program | Command ceiling | Valid new proposals / attempts | Ceiling spent scoring proposals | Tied incumbent among scored proposals | Accepted rounds |
+|---|---:|---:|---:|---:|---:|
+| Spin standalone | 23,945,726 | 6,036 / 6,384 | 75.6% | 33.6% | 1,009 / 1,598 |
+| Spin module | 23,777,767 | 6,222 / 6,341 | 78.5% | 7.4% | 1,117 / 1,587 |
+| Tongs standalone | 1,198,398 | 650 / 708 | 73.2% | 29.1% | 115 / 179 |
+| Tongs module | 1,199,082 | 1,170 / 1,170 | 81.0% | 58.8% | 82 / 296 |
+
+On tongs, 1,016 readouts in the modular branch ended early. In the standalone branch none ended early and 58 proposals failed. The larger number of candidates in the module came with more ties. In 89 of its 296 rounds every scored proposal equaled the incumbent. The standalone count was 25 of 179 rounds. A tie is on the entire development criterion, which includes physical progress. It need not indicate identical actions or memory.
+
+The four limits total 50,120,973 commands. Valid new proposals used 38,616,515 and checking the incumbent on the same conditions used 10,018,586. Another 16,207 commands ran in failed trials. The remaining failed-trial debit was 1,463,093 unexecuted commands. The balance of 6,572 commands could not fund another round. Early completion is already reflected in the executed counts. It must not be added to them.
+
+These are exact counts for four trajectories chosen for a software check, with one observation per task and role. There is no defensible between-search confidence interval from this pilot. We will repeat the audit across all 40 planned numerical branches and report per-path ratios as well as pooled counts. No scores from the masked comparison entered this accounting. The numerical alternatives sought improvements using supervisor-defined criteria. Agents chose their own measurements. The ability to evaluate more alternatives can depend on a strong starting motor. Could success-dependent stopping itself amplify an initial competence gap?
+
+This pilot reused existing simulations. The new checks took 3.15 CPU seconds and 15 reserved core-seconds. The underlying searches used 20,249 CPU seconds and 20,581 reserved core-seconds. No new inference calls by the policies, GPU time or paid API. Offline model costs remain unknown.
+
+[Additional expenditure in each interval](../tables/x24_num_v_window.csv) · [Complete cumulative accounts](../tables/x24_num_v_cumulative.csv) · [Fractions and denominators](../tables/x24_num_v_shares.csv)

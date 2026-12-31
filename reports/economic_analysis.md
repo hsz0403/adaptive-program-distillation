@@ -279,3 +279,9 @@ Relative to the same updating rule with no initial table, work rose by .0461 on 
 ## Cost of continued local learning
 
 The independent comparison charged every 100-action job including the initial calibration. At .01 radian start variability, keeping outcome records gained the equivalent of 1.66 fully productive jobs per 51 and prevented 2.20 misses versus retaining only the first calibration and the table. On independent starts the corresponding work difference was −.009 fully productive jobs. The full updating rule and the comparison share the initial table cost. At tight starts the action time rose from 3.13 to 3.28 microseconds and the end-of-job computation rose from 5.29 to 11.39 microseconds. Execution timing describes the local simulator, with transport and real hardware costs unresolved. [Evidence](continual_adaptation.md)
+
+## Opportunity cost within numerical discovery
+
+On the [four-path audit](hl_scaling.md), 38.62 million of the 50.12 million available commands contributed to scored new proposals. A further 10.02 million were needed to evaluate the current program under the same conditions. Budget charged to a failed run can exceed actual execution. Early success can make another trial possible under the original ceiling. Both mechanisms change the number of new proposals per million commands.
+
+We will retain three quantities separately when comparing the numerical alternative with open-ended coding. The ceiling constrains exposure, metered execution measures simulation, and candidate count describes the opportunities to compete against the current program. Neither supplies a price for model reasoning. A successful inherited controller can alter all three parts of this accounting. [Command allocation](../figures/x24_search_use.png)

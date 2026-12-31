@@ -158,6 +158,10 @@ The same engineered controller scored .56268 [.54456, .58063] across 51 paid job
 
 The [restoration control](reports/continual_adaptation.md) on the same development sequences found −.00089 [−.00514, .00330] for learning at the changed setting versus pausing and resuming. Lost practice at the original setting contributed −.00609 [−.01025, −.00216]. An arithmetic discrepancy changed two decisions in a control history. Exact counts under all six tie orders preserved the main pattern. [All contrasts](tables/x24_rewind_terms.csv) · [Figure](figures/x24_rewind.png)
 
+### Numerical budget audit
+
+Four development branches attempted 14,603 new programs. There were 525 invalid proposals and 3,365 valid ties with the incumbent. The two tongs branches attempted 708 and 1,170 proposals with almost identical command limits. [Exact breakdown and limitations](reports/hl_scaling.md) · [Figure](figures/x24_search_use.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
