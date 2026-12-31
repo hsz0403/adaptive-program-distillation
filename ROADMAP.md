@@ -58,6 +58,8 @@ Freeze the sample size for the two development-selected return cases. Verify the
 
 Complete blinded paired return-duration verification. Independently audit all 50,000-resample primary intervals. Keep scaling assessments closed until the entire five-panel task series is available.
 
+Independently verify the guided motion change against the best globally tuned alternative and directly test a practical margin on saved versus reset performance. Preserve the return-duration and scaling masks until all designated checks pass.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

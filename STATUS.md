@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Observation-only tongs control.** Changing the movement after sensing the bias raised development success from 111 to 122 of 128 starts. Saving the estimate also yielded 122. A same-sign peer estimate yielded 37. We are tuning a global movement alternative on separate devices before independent evaluation. [Results](reports/modular_adaptation.md) · [Figure](figures/x24_operational.png)
+
 **Question for review.** When a robot returns to familiar physics, did it retrieve a useful record or fail to learn the intervening setting? We locked a [256-triple duration experiment](reports/continual_adaptation.md) on two selected programs before drawing new cases. All 10,560 pilot episodes passed independent replay.
 
 **Latest evidence.** On 24 development triples, familiar histories gained 12.1 and 10.1 points against other histories after a short intervening job. Most of this difference occurred with unchanged records. Counting the intervening job as well, every adaptive discovery lost mean work compared with two resets. [Study](reports/continual_adaptation.md) · [Individual programs](tables/x24_return_burden.csv)

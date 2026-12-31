@@ -76,6 +76,8 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 **December 31, 09:37 UTC.** Locked 256 independent triples for the duration intervention. Committed all controller identities, uncertainty calculations, and mechanism thresholds before the draw. The first tongs scaling evaluation completed 832 blocks with no reported errors. Scores remain masked.
 
+**December 31, 09:44 UTC.** Ended the observation-only tongs pilot and larger development experiment. Started global motion tuning on an independent bank. A verified public commitment preceded the sealed return-duration study. [Tongs](reports/modular_adaptation.md) · [Return study](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

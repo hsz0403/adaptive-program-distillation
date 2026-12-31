@@ -395,3 +395,33 @@ A change in finger actuation also changes the trajectory chosen by the motor. We
 **What this establishes.** A substantial part of the failure is recoverable by changing vertical motion on the original hardware. There is a separate mechanical contribution. The other simulation supplies a path that is unavailable at deployment. We cannot attribute its performance to a real student. In an exploratory breakdown, the replay gain was concentrated above +.09 rad, with typical increases in the commanded wrist height near 8 mm. We will test an observation-only rule on fresh starts, including same-episode calibration, a retained estimate, a peer estimate, uniform adjustments and a reversal. Does the record improve anything that cannot be identified during the approach?
 
 **Audit and resource use.** A four-block pilot and the subsequent 64 blocks used 31,902 and 459,444 simulated commands. The latter included 1,536 physical trials and 14,692 additional controller calls to check or extend the terminal wrist targets after a successful stop. No physics ran after the stop. All 512 same-condition replays matched their original trajectories, and a second event counter matched the native score. We preserved detailed traces for every changed outcome. The pilot, study and checks used 1,594 CPU seconds and 2,154 allocated core-seconds. No GPU or additional paid API use. [Component outcomes](../tables/x24_path_arms.csv) · [Paired effects and harms](../tables/x24_path_effects.csv)
+
+## Can the controller choose the motion without a second simulation?
+
+**Origin.** We designed a small observation-only change after seeing the replay experiment and inspecting earlier autonomous modules. It uses the unmodified D4 motor, estimates the command offset during approach, and changes vertical movement when the estimate indicates a large positive offset. This is researcher-guided engineering. The policy executes with ordinary observations, no calibration labels or online model assistance.
+
+**Development design.** We tested 32 new bias magnitudes in 16 independent pairs, both signs and two starts per magnitude and sign. Each exchanged estimate came from the paired device with the same sign. Each readout ran to official success or the 1,000-command limit. The policy could use its current observations or an estimate kept from a 350-action production episode. A separate classical calibration used a dedicated 350-action episode. We compared uniform changes of two sizes, the reversed change, the same five independent modules from reset, and parameter-aware variants.
+
+![Current estimates, stored estimates and motion choice](../figures/x24_operational.png)
+
+| Comparison, 128 matched starts | Successes | Difference in percentage points |
+|---|---:|---:|
+| Conditional motion versus plain calibration | 122 vs 111 | +8.6 [3.9, 13.3] |
+| Versus a small uniform change | 122 vs 113 | +7.0 [1.6, 13.3] |
+| Versus a larger uniform change | 122 vs 109 | +10.2 [3.9, 16.4] |
+| Versus the reversed change | 122 vs 104 | +14.1 [6.3, 21.9] |
+| Stored versus current measurement | 122 vs 122 | 0.0 [−2.3, 2.3] |
+| Stored versus same-sign peer | 122 vs 37 | +66.4 [53.1, 78.9] |
+| Dedicated calibration with versus without the change | 124 vs 113 | +8.6 [3.9, 13.3] |
+
+Pointwise 95% intervals use 20,000 bootstrap draws of entire pairs. The conditional motion rescued 13 starts and spoiled two versus ordinary calibration. All of the net gain came from 22 large-positive starts, where success rose by .500 [.273, .786]. This small, deliberately targeted subgroup cannot characterize general robustness. The earlier five modules averaged .941 from reset. The guided rule differed from their recorded mean by +.013 [−.016, .036] conditional on those programs. We have no evidence of superiority over autonomous synthesis.
+
+**Where did persistence help?** Saving the estimate rescued one start and cost one. The mean absolute error was .00038 rad for both current and retained measurements, compared with .05694 rad for a peer. A current estimate took advantage of a period before contact when sensing was already informative. An erroneous record was costly. The interval on the matched comparison is too wide to conclude equivalence within two points.
+
+**Operational costs.** Plain and conditional current-start calibration averaged 331.3 and 264.9 actions to termination, counting every failure as 1,000. Mean policy latency was 25.6 microseconds per action for the latter. A single saved scalar used eight numerical bytes. The 350-action episode that produced it achieved success on 60 of 64 devices, while the dedicated hold produced none. The main development study used 2,048 non-writing readouts and 128 supports for 712,985 simulator commands. A separate four-magnitude pilot added 76,272 commands. The studies and checks used 2,632 CPU seconds, 3,608 allocated core-seconds, no GPU and no paid API call.
+
+[All arms and latency](../tables/x24_operational_arms.csv) · [Paired effects and losses](../tables/x24_operational_effects.csv) · [Estimation errors](../tables/x24_operational_errors.csv) · [Support costs](../tables/x24_operational_support.csv)
+
+### Planned independent motion comparison
+
+A grid of eleven constant changes will be ranked on 64 different development devices. We will freeze the best by success, then total commands and change size. On 256 fresh devices in 128 same-sign pairs with four independent starts per device, test the conditional motion against plain calibration and the tuned constant. Also ask whether saved minus current success is practically negligible. For the two improvements require the lower endpoint of a 98.333% interval to exceed two percentage points. For the saved estimate require the whole interval within ±2 points with a second interval check and enough independent discordant pairs. The margin means one completion per 50 starts. This is an engineering judgment. Is that tolerance meaningful given the different calibration opportunities?

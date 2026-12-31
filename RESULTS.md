@@ -74,6 +74,8 @@ Across 24 fresh development blocks, a familiar history gained .121 and .101 over
 
 All 10,560 return-pilot episodes and 456 common prefixes passed independent checks. The [independent study](reports/continual_adaptation.md) is fixed at 256 separate physical triples. Its pilot is excluded.
 
+An observation-only tongs change raised success from 111 to 122 on 128 development starts. Saving an estimate also yielded 122. Exchanging same-sign estimates yielded 37. [Operational controls](reports/modular_adaptation.md) · [Figure](figures/x24_operational.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

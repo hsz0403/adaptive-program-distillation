@@ -124,3 +124,7 @@ At 09:17 UTC, 171 closed or terminated allocations accounted for 258,047 CPU sec
 ## Charge the setting in between
 
 On 24 development triples the mean change versus resetting twice was −13.7 and −16.1 rewarded actions out of 200 for the two adaptive groups. All ten program means were negative despite an apparent familiarity gain on return. A deployment with frequent alternation cannot be costed solely on its performance in the familiar setting. Charging one job in each setting is a scenario with equal durations, not an estimate of switching rates in service. [History experiment](continual_adaptation.md)
+
+## A production calibration and a dedicated probe
+
+On the new guided tongs study, an estimate obtained during production occupied eight numerical bytes. The 350-action episode produced 60 successes in 64 opportunities. A dedicated 350-action calibration achieved none. Stored and current observations led to the same aggregate 122/128 subsequent successes. The dedicated calibration reached 124/128 with the movement change. A comparison of readouts alone would omit a substantial initial difference. The guided and autonomous programs have unmatched design costs. The uncertainty around two extra successes precludes a matched-quality monetary crossover. [Costs and comparisons](modular_adaptation.md)

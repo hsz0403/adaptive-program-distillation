@@ -74,6 +74,8 @@ Through 09:34 UTC, 183 closed or terminated allocations accounted for 261,571 CP
 
 At 09:36 UTC, 189 closed or terminated allocations totaled 292,153 CPU seconds and 401,468 allocated core-seconds. This includes 29,951 CPU seconds for the first sealed tongs scaling panel and 109 for the return-duration pilot and checks. GPU use and new paid API spending remain zero. Inference cost is unknown.
 
+The observation-only tongs studies and checks used 2,632 CPU seconds and 3,608 allocated core-seconds. The combined goal counter showed 9,215,980 tokens at 09:38 UTC. Attribution to individual agents, caching and actual model prices remains unavailable. No additional API bill. [Operational interpretation](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

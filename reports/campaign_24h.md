@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**From replay to live observations.** A guided change to movement rescued 13 failures and lost two successes. Saving the measurement gave no net gain over measuring again. [Tongs results](modular_adaptation.md) · [Support costs](economic_analysis.md)
+
 **Prospective test.** We locked 256 independent triples for two cases of apparent recall. Every comparison holds the duration of the return job fixed. The 12 pilot triples will never enter the independent assessment. [Protocol and thresholds](continual_adaptation.md) · [Masked scaling work](hl_scaling.md)
 
 **What survived the intervening job?** Most of the apparent advantage on return came from trials with unchanged records. Charging intervening work reversed the point comparison against reset for all ten programs. [Development findings](continual_adaptation.md)
