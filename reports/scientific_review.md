@@ -13,3 +13,9 @@ Questions for review include how much height compensation alone restores, whethe
 The first module around D4 scored 11/12 with reset. Correct state did not add a success. The same program lost six successes when given another device's state. A high absolute score after adaptation is an unreliable measure of how much was learned. The standalone tongs program improved by two readouts beyond its first support. Both gains involved completing a third pinch with less than .002 radians of change in a stored scalar. This calls for a sensitivity check and independent discoveries.
 
 All three new adaptive Spin programs retained their first estimates unchanged. Under mild noise, the classical average across five supports improved RMSE but reduced task reward. Test robust identification, quantify how calibration costs affect the result, and keep a strong feedback baseline. Independent evaluation remains necessary. No pilot constitutes a transfer trigger.
+
+## Prospective startup review
+
+The test replicated a large early effect for five frozen programs. The timing contrast was 16.41 additional rewarded actions per 100 [15.54, 17.29]. Across discoveries the corresponding interval was wider [8.64, 25.46]. Full-horizon robustness and sustained updating remain separate questions. The strongest next test compares the calibrated program with very fast current-episode identification that earns useful work from the first actions. Nominal tests already showed that changing how the robot probes can remove the rare large errors of the first reference. This weakens any claim of superiority over classical control.
+
+For review, is a ten-second setup opportunity consistent with deployments that allow only two seconds of work at a time? If a device alternates across tasks or physical contexts, how frequently would a previously accurate calibration become harmful? These issues determine whether the prospective startup result has practical significance.

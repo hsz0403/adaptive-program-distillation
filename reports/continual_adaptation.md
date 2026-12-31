@@ -47,3 +47,13 @@ Under mild noise, averaging five estimates reduced bias RMSE from .0853 to .0280
 This is a development screen across eight related conditions. Intervals are unadjusted and no claims of statistical discovery are made. A common reference can underperform its own variants because clipped gain compensation is imperfect. X08A used 4,352 rollouts, 3,712,000 commands and 92.6 worker CPU seconds in 10.1 seconds elapsed. No GPU or paid API was used. [All arms and errors](../tables/x24_noise.csv) · [Contrasts](../tables/x24_noise_contrasts.csv)
 
 The next screen should distinguish contact-related probe failures from ordinary sensor noise, then compare updating and freezing at one under changing offsets. Retain mild noise and the moderate gain condition for development. Keep severe extrapolation as a stress diagnostic. A key review question is whether the extra episodes buy useful work when they displace production time.
+
+## X10A · A weak calibration protocol can create an apparent need for repetition
+
+The rare measurement errors in X08A prompted a new test without any sensor noise or hidden offset. We calibrated a constant reference on 160 earlier development starts, then compared four probe designs on 512 fresh nominal starts. The event was a two-joint error norm above .05 radians after 500 commands. The earlier probe had 29 such failures (5.66%). Reversing its order had 31. Two alternative motions had zero each. The paired reduction versus either alternative was .0566 [.0371, .0781], resampling the 512 matched starts. The single-arm Wilson upper 95% limit for zero failures on 512 is .0074. Zero observed failures do not guarantee perfect calibration.
+
+In 24 of the 29 large errors, the simulator detected contact during at least one measurement window. None of the other 483 starts had contact in those windows. In the worst trace one window had contact on all 35 measured steps. The resulting angular error norm was .895 radians. Five large errors lacked contact in the measured windows, so the simple indicator is incomplete. These diagnostics are inaccessible to the deployed programs.
+
+The 2,688 rollouts consumed 1,344,000 commands and 17.6 worker CPU seconds in 2.6 seconds elapsed. There was no additional paid API or GPU cost. This is a mechanism check under nominal physics. The first classical baseline was vulnerable to poor excitation. Subsequent tests will retain it for comparability and add a stronger alternative. Does continued updating still help when one clean observation sequence identifies the device accurately?
+
+[Probe error and contact table](../tables/x24_probes.csv)

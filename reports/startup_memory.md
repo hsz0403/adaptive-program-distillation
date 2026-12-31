@@ -1,10 +1,10 @@
 # Startup and opportunity cost
 
-The [earlier analysis](adaptive_hl.md) suggested substantial concentration of the small Spin benefit near startup. Its evaluation cohort is closed. No result from the new independent replication is available in this release.
+The [earlier analysis](adaptive_hl.md) suggested substantial concentration of the small Spin benefit near startup. Its evaluation cohort is closed. The independent replication is reported below.
 
-The prospective study will lock horizons of 25, 50, 100, 200, 500 and 1,000 actions. It will measure the first rewarded action, first complete run of 20 consecutive rewarded actions, misses by each deadline, and useful work including the initial support. Retained and reset executions must use the same executable and matched fresh starts. Swaps, independently optimized fixed control and classical calibration will test the alternatives of mismatch damage, ordinary feedback convergence and cheap identification.
+The prospective study locked horizons of 25, 50, 100, 200, 500 and 1,000 actions. It measured the first rewarded action, first complete run of 20 consecutive rewarded actions, misses by each deadline, and useful work including the initial support. Retained and reset executions must use the same executable and matched fresh starts. Swaps, independently optimized fixed control and classical calibration will test the alternatives of mismatch damage, ordinary feedback convergence and cheap identification.
 
-The key question is whether the gain pays back the calibration time under repeated short work windows. The early share is unstable when the full-episode gain is near zero. We will prioritize absolute early and late reward differences and report the denominator alongside any ratio.
+The key question is whether the gain pays back the calibration time under repeated short work windows. The early share is unstable when the full-episode gain is near zero. We prioritize absolute early and late reward differences and report the denominator alongside any ratio.
 
 ## Variance pilot
 
@@ -17,3 +17,57 @@ Recorded before the independent draw. Use 256 new devices, 128 random device pai
 Let D(h) be the mean retained minus reset difference in rewarded actions by step h. The co-primary outcomes are D(100) and the early advantage relative to a late window of equal length, D(100) − [D(1000) − D(100)] / 9. Require both point differences to exceed five actions and their Bonferroni 97.5% two-sided intervals to lie above zero. Bootstrap 20,000 whole pairs. Keep all starts and methods paired. No interim decision or optional stopping. Count invalid controllers as failures. All remaining estimates are descriptive. Report a share of full-episode improvement only when the 95% interval for the denominator lies above zero.
 
 Secondary arms include swapped states, a development population mean, a zero vector that preserves the presence of state, five fixed controls, classical calibration, the frozen historical motor and an informed correction. The retained-state program is identical to its reset control. The task is simulated at 50 actions per second. Report work per unit time over 1, 2, 5, 10, 20, 50 and 100 restarts, both crediting useful support work and assigning it zero productive value. Estimates for repeated deployment assume independent fresh starts. These are modeled work rates. Failure to replicate remains an eligible outcome. This design has no authority to reopen earlier transfer tests.
+
+## X09A results · Startup effect replicated for the frozen programs
+
+The public protocol was recorded in revision c4a1c59 before the new draw. The five frozen adaptive policies faced the same 256 independent devices and four readouts per device. The 5,120 matched comparisons represent five prior discoveries. Both prespecified criteria passed. The two intervals in this table are Bonferroni-adjusted 97.5% two-sided intervals. The sensitivity column also resamples the five discoveries.
+
+| Co-primary effect in rewarded actions per 100 actions | Estimate | Fixed programs | Across discoveries |
+|---|---:|---:|---:|
+| Retained minus reset in actions 1–100 | 16.76 | [15.86, 17.66] | [8.52, 25.99] |
+| Early advantage minus late advantage per 100 | 16.41 | [15.54, 17.29] | [8.64, 25.46] |
+
+![Paired reward gain versus deadline and work rates including support](../figures/x24_startup.png)
+
+| Readout deadline | Extra rewarded actions | Pointwise 95% interval | Device means worse |
+|---:|---:|---:|---:|
+| 25 | 1.81 | [1.67, 1.95] | 0.0% |
+| 50 | 8.79 | [8.44, 9.15] | 0.0% |
+| 100 | 16.76 | [15.98, 17.55] | 0.4% |
+| 200 | 17.30 | [15.78, 18.80] | 5.5% |
+| 500 | 19.72 | [16.81, 22.61] | 19.5% |
+| 1,000 | 19.88 | [15.98, 23.82] | 24.6% |
+
+The full-horizon score rose from .8790 to .8989. The first 100 actions contributed 84.3% of the net gain, with a paired 95% interval of 71.6% to 102.9%. A share greater than 100% is possible when later actions lose reward. Actions 101–1,000 added just 3.12 rewarded steps [−.46, 6.75]. All five programs improved in the early window. Their full-horizon gains were 31.73, 36.60, 15.70, 26.34 and −10.99. Averaging over starts and programs, 63 of the 256 devices were worse by the final deadline.
+
+### What memory changed
+
+At 100 actions, retained memory and reset had nearly identical probabilities of registering at least one event, 87.3% in each case. The counts of misses were 649 and 652. The retained program completed a run of 20 consecutive events by then on 60.4% of readouts, versus 40.5% with reset. The mean first-event time across full readouts fell from 72.43 to 51.55 actions. The effect appears in how early useful motion starts and how quickly it stabilizes. This experiment does not test an update after a second support.
+
+| Condition | Rewarded actions through 100 | Score through 1,000 |
+|---|---:|---:|
+| Retained | 43.41 | .899 |
+| Reset | 26.65 | .879 |
+| Swapped | 7.37 | .118 |
+| Development population mean | 8.30 | .128 |
+| Zero vector of the same size | 7.68 | .122 |
+| Five robust fixed controls | 29.35 | .884 |
+| Historical motor | 9.25 | .116 |
+| Classical calibration on that motor | 36.69 | .868 |
+| Informed correction on that motor | 39.09 | .928 |
+
+The zero and population interventions entered the calibrated branch without supplying the right state. Their poor performance argues against a purely procedural benefit from skipping startup. Relative to exchange, most of the full-horizon difference still reflects the cost of using the wrong state. The retained advantage over robust control was 14.06 actions by 100, with crossed sensitivity [7.37, 20.42]. The full-horizon advantage was 15.35 with crossed sensitivity [−3.69, 30.18]. Results against classical calibration also depend on the motor and how it probes the system. The [endpoint diagnostic](continual_adaptation.md) identified a stronger alternative for a separate test.
+
+### Does calibration pay for itself?
+
+At a 100-action deadline the saved-state program produces 43.41 rewarded steps per restart. If its full 500-action setup displaces production, its useful fraction at ten restarts is .289, just below the .294 fixed alternative. At 50 restarts it reaches .395. The point-estimate crossover is 11 restarts against this fixed group and eight against reset. These calculations use mean work rates. They are conditional on independent restarts on one persistent device and one long calibration opportunity. A deployment limited to 100 actions even during setup cannot assume that opportunity.
+
+The support itself earned an average 389.38 rewarded actions. Counting every one of them as useful raises the ten-restart rate to .549. This optimistic scenario credits a long, uninterrupted episode in a short-deadline comparison. Report the setup-only cost as the conservative case. The classical active probe earned just 3.36 actions during calibration. Neither comparison includes a measured monetary model price.
+
+### Verification and limitations
+
+The study executed 47,627 episodes and 46,859,000 commands. Exact reuse saved 24,576 duplicate readouts. There were zero invalid episodes. Native benchmark parity was checked on five separate trajectories per task before the study. A second analysis rebuilt all 5,120 retained-minus-reset differences and directly resampled whole pairs with a different random stream. Point estimates agreed to numerical precision. Primary interval endpoints differed by at most .012 actions. Including both analyses, the study used 1,276.4 CPU seconds and 1,430 reserved core seconds. No GPU or additional paid API was used.
+
+This establishes a reproducible startup effect conditional on the five programs and this offset distribution. It leaves open whether independent new discoveries reproduce the effect, whether better feedback removes it, and whether useful work remains after genuine drift. Those questions require separate cohorts. There is no new transfer authorization.
+
+[Primary decisions](../tables/x24_startup_primary.csv) · [All windows](../tables/x24_startup.csv) · [Paired differences by program](../tables/x24_startup_effects.csv) · [Work-rate scenarios](../tables/x24_startup_work.csv)

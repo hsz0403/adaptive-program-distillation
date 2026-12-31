@@ -10,6 +10,8 @@ The first ten discoveries completed. Native parity checks passed on both tasks. 
 
 The independent startup test was specified prospectively for 256 devices, four readouts each and two co-primary outcomes. Its tests and stopping rules are recorded in the [startup protocol](reports/startup_memory.md).
 
+X09A completed after the protocol publication in c4a1c59. The two co-primary outcomes passed. A second analysis independently rebuilt all 5,120 matched differences. X10A exposed rare physical contact failures in the original calibration protocol. Three extended coding-agent searches have begun. No claim about completed one-hour reasoning is made at this stage.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

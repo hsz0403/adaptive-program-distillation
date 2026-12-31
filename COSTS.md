@@ -8,6 +8,8 @@ X05 added 280,795 commands and 803.3 worker CPU seconds in a four-start factoria
 
 Ten initial discovery sessions used 10,210,587 simulation commands. Through the first four discovery allocations, two parity checks, initial evaluation pilots and noise screening, total measured usage including the earlier development work reached 4,206.3 CPU seconds and 14,718 reserved core seconds. The discovery allocations include two subsequent repetitions. Model price and per-agent tokens remain unknown.
 
+The 256-device startup replication and two analyses used 1,276.4 CPU seconds and 1,430 reserved core seconds. The probe diagnosis added 18.5 CPU seconds and 48 reserved core seconds. [Work-rate scenarios](tables/x24_startup_work.csv)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

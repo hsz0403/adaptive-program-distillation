@@ -2,15 +2,13 @@
 
 ## [Adaptive HL research campaign](reports/campaign_24h.md) · December 31, 2026
 
-**New pilots.** The tongs module scored 11/12 both with and without its memory, falling to 5/12 after exchange. The independent from-scratch controller improved from 7/12 to 10/12 after two supports across just three device pairs. The three new Spin adaptive programs all stopped changing state after the first support. These are development results for one synthesis per method. [Paired pilot results](reports/modular_adaptation.md) · [All pilot arms](tables/x24_pilot.csv)
+**Prospective replication passed.** On 256 unseen devices, one support episode added 16.76 rewarded Spin actions in the first 100 [15.86, 17.66]. Both co-primary tests passed. Early actions accounted for 84.3% of the net gain. One of five programs lost reward by the final deadline. A second implementation verified the estimates. [Protocol and outcomes](reports/startup_memory.md) · [Decisions](tables/x24_startup_primary.csv)
 
-**New negative result.** Under mild noise, averaging five classical probes reduced estimation error and also reduced Spin reward. A median was more robust in that sample. [Uncertainty screen](reports/continual_adaptation.md)
+![Paired startup benefit and work rates including setup](figures/x24_startup.png)
 
-**Current work.** Independent discovery repetitions continue. The next decisions concern startup replication, comparison with a frozen first estimate under drift and longer discovery sessions. [Discovery counts](tables/x24_discovery.csv) · [Review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
+**Why the qualification matters.** This is a result about initial calibration. The first three new adaptive Spin policies stopped updating after one support. A tongs module scored 11/12 at reset and 11/12 with correct memory. A new probe diagnosis found 29 large errors on 512 nominal starts and none for two alternatives. [Motor evidence](reports/modular_adaptation.md) · [Calibration failures](reports/continual_adaptation.md)
 
-[Earlier motor intervention](reports/modular_adaptation.md) isolated table height as a major source of failure. It is resampled each episode.
-
-![Effect of changing table height or lateral placement](figures/x24_height.png)
+**Now running.** Three independent hour-budget searches began on Spin and tongs. [Discovery accounting](reports/hl_scaling.md) distinguishes available budget from completed work. Next are hidden change schedules, a stronger classical comparison and independent replications. [Scientific review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
 
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)

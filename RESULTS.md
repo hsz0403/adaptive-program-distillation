@@ -8,6 +8,8 @@ The new factorial intervention isolated a .539 [.406, .672] gain from matching t
 
 In the first [paired pilots](tables/x24_pilot.csv), keeping state gained .064 for standalone Spin and .004 for the inherited module. Neither improved on a second support. A tongs module gained zero over reset despite a large swap penalty. All results are development estimates on one discovery per method.
 
+**Prospective result.** Retaining a first calibration gained 16.76 rewarded actions by step 100 and 19.88 by step 1,000 across 256 unseen devices. Both co-primary tests passed. One of five programs was worse by step 1,000. [Full uncertainty and controls](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

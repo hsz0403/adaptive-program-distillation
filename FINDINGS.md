@@ -8,6 +8,8 @@ A [factorial comparison](figures/x24_height.png) traced much of the D4 replay fa
 
 The first module on tongs succeeded 11/12 with correct memory and 11/12 with reset, falling to 5/12 with exchanged memory. This pilot is an example of why a swap contrast alone is insufficient. The [noisy screen](reports/continual_adaptation.md) also separates estimation accuracy from control performance.
 
+The [independent startup test](reports/startup_memory.md) located 84.3% of the net gain in the first 100 actions. The chance of at least one event by 100 barely changed. The chance of sustaining 20 events by then rose from 40.5% to 60.4%. One of five programs and 24.6% of device means lost over the full horizon. An improved calibration motion removed large errors in a [separate nominal diagnostic](reports/continual_adaptation.md).
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

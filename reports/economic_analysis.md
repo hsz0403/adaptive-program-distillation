@@ -25,3 +25,9 @@ The ten initial five-minute discoveries consumed 10,210,587 actions in total. Th
 | Noisy calibration screen | 95.4 | 140 |
 
 Cumulative through these closed allocations and all earlier development and infrastructure checks, 4,206.3 CPU seconds and 14,718 reserved core seconds were recorded. Worker timers in individual reports exclude scheduling and auxiliary processes. Use allocation accounting for the overall total. A whole-campaign reasoning counter was visible at 783,667 tokens roughly 25 minutes after launch. Its coverage of input reuse, supervising work and the individual solvers is unclear. It is neither a per-program usage measurement nor an invoice. No additional spending was incurred.
+
+## Restart economics from the independent study
+
+One support takes 500 commands, or ten seconds of simulated time. Let h be the deadline in actions, R the average reward count with retained state, F the fixed controller's reward count, and Q the credited work during support. K repeated starts have useful rate (Q + KR) / (500 + Kh), compared with F / h. When R exceeds F and no support work is credited, the strict crossover requires K greater than 500F / [h(R − F)]. This is a conditional throughput calculation. It omits discovery expense and assumes that long setup is feasible.
+
+For a deadline of 100 actions we observed R = 43.41 and F = 29.35. The mean-rate comparison favors retention starting at 11 restarts. At 1,000 actions the point estimate requires 29 restarts. The latter gain over the robust alternative is uncertain across discoveries. Relative to reset, the corresponding values are eight and 23. Frequent device switches or drift can erase this advantage. [Observed rates and opportunity costs](startup_memory.md) · [All modeled restart schedules](../tables/x24_startup_work.csv)
