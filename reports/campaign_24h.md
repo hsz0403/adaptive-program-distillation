@@ -35,4 +35,4 @@ The primary alternative explanations are strong within-episode feedback, a singl
 
 ## First changing-dynamics evidence
 
-[Repeated identification](continual_adaptation.md) beat freezing at one under drift and change. The latest measurement was highly competitive. The baseline spends almost every support step on calibration. Useful work during adaptation is now central. A [separate movement test](startup_memory.md) will check why keeping memory impaired one of the five programs.
+[Repeated identification](continual_adaptation.md) beat freezing at one under drift and change. The latest measurement was highly competitive. The baseline spends almost every support step on calibration. Useful work during adaptation is now central. A [second prospective study](startup_memory.md) found preparation worth 46.96 rewarded steps versus equal waiting, with just 12.48 gained over immediate warm execution. The original cold controller remained competitive.

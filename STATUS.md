@@ -12,7 +12,7 @@
 
 **Two new mechanism checks.** Under gradual drift a classical tracker scored .901 versus .517 with a frozen first estimate. On return to a previous regime the tracker briefly lost nearly all reward. The calibration probes themselves earned almost no useful work. [All change controls](reports/continual_adaptation.md)
 
-The one Spin program with a net loss remained worse even with perfect sensor correction. Restoring part of its initial motion removed the loss in a movement grid. A new prospective test separates movement from the passage of time. [Mechanism and protocol](reports/startup_memory.md)
+The one Spin program with a net loss remained worse even with perfect sensor correction. Restoring part of its initial motion removed the loss in a movement grid. A prospective 256-device test now attributes 46.96 steps of benefit to preparation relative to equal waiting, but only 12.48 versus immediate warm operation. It recovered cold performance. [Mechanism and protocol](reports/startup_memory.md)
 
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)

@@ -12,6 +12,8 @@ The 256-device startup replication and two analyses used 1,276.4 CPU seconds and
 
 X11A and X12A added 77,224,000 simulated commands. Full identifications can consume 500 nonproductive actions per support. Evaluate online work before comparing their readout benefit to a robust executable.
 
+The prospective movement intervention used 7,296,000 commands and 203.4 CPU seconds. Its first 30 actions count against the same task deadline in both delayed arms.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

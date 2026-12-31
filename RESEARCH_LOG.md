@@ -14,6 +14,8 @@ X09A completed after the protocol publication in c4a1c59. The two co-primary out
 
 X11A compared classical estimators across six schedules. X12A retested an unfavorable startup outcome on fresh devices. X14A's factorial preparation and timer contrast was specified before the independent draw. Independent one-hour searches are active.
 
+**P07 · Preparation versus timing.** Completed a second locked 256-device Spin study with four fresh starts per device. The movement effect replicated, the clock effect missed the meaningful-size criterion. Preserved a separate failed development stream attempt. The evaluation wrapper rejected a fractional motor phase despite the permitted one-call contract. Expanded only its internal numeric type check, left external ticks and policies unchanged and queued the same full development bank again. No partial observations were pooled.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

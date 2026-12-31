@@ -12,6 +12,8 @@ The [independent startup test](reports/startup_memory.md) located 84.3% of the n
 
 An exploratory intervention suggests calibration can have a second function as physical preparation for the motor. For one policy the loss persisted despite perfect corrected observations. Calibrating history can also hurt after a reversal. The recency baseline scored .026 when an old condition returned while the first frozen estimate scored .932 that instant. The most recent calibration alone was competitive with the more complex rule on average.
 
+The [movement control](reports/startup_memory.md) explains one adverse result. Matching wait time gives a 46.96-step movement advantage. The practical rescue over running immediately is 12.48 steps. Neither establishes an advantage over cold operation.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

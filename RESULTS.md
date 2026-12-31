@@ -12,6 +12,8 @@ In the first [paired pilots](tables/x24_pilot.csv), keeping state gained .064 fo
 
 [Changing dynamics](reports/continual_adaptation.md) revealed large gains from renewed identification over a frozen first estimate under drift. The latest observation alone matched a more complex recency rule after abrupt changes. These are engineered baselines. [The startup counterexample](reports/startup_memory.md) persisted under exact correction on new devices.
 
+[Preparation and timing](tables/x24_preparation_effects.csv) separated in a second prospective experiment. Active motion beat equal waiting by 46.96 [42.53, 51.33] actions. The timer effect of 4.47 [1.18, 7.68] fell short of the prespecified ten. Restoring the motion brought one underperforming warm program back to cold performance. [Design and limitations](reports/startup_memory.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

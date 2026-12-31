@@ -91,6 +91,22 @@ On the separate historical A4 motor, upgrading the classical probe improved the 
 
 The intervention ran 8,320 episodes, 7,872,000 commands and 169.0 parent-worker CPU seconds in 34.2 seconds elapsed. No GPU or paid API was used.
 
-### Next causal test, recorded before the draw
+### Causal test, recorded before the draw
 
 X14A is a new test conditional on program 5. Cross 30 preparation actions versus 30 zero-input actions with a freshly reset versus advanced motor clock. Both arms use the same stored state. Each costs 30 of 1,000 actions. Test 256 new devices with four paired starts each and one support. Report the preparation effect averaged equally over timers and the timer effect averaged over movements. Bootstrap 20,000 whole devices and require each absolute estimate to exceed ten actions with a two-sided 97.5% interval excluding zero. The directional preparation claim requires a positive gain. Report the interaction and simple effects separately. No optional stopping or controller retuning. This tests the mechanism within one program, with no inference about its prevalence across discoveries.
+
+### Preparation helped one program even when its stored estimate was available
+
+The first contrast passed its prespecified test. Restoring the original motion beat spending the same 30 actions at zero input by **46.96 rewarded actions** [42.53, 51.33], averaging over the two motor clocks. Resetting the clock alone added 4.47 [1.18, 7.68]. The latter effect fell short of the ten-action threshold. These are familywise 95% comparisons using Bonferroni correction. The interaction was −8.96 [−14.70, −3.21] with a descriptive 95% interval. The movement helped under both clock settings.
+
+| Startup with retained state | Restarted motor clock | Clock advanced 30 steps |
+|---|---:|---:|
+| No delay | 904.25 | 895.30 |
+| 30 steps of zero input | 874.25 | 865.30 |
+| 30 preparation steps | 916.73 | 916.74 |
+
+Each cell averages 1,024 starts on 256 new devices. The cold program scored **917.23**. The ordinary warm program lost 12.99 steps [−17.40, −8.62] versus cold, with a loss on 61.3% of devices. Restoring movement with the clock restarted left a difference of −0.51 [−2.49, 1.44] versus cold. The late stall rate dropped from 4.88% warm to 0.20% with movement restored. The two cold comparisons use descriptive 95% intervals.
+
+The cost of waiting matters. Relative to immediate warm execution, the restored movement added only 12.48 [7.23, 17.83] in a supplementary paired check. The 47-step headline is specific to an equally delayed comparator. An independent resampling implementation reproduced both primary estimates and checked 32 paired trajectory groups. The study used 7,424 episodes, 7,296,000 commands, 203.4 CPU seconds and 264 reserved core seconds. No GPU or paid API. Original discovery price remains unknown.
+
+A calibration action can also prepare a favorable physical start. Skipping it may hurt even with an accurate estimate. One selected program cannot establish how common this mechanism is. A further control should test whether unrelated, equally energetic movement also helps. For scientific review, should startup comparisons primarily measure equal preparation time or the best immediate alternative? Both are reported here. [All arms](../tables/x24_preparation.csv) · [Paired effects](../tables/x24_preparation_effects.csv)
