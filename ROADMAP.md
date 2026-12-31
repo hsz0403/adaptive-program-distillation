@@ -197,6 +197,10 @@ Test whether calibration remains useful against an independently discovered dead
 
 Complete development ranking and independent verification on all sixty deadline assignments. Publish the frozen selection and sample decision before the new draw. Check the disruption-duration study and the separate paired pilot of measurement origin. Compare recurring poses with entirely fresh starts before interpreting any state as learning beyond calibration.
 
+### Test dependence on individual measurements
+
+Repeat the paired reading substitutions on 64 new pairs under the [fixed protocol](reports/modular_adaptation.md). Check the installed physics for sustained finger and tool overlap. A separate question is whether natural observation delays ever resemble the deliberately imposed holds.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

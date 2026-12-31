@@ -861,3 +861,47 @@ For an observed +1 on eight devices this construction gives [.031, 1]. For the p
 The development reversal leaves an alternative explanation. The controller may need a current finger measurement, a clue about its device, or simply any change at one instant. A new development experiment (X141, commitment **e444c69644517925**) includes both frozen programs implicated in that diagnostic. It pairs two devices with two distinct starts and switches the origin of the one delivered finger vector. The source can have the same or a different actuator offset, the same or a different start, or an earlier measurement on the same trajectory. The current wrist measurement stays intact. A separate control changes only the preceding update. Each of the four pilot pairs receives all interventions. These are interventions by the evaluator. A deployed controller would have no access to alternate timelines.
 
 Each program has three primary comparisons on official success. Compare live repair against the full interruption, same versus different device on the other start, and a reading obtained at action ten against the interruption. A larger independent study requires agreement of a separate simulator driver, a ten-point local rescue on at least one program in development and a new public decision on power and resources. The 128-device duration experiment retains its own enrollment and interpretation. No controller is selected or revised here.
+
+## What information can one finger reading supply?
+
+Two existing modules failed in a development outage experiment when a single reading was missing. A precise timing effect has several explanations. Does the motor need a current measurement, a measurement made on its own hardware, or any signal that moves away from the initial reading?
+
+In a separate four-pair development test each pair crossed two independent finger target offsets with two randomized starts. Each program faced all four combinations, giving 16 jobs per condition and **four independent clusters**. No software changed. DM83 received its initial finger vector for 30 extra commands and DM85 for 18. At one fixed time (25 or 15, initial reading zero), the evaluator substituted the measured vector from another instant, start or device. On other steps the outage stayed intact. The wrist observation was current. The outcome was official completion within 1,000 commands. Foreign readings are experimental interventions and require another simulated trajectory.
+
+| Source at the critical update | DM83 | DM85 |
+|---|---:|---:|
+| Interrupted throughout | 2/16 | 6/16 |
+| Current measurement | 16/16 | 16/16 |
+| Other start on this device | 16/16 | 16/16 |
+| Other device on this start | 0/16 | 4/16 |
+| Other device on the other start | 0/16 | 4/16 |
+| Same trajectory, recorded at step 3 | 7/16 | 12/16 |
+| Same trajectory, recorded at step 10 | 16/16 | 16/16 |
+| Current reading one step earlier only | 2/16 | 6/16 |
+| Prior healthy record without repair | 16/16 | 16/16 |
+
+**A stale packet could suffice.** Delivering the step-ten reading at the original decision time helped in both cases. Offering a current reading one step before the decision left every action unchanged. Transplanting from a different start on the same device reproduced the local packet byte for byte in 32/32 comparisons. This latter intervention therefore supplies no evidence that the program can tolerate a changed measurement across layouts. Switching devices did change the packets. The resulting harm is consistent with a device-specific physical signal. These intentionally chosen programs cannot estimate how commonly agents discover that mechanism.
+
+For DM83, current repair improved success by 87.5 points [62.5, 100]. For DM85 the gain was 62.5 [12.5, 100]. Earlier readings from step ten yielded the same two estimates. On the other start, using this device instead of the other gave +100 [100, 100] and +75 [50, 100]. The six intervals resample entire pairs at 99.1667% each. Four clusters make the intervals fragile. The simultaneous distribution-free bounds all include zero, even for +100 [−49.2, 100]. Treat the pilot as a reason to replicate.
+
+Main pilot and independent physics replay used 215,793 and 175,130 actions, respectively. The separate driver reproduced all 336 designated readouts and 12 supports. A check incorrectly expected 32 rather than 34 contrasts. A second failed to resolve an interval endpoint near one when mapped back to log units. Both issues were identified before reading the results. Exact contrast identities and high-precision bracketing confirmed the original estimates without editing the outcomes. Including the failed checks, this stage used 1,297.17 CPU seconds and 1,588 reserved core seconds.
+
+[All pilot conditions](../tables/x24_reading_pilot_cells.csv) · [Paired effects and conservative bounds](../tables/x24_reading_pilot_effects.csv)
+
+### Did successful jobs involve actual grasping?
+
+We replayed all 112 saved intervention examples in the installed official simulator, using the first start of each of the first two pairs, both devices and all 14 conditions for each program. The replay independently regenerated 47,687 actions with matching observation histories, action hashes, completion times and official success fields. These repetitions are part of the pilot. The fresh physics check used 321.57 CPU seconds and 364 allocated core seconds.
+
+All 83 official successes involved at least two distinct digits in contact with a tool raised by at least 20 mm for 25 consecutive control updates. All maintained two-digit contact for the final 30 updates. Both links were in contact throughout that final window in 77/83. The grasp proxy also occurred in 15/29 unsuccessful jobs. None of those 29 reached a third closure. For example, a failed first start maintained multi-digit contact under elevation for 810 updates but completed only one pinch. The repaired run on that start finished all three.
+
+**A physical concern remains.** The deepest negative signed contact distance between finger and tool was 8.03 mm in these successful trials and 11.04 mm across all trials. This measures the simulated collision shapes at control boundaries. It is neither a tissue deformation measurement nor proof of an exploit. We will examine how long these contacts last and whether the behavior depends on contact compliance. No benchmark score is discarded or relabeled.
+
+[Native replay and contact summaries](../tables/x24_reading_pilot_audit.csv)
+
+### Independent test of reading origin
+
+Commitment **4c0c8f2c817f5afe** keeps both motors, every intervention and the same six primary contrasts. The development rescue exceeded ten percentage points and all physical and numerical checks passed. Draw 64 fresh independent pairs only after public deposit. Two offsets per pair are independent uniform draws from ±.15 radians. Cross them with two randomized starts, for 256 jobs per condition and motor. The 7,168 readouts run within 1,000 commands. Each motor receives one separate 350-command healthy support per device for the retained condition.
+
+Require a five-point improvement and a positive simultaneous lower endpoint by the preassigned whole-pair bootstrap (50,000 common replicates at 99.1667% per comparison). Display bounded sensitivity by inverting n KL on the rescaled paired difference at log(240). Application to six two-sided comparisons gives at least 95% simultaneous coverage under independent pairs. Treat any disagreement as evidence of uncertainty. A pair-level standard deviation of .25 gives a planning half-width near .082. No increase after observing results and no claim of equivalence. Each motor was selected for its sensitivity to a specific interruption. These two do not establish a discovery rate.
+
+**Review question.** Does a helpful earlier measurement suggest a cheaper observation-only calibration method? Establishing that would require testing the cost of acquiring it. Injecting an otherwise unavailable packet at the right time is a mechanism test.

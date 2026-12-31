@@ -232,6 +232,10 @@ All 60 short and long deadline assignments filed at both checkpoints. We froze t
 
 A stage audit of the tongs numerical alternatives located different failures before and after access to a working motor. A new four-pair development study probes the origin of an isolated encoder observation. The first independent searches on recurrent starts began with three distinct roles. The new eleven-task campaign remains queued separately until this study closes.
 
+### December 31, 18:10 UTC
+
+After a 448-job pilot we verified 34 paired contrasts and replayed all 112 archived examples through the official environment. Switching the device that supplied a finger measurement changed outcomes. A packet from another start on the same device was identical to the local one in all 32 comparisons. The next 64-pair study holds all interventions fixed. The planned stage audit will also examine negative contact distances on successfully completed jobs. The prior deadline qualification and the next campaign's queue remain unchanged.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

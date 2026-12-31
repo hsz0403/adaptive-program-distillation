@@ -216,6 +216,8 @@ A sensor held just one extra command reversed every paired outcome of the select
 
 **Zero tongs successes hid different motor skills.** Across 640 shifted starts the last available standalone numerical versions pinched at least once on 71 starts. Validation selected versions that never pinched. Neither completed three pinches. With the inherited motor, 78 of 99 validation failures reached height but fell short of a third pinch. [Exploratory analysis](reports/hl_scaling.md) · [Event counts](figures/x24_numeric_stages.png)
 
+**What does one measurement carry?** In a four-pair tongs pilot, two interrupted motors completed 2/16 and 6/16 jobs. Providing a reading from earlier in the same trajectory at the decision time restored 16/16 each. Measurements from another device gave 0/16 and 4/16. Conservative bounds still include zero. [Interventions and physical audit](reports/modular_adaptation.md) · [Paired uncertainty](tables/x24_reading_pilot_effects.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

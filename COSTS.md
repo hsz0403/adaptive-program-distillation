@@ -236,6 +236,10 @@ The sixty five-minute deadline assignments supplied 114,491,132 simulator comman
 
 The [cumulative ledger](tables/x24_discovery.csv) now covers 171 concluded searches with 36.75 offered hours, 35.73 observed agent hours, 592,108,168 commands and 7,950,231 resets. Of 6,699 requests, 66 failed. Only the final row per session enters these totals. [Archive counts](tables/x24_effort.csv) include correlated revisions. The first recurring sessions are outside the cutoff. No GPUs or additional paid APIs were used. Individual inference costs and token counts remain unavailable.
 
+### Reading-origin pilot
+
+The 448 assigned readouts, 16 supports and independent raw replay cost 1,297.17 CPU seconds including two failed arithmetic guards. Official replay of all 112 stored examples added 321.57 seconds. Total reservation was 1,952 core seconds. Main, verification and native audit respectively executed 215,793, 175,130 and 47,687 simulator commands. No new coding-agent search, paid API or GPU. Historical one-hour discovery and motor acquisition are additional costs. [Pilot](reports/modular_adaptation.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

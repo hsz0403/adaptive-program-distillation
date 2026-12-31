@@ -1,5 +1,9 @@
 # Can a frozen robot program keep learning?
 
+### December 31, 18:10 UTC
+
+After a 448-job pilot we verified 34 paired contrasts and replayed all 112 archived examples through the official environment. Switching the device that supplied a finger measurement changed outcomes. A packet from another start on the same device was identical to the local one in all 32 comparisons. The next 64-pair study holds all interventions fixed. The planned stage audit will also examine negative contact distances on successfully completed jobs. The prior deadline qualification and the next campaign's queue remain unchanged.
+
 ### December 31, 18:02 UTC
 
 All 60 short and long deadline assignments filed at both checkpoints. We froze the eligibility ledger before development ranking (7a7003ec4abdd2ee). Three static checks flagged harmless literal, import or local operations. Independent exact-file reviews cleared each before ranking, with no changes to submitted code or access to independent feedback. No deadline or action-count adjustment was needed in this set. There were 270 marks labeled structural and 75 labeled tuning. These labels need not correspond to distinct algorithms.

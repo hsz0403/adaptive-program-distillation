@@ -423,3 +423,7 @@ The audit compared 135 declared start ranges attached to evaluation, development
 ### What part of the motor was missing?
 
 A complete failure of numerical search on tongs concealed partial closure in 71 jobs. More than four fifths of the 252 elevations under that choice occurred without a single pinch. The [stage counts](hl_scaling.md) show why scoring height as independent evidence of grasp would be questionable. With a competent inherited motor, a better test of improvement may be whether a policy can repeat a closure through the full three-cycle sequence. The present evidence is descriptive. A new development comparison would need to hold the underlying policy class and simulation budget fixed.
+
+### A failure can occur after the grasp
+
+Of 29 failures in a prespecified 112-trial subset, 15 nevertheless met a sustained two-digit grasp proxy. No failure reached three closures. All 83 successes involved sustained multi-digit contact and elevation, but the maximum measured contact overlap in successful trials exceeded 8 mm. The [physical check](modular_adaptation.md) supports a manipulation interpretation within simulation and motivates checking sensitivity to compliant contact. No claim about real hands follows from official completion.
