@@ -4,6 +4,8 @@
 
 Preserved the historical cohorts and verified the frozen evidence. Completed a Spin uncertainty screen and a tongs milestone diagnosis. Followed the masking result with a new paired trajectory intervention. Began independent coding sessions on both tasks. [Campaign overview](reports/campaign_24h.md)
 
+X05 independently varied table height and lateral placement. The large performance loss followed height mismatch. All own-trace checks reproduced the original outcomes. Six initial five-minute development sessions are sealed.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

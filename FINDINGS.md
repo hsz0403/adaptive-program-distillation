@@ -4,6 +4,8 @@
 
 On tongs, masking two readings retained all 64 lifts yet lost 40 third pinches. On Spin, a strong robust alternative tolerated large additive offsets. These development controls motivate a more demanding test of persistent adaptation. [Mechanism](reports/modular_adaptation.md) · [Novelty assessment](reports/literature_review.md)
 
+A [factorial comparison](figures/x24_height.png) traced much of the D4 replay failure to changing table height. This quantity is resampled each episode. A controller that learns just the device offset still has to solve the within-episode sensing problem.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -42,3 +42,23 @@ All replay checks passed. A generic trajectory retained less than half of the or
 The 396 rollouts include 12 construction runs, 64 donor recordings and 320 comparisons. They cost 178,245 actions, 577.5 worker CPU seconds and 70.0 seconds of elapsed simulation work with 12 cores. No GPU or additional paid API was used. [Paired contrasts](../tables/x24_timing.csv)
 
 The next falsification should hold table height constant while changing lateral placement and then reverse those roles. Which part of the motor needs to be inherited to keep the calibration comparison interpretable?
+
+## X05 · Which part of the current start matters?
+
+![D4 success with feedback or exchanged height trajectories](../figures/x24_height.png)
+
+One explanation for the failure of exchanged trajectories is a mismatch in table height. Another is that the contact response depends on where the tongs sit on the table. We independently sampled two heights and two horizontal positions per block from the nominal randomization. We then crossed them to form four starts. The experiment used 32 fresh blocks, the same frozen D4 motor, and a predeclared contrast between borrowing motion across positions at the same height and borrowing it across heights at the same position.
+
+| Vertical commands | Success | Three pinches | Lift |
+|---|---:|---:|---:|
+| Live feedback | 122/128 | 124 | 125 |
+| Own replay | 122/128 | 124 | 125 |
+| Different horizontal position only | 122/128 | 125 | 123 |
+| Different height only | 53/128 | 64 | 93 |
+| Different position and height | 46/128 | 57 | 94 |
+
+The paired advantage of matching height over matching position was **.539 [.406, .672]**. Twenty-five blocks favored matching height, seven tied and none favored matching position. The interval uses 10,000 resamples of complete four-start blocks. The comparison cleared the predeclared development threshold of .10 with the interval above zero. The feedback advantage over exchanging position alone was .000 [−.047, .039]. This narrow comparison does not establish invariance to all possible placements.
+
+Every own-replay check passed. The 640 trajectories used 280,795 actions and 803.3 worker CPU seconds in 69.3 seconds elapsed on 16 CPU cores, with no GPU or paid API. [Aggregate table](../tables/x24_factorial.csv)
+
+Table height changes at each ordinary benchmark reset. A device-specific memory cannot predict a fresh independent height. This makes current-start sensing a plausible bottleneck for newly synthesized motors. The result is specific to one controller and the nominal placement range. A stronger mechanistic test would restore only the height-dependent alignment and test whether success returns while keeping the donor's timing intact. That intervention would use privileged information solely for diagnosis.

@@ -4,6 +4,8 @@
 
 [Paired motor interventions](reports/modular_adaptation.md) show an advantage of .531 for live feedback over exchanged vertical motion across 32 pairs of starts. [Spin screens](reports/continual_adaptation.md) show that simple informed corrections can underperform robust feedback. No new held-out learning claim follows.
 
+The new factorial intervention isolated a .539 [.406, .672] gain from matching table height instead of matching horizontal position when borrowing vertical motion. [Crossed comparison](tables/x24_factorial.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

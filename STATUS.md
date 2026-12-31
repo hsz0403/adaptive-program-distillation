@@ -2,9 +2,11 @@
 
 ## [Adaptive HL research campaign](reports/campaign_24h.md) · December 31, 2026
 
-**Current finding.** Live tongs feedback succeeded on 63/64 new development starts. Replacing vertical motion with another start's trajectory reduced success to 29/64. The paired difference was .531 [.359, .703]. Lifting alone missed the main failure. [Motor diagnostics](reports/modular_adaptation.md) · [Full controls](tables/x24_timing.csv)
+**New evidence.** A controlled tongs experiment isolated table height as a major reason why recorded motions fail across starts. With matched height and changed lateral position D4 succeeded on 122/128 starts. Changing height alone left 53/128. The paired difference was .539 [.406, .672] across 32 independent blocks. [Motor diagnostics](reports/modular_adaptation.md) · [Aggregate results](tables/x24_factorial.csv)
 
-**In progress.** Independent, time-limited motor and adaptation discovery has begun on both tasks. New held-out results are pending. The [Spin screen](reports/continual_adaptation.md) found strong ordinary feedback, making a frozen-after-one control and a [prospective startup test](reports/startup_memory.md) priorities. [Advisor review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
+![Effect of changing table height or lateral placement](figures/x24_height.png)
+
+**In progress.** Independent motor and adaptation discovery is running on both tasks. The original six pilot discoveries are sealed. New held-out results are pending. The [Spin screen](reports/continual_adaptation.md) found strong ordinary feedback, making a frozen-after-one control and a [prospective startup test](reports/startup_memory.md) priorities. [Advisor review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
 
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
