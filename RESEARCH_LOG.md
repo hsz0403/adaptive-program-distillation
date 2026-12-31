@@ -78,6 +78,8 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 **December 31, 09:44 UTC.** Ended the observation-only tongs pilot and larger development experiment. Started global motion tuning on an independent bank. A verified public commitment preceded the sealed return-duration study. [Tongs](reports/modular_adaptation.md) · [Return study](reports/continual_adaptation.md)
 
+**December 31, 09:49 UTC.** Verified all eight prospective return contrasts. A follow-up across new discoveries is specified before those searches. The tongs grid yielded two tied candidates and the total-command rule chose the baseline. [Study](reports/continual_adaptation.md) · [Tuning grid](tables/x24_wrist_grid.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

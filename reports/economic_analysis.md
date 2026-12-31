@@ -128,3 +128,7 @@ On 24 development triples the mean change versus resetting twice was −13.7 and
 ## A production calibration and a dedicated probe
 
 On the new guided tongs study, an estimate obtained during production occupied eight numerical bytes. The 350-action episode produced 60 successes in 64 opportunities. A dedicated 350-action calibration achieved none. Stored and current observations led to the same aggregate 122/128 subsequent successes. The dedicated calibration reached 124/128 with the movement change. A comparison of readouts alone would omit a substantial initial difference. The guided and autonomous programs have unmatched design costs. The uncertainty around two extra successes precludes a matched-quality monetary crossover. [Costs and comparisons](modular_adaptation.md)
+
+## Cost of an intervening change
+
+For AS32, the 100 actions under changed dynamics produced 21.91 fewer rewarded actions than reset. Returning earned 12.70 extra actions. Its net loss was 9.21 [4.59, 13.88] rewarded actions out of 200. AM34 lost 19.84 and regained 9.74 for a net loss of 10.10 [5.99, 14.29]. Confidence limits convert the eight-test-adjusted work comparisons to action equivalents. The longer intervention consumes 400 additional commands and cannot count as cost-free recovery. The comparison is conditional on one intervening job followed by a familiar job. It supplies no switching frequency or monetary price. [Independent result](continual_adaptation.md)

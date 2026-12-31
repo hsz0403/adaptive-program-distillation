@@ -60,6 +60,8 @@ Complete blinded paired return-duration verification. Independently audit all 50
 
 Independently verify the guided motion change against the best globally tuned alternative and directly test a practical margin on saved versus reset performance. Preserve the return-duration and scaling masks until all designated checks pass.
 
+Test the same history pattern on all new discoveries without ranking. The main question is whether explicitly designing for short jobs removes the intervening penalty. Retain the separate real-deployment comparison against fixed control and periodic clearing.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

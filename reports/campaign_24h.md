@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**Eight prospective checks passed.** When we lengthened only the intervening job, two previously selected programs were less likely to keep an old record. Their apparent familiarity advantage fell. Both lost net work versus two resets in the short condition. [Independent results](continual_adaptation.md) · [Work accounting](economic_analysis.md)
+
 **From replay to live observations.** A guided change to movement rescued 13 failures and lost two successes. Saving the measurement gave no net gain over measuring again. [Tongs results](modular_adaptation.md) · [Support costs](economic_analysis.md)
 
 **Prospective test.** We locked 256 independent triples for two cases of apparent recall. Every comparison holds the duration of the return job fixed. The 12 pilot triples will never enter the independent assessment. [Protocol and thresholds](continual_adaptation.md) · [Masked scaling work](hl_scaling.md)

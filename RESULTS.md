@@ -76,6 +76,8 @@ All 10,560 return-pilot episodes and 456 common prefixes passed independent chec
 
 An observation-only tongs change raised success from 111 to 122 on 128 development starts. Saving an estimate also yielded 122. Exchanging same-sign estimates yielded 37. [Operational controls](reports/modular_adaptation.md) · [Figure](figures/x24_operational.png)
 
+Both preselected Spin cases passed four prospective return tests each. Over a short intervening job and the next return, two resets gained 4.61 and 5.05 percentage points. [Independent evidence](reports/continual_adaptation.md) · [Eight adjusted intervals](tables/x24_history_tests.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

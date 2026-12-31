@@ -2,15 +2,19 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Independent result on 256 triples.** Two selected programs earned much more on familiar returns. They lost even more during the intervening job. Resetting on both short jobs gained 4.61 and 5.05 points. All eight prospective tests passed. [Result and limits](reports/continual_adaptation.md) · [Intervals](tables/x24_history_tests.csv)
+
+![Familiarity and net work](figures/x24_return_test.png)
+
 **Observation-only tongs control.** Changing the movement after sensing the bias raised development success from 111 to 122 of 128 starts. Saving the estimate also yielded 122. A same-sign peer estimate yielded 37. We are tuning a global movement alternative on separate devices before independent evaluation. [Results](reports/modular_adaptation.md) · [Figure](figures/x24_operational.png)
 
-**Question for review.** When a robot returns to familiar physics, did it retrieve a useful record or fail to learn the intervening setting? We locked a [256-triple duration experiment](reports/continual_adaptation.md) on two selected programs before drawing new cases. All 10,560 pilot episodes passed independent replay.
+**Question for review.** When a robot returns to familiar physics, did it retrieve a useful record or fail to learn the intervening setting? Our [256-triple duration experiment](reports/continual_adaptation.md) tested two programs selected before drawing new cases. The next comparison will use all new discoveries.
 
-**Latest evidence.** On 24 development triples, familiar histories gained 12.1 and 10.1 points against other histories after a short intervening job. Most of this difference occurred with unchanged records. Counting the intervening job as well, every adaptive discovery lost mean work compared with two resets. [Study](reports/continual_adaptation.md) · [Individual programs](tables/x24_return_burden.csv)
+**Earlier development evidence.** On 24 development triples, familiar histories gained 12.1 and 10.1 points against other histories after a short intervening job. Most of this difference occurred with unchanged records. Counting the intervening job as well, every adaptive discovery lost mean work compared with two resets. [Study](reports/continual_adaptation.md) · [Individual programs](tables/x24_return_burden.csv)
 
 ![History and intervening costs](figures/x24_history.png)
 
-**Running and masked.** Three more hour-budget searches are active. The first tongs scaling panel completed all 832 blocks. Scores remain masked until five panels finish. A tongs experiment is testing a deployable replacement for simulated wrist replay. An independent [deadline comparison](reports/startup_memory.md) will use 60 fresh coding sessions across ten development blocks.
+**Running and masked.** Three more hour-budget searches are active. The first tongs and Spin scaling panels completed all 832 and 1,664 blocks respectively. Scores remain masked until all five panels for each task finish. A separate tongs experiment has fixed its globally tuned baseline. An independent [deadline comparison](reports/startup_memory.md) will use 60 fresh coding sessions across ten development blocks.
 
 ### Evidence by research question
 

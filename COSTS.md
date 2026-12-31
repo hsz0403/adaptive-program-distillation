@@ -76,6 +76,8 @@ At 09:36 UTC, 189 closed or terminated allocations totaled 292,153 CPU seconds a
 
 The observation-only tongs studies and checks used 2,632 CPU seconds and 3,608 allocated core-seconds. The combined goal counter showed 9,215,980 tokens at 09:38 UTC. Attribution to individual agents, caching and actual model prices remains unavailable. No additional API bill. [Operational interpretation](reports/economic_analysis.md)
 
+The independent 256-triple study and checks used 1,336 CPU seconds and 1,876 allocated core-seconds. The constant-motion grid and checks used 1,585 CPU seconds and 1,887 allocated core-seconds. No new paid service or GPU. [Work accounting](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

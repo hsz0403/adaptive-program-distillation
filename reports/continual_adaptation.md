@@ -498,3 +498,32 @@ A 12-triple engineering pilot reproduced 10,560 episodes without reuse and verif
 Use 50,000 bootstrap draws of intact triples for eight two-sided intervals at 99.375% each. To replicate the whole proposed pattern in a case, all four lower limits must exceed .05 on the short familiarity effect, .05 on its decline with more time, .10 on the reduction in unchanged records, and .02 on the two-reset advantage in matched short-job work. Require all observations and independent reconstruction. No early stopping on performance. Descriptive family comparisons also resample whole discoveries.
 
 **Commitments.** The controller manifest digest begins with `22debc337c1639d2` and the simulator, protocol and analysis digest with `d83cceaf4207218e`. The engineering pilot and two checks used 109 CPU seconds and 167 allocated core-seconds, including 2,356,400 simulator commands. The pilot is excluded from the 256 triples.
+
+## Independent result on 256 triples
+
+**All eight prespecified contrasts passed.** A familiar setting elicited much better return performance than a different history did. In these two selected programs, the effect largely disappeared when the intervening job allowed time to update. Counting both short jobs, clearing the record twice earned more work. These are conditional results for two deliberately chosen programs on fresh physical settings.
+
+![Matched history after intervening at two lengths](../figures/x24_return_test.png)
+
+The return to A always used the same physical settings and starts. The comparison crossed histories beginning at A or C, and symmetrically evaluated return to C. Only the length of the common intervening setting B varied. Both warm-up and returning jobs ran for 100 actions. Each returned to two fresh readouts. We averaged the alternative starts before calculating the two-job score. The two readouts are repeated measurements of one opportunity.
+
+| Positive quantity required by the prediction | Margin | AS32 | AM34 |
+|---|---:|---:|---:|
+| Familiarity advantage after short B | .05 | .343 [.309, .376] | .308 [.277, .339] |
+| Reduction in advantage with longer B | .05 | .235 [.200, .271] | .299 [.267, .332] |
+| Reduction in unchanged records | .10 | .621 [.563, .680] | .844 [.793, .890] |
+| Two resets minus carrying state on two short jobs | .02 | .046 [.023, .069] | .050 [.030, .071] |
+
+These are two-sided 99.375% intervals from 50,000 shared bootstrap resamples of complete independent triples, adjusted across eight outcomes. Each lower endpoint had to exceed its prespecified margin. The two-reset advantage was negative for 34.4% and 32.0% of triples respectively. The average effect leaves substantial variation.
+
+**The apparent paradox.** On the short intervening job, AS32 earned .173 with the earlier record versus .392 from reset. On the familiar return it earned .507 versus .380. The gain on return did not cover the earlier loss. AM34 earned .114 versus .312 on the intervening job and .412 versus .314 on return. Keeping the earlier record unchanged was common after 100 intervening actions, 98.0% and 89.6%. After 500 actions the corresponding percentages were 35.9% and 5.3%. At that longer duration AM34 retained only a .009 familiarity advantage.
+
+**Alternative explanations.** State identity is observable here because we freeze all code and explicitly serialize the entire persistent record. In both cases the short-job familiarity contrast came almost entirely from trials that left the earlier record intact. The extra 400 actions change the observations available and the time to update. The experiment cannot attribute every change in score to a single internal step. The extra actions also cost time. This is a diagnostic intervention outside the original 500-action discovery contract. The result does not establish that resetting is generally preferable.
+
+**All ten discoveries.** Over five standalone programs the short familiarity effect was +.129 [.038, .243] and the two-job effect of carrying versus reset was −.100 [−.168, −.033]. The five modules showed +.079 [.006, .197] and −.120 [−.233, −.015]. Every adaptive program had a negative mean two-job effect. These pointwise 95% intervals resample whole discoveries and physical triples. These same discoveries informed the previous development work. Only the physical settings are independent.
+
+**Audit and costs.** Every one of 9,728 matched intervening prefixes had identical commands and early rewards. The independent calculation checked 81,920 invariant readouts and reproduced all eight estimates, adjusted intervals and decisions. We executed 198,072 episodes with 23,698,400 commands, plus 1,760 full reruns with 206,400 commands. Identical records allowed 27,208 additional logical readouts without extra simulation. The complete independent study and verification cost 1,336 CPU seconds and 1,876 allocated core-seconds. No GPU or added API use. [Eight primary tests](../tables/x24_history_tests.csv) · [Individual trajectories summarized by program](../tables/x24_history_programs.csv) · [Family estimates](../tables/x24_history_family.csv)
+
+### Will the effect survive new discoveries?
+
+Before the first deadline-specific solver attempt, we assigned a separate replication to all 60 new discoveries. No return score can affect the original deployment study. Use a separate bank of 256 new triples with only 100-action jobs in the primary comparison. A one-job interruption remains a stress schedule. For standalone and modular programs in each deadline contract, test the familiarity advantage and the two-reset advantage. Both estimates must exceed .02 with a positive 99.375% lower limit to replicate the pattern in that group. Use 50,000 crossed draws of the ten whole discovery blocks and the physical triples. Report all signed block comparisons and Holm-adjusted sign probabilities under symmetry. Include every attempt without performance filtering. Fixed feedback and classical observers remain controls. The key review question is whether training the discovery process on the actual job length removes the loss in the intervening setting.

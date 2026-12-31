@@ -74,6 +74,8 @@ The duration experiment is a conditional replication of two named programs. Inde
 
 Motion choice can matter when a prior estimate adds little over fresh sensing. The new guided controller gained 8.6 points over plain calibration. Saving the same type of measurement gained 0.0 points [−2.3, 2.3]. A formal equivalence test remains open. [Details](reports/modular_adaptation.md)
 
+A large familiarity advantage can coexist with a net cost across two jobs. On two selected programs the old record survived almost every short interruption. Longer interruptions reduced both persistence and the familiarity advantage. [Independent test](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
