@@ -8,9 +8,7 @@
 
 **Main Spin** (5 × 64). Correct memory scored 0.900 after ten episodes. Gains over reset, swapped and robust were 0.019 [0.001, 0.038], 0.766 [0.672, 0.856], 0.015 [-0.004, 0.036], respectively.
 
-**Pilot Tongs** (1 × 4). Correct memory scored 0.000 after ten episodes. Gains over reset, swapped and robust were 0.000 [0.000, 0.000], 0.000 [0.000, 0.000], 0.000 [0.000, 0.000], respectively.
-
-**Pilot Spin** (1 × 4). Correct memory scored 0.742 after ten episodes. Gains over reset, swapped and robust were 0.055 [0.043, 0.066], 0.710 [0.604, 0.817], 0.055 [0.043, 0.066], respectively.
+**Main Tongs** (5 × 64). Correct memory scored 0.194 after ten episodes. Gains over reset, swapped and robust were 0.034 [-0.031, 0.097], 0.113 [0.022, 0.234], 0.025 [0.000, 0.066], respectively.
 
 **Discovery complete.** Five independent Codex sessions per task produced ten adaptive and ten robust programs. Both device banks were drawn after the respective program locks. [Discovery costs](tables/ahl_discovery.csv).
 

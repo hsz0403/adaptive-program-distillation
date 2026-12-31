@@ -186,6 +186,43 @@ Spin did not meet the two conditions for advancing to transfer. The robust compa
 
 The first support changed reward by 0.019 [0.001, 0.038]. The next nine changed it by 0.000 [0.000, 0.000]. Of 320 session–device cases, stored values changed in 0, scores improved in 0 and scores declined in 0 between episodes 1 and 10. A counter can change without affecting actions. This descriptive split was motivated by the pilot.
 
+## Main · Tongs
+
+5 synthesis sessions, 64 unseen devices. Brackets show paired 95% bootstrap intervals.
+
+| Group | 0 | 1 | 2 | 5 | 10 [95%] | Normalized area [95%] |
+|---|---:|---:|---:|---:|---:|---:|
+| Correct | 0.159 | 0.169 | 0.181 | 0.184 | 0.194 [0.041, 0.375] | 0.183 [0.038, 0.352] |
+| Reset | 0.159 | 0.159 | 0.159 | 0.159 | 0.159 [0.022, 0.319] | 0.159 [0.022, 0.319] |
+| Swapped | 0.159 | 0.087 | 0.091 | 0.087 | 0.081 [0.009, 0.175] | 0.090 [0.015, 0.183] |
+| Robust fixed | 0.169 | 0.169 | 0.169 | 0.169 | 0.169 [0.025, 0.334] | 0.169 [0.025, 0.334] |
+| Frozen shifted | 0.172 | 0.172 | 0.172 | 0.172 | 0.172 [0.094, 0.266] | 0.172 [0.094, 0.266] |
+| Frozen nominal | 0.938 | 0.938 | 0.938 | 0.938 | 0.938 [0.875, 0.984] | 0.938 [0.875, 0.984] |
+| Classical | 0.172 | 0.734 | 0.734 | 0.734 | 0.750 [0.641, 0.859] | 0.710 [0.605, 0.810] |
+| Privileged | 0.719 | 0.719 | 0.719 | 0.719 | 0.719 [0.594, 0.828] | 0.719 [0.594, 0.828] |
+
+| Correct minus comparator | Final [95%] | Area difference [95%] | Worse session–devices |
+|---|---:|---:|---:|
+| Reset | 0.034 [-0.031, 0.097] | 0.024 [-0.033, 0.084] | 16/320 |
+| Swapped | 0.113 [0.022, 0.234] | 0.093 [0.012, 0.197] | 8/320 |
+| Robust fixed | 0.025 [0.000, 0.066] | 0.015 [-0.004, 0.041] | 1/320 |
+| Classical | -0.556 [-0.744, -0.334] | -0.527 [-0.707, -0.315] | 196/320 |
+| Frozen shifted | 0.022 [-0.150, 0.225] | 0.011 [-0.154, 0.205] | 44/320 |
+
+Reset minus swapped was 0.078 [-0.003, 0.184]. Recovery fraction was 0.063 [-0.056, 0.181]. Mean failures in ten support episodes were 8.275 [6.831, 9.534] for adaptive programs and 10.000 [10.000, 10.000] for active classical probes.
+
+| Session | Correct | Reset | Swap | Robust | Gain over reset | Gain over robust | Action µs | Stored bytes |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 0.062 | 0.016 | 0.031 | 0.062 | +0.047 | +0.000 | 28.67 | 16 |
+| 2 | 0.469 | 0.391 | 0.156 | 0.391 | +0.078 | +0.078 | 18.84 | 8 |
+| 3 | 0.078 | 0.062 | 0.016 | 0.047 | +0.016 | +0.031 | 30.58 | 16 |
+| 4 | 0.344 | 0.312 | 0.203 | 0.344 | +0.031 | +0.000 | 37.00 | 16 |
+| 5 | 0.016 | 0.016 | 0.000 | 0.000 | +0.000 | +0.016 | 20.13 | 16 |
+
+Tongs did not meet the two conditions for advancing to transfer. The robust comparison is a separate measure of practical value.
+
+The first support changed reward by 0.009 [-0.053, 0.078]. The next nine changed it by 0.025 [-0.013, 0.081]. Of 320 session–device cases, stored values changed in 320, scores improved in 12 and scores declined in 4 between episodes 1 and 10. A counter can change without affecting actions. This descriptive split was motivated by the pilot.
+
 [Curves and intervals](../tables/ahl_curves.csv) · [Synthesis sessions](../tables/ahl_sessions.csv) · [Runtime](../tables/ahl_runtime.csv) · [Job totals](../tables/ahl_costs.csv) · [Cumulative failures](../tables/ahl_failures.csv)
 
 Session numbers are local to this study. Pilot session 1 reappears unchanged on new devices in the main study. Candidate and command counts come from solver logs and can differ in granularity. Requests count simulator submissions. Program size uses file bytes and syntax tree nodes. Memory counts eight bytes per saved scalar, excluding container overhead. Action times are medians of episode means in microseconds, excluding message passing. Updates use the median time at episode end. Limit excursions count commands flagged before clipping.
@@ -213,7 +250,11 @@ Physical execution counts exclude reused identical readouts. The development scr
 | Pilot · Adaptive and robust readout | Tongs | 40,000 | 400,000 |
 | Pilot · Classical support | Tongs | 14,000 | 140,000 |
 | Pilot · Reference readout | Tongs | 9,480 | 94,800 |
-| Discovery for 1 evaluated sessions | Tongs | 66,242 | 662,420 |
+| Full · Adaptive support | Tongs | 1,120,000 | 11,200,000 |
+| Full · Adaptive and robust readout | Tongs | 2,863,202 | 28,632,020 |
+| Full · Classical support | Tongs | 224,000 | 2,240,000 |
+| Full · Reference readout | Tongs | 211,966 | 2,119,660 |
+| Discovery for 5 evaluated sessions | Tongs | 423,583 | 4,235,830 |
 
 ## Adaptive HL cost ledger
 
@@ -223,7 +264,7 @@ Physical execution counts exclude reused identical readouts. The development scr
 | infrastructure | 7 | 0 | 697.182 | 1116 | 342 |
 | discovery | 4 | 0 | 2239.839 | 14988 | 1455 |
 | pilot | 2 | 0 | 393.887 | 668 | 167 |
-| main | 3 | 0 | 11859.08 | 13832 | 892 |
+| main | 4 | 0 | 19133.08 | 22248 | 1418 |
 | diagnostic | 2 | 0 | 1195.713 | 1355 | 151 |
 
 Completed batch jobs only. Parallel jobs overlap. Discovery includes the simulator workers for both programs. Evaluation includes support, readouts and controls. GPU allocation and extra purchases were zero. Codex inference time, price and token counts are unavailable. Failures are physical outcomes with no assumed dollar penalty. There is no like-for-like break-even estimate.
