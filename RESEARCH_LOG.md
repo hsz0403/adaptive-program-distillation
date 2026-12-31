@@ -152,6 +152,10 @@ After the crossed design was publicly verified, independent sampling began. Sepa
 
 All 64 blocks passed the execution and independent statistical checks. We released the eight adjusted comparisons and all controls. An independent device match added 1.14 points with the layout held fixed. The separate development test of cumulative evidence failed its promotion rule. [Results](reports/continual_adaptation.md)
 
+### December 31 · Fifteen long searches and a prospective physical split
+
+Three more independent searches completed with all five submissions. The fixed-structure controls continue. We retained two software failures in the new two-block pilot. All 9,456 motor replays subsequently matched. [Exposure](reports/hl_scaling.md) · [Pilot and public lock](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

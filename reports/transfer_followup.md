@@ -21,3 +21,13 @@ None of the three contracts qualified. After ten supports, the standalone, histo
 ## Both routes closed after the tongs review
 
 On 128 new devices, tongs S, M and T gained .0000, −.0016 and .0094 over reset. Exchange gaps were .0289, .7094 and .0953. All three failed the prespecified .05 reset threshold. The 18-comparison family and all [adjusted intervals](../tables/x24_main_d_contrasts.csv) include these failures. Neither source task qualified. We spent no target simulations on the conditional screen or transfer study. This decision leaves cross-task performance unknown for these new programs. The previous negative transfer evidence remains closed. A weaker trigger based only on exchange would have advanced groups that fail to improve on their own reset behavior.
+
+## A different question about shared actuator response
+
+The earlier calibration cohorts and their .05 advancement rules stay closed. A new engineering result found that matching the device while holding a recurring layout fixed improved work by 1.14 points. This still mixes encoder error and actuator response. We locked a separate, conditional development question before separating them.
+
+If the new source comparison finds both a practically useful post-calibration gain and a useful gain-only match on ordinary measured histories, we will test whether the same .94 to 1.06 actuator range matters on Turn Easy. Both must pass the existing one-point source attribution rule with adjusted lower bounds above zero. The informed diagnostic or a favorable subgroup cannot qualify. Otherwise we close this route.
+
+The development screen would use 32 independent devices with three paired starts each. We would hold the angle calibration constant and compare the original Turn motor at nominal strength, after the strength change and with bounded, informed compensation. Both the nominal drop and the recovery must exceed five points with positive pointwise 95% lower limits, resampling devices. Any failure stops the study. We will keep the target task and range fixed. This screen would measure sensitivity only. If it passes, a new engineered readout must be fitted solely on source data and publicly frozen before any independent target sample. All zero-shot comparisons must have no target support, with direct calibration separate.
+
+The protocol fingerprint is `f72b370168e06f0d`. This question concerns reusable information in a researcher-designed record. It cannot establish autonomous discovery of a transfer interface. [Physical match experiment](continual_adaptation.md)

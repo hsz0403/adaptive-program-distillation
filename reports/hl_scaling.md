@@ -191,3 +191,21 @@ On a separate test, the development-selected fixed program from five short searc
 ### Masked progress at 12:49 UTC
 
 Three of five independent Spin panels and two of five tongs panels have completed execution. Their scores remain sealed. Twelve hour-long attempts had reached their full deadline in the previous archive. Three more are running. Thirty short deadline-specific attempts remain scheduled in the protocol after the extended cohort. The review requires all five panels for a task before opening its comparisons.
+
+## Fifteen of twenty extended searches archived
+
+All fifteen submitted an eligible program at all five deadlines. The latest standalone Spin, modular Spin and standalone tongs searches ended at 3,457, 3,548 and 3,582 seconds. They issued 23,999,854, 23,999,996 and 828,942 simulation commands. The first two had almost exhausted the cap and made their last selected submission at 3,231 and 3,390 seconds. Respectively 781,175 and 2,084 commanded actions returned after those selections. We preserved all three failed requests in this wave. Each search had one task and one role. A solver's internal development checks do not count as independent test performance.
+
+The following medians summarize the eight Spin and seven tongs long searches available at this cutoff. A distinct source file can differ only numerically. A distinct syntax tree after masking numbers is also an imperfect measure of structural change. It can count refactorings or miss behavioral changes. We have no direct measure of the number of reasoning steps.
+
+| Minute | Spin files | Spin masked trees | Spin commands available at selection | Tongs files | Tongs masked trees | Tongs commands available at selection |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 2 | 2 | 77,226 | 1 | 1 | 150 |
+| 5 | 4 | 4 | 2,741,109 | 3 | 3 | 53,343 |
+| 15 | 9.5 | 9.5 | 7,268,847 | 7 | 6 | 229,159 |
+| 30 | 15 | 14.5 | 12,971,296 | 10 | 9 | 547,377 |
+| 60 | 24.5 | 24 | 22,734,141 | 13 | 11 | 983,422 |
+
+Median command counts are rounded to the nearest whole action. The same calendar time permits quite different simulator exposure across tasks. The new three-session allocation used 7,419 CPU seconds and 22,554 reserved core-seconds. No GPU or paid API. Per-session model cost remains unknown. Numerical-only branches are running under the same simulator-command ceilings. Completed test panels remain sealed pending five verified panels for each task.
+
+[Time and exposure](../tables/x24_search_clock.csv) · [Archived candidates](../tables/x24_discovery.csv) · [Program revisions](../tables/x24_effort.csv) · [Numerical search](../tables/x24_numeric.csv)

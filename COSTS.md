@@ -142,6 +142,10 @@ The development replays and independent checks used 20.8 CPU seconds and 53 core
 
 The locked comparison ran 900,608 paid or counterfactual simulated jobs of 100 actions each after deduplication. Evaluation plus checks cost 4,083.7 CPU seconds and 5,232 allocated core-seconds. A separate history-depth analysis cost 3.5 CPU seconds and seven allocated core-seconds. No GPU or paid API. [Deployment latency and memory](reports/continual_adaptation.md)
 
+### Allocation checkpoint at 13:01 UTC
+
+The accounting snapshot covered 391 closed reservations, 444,373.6 measured CPU seconds and 620,755 reserved core-seconds. Ongoing jobs were excluded. The next completed search reservation used 7,419 CPU seconds and 22,554 reserved core-seconds. The physical match pilot including failed checks used 120.7 and 145 respectively. No GPU or paid API. Model reasoning cost is unknown. [Search exposures](reports/hl_scaling.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

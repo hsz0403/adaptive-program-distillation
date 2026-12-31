@@ -140,6 +140,10 @@ On independent starts an unrestricted permutation appeared to place the updating
 
 Holding the robot's first calibration fixed, an independent history from the same device and layout came within about a quarter point of the robot's own history. Layout and device each mattered. A separate development test found less than one point of further benefit from repeated refinement over recording the first result of each local choice. [Evidence](reports/continual_adaptation.md)
 
+### Equal time buys different amounts of evidence
+
+Across 15 extended searches the median commands available at final selection were 22.73 million on Spin and .98 million on tongs. The median number of numerically masked source structures was 24 and 11. Counts cannot identify the number of reasoning steps or independent algorithms. [Exposure table](reports/hl_scaling.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

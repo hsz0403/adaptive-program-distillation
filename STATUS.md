@@ -6,7 +6,7 @@
 
 **Scope of the result.** Researchers added this learning rule to one independently discovered feedback motor. The robot could measure the objective from its velocity sensor. The benefit of averaging more observations per local choice fell below our development threshold. [Choice of motor](reports/economic_analysis.md) · [Role of offline information](figures/x24_offline.png)
 
-**Active work.** Three extended discovery sessions are running. Three Spin and two tongs panels have completed under mask. The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC on December 31. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Unresolved questions](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**Active at 13:13 UTC.** The actuator and encoder study passed its software pilot and is locked for independent testing. Three extended discovery sessions are running. Three Spin and two tongs panels have completed under mask. The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC on December 31. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Unresolved questions](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
 ### Evidence by research question
 
@@ -17,7 +17,7 @@
 | [Does updating beat one calibration?](reports/continual_adaptation.md) | On 128 devices running 50 long jobs, retained programs gained 5.97 and 4.27 points over a frozen first record. | Gains against reset and robust fixed controls were uncertain. |
 | [Does startup dominate?](reports/startup_memory.md) | On 256 fresh Spin devices, 84.3% of the gain came in the first 100 actions. With repeated short jobs, retention beat reset by 5.03 and 2.86 points. | The short jobs were outside the original contract. Missed jobs rose on average, and clearing every five remained competitive. |
 | [What limits tongs performance?](reports/modular_adaptation.md) | Changing only wrist motion raised success from 101 to 119 of 128 positive-shift starts. | The trajectory came from another simulation of the same start. [Crossed controls](figures/x24_wrist.png) |
-| [What did longer discovery buy?](reports/hl_scaling.md) | Twelve completed hour-long trajectories have submissions at all five cutoffs. | Performance remains sealed until all five panels for each task pass independent checks. |
+| [What did longer discovery buy?](reports/hl_scaling.md) | Fifteen completed hour-budget searches have submissions at all five cutoffs. | Performance remains sealed until all five panels for each task pass independent checks. |
 
 **Limitations and corrections.** The initial fixed Spin archive exceeded its interaction ceiling. The eligible earlier archive was used in the later locked comparisons. Some candidate annotations were cumulative. We retain raw sums and report the [meter audit](reports/hl_scaling.md). A successful replay, feedback dependence or a comparison to exchanged memory alone cannot establish persistent learning.
 

@@ -142,6 +142,10 @@ On tightly repeated development starts the same live rule reached .5414 without 
 
 The locked comparison on 128 devices and 128 layouts found +3.26 points [2.40, 4.19] from continued updates at tight recurrence, versus −.017 [−.042, .007] on independent starts. On tight starts, matching the device with layout fixed gained 1.14 points [.67, 1.68]. The conditional layout match gained 3.00 [2.16, 3.91]. [Eight tests](tables/x24_fixture_tests.csv) · [Interpretation](reports/continual_adaptation.md)
 
+### Resource and audit evidence
+
+All 15 archived long searches have been checked at every deadline. Independent performance remains sealed. A new physical match pilot reproduced every chosen launch. [Exposure by cutoff](reports/hl_scaling.md) · [Pilot audit](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

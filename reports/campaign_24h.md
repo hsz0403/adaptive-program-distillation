@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 13:13 UTC.** Fifteen extended searches have all five archives. Three more are active. We locked a new test of actuation and sensor matches and a separate conditional target screen. [Search costs](hl_scaling.md) · [Experimental design](continual_adaptation.md) · [Stopping rule](transfer_followup.md)
+
 **December 31, 13:02 UTC.** The crossed assessment passed all eight statistical reconstructions. Both device and layout matches mattered under tight recurrence. A separate development analysis found that remembering the first outcome of each local choice captured much of the gain. [Independent assessment and failed accumulation screen](continual_adaptation.md) · [Figure](../figures/x24_fixture.png)
 
 **December 31, 12:55 UTC.** The crossed donor experiment has begun. Separately, preserving the original recommendation removed almost the entire apparent benefit of assigning decisions to particular visits on independent starts. The tight recurrence result persisted. [Method and data](continual_adaptation.md) · [Resource assumptions](economic_analysis.md)

@@ -124,6 +124,10 @@ The crossed assessment now runs under the verified public lock. Evaluate all eig
 
 On a fresh development cohort, vary which hidden physical quantities are common to the donor and recipient while preserving the setup. Before any new solver study, assess whether this learned information is useful after a strong one-shot control. Keep the autonomous and engineered findings separate.
 
+### Physical interpretation before transfer
+
+The next independent comparison will isolate matching the encoder error and matching the actuator gain. If and only if both the gain match and live updating meet the locked measured-history thresholds, begin a separate development screen on response sensitivity in Turn Easy. The previous offset and tongs decisions stay closed. [Decision rule](reports/transfer_followup.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
