@@ -276,3 +276,43 @@ Every one of 3,840 program–device histories changed at the first support. None
 **Audit and resources.** A second implementation verified all 13 primary estimates, accounting for 121,883 physical simulations, 100,123,000 actions and 160,512 cached uses. No invalid rollout was recorded. Evaluation, summaries, verification, history checks and workload analysis together used 4,641 CPU seconds and 4,970 allocated core-seconds. No GPU or extra paid calls. Discovery and inherited costs are separate. [Economic sensitivity](economic_analysis.md) · [Source gate](transfer_followup.md)
 
 [All contrasts](../tables/x24_main_a_contrasts.csv) · [Individual searches](../tables/x24_main_a_programs.csv) · [Curves including area](../tables/x24_main_a_curves.csv) · [Action and state changes](../tables/x24_main_a_changes.csv) · [Full history audit](../tables/x24_main_a_histories.csv) · [Support outcomes](../tables/x24_main_a_exposure.csv) · [Recovery relative to H](../tables/x24_main_a_recovery.csv) · [Size and latency](../tables/x24_main_a_resources.csv)
+
+## Tongs on 128 previously unseen devices
+
+**Does a strong motor make its learned memory useful?** The five modules on D4 were highly competent. Their success was already 90.86% after a reset. Ten supports changed it by −0.16 percentage points. The gap to an exchanged record exceeded 70 points.
+
+![Tongs success with reset, retained and exchanged records](../figures/x24_stationary_tongs.png)
+
+**Design.** We retained all 25 five-minute searches. Each had two CPU cores and a limit of 100,000 commands. M inherits D4. The two-stage T arm inherits the corresponding independently frozen N motor, giving that path twice the time of S. The underlying motor is immutable within each module. No initial solution was supplied to S, N or the robust fixed family R. Discovery budgets are incremental. Historical D4 development is an additional cost.
+
+The hidden shift is a common hand setpoint error uniformly drawn within ±.15 rad, a deliberately broad stationary stress test. For each of 128 devices we paired two fresh starts over methods and support counts. Support episodes allowed 350 commands. Separate readouts from cloned records allowed up to 1,000 commands to complete the official third pinch, lift and hold. No readout updated memory. Policies received observations without scores or true parameters. All 13 planned contrasts were independently recomputed with zero difference. Checks covered 48,634 executed episodes and 27,697,620 commands, including 26 replay checks.
+
+| Contract | Nominal | Shifted reset | After 1 | After 10 | Exchanged at 10 |
+|---|---:|---:|---:|---:|---:|
+| S, from scratch | .2625 | .2703 | .2672 | .2703 | .2414 |
+| M, D4 module | .9383 | .9086 | .9070 | .9070 | .1977 |
+| N, new nominal motor | .1617 | .1234 | | | |
+| T, second stage | .2313 | .2219 | .2313 | .2313 | .1359 |
+| R, robust fixed | .2844 | .2820 | | | |
+| Historical D4 | .9336 | .2227 | | | |
+| Classical with D4 | .9336 | .2227 | .8555 | .8555 | .2148 |
+
+M exceeded S by .6758 [.5094, .8422] on nominal physics, passing the motor threshold with the planned 97.5% interval. All five modules cleared .50 nominal success. One S and one R cleared it, as did zero N and zero T. The linked second stage changed nominal success relative to N by +.0695 [−.0148, .1359] and shifted reset success by +.0984 [.0297, .1594], both descriptive 95% intervals. This establishes an advantage of the inherited package under this budget. Its historical search cost and strong starting skill prevent attributing that advantage to modular design alone.
+
+| Retained at ten supports minus comparator | Reset | Exchange | Robust fixed | Frozen at one |
+|---|---:|---:|---:|---:|
+| S | .000 [−.062, .065] | .029 [−.043, .122] | −.012 [−.398, .355] | .003 [−.044, .055] |
+| M | −.002 [−.017, .012] | .709 [.574, .826] | .625 [.327, .886] | .000 [.000, .000] |
+| T | .009 [−.047, .081] | .095 [.025, .174] | −.051 [−.368, .238] | .000 [.000, .000] |
+
+Intervals use 50,000 crossed draws of searches and 64 whole device pairs, preserving starts, support histories and linked stages. The first three columns use 99.722% intervals across 18 planned contrasts. The last uses 99.167% across six tests. Five searches give limited information on tail probabilities. No role passed all deployment comparisons. At the device level, retention reduced mean success relative to reset for 35.2% of S, 3.1% of M and 26.6% of T devices. Ties are common with two starts.
+
+**What actually changed?** For M, the retained gain plus damage from exchanging records is −.00156 + .71094 = .70938. A bad record largely disabled an otherwise capable program. All M and T paths changed their actions relative to reset. None changed their record again after one support. Four S programs changed records at every later transition, but only three changed the resulting actions relative to a one-support record. None of the families established a benefit from continued updating. This device test assesses a stationary error.
+
+**Where failure starts.** Across 1,280 nominal program-start combinations per role, 1,056 S trials achieved lift height but only 375 reached the third pinch and 336 completed the task. The corresponding M counts were 1,237, 1,226 and 1,201. Height can be reached before completing the pinches. Counting lifts alone would have substantially overstated competence. The paired device design, rather than these pooled counts, determines uncertainty.
+
+**An unexpected comparison.** Parameter-aware bounded subtraction on D4 reached .8320 [.7813, .8828]. M exceeded it by .0750 [.0367, .1180] and classical calibration by .0516 [.0141, .0922], descriptive 95% intervals. The informed control only corrects commands within joint limits. A module can also alter motion and interpretation of observations. An equal-information intervention on new development devices will check whether the bottleneck is saturation, changed motor behavior or uncertainty in calibration. Can a simpler correction close the gap while leaving D4 unchanged?
+
+**Cost.** The searches used 1,324,816 measured commands in 7,449 resets with two failed requests. Evaluation used 86,820 CPU seconds and 90,208 allocated core-seconds. Statistical, independent and accounting checks added 12.4 CPU seconds. No GPU or newly purchased API service was used. Model inference prices and per-session tokens are unknown. See [deployment accounting](economic_analysis.md).
+
+[Curves](../tables/x24_main_d_curves.csv) · [Adjusted comparisons](../tables/x24_main_d_contrasts.csv) · [All programs](../tables/x24_main_d_programs.csv) · [Actions and memory](../tables/x24_main_d_histories.csv) · [Milestones](../tables/x24_main_d_milestones.csv) · [Resources](../tables/x24_main_d_resources.csv) · [Exposure](../tables/x24_main_d_exposure.csv) · [Changes](../tables/x24_main_d_changes.csv) · [Recovery](../tables/x24_main_d_recovery.csv)

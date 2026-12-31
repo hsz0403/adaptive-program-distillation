@@ -52,6 +52,8 @@ With a change and return in offsets and motor strength, shortening jobs from 500
 
 With a matched remount, giving two selected programs 140 instead of 100 actions improved the next short job by .209 [.140, .284] and .305 [.244, .363]. Gains on unchanged devices were near zero. [All 10 programs and caveats](reports/startup_memory.md)
 
+**Tongs primary study.** Modules on the historical motor achieved .938 nominal versus .263 from scratch. The adjusted paired difference was +.676 [.509, .842]. Under shifted conditions, retaining memory gave −.002 [−.017, .012] over reset and +.709 [.574, .826] over exchange. [Results and control comparisons](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

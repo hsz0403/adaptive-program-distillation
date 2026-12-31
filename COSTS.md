@@ -52,6 +52,8 @@ The history intervention on 24 development devices used 126,626,700 commands inc
 
 The later numerical branch with paired review used 1,532 CPU seconds. The interrupted-recovery study and short deployment pilot used 161 and 204 CPU seconds. The latter verified the original end-of-job state against separate fixed-length replays. No model costs were imputed.
 
+The primary tongs evaluation consumed 86,820 CPU seconds for 27.70 million simulator commands. A module from reset delivered 3.035 successes per thousand commands versus 2.650 counting all productive work across ten supports plus one readout. [Rates and assumptions](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

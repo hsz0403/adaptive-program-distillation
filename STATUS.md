@@ -2,17 +2,13 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
-**Latest mechanism test.** A matched experiment on 48 development devices found that a job can end before two selected controllers replace a stale record. In a separate one-path comparison, tuning a later program structure helped but did little better than keeping it unchanged. [Next-job figure](figures/x24_interrupted.png) · [Short-deadline protocol](reports/startup_memory.md) · [Numerical branches](reports/hl_scaling.md)
+**What the tongs study established.** On 128 new devices, modules built on D4 succeeded 90.9% of the time from reset, 90.7% after ten supports and 19.8% with a peer’s record. The adjusted effect of retaining memory was −0.16 [−1.72, +1.17] percentage points. All six stationary source groups across both tasks failed the transfer rule. [Main study](reports/modular_adaptation.md) · [Transfer decision](reports/transfer_followup.md) · [Costs](reports/economic_analysis.md)
 
-**Latest development result.** Shorter jobs increased the mean benefit of memory over reset on 24 new devices. Clearing memory every five jobs performed similarly to keeping all history. Two programs sometimes stayed below 20% reward for ten jobs after a change. [Chart](figures/x24_depth.png) · [Evidence and new handoff protocol](reports/continual_adaptation.md) · [Updated novelty review](reports/literature_review.md)
+![Tongs with and without a device record](figures/x24_stationary_tongs.png)
 
-**Latest discovery audit.** The first-minute audit covers 40 independent searches. In 13, most simulator commands completed after the selected submission. The continual comparison has been submitted and the two new history checks are separate diagnostics. [Timing figure](figures/x24_first_minute.png) · [Evidence and caveats](reports/hl_scaling.md)
+**Current work.** We are testing whether changing dynamics during discovery make further updating useful. Separate experiments cover 50-episode streams, a single record exchange and short deadlines. Hour-budget searches and numerical comparisons continue. [Study index](reports/campaign_24h.md) · [Continual adaptation](reports/continual_adaptation.md) · [Startup](reports/startup_memory.md) · [Scaling](reports/hl_scaling.md)
 
-**Continual adaptation.** The 128-device evaluation was submitted after public verification of the protocol. The first review of independent support-length checks passed. [Sample size, resource estimates and commitments](reports/continual_adaptation.md)
-
-**New independent result.** On 256 unseen Spin devices, every one of 15 adaptive programs wrote a record after the first support. None changed that record over 34,560 further update opportunities. From-scratch programs gained .026 over reset but .715 over exchange. Wrong-device records account for most of that gap. None of the three method groups cleared the preset transfer threshold. [Results and limitations](reports/modular_adaptation.md) · [All comparisons](tables/x24_main_a_contrasts.csv) · [Economics](reports/economic_analysis.md)
-
-![Reward gain and mismatch cost](figures/x24_stationary_spin.png)
+**Stationary Spin.** On 256 unseen devices, all 15 adaptive programs wrote a record after the first support. None changed it over 34,560 further opportunities. From-scratch programs gained .026 over reset and .715 over exchange. [Paired comparisons](tables/x24_main_a_contrasts.csv)
 
 **When conditions change.** On 128 different devices, six stationary discoveries beat swapped memory by .359 [.315, .401] yet lost .290 [.269, .312] to reset after remount and return. [Independent test](reports/continual_adaptation.md) · [Time course](figures/x24_memory_timing.png)
 
@@ -22,7 +18,6 @@
 
 **Where motor control fails.** The same tongs program succeeded on 17 of 24 middle-height starts and none at either extreme. The two extremes produced different failures. All 384 earlier precision replays agreed, but small changes in numerical precision flipped outcomes. [Tongs diagnosis](reports/modular_adaptation.md)
 
-**In progress.** The 128-device tongs experiment is running. All 15 changing-device searches have submitted programs. We will compare their online work with reset and freezing after one episode. An informed two-motor choice helped more at 50 actions than at 1,000 in a new development study. The cost of identifying a motor remains open. [Prospective tests](reports/continual_adaptation.md) · [Search budgets](reports/hl_scaling.md) · [Transfer decision](reports/transfer_followup.md)
 
 **Budget correction.** A replay found that one five-minute fixed Spin search exceeded its command limit. Earlier averages containing that program have unequal search budgets. The four main remount contrasts exclude it. On 64 new devices the eligible version was slightly stronger on average. Replay checks now cover all 988 successful requests across both tasks. Both corrections were on Spin. [Reconciliation and limitations](reports/economic_analysis.md) · [Counts](tables/x24_counter_corrections.csv)
 
@@ -31,7 +26,7 @@
 **For review.** Does a memory method need to beat both per-episode reset and a strong fixed feedback controller to justify deployment? How representative is a sudden remount? [Scientific review](reports/scientific_review.md) · [Literature](reports/literature_review.md) · [Costs](reports/economic_analysis.md)
 
 
-**Latest stress test.** A memory-based motor selector helped when devices could be exactly nominal. With continuously varying gain it lost to a single fixed motor. In a separate 32-device check, a gain shift of ten parts per million reduced the number of devices with an estimate after 50 actions from 32 to zero for one frozen program. A follow-up on 64 devices located the jump between actions 65 and 66. We have specified a separate study of five new searches per contract. [Diagnostic figure](figures/x24_gain_resolution.png) · [Controls](reports/startup_memory.md)
+**Gain sensitivity.** A memory-based motor selector helped when devices could be exactly nominal. With continuously varying gain it lost to a single fixed motor. In a separate 32-device check, a gain shift of ten parts per million reduced the number of devices with an estimate after 50 actions from 32 to zero for one frozen program. A follow-up on 64 devices located the jump between actions 65 and 66. We have specified a separate study of five new searches per contract. [Diagnostic figure](figures/x24_gain_resolution.png) · [Controls](reports/startup_memory.md)
 
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)

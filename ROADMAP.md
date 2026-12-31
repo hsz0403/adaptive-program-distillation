@@ -36,6 +36,8 @@ Test the consequences of a one-time wrong record on 256 new devices. Check wheth
 
 Run the separate short-deadline test on 128 new devices. Distinguish the value of a program's continued updating from two supervisory interventions, one under fixed deadlines and one that spends additional time. Complete the independent paired scaling panels.
 
+The two stationary source routes are closed. Next isolate the effect of joint limits and movement corrections on new development devices. Review the 50-episode Spin comparison, the record replacement test and the short-job test separately.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

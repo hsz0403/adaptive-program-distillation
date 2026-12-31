@@ -17,3 +17,7 @@ The conditional experiment would use all five source programs per eligible role,
 ## Spin decision after independent verification
 
 None of the three contracts qualified. After ten supports, the standalone, historical-module and two-stage mean gains over reset were .0260, .0069 and .0110. All three exchange gaps exceeded .71. The .05 reset requirement failed in each case. No Turn development screen or test is authorized by this result. We retain the same rule for tongs. [Estimates and intervals](modular_adaptation.md) · [All planned comparisons](../tables/x24_main_a_contrasts.csv)
+
+## Both routes closed after the tongs review
+
+On 128 new devices, tongs S, M and T gained .0000, −.0016 and .0094 over reset. Exchange gaps were .0289, .7094 and .0953. All three failed the prespecified .05 reset threshold. The 18-comparison family and all [adjusted intervals](../tables/x24_main_d_contrasts.csv) include these failures. Neither source task qualified. We spent no target simulations on the conditional screen or transfer study. This decision leaves cross-task performance unknown for these new programs. The previous negative transfer evidence remains closed. A weaker trigger based only on exchange would have advanced groups that fail to improve on their own reset behavior.

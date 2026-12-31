@@ -54,6 +54,8 @@ All histories in the 24-device development comparison passed verification. Two p
 
 The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repeated readouts. A new evaluation will test whether using an observed warning to trigger recovery beats the same number of untimed interventions. A richer fixed structure improved the numerical control on a single search path.
 
+**December 31, 08:47 UTC.** The tongs evaluation and independent checks closed. All 25 submissions are retained. No new target test qualified. The independent short-job study was submitted after publication of its protocol. [Full comparisons](reports/modular_adaptation.md) · [Transfer decision](reports/transfer_followup.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

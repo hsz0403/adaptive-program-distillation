@@ -50,6 +50,8 @@ Keeping records improved short-horizon work over restarting cold, but clearing e
 
 Extending a job by 40 actions helped two selected controllers repair their records after a remount. A precisely timed cold calibration remained competitive. One separate numerical search gained little over its own unchanged five-minute starting point. [Timing](reports/startup_memory.md) · [Search controls](reports/hl_scaling.md)
 
+A D4 module can succeed under shifted conditions without retaining any prior record. On 128 devices the exchange gap was entirely explained by harm from the wrong record. Only three of five standalone programs changed actions between one and ten supports, despite four updating their stored state. [Evidence](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
