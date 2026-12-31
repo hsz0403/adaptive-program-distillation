@@ -54,6 +54,8 @@ Cross the commanded vertical path with physical thumb authority on identical sta
 
 Test a deployable wrist adjustment using a current-start estimate, an estimate retained from a previous job and fixed alternatives. Determine whether familiarity with old dynamics helps after identical intervening conditions.
 
+Freeze the sample size for the two development-selected return cases. Verify the initial 100 actions at the intervening setting are identical before allowing additional interaction. Demand a separate test of net work after a return.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

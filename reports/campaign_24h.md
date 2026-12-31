@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**What survived the intervening job?** Most of the apparent advantage on return came from trials with unchanged records. Charging intervening work reversed the point comparison against reset for all ten programs. [Development findings](continual_adaptation.md)
+
 **Motion and memory.** A crossed replay on tongs separated wrist commands from thumb actuation. On Spin, a common intervening regime will test whether past experience survives a change. [Tongs](modular_adaptation.md) · [Spin](continual_adaptation.md)
 
 **Before closing.** Physical thumb restoration improved positive-shift tongs results, while the practical change traded more third pinches for fewer lifts. [Study and failure counts](modular_adaptation.md) · [Independent deadline checks](startup_memory.md)

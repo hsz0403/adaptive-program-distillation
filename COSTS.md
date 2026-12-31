@@ -70,6 +70,8 @@ The phase-specific tongs intervention and verification used 2,019 CPU seconds an
 
 The crossed tongs replay, including its pilot, used 491,346 simulated commands and 1,594 CPU seconds across 2,154 allocated core-seconds. A separate Spin history pilot used 17,060,800 commands including verification. No GPU or new paid services.
 
+Through 09:34 UTC, 183 closed or terminated allocations accounted for 261,571 CPU seconds and 369,496 allocated core-seconds. The history experiments and verification used 1,929 CPU seconds. Running jobs excluded. No GPU use or added API purchases.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

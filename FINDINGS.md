@@ -68,6 +68,8 @@ A guided observation change advanced the approach signal and raised the third-pi
 
 Vertical motion and early finger actuation each affected tongs success after matching the other. Replay requires a second simulation of the same start. It gives a testable design direction, with no deployed adaptation claim. [Figure](figures/x24_wrist.png)
 
+An old record can produce a familiarity advantage because the intervening job failed to replace it. The matched-history effect was concentrated in unchanged records. Both groups lost work during that intervening job. [Exploratory intervals](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

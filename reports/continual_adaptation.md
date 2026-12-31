@@ -459,3 +459,30 @@ When a device returns to earlier dynamics, a controller might retrieve an older 
 The ten original stream programs will run at 100 and 500 actions. We measure work through the intervening period, on the first return, over five returning jobs and in an additional fresh readout. Controls include a single frozen record, a history begun cold in the intervening setting, reset, once-only clearing, fixed feedback and classical calibration. A diagnostic with externally identified old records tests whether a saved record could help if it were accessible. A stale record that impairs work during the intervening period is an alternative explanation for a return advantage.
 
 On four pilot blocks, all 31,344 logical episodes matched a separate uncached run on actions, records and work. The two passes cost 17,060,800 simulated commands. The next 24 blocks are developmental. These trials cannot unlock the transfer endpoint.
+
+## Better on return, worse in between
+
+**Development result.** Each of 24 independent physical blocks had three settings. We crossed two possible five-job histories with two destinations, holding the intervening conditions, starts and noise fixed. Each setting independently combined two offsets uniform on ±.35 rad and an actuator gain between .94 and 1.06. We added .008 rad restart scatter and .004 rad reading noise. We tested all five standalone and five modular stream discoveries at both lengths, together with fixed and calibration references. The short sequence is outside the original 500-action discovery contract. These switch frequencies are experimental probes.
+
+![History matching and work through the intervening job](../figures/x24_history.png)
+
+For a return to A, the familiarity contrast is work after A, B, A minus work after C, B, A. The second direction returns to C. We average directions within a physical block. A second contrast uses an empty record on return. We also charged work during B. Both the intervening job and first return contribute 100 actions to the two-job comparison. In the latter analysis we used 20,000 resamples of whole blocks and discoveries, jointly across contrasts. Intervals are exploratory pointwise 95%.
+
+| Rewarded fraction, short jobs | Standalone | Module |
+|---|---:|---:|
+| Familiar minus different history | +.121 [.020, .253] | +.101 [.006, .236] |
+| Familiar minus reset on return | −.017 [−.112, .077] | −.047 [−.172, .074] |
+| Carry minus reset during B | −.120 [−.206, −.041] | −.114 [−.216, −.027] |
+| Two jobs versus two resets | −.068 [−.142, .0002] | −.081 [−.169, −.010] |
+
+All ten discoveries lost work on the two-job point estimate. At the original 500-action length, the familiarity differences were smaller and uncertain, +.033 [−.010, .089] and +.008 [−.010, .029]. With 15 intervening short jobs the first-return advantages were +.071 [−.014, .215] and +.016 [−.019, .069]. The original analysis used 10,000 crossed draws. We preserved its separate intervals and verified twelve first-return contrasts during the follow-up.
+
+**What survived?** In 39.6% of standalone and 27.9% of module histories the first short intervening job left the old record exactly unchanged. Those trials contributed .117 and .093 to the mean familiarity differences. Trials that changed the record contributed .004 and .008. These are contributions over all trials. They do not estimate the causal effect of retaining the record because update behavior is itself an outcome. Two programs accounted for much of the difference. Each kept the old record in 46 of 48 directions. In both, the history contrast was about .34 while the average across the intervening job and return fell slightly below two resets.
+
+The informed diagnostic that restores the correct saved record at return gained .091 [.021, .170] and .065 [−.011, .146] over starting cold. Recognizing that the setting returned is part of the unsolved problem. A controller that never acquired B may appear to remember A. No conclusion about selective retrieval follows from this contrast alone.
+
+**Cost and integrity.** The 24 blocks used 46,239,500 physical simulator commands plus 2,350,800 verification commands. The pilot, study and checks used 1,929 CPU seconds. No GPU or additional paid API consumption. The numerical traces verify state assignment, frozen records and non-updating final tests. [Each discovery](../tables/x24_return_programs.csv) · [Methods](../tables/x24_return_arms.csv) · [Paired effects](../tables/x24_return_effects.csv) · [Intervening jobs](../tables/x24_return_bridge.csv) · [Joint work](../tables/x24_return_debt.csv) · [Per-program contributions](../tables/x24_return_burden.csv)
+
+### Prospective falsification on independent physical settings
+
+We designated AS32 and AM34 from these development findings. We will change the length of B alone, leaving warm and return jobs fixed at 100 actions. Use identical action prefixes at B and two fresh non-writing starts per return. For each case there are four proposed checks. The short familiarity advantage exceeds .05, it shrinks by more than .05 with 400 extra actions, exact persistence decreases by more than .10, and the short two-job score falls at least .02 below two resets. Require each corresponding two-sided 99.375% interval to clear its practical margin, eight checks in total. The latter requirement may fail even if more time changes the stored state. The cases were selected on development data. Further evidence will be conditional on these programs, with all other discoveries reported descriptively. We will publish the sample-size decision before opening the independent draw.

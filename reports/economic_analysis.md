@@ -120,3 +120,7 @@ Intervals are pointwise 95%. The mean number of failed jobs increased on 82.0% a
 The most recent three hour-budget searches used 4,547 CPU seconds and 21,570 allocated core-seconds combined. These shared reservations hosted coding-agent interaction and simulation. The first two long numerical tongs continuations with independent review used 16,927 CPU seconds and 17,864 allocated core-seconds. Their search stages took 4,668 and 3,824 elapsed seconds, without any additional agent reasoning. We charge the initial discovery separately. A matched command limit leaves distinct work per step, process overhead and elapsed time. [Search and verification](hl_scaling.md)
 
 At 09:17 UTC, 171 closed or terminated allocations accounted for 258,047 CPU seconds and 365,204 allocated core-seconds, excluding ongoing allocations. No GPU or additional paid API service was used. Solver-level tokens, model cost and the opportunity cost of institutional compute remain unpriced.
+
+## Charge the setting in between
+
+On 24 development triples the mean change versus resetting twice was −13.7 and −16.1 rewarded actions out of 200 for the two adaptive groups. All ten program means were negative despite an apparent familiarity gain on return. A deployment with frequent alternation cannot be costed solely on its performance in the familiar setting. Charging one job in each setting is a scenario with equal durations, not an estimate of switching rates in service. [History experiment](continual_adaptation.md)

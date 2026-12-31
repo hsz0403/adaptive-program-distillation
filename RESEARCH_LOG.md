@@ -72,6 +72,8 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 **December 31, 09:28 UTC.** Verified all 512 original-condition replays in a crossed motion study. Began the return-to-familiar-conditions experiment on 24 development blocks after independent checks on four pilot blocks. [Motion](reports/modular_adaptation.md) · [Return](reports/continual_adaptation.md)
 
+**December 31, 09:34 UTC.** Completed the history crossover and a cost analysis with all five discoveries in each adaptive group. The next case study varies the intervening duration alone. [Evidence](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

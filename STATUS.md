@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Does a familiar setting help?** In a new 24-block Spin experiment, matched histories improved return performance relative to a different history. All ten adaptive programs lost work versus resetting when we counted the intervening job as well. We will test whether an unchanged stale record explains the pattern. [Evidence](reports/continual_adaptation.md) · [Figure](figures/x24_history.png)
+
 **Tongs mechanism.** On 128 positive-shift starts, changing only vertical motion lifted success from 101 to 119. Restoring only early thumb authority lifted it to 109. We are testing a practical substitute for the simulated replay. [Study](reports/modular_adaptation.md) · [Figure](figures/x24_wrist.png) · [New Spin return experiment](reports/continual_adaptation.md)
 
 **Tongs failure analysis.** Restoring the thumb before closing gained 9.4 points [1.0, 18.8] under positive shifts. A deployable observation change rescued ten failures but lost eight successes. The next test separates wrist motion from contact mechanics. [Figure](figures/x24_phase.png) · [Paired results](reports/modular_adaptation.md) · [Deadline evaluator verification](reports/startup_memory.md)
