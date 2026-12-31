@@ -2,13 +2,15 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Latest tongs result.** A startup memory advantage did not repeat on six new devices. The standalone achieved 12/12 with and without retention, then 7/12 under continuous lag in both conditions. A test across eight other adaptive discoveries is committed. [Protocol](reports/modular_adaptation.md) · [Figure](figures/x24_packet_dev.png)
+
 **Return analysis at 13:50 UTC.** Missing practice on the original actuator explains much of the apparent return loss. In a replay of 128 development histories, keeping intervening experience versus resuming the earlier record changed work by −0.09 points [−0.51, +0.33]. Missing practice at the original setting cost 0.61 points [0.22, 1.02]. [Decomposition and numerical audit](reports/continual_adaptation.md) · [Figure](figures/x24_rewind.png)
 
 **Scope of the result.** Researchers added this learning rule to one independently discovered feedback motor. The robot could measure the objective from its velocity sensor. Earlier [source attribution](figures/x24_property.png) fell below the [Turn threshold](reports/transfer_followup.md). [Choice of motor](reports/economic_analysis.md) · [Role of offline information](figures/x24_offline.png)
 
 **New at 13:58 UTC.** A [numerical search audit](reports/hl_scaling.md) found nearly equal simulator budgets supported 708 and 1,170 tongs proposals. Early completion and invalid actions affect the opportunities to improve. [Figure](figures/x24_search_use.png)
 
-**Active at 14:07 UTC.** Eighteen long searches have produced 90 selections. Two more searches and the first long fixed comparison are running. Four Spin panels and two tongs panels have completed under mask. A third tongs panel is sealed and submitted. The [first job after a return](reports/continual_adaptation.md) showed no clear loss relative to restoring the old record. [Related work](reports/literature_review.md) The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC on December 31. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Unresolved questions](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
+**Active at 14:17 UTC.** Eighteen long searches have produced 90 selections. Two more searches and the first long fixed comparison are running. Four Spin panels and two tongs panels have completed under mask. A third tongs panel is running. The [first job after a return](reports/continual_adaptation.md) showed no clear loss relative to restoring the old record. [Related work](reports/literature_review.md) The deadline-specific cohort has 30 of 60 attempts archived. The twelve-hour review is due at 16:58 UTC on December 31. The manuscript target is January 8. [Scaling](reports/hl_scaling.md) · [Unresolved questions](reports/scientific_review.md) · [Roadmap](ROADMAP.md)
 
 ### Evidence by research question
 

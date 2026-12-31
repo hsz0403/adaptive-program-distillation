@@ -174,6 +174,8 @@ Reconciled all 18,263 numerical trials on four development search branches, incl
 
 14:07 UTC. Reconciled 15 more long-search checkpoints and two failed development requests, including a local-scalar false alarm in three otherwise eligible submissions. Submitted a third sealed tongs panel. Started the remaining two long searches for scaling and the first fixed comparison for the extended restart study. Added the first-job contrast and literature on forgetting to the [review](reports/scientific_review.md).
 
+14:17 UTC. Audited 504 development readouts and 150 direct replays. The earlier tongs interruption advantage did not repeat. Committed to a paired replication with eight different discoveries. Started the separate sign and measurement timing diagnostic. [Results](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

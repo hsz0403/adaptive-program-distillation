@@ -168,6 +168,10 @@ The four audited branches had previously consumed 20,249 CPU seconds and 20,581 
 
 As of 14:01 UTC, 435 closed allocations accounted for 461,290.7 CPU seconds and 653,680 reserved core-seconds. Ongoing jobs are excluded. The aggregate campaign counter showed 17,320,191 tokens near 14:07 UTC. Its coverage and allocation among researchers and solvers remain unknown. No per-program token estimate is inferred from elapsed time. The latest archive adds 26,399,690 metered commands across three search sessions. Two failed requests remain included. GPU allocation and added paid service use remain zero. Model service and institutional compute costs remain unpriced.
 
+### Matched interruptions during tongs control
+
+The development study and direct replay used 324,767 commands. Together with two statistical checks this took 952.3 CPU seconds and 1,443 reserved core-seconds. No GPU or new paid service. The 128-device follow-up would use roughly 51,400 CPU seconds at the pilot rate, before separate verification. Success, early termination and identical histories affect actual throughput. [Measurements](reports/modular_adaptation.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

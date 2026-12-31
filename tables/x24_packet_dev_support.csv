@@ -1,0 +1,6 @@
+program,timing,devices,successes,invalid,commands,mean_memory_bytes,max_memory_bytes,update_us
+DS81,intact,6,6,0,2100,8.0,8,0.9816666666666666
+DS81,early,6,5,0,2100,8.0,8,0.9466666666666667
+DM81,intact,6,6,0,2100,8.0,8,0.9033333333333333
+DM81,early,6,6,0,2100,8.0,8,2.9
+DH4,intact,6,0,0,2100,8.0,8,3804.4139999999993

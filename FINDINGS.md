@@ -162,6 +162,8 @@ Nearly equal tongs command ceilings funded 708 versus 1,170 new numerical attemp
 
 A returning controller can still use past information even when it has fallen behind an uninterrupted reference. In the [first job after the change](reports/continual_adaptation.md), retaining experience and restoring the old record both beat complete erasure. Their difference was uncertain. This cannot establish how an independently synthesized learner will react.
 
+A tongs program that benefited from a prior measurement during an initial packet interruption showed no such gain on a second small sample. A sustained lag still harmed its work. The offset ranges actually sampled were different under the same distribution. [Replication commitment](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

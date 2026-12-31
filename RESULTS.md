@@ -164,6 +164,8 @@ Four development branches attempted 14,603 new programs. There were 525 invalid 
 
 At 14:07 UTC, 18 one-hour searches had supplied all 90 checkpoints. The held-out comparison remains masked. On the earlier return screen the first job with live history gained 0.40 points [−0.40, +1.32] over the restored record, despite a 2.83-point advantage [0.77, 5.20] over erasure. [Evidence](reports/continual_adaptation.md) · [Clock audit](reports/hl_scaling.md)
 
+**Tongs startup pilot.** Early loss of 12 finger updates caused no retention advantage on six new devices. Both adaptive programs achieved 12/12 with their own record or reset. A persistent 40 ms delay reduced standalone performance to 7/12 in both conditions. Three independent pairs cannot demonstrate equivalence. [Report and next protocol](reports/modular_adaptation.md) · [Figure](figures/x24_packet_dev.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

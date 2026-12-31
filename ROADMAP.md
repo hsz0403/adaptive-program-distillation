@@ -138,6 +138,8 @@ The next independent comparison will isolate matching the encoder error and matc
 
 At 14:07 UTC the two remaining hour-long scaling attempts were in progress alongside the first of five independent fixed controls. Preserve the original test ordering and the separate startup cohort. The next decision is whether recurring starts warrant a new autonomous discovery cohort. The review is due at 16:58 UTC.
 
+Following the failed early interruption replication, preserve the original device law in the eight-program test. A separate paired sign intervention uses one earlier program. The two studies answer different questions about generality and mechanism. The new test requires frozen program identities and full simulator checks before unmasking. [Decision](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
