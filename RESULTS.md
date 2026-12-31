@@ -94,6 +94,8 @@ Eight memory-free movement adjustments failed to improve the original tongs cont
 
 **Twenty-one paid jobs under an unknown replacement rate.** On 48 paired development histories, the actual advantage of retention over reset changed from +8.35 to −8.55 points for standalone programs and +5.62 to −8.16 for modules when per-job replacement probability went from zero to 50%. Both comparisons counted the cold start. [All seven risks](reports/continual_adaptation.md)
 
+**History length.** Across 16 role, deadline and turnover combinations the largest positive full-history gain over one recent job was 0.51 percentage points. Under 50% turnover and a 100-action deadline, the full history lost 4.99 points for standalone programs and 3.24 for modules. These are paired development diagnostics. [All contrasts](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

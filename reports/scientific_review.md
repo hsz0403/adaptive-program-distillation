@@ -163,3 +163,7 @@ In a paired developmental intervention, the extra pinch retained 108 third-pinch
 ### Frozen after one is a weak comparator at high turnover
 
 At a 50% unannounced replacement risk, both short-job groups gained about 5.5 points over their first frozen estimate and lost more than eight against clearing it. Previous replacement history also reduced the value of memory when the current device stayed in place. An immediate decision based on a stable calibration premium overstates the range over which retention pays. Test a short-history alternative and a practical reset rule before concluding that continual state updates are valuable in this setting. These are sensitivity results on development devices. Neither a universal threshold nor a new transfer gate follows.
+
+### Active use of history without a measurable benefit
+
+On stable short jobs the action sequence changed in 80% and 98% of comparisons against the one-recent-job diagnostic, yet mean gains from older jobs stayed under .4 points. Older experience did not produce a clear increase at any of 16 tested combinations. This exploratory absence of a positive lower bound cannot establish equivalence. The recent intervention simulates alternative histories. Only periodic clearing and decisions based on available observations qualify as deployment alternatives. A prospective comparison to the most recent calibration already exists as a secondary endpoint in the deadline study. Keep its original status.

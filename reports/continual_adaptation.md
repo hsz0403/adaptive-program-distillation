@@ -611,3 +611,34 @@ The study used 967,057 separate executions and reused 120,239 exact matches. Ano
 Before reading the replacement results, we fixed a second diagnostic on the same development inputs. Start from cold at each possible previous job and replay the intervening history with the same physical conditions. For each of the final eleven jobs, compare the whole history against 0, 1, 2, 5 and 10 previous jobs. Separately score executable periodic clearing over all 21 jobs. Only the periodic strategy can be run directly without reconstructing alternate histories. This design adds no independent settings. The pilot reproduced 20,160 original outcomes with their state and action fingerprints and checked 73,920 history links. Protocol fingerprint `76f947dcb99840e5`.
 
 For review, should a deployment claim require evidence that a long history helps beyond one recent calibration? Should the model of replacement frequency be supplied by the operator or learned from past behavior? The present simulations do not determine either quantity in the field.
+
+## Older interactions often change the actions. How much work do they add?
+
+To test whether updating benefits from more than the last calibration, we reconstructed every possible cold starting point in each 21-job history. Starting d jobs back, we let the program act, observe and update for those d jobs. Holding physical settings and disturbances fixed still lets changed actions change subsequent evidence. This gives 231 different job and history-length combinations per path. We used the same 24 development pairs as the replacement study, all five discoveries in each adaptive role and four rates. No new independent evidence is claimed.
+
+The table uses the same last eleven jobs at every depth. Amounts are extra rewarded actions per 100. The second column within each role measures what the rest of the history adds beyond one recent job. Intervals are pointwise 95% from 20,000 crossed resamples of whole pairs and searches.
+
+| Replacement risk, 100 actions | Standalone one recent vs cold | Full vs recent | Module one recent vs cold | Full vs recent |
+|---|---:|---:|---:|---:|
+| 0% | +8.04 | +0.37 [−0.76, 1.61] | +5.78 | +0.29 [−1.06, 1.75] |
+| 10% | +5.67 | −4.26 [−11.07, 0.44] | +3.29 | −2.65 [−7.89, 0.59] |
+| 50% | −4.65 | −4.99 [−10.64, −0.73] | −5.95 | −3.24 [−8.26, −0.03] |
+| 100% | −16.53 | +0.30 [−0.70, 1.44] | −15.94 | +0.51 [−0.15, 1.53] |
+
+![Full compared with one and five recent jobs](../figures/x24_suffix.png)
+
+On stable short jobs, the complete history produced a different action sequence from the recent-job intervention in 80.3% of standalone and 98.0% of modular cases. The average extra work was under .4 percentage points in both. At 10% risk, three standalone and four modular searches lost work on average with the full history. Two particularly fragile searches lost 16.6 and 12.2 points. At 50% risk, even the recent-job state hurt both groups against cold. At 100%, earlier calibrations could be consistently unhelpful at several different depths. The difference between two harmful conditions can be close to zero.
+
+Across both lengths, two roles and four rates, none of the 16 pointwise intervals for full minus one recent job lay entirely above zero. Two lay below zero. The largest positive mean was .51 points. With five searches per group and many correlated contrasts this does not establish equivalence or a universal limit on history. The upper limits still admit useful effects in some settings. [All depths and periods](../tables/x24_depth.csv) · [Signed increments](../tables/x24_depth_steps.csv) · [Every discovery](../tables/x24_depth_programs.csv)
+
+**What one robot can actually execute.** The one-recent-job intervention requires a separate cold history for each readout. One deployed robot can instead clear its state at fixed intervals and keep the result between clearings. Over all 21 paid short jobs at 10% risk, clearing every third job achieved .400 and .380 compared with .383 and .373 under uninterrupted updating. The same three-job rule lost to uninterrupted memory when the assembly never changed and lost to clearing at every job at 50% risk. This comparison motivates choosing a period on separate data.
+
+The main test and its audit reconciled 887,040 job-history combinations and exactly matched 241,920 outcomes from the preceding experiment. The study ran 675,235 distinct jobs plus 2,880 repeats. Including the separate pilot and checks, the total was 222,753,900 actions, 6,767 CPU seconds and 7,317 allocated core-seconds. No additional paid API or GPU use. This is a measurement intervention on earlier discoveries. We need a new set of programs to assess generality.
+
+### When should a robot clear memory?
+
+We specified a comparison between 21 fixed intervals and 21 observation-only rules, selected separately at each deadline. The latter use motion in a completed job to decide whether to clear before the next one. Cross-fitting holds out entire physical pairs. A second analysis also excludes the evaluated program from rule selection. A matched control uses the peer's clear times, preserving the total number of resets at each position. Only an explicitly informed reference is told about physical changes. We weight 0%, 10%, 50% and 100% replacement histories equally. This is a deliberate stress mixture, without a field-frequency estimate.
+
+For a retrospective comparison, U(i,j) counts work when starting cold at i and retaining through the job immediately before j. The best partition over j jobs satisfies F(0) = 0 and F(j) = max over i < j of F(i) + U(i,j). A reset severs the incoming state. Physical starts and disturbances are exogenous to prior actions. This establishes a ceiling only for binary clearing among these programs on these jobs. It cannot be executed without future outcomes. This use of [established partitioning and reset ideas](literature_review.md) is a researcher-designed diagnostic. No program received these instructions during discovery.
+
+A simple gate must add more than one point against both tuned periodic timing and matched peer timing in the average of both roles before an independent trial is justified at a given deadline. Short exhaustive fixtures covered 6,138 schedules. The implementation pilot independently recovered 320 optima, 14,400 schedule scores and 6,720 donor controls. Protocol fingerprint `3e2fa48502fb7df1`. For review, is there an operational reason to expect information from more than the previous job under independent replacement?

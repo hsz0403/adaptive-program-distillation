@@ -80,6 +80,8 @@ The fixed-height and timing screen has stopped. A small structural follow-up wil
 
 Determine whether the full history adds work over recent calibration or a cheap periodic reset. Next evaluate whether an observation-only decision to clear memory can avoid prolonged failures. Separate any researcher-designed rule from what the original coding agents discovered. Keep the replacement-frequency data development-only.
 
+Compare clearing on an observed signal to tuned periodic clearing, matching the timing budget with another history. Keep the additional cost of counterfactual data visible. Evaluate the already locked recent-history contrast on new discoveries as a secondary analysis. The longer search trajectories remain masked.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

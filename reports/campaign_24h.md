@@ -1,5 +1,7 @@
 # Can a frozen robot program keep learning?
 
+**December 31, 11:25 UTC.** The complete history rarely improved mean work over one recent job. We are measuring when to discard an old calibration and what a retrospective schedule could accomplish. [Experiment and costs](continual_adaptation.md) · [Previous work](literature_review.md)
+
 **December 31, 11:15 UTC.** Repeated device changes eroded the benefit of memory even on later jobs without a change. A shorter-history comparison has entered development evaluation. The hour-long searches continue. [Replacement and recovery](continual_adaptation.md) · [Economic interpretation](economic_analysis.md)
 
 **December 31, 11:09 UTC.** More pinches did not rescue the grasp. We stopped that search and restarted hour-long discovery. Thirty of 60 deadline assignments have qualified. [Grasp failures](modular_adaptation.md) · [Discovery and costs](hl_scaling.md)

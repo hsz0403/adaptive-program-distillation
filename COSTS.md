@@ -94,6 +94,8 @@ The additional grasp study included 170 native repeats and 680 primary execution
 
 The replacement-frequency study and the subsequent event alignment cost 295,105,300 actions, 8,942 CPU seconds and 9,687 allocated core-seconds. These totals include counterfactuals and independent replay. The separate history-length implementation pilot ran 18,889,200 actions including verification. No GPU, external paid inference or cloud purchases. Controller reasoning and institutional compute prices remain unknown.
 
+The history-length diagnostic used 222,753,900 simulator actions including its pilot and independent repeats. Eight allocations totaled 6,767 CPU seconds and 7,317 allocated core-seconds. A total of 211,805 identical computations were reused in the main analysis. The timing comparison reuses the same verified physical runs. This avoids additional rollouts during selection but does not make the original data free.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

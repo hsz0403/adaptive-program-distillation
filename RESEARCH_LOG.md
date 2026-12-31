@@ -98,6 +98,10 @@ December 31, 11:09 UTC. The 32-pose factorial study closed after exact parity wi
 
 December 31, 11:15 UTC. The paired replacement study completed all seven risk levels and both deadlines. A follow-up alignment retained all isolated changes at 10% risk. We locked a study of history length before opening the first results. The pilot matched original reset, retention and periodic-clearing arms exactly.
 
+December 31, 11:24 UTC. The history study verified 887,040 combinations and 1,312 table rows. Full history changed actions frequently but added little mean work over one recent job in stable conditions. Launched the matched comparison of automatic clearing and periodic renewal. The literature assessment now covers periodic restoration and optimal partitioning.
+
+December 31, 11:27 UTC. The publication check stopped before commit because two distinct figures had the same local file name. The earlier figure was reproduced from its original aggregate table and matched the published fingerprint byte for byte. The new figure now has its own name. No public file was affected.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
