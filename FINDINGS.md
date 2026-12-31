@@ -96,6 +96,10 @@ More third pinches and more lifts can accompany fewer successful holds. By delay
 
 **The choice of reset frequency can dominate monitoring.** A short-job rule permitted to use motion signals chose the same 20 resets as the tuned calendar. Giving it the actual hazard or change event would be privileged. The next test asks whether the hazard is predictable from repeated calibrations alone.
 
+### Knowing when to keep information
+
+At the short deadline, a reset decision borrowed from another history performed similarly if that history had the same likelihood of future changes. Only the decision was transferred. A same-risk donor could have useless calibration values for the receiving robot. A prospective experiment separates these mechanisms. [Data](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -674,3 +674,33 @@ Uncertainty uses 20,000 pointwise paired resamples of the 24 physical pairs and 
 The next engineered readout uses consistency across several early calibration records made by each original program. It pays for those jobs in the 21-job total. After the initial observations it selects how often to clear. The comparison tests 21 settings and 21 unconditional alternatives with matched initial lengths. We will also test borrowing only the decision from a separate history with the same underlying rate, or with an independently assigned rate. In both cases the working record stays on the recipient device. If a donor sharing only the rate suffices, a gain could reflect learning how often the setting changes.
 
 This proposal required inspecting how the programs represent calibration, and has a separate authorship label. It is limited to controllers with that representation. The deployment validation repeats actual sensor-only control and checks each action and record against the simulator reconstruction. Before an independent trial, require a mean gain exceeding one point over both tuned periodic and unrelated-rate timing with positive pointwise lower limits. Protocol fingerprint `1285b7366abb4d56`. Should this class of adaptation be valued if the operator already knows the replacement rate?
+
+## Early calibration consistency predicted turnover in development
+
+A robot can agree with a second robot about whether to retain a record, even when the numerical values they should retain differ. We tested this possibility with a hand-designed monitor on five existing standalone and five modular programs. It observes the agreement of successive calibration reports on early jobs, then decides how often to start over. This requires knowing what those reports represent. The monitor does not have access to rewards, true physics or change notifications.
+
+![Decision frequency and paired work differences](../figures/x24_agreement.png)
+
+These are the same 24 development pairs used to investigate reset timing. We kept the four rates, both deadlines, paired members and all programs together when leaving out each physical fold. Selection among 21 monitors maximized work on the other three folds. Controls included 21 periodic schedules, 21 unconditional alternatives with early cold jobs and a single-comparison monitor. All 21 jobs count. In a separate sensitivity analysis the evaluated program was also left out of selection. Intervals below are pointwise 95% from 20,000 resamples of whole pairs and discovery IDs within each role, conditional on the fitted rules.
+
+| Comparator | Work difference at 100 actions, points | At 500 actions, points |
+|---|---:|---:|
+| Tuned period, here always reset | +1.38 [+0.33, +2.48] | +0.03 [−0.33, +0.40] |
+| Unrelated-rate donor decision | +2.95 [+1.74, +4.10] | +0.95 [+0.45, +1.51] |
+| Same-rate donor decision | −0.07 [−0.28, +0.11] | −0.04 [−0.15, +0.05] |
+| Just one comparison | +0.13 [−0.29, +0.61] | +0.33 [−0.15, +0.85] |
+| Change announcement | −2.84 [−4.18, −1.55] | −0.67 [−1.28, −0.07] |
+
+With independent donor rates, the decision to clear came from another member at each of four possible rates with equal weight. These assignments preserve the overall number and timing of resets. Both donor comparisons leave the robot's own numerical record in place. Shared risk appears to explain much of the decision benefit. We cannot infer equivalence from a small difference on development data.
+
+At 100 actions, mean work was .3689 vs .3551 for the tuned period. One of ten programs and 16.7% of the 48 physical histories did worse after averaging over rates. Job failures below .20 rose by .37 per 21 [−.03, +.81]. When the true rate was .5, the rule lost 1.42 points [−2.84, −.43]. At 500 actions, five programs did worse, and the gate failed. The short-horizon advantage over reset persisted at 1.32 points [+0.33, +2.34] with program exclusion. The result is a candidate for testing with new settings. It does not establish that more history than one comparison matters.
+
+**Checks and costs.** Independent score reconstruction covered 80,640 schedule choices per family. We reran 42,240 cold jobs, then ran the sealed selected programs through 80,640 jobs. Decisions, action fingerprints, work and updated records matched across 3,840 deployments. Peak persistent state was 64 numerical bytes. Mean action time was 1.82 microseconds inside the program. An initial pilot failed in worker initialization before simulation. We preserved its charge and checked unchanged policy fingerprints after the repair. Including pilot runs and that failure, the study added 39,936,000 physical commands, 1,731.9 CPU seconds and 2,076 allocated core-seconds. These counts exclude the charged history table from the preceding study. No GPU or additional paid API use. Model cost remains unknown.
+
+[Overall results](../tables/x24_readout.csv) · [Paired effects](../tables/x24_readout_effects.csv) · [Programs](../tables/x24_readout_programs.csv) · [Candidates](../tables/x24_readout_candidates.csv) · [Decisions](../tables/x24_readout_choices.csv)
+
+### Prospective test of the turnover explanation
+
+The design was frozen before any new draws, fingerprint `3e33be9eccc9f1e2`. Test the short-job monitor using the first three paid cold jobs and the same ten frozen programs. The mean turnover probability is .4 in all three populations. One evenly mixes rates 0, .1, .5, 1. The second mixes .04, .16, .56, .84. The last assigns .4 to every history. Use 128 independent pairs with 21 fresh starts per member, conditional on a separate two-pair software pilot. The development SD across pairs was .0102 for the locked work contrast with reset. A planning half-width at 99.5% is .0025. The much larger .0189 standard deviation across programs limits generalization.
+
+Ten paired tests use 40,000 whole-pair bootstrap draws with Bonferroni protection. The primary population of programs is fixed. Separately resample discoveries within role. For the widest mixture test superiority over reset, unrelated-rate decisions, numerical state exchange, a single comparison and robust fixed feedback, plus equivalence to a same-rate donor decision. Test superiority over reset and unrelated timing on interior rates. Test the change in advantage over reset between the widest and constant populations, and equivalence to a donor decision at constant risk. Require the lower bound above one point for material superiority, or the full interval within ±1 point for equivalence. Report work and missed jobs separately. Is an advantage in mean work worth pursuing when more jobs fall below the minimum useful threshold?

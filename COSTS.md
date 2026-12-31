@@ -98,6 +98,10 @@ The history-length diagnostic used 222,753,900 simulator actions including its p
 
 Each family of 21 reset schedules scored 80,640 program-history combinations by reusing the verified simulation table, with 17.7 CPU seconds and 43 allocated core-seconds for the entire analysis and pilot. At 11:31 UTC, 289 closed allocations totaled 372,969 CPU seconds and 533,936 allocated core-seconds. This excludes active and recently closed jobs. The aggregate active-session counter read 12,949,519 tokens at 11:29 UTC. It has no reliable breakdown by solver, cache or supervisor and supplies no price. No additional paid API or GPU usage.
 
+### Testing the decision to keep calibration
+
+Cold measurements and actual causal deployment checks, including pilots, used 39,936,000 commands and 1,731.9 CPU seconds against 2,076 allocated core-seconds. Includes 132.1 CPU seconds for a stopped worker-initialization attempt. No GPU or new API spending. Reused history costs remain assigned to the earlier study.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

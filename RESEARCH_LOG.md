@@ -106,6 +106,10 @@ December 31, 11:32 UTC. A held-fold comparison on development data rejected the 
 
 A path validation error in the first causal execution pilot stopped it before a trial. The batch was cancelled. The corrected harness checks the same frozen program fingerprints and reports any initialization failure directly.
 
+### December 31, 11:39 UTC
+
+The calibration-consistency study passed the short development gate and failed at 500 actions. All 3,840 causal deployment checks agreed. We locked a separate test comparing three populations with the same average replacement rate. A short numerical search audit also found 58 invalid tongs proposals, all charged. [Evidence and new test](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

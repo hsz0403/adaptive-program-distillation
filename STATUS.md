@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Can the robot infer when to start over?** In development, early agreement between calibrations predicted when retaining them would help. The 100-action monitor gained 1.38 points over resetting, with .37 more missed jobs per 21. The 500-action rule failed. We locked a fresh test of what information matters. [Evidence and next test](reports/continual_adaptation.md) · [Figure](figures/x24_agreement.png) · [Search failures](reports/hl_scaling.md)
+
 **Reset timing.** A rule using motion signals tied tuned periodic clearing at 100 actions and lost .51 points at 500. Knowing the actual change time helped by 4.21 points on short jobs. No deployed program received that information. [Full comparison](reports/continual_adaptation.md) · [Figure](figures/x24_clear.png)
 
 **How much does the past add?** On stable short jobs, full history changed 80% and 98% of action sequences compared with one recent calibration, yet added less than .4 points of work. This required replay. The next comparison tests decisions one robot could make. [Results and uncertainty](reports/continual_adaptation.md) · [Figure](figures/x24_suffix.png) · [Closest prior work](reports/literature_review.md)

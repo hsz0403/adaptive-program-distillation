@@ -84,6 +84,10 @@ Compare clearing on an observed signal to tuned periodic clearing, matching the 
 
 End the speed-only comparison after failure against the calendar. Verify an intervention that uses consistency across several program-generated calibration records. Compare decisions from the same turnover regime with decisions drawn from unrelated regimes before interpreting device specificity. Continue the fresh discovery trajectories and keep all independent tests masked.
 
+### Decision after early calibration tests
+
+Carry forward only the short horizon and test all ten existing programs on fresh histories. Separate the turnover rate from the current physical setting, then examine whether a single comparison suffices. Keep the search-cohort scaling data masked. Review the campaign at 16:58 UTC on December 31.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

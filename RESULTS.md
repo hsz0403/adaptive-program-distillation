@@ -98,6 +98,10 @@ Eight memory-free movement adjustments failed to improve the original tongs cont
 
 **Learning when to clear state.** Under an equal mixture of four replacement rates, the best motion-triggered rule cleared at every opportunity on short jobs. At 500 actions it lost .51 points against tuned periodic clearing. The same-rate informed scheduler and full remount notification achieved .3813 and .3973 versus .3551 for periodic selection on short jobs. [Results and uncertainty](reports/continual_adaptation.md)
 
+### Calibration consistency on short jobs
+
+Across ten programs and 24 paired development settings, a monitor gained 1.38 points of useful work over tuned resetting, with .37 additional missed jobs per 21. Transplanting only the decision from a history with the same turnover probability changed mean work by less than .1 point. The longer deadline failed the development rule. [Paired estimates](tables/x24_readout_effects.csv) · [Study](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

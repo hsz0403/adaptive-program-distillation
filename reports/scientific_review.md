@@ -171,3 +171,7 @@ On stable short jobs the action sequence changed in 80% and 98% of comparisons a
 ### Information timing is a competing explanation
 
 A tuned motion threshold offered no benefit over the simpler calendar in the equal-risk mixture. Perfect timing based on current scores, if available, left only about one additional point for planning over the complete future on short jobs. A score-aware intervention is unavailable in operation. A more plausible improvement might come from identifying which turnover regime the robot is in during early work. The distinction between an individual measurement and a risk estimate shared by many devices matters for any claim of personalization.
+
+### Which information needs to be specific to the current device?
+
+A development test suggests one answer for deciding when to clear and a different answer for the numbers kept. Either robot may be able to infer a shared turnover rate. Numerical records may require a much closer match. Test these separately while holding mean turnover constant. Early clearance decisions could increase the probability of failures even when they improve mean work. This is a substantive objective choice for review. [Predeclared contrasts](continual_adaptation.md)
