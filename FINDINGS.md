@@ -32,6 +32,8 @@ One five-minute fixed Spin comparator exceeded the search cap. Comparisons invol
 
 Useful early knowledge did not protect one standalone tongs controller against sustained delay. Its retained and reset variants both succeeded on 7/16 trials at 40 ms. A separate modular discovery reached 16/16 in both conditions. The difference is descriptive and based on one program of each type. [Complete table](reports/modular_adaptation.md)
 
+A single restart can hurt when a shift reverses. On new development devices both tested Spin motors lost work in every one of 16 device pairs on a 100-action disturbance. Directly checking sensor continuity helped with abrupt changes, but had little effect under gradual drift.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -34,6 +34,8 @@ In the first [paired pilots](tables/x24_pilot.csv), keeping state gained .064 fo
 
 **Fixed comparator and packet timing.** On 64 new devices the earlier eligible fixed Spin program improved .0123 [.0075, .0174] over the over-budget version under remounts. A tongs program lost nine of 16 successes under 40 ms of feedback delay even with retained memory. [Sensitivity](reports/economic_analysis.md) · [Sensor timing](reports/modular_adaptation.md)
 
+A change during movement cut a fixed motor's late rewarded fraction from 1.000 to .352. A separate 32-device screen recovered jump performance with live sensing. The same correction was ineffective on a gradual change. [Paired comparisons](reports/continual_adaptation.md) · [All results](tables/x24_observer.csv)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

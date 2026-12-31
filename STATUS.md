@@ -6,13 +6,15 @@
 
 ![Reward through a hidden change and return](figures/x24_memory_timing.png)
 
+**New mechanism test.** A hidden offset jump during movement cut a fixed motor’s late score from 1.000 to .352. An observation-only correction largely restored performance in an independent development screen, yet barely helped on gradual drift. [Recovery, side effects and timing controls](reports/continual_adaptation.md) · [Figure](figures/x24_within_curve.png)
+
 **Where memory helps.** On stationary devices a separate prospective replication found +16.76 rewarded actions in the first 100 [15.86, 17.66]. Early actions explained 84.3% of the net gain. Restoring the initial movement helped one program. Direction mattered even at matched command magnitude. [Startup replication](reports/startup_memory.md)
 
 **Where motor control fails.** The same tongs program succeeded on 17 of 24 middle-height starts and none at either extreme. The two extremes produced different failures. All 384 earlier precision replays agreed, but small changes in numerical precision flipped outcomes. [Tongs diagnosis](reports/modular_adaptation.md)
 
 **In progress.** Replicating the five-minute searches on both tasks. The first [three hour-budget paths](reports/hl_scaling.md) reached high reset scores. Both standalone discoveries crossed competence by minute 15 on a separate development bank. A classical approach now fits measurement and work in the same episode. New solvers will face changing conditions during discovery. The transfer gate remains closed. [Compute comparison](reports/hl_scaling.md) · [Transfer](reports/transfer_followup.md)
 
-**Budget correction.** A replay found that one five-minute fixed Spin search exceeded its command limit. Earlier averages containing that program have unequal search budgets. The four main remount contrasts exclude it. On 64 new devices the eligible version was slightly stronger on average. Spin replay checks covered all 550 originally successful requests. [Correction and remaining checks](reports/economic_analysis.md) · [Counts](tables/x24_counter_corrections.csv)
+**Budget correction.** A replay found that one five-minute fixed Spin search exceeded its command limit. Earlier averages containing that program have unequal search budgets. The four main remount contrasts exclude it. On 64 new devices the eligible version was slightly stronger on average. Replay checks now cover all 988 successful requests across both tasks. Both corrections were on Spin. [Reconciliation and limitations](reports/economic_analysis.md) · [Counts](tables/x24_counter_corrections.csv)
 
 **Tongs mechanism.** [Observation interventions](reports/modular_adaptation.md) show that early readings let one program replace its prior calibration. At a sustained 40 ms packet delay this program succeeded on 7 of 16 starts both with and without memory. The startup hold yielded a larger difference with substantial uncertainty.
 

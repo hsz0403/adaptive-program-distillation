@@ -68,3 +68,7 @@ Full and cached rollout paths agreed on 10,260 episode outcomes in a [six-law va
 ## Accounting and observation timing
 
 The [Spin audit](economic_analysis.md) reproduced every previously successful request and corrected two counts. The earlier eligible comparator remained competitive on 64 new devices. An independent [packet experiment](modular_adaptation.md) found that preserving memory could not prevent the loss of feedback under sustained delay in one standalone program. Initial results on transient packet loss are uncertain.
+
+## When change timing matters
+
+[Two new development interventions](continual_adaptation.md) explain how strong feedback can tolerate offset changes at restart and fail during movement. Live sensor correction can reverse abrupt losses, but performed poorly under gradual drift. The early [meter audit](economic_analysis.md) has now covered all originally successful requests on both tasks.

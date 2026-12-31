@@ -18,6 +18,8 @@ The [continual-learning design](reports/continual_adaptation.md) now includes ex
 
 Test whether unexpectedly stable Spin scores reflect fast within-episode compensation. Keep observation timing distinct from overall task delay. Continue independent stationary and changing-environment searches with the corrected accounting. [Review priorities](reports/scientific_review.md)
 
+Challenge sensor-only correction with actual actuator changes and slower drift. Assess persistent memory in the predeclared five-discovery comparisons independently of these exploratory diagnostics.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

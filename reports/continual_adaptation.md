@@ -203,3 +203,32 @@ At 0, 1, 2, 5, 10, 20 and 50 supports we evaluate a separate fresh 1,000-action 
 An initial check across six laws on two development devices compared 10,260 logical episodes against a separate pass with no cache. All action digests, task scores and states agreed. A second analysis checked 1,608 matched action comparisons and all eight primary contrasts. The two simulations and analyses used 10,230,000 commands, 454 CPU seconds and 613 allocated core-seconds. A four-device check of the new submissions will determine throughput and uncertainty before we lock the full sample. We target 128 trajectories, increasing to 256 only when the estimated device component of the interval half-width exceeds .02 at 128 and the measured cost fits the allocation. This is a protocol and infrastructure check. The new controllers have no test outcomes yet.
 
 **Budget correction.** Fixed program one in the earlier development and remount comparisons exceeded its command ceiling after a counter correction. Earlier fixed averages therefore have unmatched discovery budgets. All four prespecified remount contrasts exclude this program. Fixed program two is distinct. [Scope of correction and sensitivity design](economic_analysis.md)
+
+## Why can the same fixed program tolerate a remount and fail mid-run?
+
+A fixed program can estimate a quantity during its first movements, then use it without revising it. To distinguish that behavior from general robustness, X32A applied a new sensor offset while the rotor was moving. The physical simulation continued without a reset. We compared unchanged sensors, a jump, a 200-action ramp, a jump that reversed after 100 actions, and precisely timed restarts with and without a jump. Restarting only the program at the true change uses privileged timing. We used 64 new development devices with two starts each, five programs, a shared initial offset, and a hidden time after 300 to 500 actions. The two angular offsets were drawn independently within ±.35 radians. These accelerated changes are stress tests of sensing. Their frequency on hardware is unknown.
+
+![Work before and after an offset change](../figures/x24_within_curve.png)
+
+For fixed discovery 2, the fraction rewarded during actions 101 to 400 after the change fell from 1.000 to .352. A precisely timed restart raised this to .991, a paired gain of .639 [.536, .741]. But averaged over the first 100 actions the gain was −.050 [−.150, .050]. Restarting unnecessarily cost .067 [.062, .071] of the entire episode on average and hurt all 64 devices. For the hour-budget standalone program with a prior record, the late score fell from 1.000 to .311 and recovered to 1.000 after restart. The earlier motor with continuously informed correction scored .928 over the entire episode under all four laws without restart. We verified 512 control runs and reconstructed window counts from the event traces. Intervals here are pointwise paired 95% bootstrap intervals over devices. The intervention tests the cost of stale information inside an episode. It gives no estimate of how often the problem occurs outside simulation.
+
+[All combinations](../tables/x24_within.csv) · [Paired effects](../tables/x24_within_effects.csv) · [By size of change](../tables/x24_within_distance.csv) · [Curve data](../tables/x24_within_curve.csv)
+
+### Can the robot tell when to intervene?
+
+In X33A we tested two researcher-designed responses on 32 new development devices, in 16 pairs with two starts per device. Both programs started with empty memory. No deployable response could read hidden offsets, timing or scores. The first restarted the motor after observing a loss of sustained rotation. To control for the frequency and timing of restarts, each device also ran with its partner's restart time. All 402 exchanged activations matched. The second response compared the measured change of angle with movement inferred from measured speed and compensated sudden discrepancies. We tried two fixed sensitivities. Additional controls included scheduled and informed restarts and exact cancellation of the new bias with privileged measurements. The possible change was uniformly placed after 250 to 599 actions. Noisy conditions used independent angle noise of standard deviation .004 radians. All procedures paid for the full 1,000-action episode.
+
+| Fixed discovery 2 | Unmodified | Reactive restart | Paired timing | More sensitive correction | Less sensitive correction | Exact cancellation |
+|---|---:|---:|---:|---:|---:|---:|
+| Stationary | .952 | .952 | .952 | .952 | .952 | .952 |
+| Jump | .568 | .901 | .705 | .952 | .948 | .952 |
+| Ramp | .645 | .814 | .753 | .649 | .645 | .952 |
+| Reversal | .861 | .694 | .761 | .952 | .942 | .952 |
+| Stationary with noise | .951 | .951 | .951 | .951 | .951 | .951 |
+| Jump with noise | .563 | .903 | .700 | .951 | .941 | .951 |
+
+Reactive restart beat paired timing on jumps by .196 [.162, .226] and by .165 [.134, .192] for the standalone program. However, on temporary changes it lost .167 [.129, .205] and .230 [.199, .261] against leaving each motor alone. Every pair lost on both motors. A single intervention could leave the motor calibrated for a condition that had already disappeared. The more sensitive correction gained .384 [.343, .428] and .331 [.295, .368] over the respective unmodified motors on jumps but only .004 [−.003, .015] and .001 [−.004, .006] on ramps. It also fired on 2 of 64 unchanged standalone episodes. Matching mean reward on the fixed motor does not imply recovery of every latent parameter or action.
+
+These exploratory intervals use 10,000 bootstrap draws of whole pairs, pointwise across the comparisons. The two motors are selected examples. The next test should distinguish slowly changing bias from real acceleration and challenge the measurement assumption with actuator changes. Would a persistent learner still improve on a strong observation-only correction when the latter can act immediately? [Every comparator, delay and activation rate](../tables/x24_observer.csv) · [Effect intervals and harm rates](../tables/x24_observer_effects.csv)
+
+X32A used 6.72 million simulated actions, 199.3 CPU seconds and 276 allocated core-seconds. X33A used 6.144 million actions, 174.6 CPU seconds and 288 allocated core-seconds. Neither required a GPU or paid API purchase. Model and institutional costs are unpriced.

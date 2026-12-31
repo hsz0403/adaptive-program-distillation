@@ -34,6 +34,8 @@ A second reproducible counter discrepancy added 297,182 commands to fixed Spin d
 
 Spin discovery accounting now includes both verified corrections. The replay cost was 980 CPU seconds, separate from the 533 CPU seconds used for the new-device sensitivity study. The tongs packet-delay test used 2,010 CPU seconds. The first long numerical control and check used 1,410 CPU seconds. [Ledger and assumptions](reports/economic_analysis.md)
 
+X32A and X33A used 12,864,000 simulated actions, 373.9 CPU seconds and 564 allocated core-seconds. The early tongs accounting replay cost an additional 9,887.7 CPU seconds. These checks are research overhead. No extra paid service was used. [Audit](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
