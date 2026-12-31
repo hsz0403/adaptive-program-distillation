@@ -6,6 +6,12 @@
 
 **Spin shows a small one-time benefit.** Relative to reset, reward rose by 0.019 after one episode and stayed there. The robust fixed comparison is inconclusive. Swapping states is highly damaging, which explains most of the much larger matched-versus-swapped difference. The effect-size gate for Turn was missed. An exploratory [timing analysis](../figures/ahl_timing.png) locates most of the benefit in the first 100 actions.
 
+**Tongs remains unresolved.** Success rose from 15.9% with reset to 19.4% with correct memory. The paired interval includes no benefit. Classical calibration with a stronger historical controller achieved 75.0%. The newly generated controllers also struggled without offsets. Neither task qualified for a transfer test. [Main adaptation curves](../figures/ahl_full.png).
+
+![Mean curves and paired contrasts on 64 devices per task](../figures/ahl_full.png)
+
+[Paired estimates](../tables/ahl_contrasts.csv) · [Curves](../tables/ahl_curves.csv) · [Program comparisons](../tables/ahl_sessions.csv) · [Compute](../tables/ahl_costs.csv)
+
 ## Question and hypothesis
 
 Can an independent coding agent discover both a controller and a persistent update rule through its own simulator interaction? A useful memory should outperform the same code with reset memory, state from another device and a robust fixed program on new starts. Previous evidence of within-episode feedback does not establish this. The 17 earlier programs and the preceding calibration studies remain frozen.
@@ -223,7 +229,7 @@ Tongs did not meet the two conditions for advancing to transfer. The robust comp
 
 The first support changed reward by 0.009 [-0.053, 0.078]. The next nine changed it by 0.025 [-0.013, 0.081]. Of 320 session–device cases, stored values changed in 320, scores improved in 12 and scores declined in 4 between episodes 1 and 10. A counter can change without affecting actions. This descriptive split was motivated by the pilot.
 
-[Curves and intervals](../tables/ahl_curves.csv) · [Synthesis sessions](../tables/ahl_sessions.csv) · [Runtime](../tables/ahl_runtime.csv) · [Job totals](../tables/ahl_costs.csv) · [Cumulative failures](../tables/ahl_failures.csv)
+[Paired comparisons](../tables/ahl_contrasts.csv) · [Curves and intervals](../tables/ahl_curves.csv) · [Synthesis sessions](../tables/ahl_sessions.csv) · [Runtime](../tables/ahl_runtime.csv) · [Job totals](../tables/ahl_costs.csv) · [Cumulative failures](../tables/ahl_failures.csv)
 
 Session numbers are local to this study. Pilot session 1 reappears unchanged on new devices in the main study. Candidate and command counts come from solver logs and can differ in granularity. Requests count simulator submissions. Program size uses file bytes and syntax tree nodes. Memory counts eight bytes per saved scalar, excluding container overhead. Action times are medians of episode means in microseconds, excluding message passing. Updates use the median time at episode end. Limit excursions count commands flagged before clipping.
 
@@ -276,7 +282,7 @@ On Spin, the first program’s reward changed by about 0.055 relative to reset. 
 
 The first tongs program failed on all four readout starts, even with correct memory. The robust entry also failed. Observation-only classical calibration paired with the historical controller succeeded on all four. A possible explanation is inadequate manipulation skill in the new controllers. This is a separate bottleneck from recovering the hidden offset. The classical comparison combines a different controller with an active calibration procedure.
 
-Both pilots ran to completion. We are retaining these programs and expanding both samples under the locked rule, including the unsuccessful session. The next check is variation across independent discoveries. A research advisor should examine how often a non-adaptive program solves the shift within one episode and how much of the swap gap represents harm.
+Both pilots ran to completion. Both samples expanded under the locked rule with every program retained, including the unsuccessful session. A research advisor should examine how often a non-adaptive program solves the shift within one episode and how much of the swap gap represents harm.
 
 ## Replication and resource limits
 
@@ -307,6 +313,20 @@ One Spin support episode consumes 500 commands, or 10 simulated seconds. Ten con
 At comparable performance, a break-even number of deployments could be calculated by dividing additional up-front cost by positive net savings per deployment, including support, execution and the cost of failed attempts. Neither a narrow performance-equivalence bound nor a model price was established here. No dollar savings or deployment threshold can be inferred. The single-session time cap covers both submissions jointly and does not show how much more it costs to generate the adaptive version.
 
 The nominal development diagnostic exposes a substantial skill gap on tongs. The cold adaptive programs solved 10% of unshifted trials and the robust programs solved 20%, against 87.5% for the historical controller on the same starts. Even without a shift, joint synthesis seldom produced a reliable manipulator. This limits what a failed adaptation comparison can establish. A new study should independently replicate competence under a longer matched development budget before comparing persistence, with no retrospective deletion of weak sessions.
+
+## Main tongs interpretation
+
+Correct memory solved 62 of 320 session–device tests, compared with 51 after reset, 26 after exchange and 54 with robust control. These 320 observations share 64 devices and five solvers. The paired interval for the 0.034 gain over reset spans zero. The 0.025 advantage over robust has a lower bound of zero. The correct-versus-swapped gap alone cannot establish useful adaptation. Tongs did not qualify for the mouse study.
+
+Between the first and tenth support episodes, stored numbers changed in all 320 cases. Only 12 failures became successes and four successes became failures. Seven of the eight net gains came from one session. The paired interval for the additional nine episodes is [−0.013, 0.081]. A further limitation is that a single tongs start per device cannot separate within-device start variability from device differences.
+
+The classical arm achieved 48 of 64 successes and informed correction 46 of 64. On paired starts the classical arm won three and lost one. Its 0.031 advantage has a device-pair interval of [−0.031, 0.094]. The informed correction respects joint limits, so it is not a performance ceiling. Active calibration probes intentionally prioritize measurement, which explains their high failure counts under the manipulation objective. Their controller was already strong, and these results do not assign its motor skill to the calibration procedure.
+
+## Decision for scientific review
+
+Retain a narrow finding about early performance and the risks of incorrect memory. Neither study establishes a sustained learning curve across independent discoveries. Preserve the closed studies and their negative results. The next decision is whether a time-limited deployment makes the small early benefit useful. Would a separately budgeted, competence-matched replication clarify the tongs result? What hardware measurements would justify these stress-test ranges?
+
+The 23 completed CPU jobs used 24,493.243 CPU seconds and 41,487 allocated core seconds. The nominal check and timing replay are included. Two earlier requests were withdrawn before starting and used zero allocated time. No GPU or external paid API was used. A combined model-plus-compute price remains unavailable.
 
 ## Frozen discovery cohort
 

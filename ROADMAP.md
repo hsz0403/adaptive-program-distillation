@@ -4,6 +4,8 @@
 
 **Spin shows a small one-time benefit.** Relative to reset, reward rose by 0.019 after one episode and stayed there. The robust fixed comparison is inconclusive. Swapping states is highly damaging, which explains most of the much larger matched-versus-swapped difference. The effect-size gate for Turn was missed. An exploratory [timing analysis](figures/ahl_timing.png) locates most of the benefit in the first 100 actions.
 
+**Tongs remains unresolved.** Success rose from 15.9% with reset to 19.4% with correct memory. The paired interval includes no benefit. Classical calibration with a stronger historical controller achieved 75.0%. The newly generated controllers also struggled without offsets. Neither task qualified for a transfer test. [Main adaptation curves](figures/ahl_full.png).
+
 **New primary study.** All 17 earlier controllers remain frozen. We screened 28 physical settings on development starts. On 16 new development devices, mean Spin reward fell from 0.937 to 0.132 with encoder shifts and returned to 0.937 with informed correction. Tongs success fell from 87.5% to 15.6% with shifted joint targets and recovered to 84.4%. These are feasibility checks. [Full screen](tables/ahl_shifts.csv).
 
 **Main Spin** (5 × 64). Correct memory scored 0.900 after ten episodes. Gains over reset, swapped and robust were 0.019 [0.001, 0.038], 0.766 [0.672, 0.856], 0.015 [-0.004, 0.036], respectively.
@@ -14,8 +16,8 @@
 
 ## Current sequence through 8 January 2027
 
-- **30–31 December.** Keep the 17 nominal programs and earlier calibration experiments closed. Finish the two matched, observation-only device tests. Report every discovered pair, failures, classical alternatives and replay checks.
-- **1–3 January.** Run zero-shot transfer only on sources meeting the two predeclared memory criteria. Otherwise document the failure of the gate. Check whether matching helps beyond useful within-episode control and whether later episodes add value.
+- **30–31 December.** Keep the 17 nominal programs and earlier calibration experiments closed. Both observation-only device studies are complete, including all discovered pairs, failures, classical alternatives and replay checks.
+- **1–3 January.** Neither source met the effect-size gate. Do not run zero-shot tests on these cohorts. Review startup effects in Spin and the unshifted manipulation deficit in tongs before allocating another discovery budget.
 - **4–6 January.** Audit memory accounting, simulator parity, source sensitivity and costs. Keep the pen reproduction secondary. Frame limitations around large simulated offsets, shared generator family and the small number of independent discoveries.
 - **7–8 January.** Finish the private manuscript and reconcile tables with the frozen archives. Claims about economic benefit require performance comparability and a defensible inference cost.
 
