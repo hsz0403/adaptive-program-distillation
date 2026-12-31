@@ -11,9 +11,9 @@ Across 64 new tongs starts, feedback succeeded 63 times. An exact own-start repl
 | Investigation | Evidence and next decision |
 |---|---|
 | [Motor competence and modules](modular_adaptation.md) | X02, X04 and X05 complete. Separate independent motor and adaptation discovery underway. |
-| [Continued updating](continual_adaptation.md) | X01 complete. Screen recoverability and compare with freezing after one support. |
+| [Continued updating](continual_adaptation.md) | The six-program operational pilot and renewal controls are complete. A 128-device timing study is specified. |
 | [Startup value](startup_memory.md) | Independent 256-device replication complete. Both startup criteria passed. |
-| [Discovery scaling](hl_scaling.md) | Initial five-minute sessions and one-minute checkpoints complete. Three hour-budget trajectories active. |
+| [Discovery scaling](hl_scaling.md) | Initial five-minute sessions and one-minute checkpoints complete. Three hour-budget trajectories have crossed 30 minutes. Numerical branches have started. |
 | [Cross-task transfer](transfer_followup.md) | Original stopping decisions preserved. No new qualifying evidence yet. |
 | [Economics](economic_analysis.md) | Initial worker costs measured. Model inference cost unknown. |
 | [Prior work](literature_review.md) | Closest conflicts and baselines reviewed. |

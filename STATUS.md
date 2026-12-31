@@ -18,6 +18,8 @@ The one Spin program with a net loss remained worse even with perfect sensor cor
 
 **Renewal follow-up.** Periodic recalibration recovered much of the lost work. Its advantage over reset was small and sensitive to the discovery sampled. [Inspect the change and return](reports/continual_adaptation.md). A separate changing-environment development simulator passed parity checks. Tongs work now tests whether tiny state changes merely flip contact outcomes.
 
+**Locked next questions.** See the [paired timing intervention](reports/continual_adaptation.md) and [stationary discovery comparison](reports/modular_adaptation.md). These protocols precede independent draws. The three long searches have crossed their 30-minute checkpoints. Final duration, availability and competence remain to be evaluated separately.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -20,6 +20,8 @@ X11A compared classical estimators across six schedules. X12A retested an unfavo
 
 **P09 · Cheap renewal.** Tested five ways to refresh existing state against its original behavior, hard reset, robust fixed and informed controls. An independent simulator check covered 120 episodes. Two pre-submission module-resolution errors in that check were corrected before any rollout. Initiated a separate tongs contact-sensitivity study. [Renewal results](reports/continual_adaptation.md)
 
+**P10 · Two prospective designs.** Recorded the [motor and stationary memory comparison](reports/modular_adaptation.md) and [timing controls](reports/continual_adaptation.md) before new draws. All twenty five-minute submissions from the first two waves passed static inspection. Runtime checks are separate. The first numerical branches and longer independent discoveries are in progress.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

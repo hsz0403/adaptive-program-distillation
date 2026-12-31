@@ -8,6 +8,8 @@ The first prospective replication is complete. Test nonstationary adaptation aga
 
 Next compare observation-driven renewal to equally frequent unrelated renewal. On tongs, distinguish tiny contact perturbations from a directed improvement in the estimate. Check new discoveries against the robust alternatives as well as first-only memory.
 
+Two prespecified studies follow the pilots. The [128-device timing study](reports/continual_adaptation.md) separates renewal timing and frequency. The [stationary comparison](reports/modular_adaptation.md) fixes five discovery pathways, 256 Spin devices and 128 tongs devices. Reassess the allocation at 16:58 UTC on December 31. These are design commitments, with outcomes pending.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

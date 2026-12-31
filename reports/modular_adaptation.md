@@ -106,3 +106,25 @@ The Spin pilot also included all ten historical adaptive and robust submissions 
 The [pilot table](../tables/x24_pilot.csv) lists all sessions and estimates. A and D indicate Spin and tongs. S is from scratch, M uses an inherited controller, N is the first nominal stage, T is the second adaptive stage, and R is robust fixed. H4 combines the frozen historical controller at reset with classical identification during support. L and F denote historical adaptive and fixed programs used for the Spin variance estimate. Changed states and actions compare support one with support two. Memory bytes count the numeric payload. An action time includes policy computation, excluding simulator and communication. Mean update time counts only the end-of-support operation. An update can also do work during control. Latencies from this pilot are machine-dependent.
 
 [Discovery accounting](../tables/x24_discovery.csv) covers the ten new programs. Each adaptive or robust attempt received its own five minutes, with a separate first stage for T. M inherited the cost of an earlier motor discovery. No inference price is inferred from elapsed time. Different session-specific methods cannot yet support a population-level comparison. Additional independent sessions remain necessary.
+
+## Prospective stationary comparison
+
+The first two waves constitute development evidence. Keep those discoveries and every subsequent attempt. Freeze the independent cohort only after all submissions close. No test feedback enters synthesis.
+
+| Discovery role | Sessions per task | Incremental budget | Other cost |
+|---|---:|---:|---|
+| S, simultaneous discovery | 5 | 5 minutes | None inherited |
+| M, module on historical motor | 5 | 5 minutes | Historical motor discovery |
+| N, nominal motor | 5 | 5 minutes | None inherited |
+| T, module on its linked N | 5 | 5 minutes | Five-minute nominal stage |
+| R, robust fixed control | 5 | 5 minutes | None inherited |
+
+Every stage gets two CPU cores and a limit of two million commands on Spin or 100,000 on tongs. The historical controller, a classical calibration on it and a parameter-aware correction are separate controls. On Spin retain the original and strengthened classical probes with the strengthened probe as the principal classical comparison. Include both cold and warm performance of each adapter. A module may repair motor behavior even if memory does nothing.
+
+Use **256 independent Spin devices with three starts each** and **128 tongs devices with two starts each**. Hidden settings are constant on a device. Spin has two independent offsets uniform in ±.35 rad and tongs one shared command offset uniform in ±.15 rad. Nominal starts, shifted starts and supports are separate. Draw new starts after freezing. Use a separate trajectory of ten supports per device. Budgets 0, 1, 2, 5 and 10 share the same fresh readout starts across conditions. Charge 500 Spin or 350 tongs actions for every support. The outcome is official reward fraction on Spin and official success by 1,000 actions on tongs. Pair devices before evaluation for memory exchange. Illegal actions count as failed trials. A missing or unusable submission counts as a failed discovery. A hardware interruption reuses the identical locked draws.
+
+In the initial pilots the largest paired-block standard deviations of gains over reset were .096 and .250, respectively. The new sizes aim for conditional 95% half-widths near .017 and .061. The corresponding planning values for swap are .051 and .106. The pilots were small and neither calculation captures variability between programs.
+
+**Primary contrasts.** The motor family consists of M minus S on nominal starts in each task. Require a point advantage over .05 and a two-sided 97.5% interval above zero. The ten-support family consists of S, M and T crossed with two tasks and three comparisons with reset, swapped and R. Use Bonferroni intervals at 1 − .05/18 confidence. A practical adaptation claim requires all three advantages over .05 and positive lower bounds. A new transfer screen requires both matched versus reset and matched versus swapped above .05 with both adjusted lower bounds positive. The fixed comparison remains visible. For continued updating use retained minus frozen-one for the same six task and role combinations with a threshold of .01 and confidence 1 − .05/6.
+
+Use 50,000 bootstrap draws resampling whole device pairs and independent discoveries within role. Keep N linked with T, repeat measurements together, historical programs fixed and device resamples common across methods. Report conditional device-only uncertainty, individual attempts, directional harms and task failures. With only five searches per role even these adjusted intervals may have poor coverage. No stopping on accuracy. No extrapolation to other coding models. The unresolved question is how often an apparent modular advantage comes entirely from higher starting competence.

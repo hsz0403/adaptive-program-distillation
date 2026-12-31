@@ -15,3 +15,9 @@ These records establish operational feasibility. There is no independent scaling
 ## Second five-minute wave and separate short searches
 
 Ten further five-minute sessions archived a program at both deadlines. They used 10,197,242 simulated commands in 163 development requests. Separately, four solvers told they had only one minute each made an eligible selection within that time. Those four used 479,470 commands in 19 requests. No request in these two groups returned a nonzero status. Program availability does not imply competence. The three independent hour-budget trajectories are still in progress. No performance from them enters this update.
+
+## Numerical comparator
+
+A separate researcher-designed search starts from each one-minute selection. It can alter floating-point values while preserving the normalized syntax tree, discrete structure, controller interface and any inherited motor. Match the ceiling to the number of new simulated commands the agent actually completed by a deadline. Unused commands and failures count in the ledger. The same early selection without change is a further comparator. This isolates a restricted numerical continuation under an interaction ceiling. Scoring, elapsed time and the number of proposals can still differ.
+
+The first two Spin branches evaluated 442 and 501 new proposals. They used 1,654,500 of 1,654,588 and 1,878,000 of 1,878,353 available commands respectively. The same incumbent was re-evaluated on matched development cases within each comparison. These are resource measurements only. No test performance is available at this milestone.
