@@ -150,6 +150,12 @@ The accounting snapshot covered 391 closed reservations, 444,373.6 measured CPU 
 
 Main test and verification used 60,518,400 commands, 3,185.5 CPU seconds and 3,283 reserved core-seconds. Examining onset and failure mechanisms used 4.7 CPU seconds and eight reserved core-seconds with no further simulation. A new development-interface parity check used 48,000 commands, 5.2 CPU seconds and eight reserved core-seconds. No target simulations, GPU or paid API. Model costs are unavailable. [Latency and payload](tables/x24_property_methods.csv)
 
+### Cost of the temporary actuation and return screen
+
+Software validation and development together used 38,088 simulations of 100 actions, 214.0 CPU seconds and 329 reserved core-seconds. The candidate discovery assessment pilot separately consumed 342.0 CPU seconds, 600 reserved core-seconds and 8,018,600 commands in complete runs. Two interrupted receipt audits used 5.6 CPU seconds and 64 reserved core-seconds. Their command counts are unavailable. Aggregating the final execution packets added 1.0 CPU second and 12 reserved core-seconds. [Checks and projections](reports/continual_adaptation.md)
+
+The accounting snapshot at 13:40 UTC contained 417 closed allocations, 455,477.9 CPU seconds and 647,463 reserved core-seconds. These partial totals exclude open allocations. The aggregate campaign counter was 16,492,054 tokens at 13:31 UTC. Its coverage of agent contexts, caches and supervision remains uncertain. We have no valid allocation by candidate or monetary inference estimate. Zero additional paid services and zero allocated GPU seconds.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

@@ -150,6 +150,10 @@ All 15 archived long searches have been checked at every deadline. Independent p
 
 [Independent factorial replication](reports/continual_adaptation.md) on 128 blocks found .57856 work with continuing updates versus .55050 after freezing the initial state. The paired improvement was .02807 [.02055, .03630]. Matching actuation yielded .00937 [.00543, .01380]. Matching the donor's encoder bias yielded .00077 [−.00073, .00248]. Intervals account for eight comparisons. These results describe one researcher-designed learner on tightly recurring starts. The [Turn gate closed](reports/transfer_followup.md). [Figure](figures/x24_property.png) · [All estimates](tables/x24_property_tests.csv)
 
+### Temporary actuator changes on 128 development devices
+
+The same engineered controller scored .56268 [.54456, .58063] across 51 paid jobs. Retaining later experience gained .02298 [.01591, .03039] over freezing the initial calibration, but only .00172 [−.00080, .00438] over freezing at the change. The gain over practice on an otherwise identical unchanged robot reversed sign on return. No rule advanced. [All intervals](tables/x24_switchback_effects.csv) · [Control logic](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -986,3 +986,70 @@ The gain-match advantage comprised .00025, .00299 and .00613 of full work at com
 All 1,024 measured histories and their informed counterparts completed. There were no failed initial calibrations. Independent checks reconstructed 409,600 donor links, 614,400 choices and 320,000 resampled effects. The separate action analysis reconciled every aggregate difference and verified exact action identity whenever the same launch was chosen. The main study and checks took 3,185.5 CPU seconds and 3,283 reserved core-seconds for 605,184 executions of 626,688 logical jobs. The choice analysis added 4.7 CPU seconds, eight reserved core-seconds and no simulations. Live action and update times averaged 4.20 and 13.56 microseconds respectively. Peak numerical payloads were 344 bytes live and 24 bytes with the initial record held. No GPU or paid API was used. Model inference prices remain unknown.
 
 The next issue is discoverability. We verified a development interface on 40 profiles with 240 distinct starts. All 24,000 commanded observations agreed with a separate simulation and extra actions were rejected. This check used 48,000 commands including replay, 5.2 CPU seconds and eight reserved core-seconds. No new policy was evaluated in that check. At the twelve-hour review we will decide whether to commission a fresh comparison between autonomous, modular and robust discovery on recurrent jobs. Should a paper emphasize the ability to exploit measured recurrence, or require held-out benefit when start distributions are diffuse as well?
+
+## Does the learner track changes or benefit from additional practice?
+
+**Development evidence.** When the actuator changed, feedback from the changed robot gained .49 work points over the history that would have accrued under its original response. After the actuator returned to its original strength, the same comparison lost .70 points. The overall difference was −.05 points. The original rule and two alternative rules failed the predeclared development screen.
+
+![Effects of physical feedback during and after a temporary change, and contrasts at different stopping times](../figures/x24_switchback.png)
+
+### Why simulate the history that would have happened?
+
+Freezing after the first measurement removes every subsequent update. It tests whether anything learned across later jobs matters. A program can pass by learning recurring starts, even if changes in actuation carry no useful information. Freezing just before an unannounced change still removes further practice. We therefore ran the identical executable in a second simulation in which the actuator remained constant. It experienced the same starting poses and reading errors, learned from its own selected outcomes and had as many visits as the real robot. We then scored its decisions on the robot with the temporary change.
+
+More precisely, at job $t$ let $H_t$ and $H_t^0$ be the two histories just before the job, and $x_t$ the common observation at rest. Let $W_t(a)$ be the fraction of the 100 commands with useful rotation when launch $a$ is executed on the actual device. The difference is
+
+$$
+W_t(a(x_t,H_t)) - W_t(a(x_t,H_t^0)).
+$$
+
+Both histories use the same initial calibration. For a fixed launch the motor continues to use physical feedback throughout the current job. This paired contrast is exactly zero up to and including the first changed job. Later differences can arise from distinct prior actions and outcomes. The unchanged trajectory is a simulator diagnostic. A deployed robot cannot observe that counterfactual history.
+
+### Design and results
+
+After four separate software validation cases, we sampled 128 new development devices. The two actuator gains were independently uniform from .94 to 1.06. Their absolute gaps had median .0348 and quartiles .0174 and .0565. We kept the same noisy encoder setup and four recurring start centers with .01 radian scatter. Each robot paid for one initial measurement job and 50 more jobs. The first period lasted 12 to 18 visits and the changed period lasted 15 to 20, followed by a return to the first response. The live executable received only its sensor stream.
+
+We computed work within each period on each device and averaged over devices. Intervals below are pointwise 95% estimates from 20,000 whole-device draws. Overlapping windows describe timing and cannot be treated as replications.
+
+| Live minus continuously updated unchanged history | Work difference | Devices worse |
+|---|---|---|
+| First five changed jobs | +.00322 [−.00130, .00800] | 8.6% |
+| Last five changed jobs | +.00586 [−.00328, .01522] | 21.1% |
+| Whole changed period | +.00491 [.00078, .00917] | 26.6% |
+| First five jobs back | −.00959 [−.01656, −.00255] | 25.8% |
+| Whole return period | −.00698 [−.01186, −.00225] | 32.8% |
+| All 51 paid jobs | −.00055 [−.00272, .00170] | 35.2% |
+
+Across the full sequence the live rule achieved .56268 [.54456, .58063] work and missed 5.12 jobs [4.26, 6.03] at the 20-useful-command threshold. It beat keeping only the first calibration and static table by .02298 [.01591, .03039], yet beat a record frozen immediately before change by only .00172 [−.00080, .00438]. Clearing prior outcomes at both true transition times also cost .00606 [.00262, .00952] relative to live. Accurate change timing alone gave no guarantee of better work.
+
+During the middle period live beat the pre-change freeze by .00482 [.00068, .00916]. With no change at all the corresponding gain was .00567 [.00207, .00964]. The difference between these effects was −.00086 [−.00515, .00339]. An improvement relative to a frozen record would therefore be ambiguous evidence for tracking. Our screen required a gain of at least .01 and a positive lower bound against both the pre-change freeze and the continuously updated unchanged history under changed actuation. Neither reached .01.
+
+### Revised rules and failure analysis
+
+We examined two additional rules with causal replay on the same trajectories, supplying each rule only the outcome of its chosen launch. One gives older local outcomes half their previous weight at every visit. The other clears an old estimate when prediction errors become large. During the change they scored −.00138 [−.00609, .00362] and −.00327 [−.00776, .00111] relative to the unchanged algorithm. Across stationary sessions the penalties were .00834 and .00726. Both failed the required .01 improvement and the limit of .005 stationary loss. The error rule raised at least one alert on 70.3% of unchanged sessions and 75.8% of changed ones. Even the apparently favorable discount result from the four-device validation set disappeared. We retained that discrepancy and made no further selection on the pilot.
+
+The two histories chose different launches on 232 of 2,243 jobs during the change and 295 of 2,237 on return. Among the changed choices there were 120 wins and 96 losses in the middle, then 111 wins and 164 losses on return. In the first favorable disagreement, the live choice delayed motion from action 9 to 19 but reached useful rotation at 31 versus 88 and earned 61 useful actions versus 13. In the first harmful case the live choice reached useful motion earlier (41 versus 50) but sustained fewer useful actions (33 versus 48). On return, the first favorable case earned 24 versus 1. The first harmful one earned 10 versus 41. Looking at the first event alone would miss a failure to sustain useful motion.
+
+[All methods and missed jobs](../tables/x24_switchback_methods.csv) · [Paired contrasts](../tables/x24_switchback_effects.csv) · [Interactions](../tables/x24_switchback_interaction.csv) · [Alerts](../tables/x24_switchback_alerts.csv)
+
+### Cost, limitations and decision
+
+The validation and main runs used 3,808,800 commands in 38,088 executions, 214.0 CPU seconds and 329 reserved core-seconds. No GPU, paid API or runtime model calls. Offline model cost remains unknown. Independent checks reconstructed all 12,800 follow-on choices in the development screen from measured trajectories and reconciled 115,200 decisions, 518 statistical checks and the promotion rules. Every initial calibration completed. The unmodified live controller ran end to end. Both revised rules are decision replays. A hindsight comparison had .06563 more work available during the change but knew the outcome of every possible launch. That gap is an opportunity diagnostic only.
+
+We will not expand this learner as evidence of reliable tracking. Results cover one engineered mechanism, modest temporary strength changes, and highly repetitive work. Many effects are small and these intervals are exploratory. An open review question is whether a low-cost observation can distinguish a different physical response before one risks discarding useful experience. The independent discovery study below has different aims and gives no agent this feedback analysis.
+
+## Conditional experiment on autonomous discovery at recurring starts
+
+Can a coding model discover useful memory in a setting with an independently demonstrated opportunity? We will decide at the twelve-hour review whether to run this cohort. The new development simulator and execution tests have passed. No generator has been assigned to it yet. We chose a favorable setting after observing an engineered success, which limits generalization.
+
+Ten development banks each support three independent solver sessions of 15 minutes and six million commands. One session builds an adaptive controller from scratch, one may add adaptation to the independently acquired fixed motor, and one builds a robust controller from scratch with no memory. The inherited motor carries a separate unmatched discovery cost. No agent receives the engineered learner, a table of outcomes, counterfactuals, previous findings, or a proposed strategy. The objective is paid work, including every one of 51 jobs. At most 128 finite scalars can persist. The 1, 5 and 15 minute archives from a given path are dependent. Missing or prohibited submissions count as zero work and every job missed.
+
+The qualification pilot used four older programs and a historical reference on development devices only. Two preliminary runs failed a strict equality check. We first compared corrected readings with raw readings. We then compared reconstructed final noise residuals after subtraction on different physical trajectories. Per-arm checks now compare readings with their independently regenerated values to a tolerance of one trillionth, including the reference intervention. Physical starts and repeated trajectories retain exact checks. We preserved the same inputs in both repairs. We reproduced all 42,688 logical evaluations with and without sharing identical inputs and reconstructed 28,672 donor links across these two passes. This consumed 8,018,600 commands, 342.0 CPU seconds and 600 reserved core-seconds. Two interrupted attempts used another 5.6 CPU seconds and 64 reserved core-seconds. Their command counts are unavailable. Aggregation cost one additional CPU second and 12 reserved core-seconds.
+
+We plan 64 independent pairs of physical blocks. Each block crosses two gains and two layouts with one common encoder vector and two independent histories per combination. This gives 256 gains, 128 encoder vectors, 256 layouts and 1,024 histories per start law. The initial job is ordinary. The next 50 begin either near one of four habitual starts or at independent ordinary starts. Each job has 100 actions. At 0, 1, 2, 5, 10, 20 and 50 completed jobs, a fresh probe runs without an update. Full records move between histories at equal elapsed experience. The two-block pair permits a completely unrelated donor while preserving the cluster for analysis.
+
+Projected work for the main panel is about one hour on 24 cores at pilot speeds. We will time all final programs on four fresh development pairs. If twice the projected cost exceeds six hours on 24 cores, the prespecified fallback is 32 pairs. A larger overrun requires a new prospective design or a stop before drawing the sample. A separate deployment comparison will select by development work only, with ties broken by the earlier assignment. Every eligible program enters the primary analysis with equal weight.
+
+For each adaptive role, test full memory against the first record, reset and matched fixed discovery on recurring jobs. The fourth contrast per role is the difference in the full versus first-record gain between recurring and independent starts. We will resample complete discovery blocks and complete physical pairs independently 50,000 times. Eight primary 99.375% intervals, a one-point effect requirement and a positive lower limit govern advancement. Evidence for post-calibration learning must pass both the first-record and reset comparisons. A separate comparison with fixed feedback concerns deployment. We will report all 1,024 discovery sign flips under joint symmetry and sensitivity to leaving each discovery out.
+
+A separate family of 12 comparisons includes gain and layout donors, unrelated exchange, restoration of the first record every five jobs, the historical inherited motor and classical calibration. We also compare the selected programs in six conditional contrasts against their own first record, reset and selected fixed control. Each secondary family has its own Bonferroni correction. The complete design fingerprint is `c7620830761e5e3f`. A positive result could mean one useful record per recurring situation. It could not alone demonstrate tracking of nonstationary actuation.

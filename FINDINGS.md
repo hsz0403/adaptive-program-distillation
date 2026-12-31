@@ -148,6 +148,10 @@ Across 15 extended searches the median commands available at final selection wer
 
 Matching actuator response and continuing to update both changed about 22% of launch choices. Conditional on a change, their average work differences were .043 and .130 respectively. Changing only the donor's encoder offsets altered 17.6% of launches while yielding a practically negligible mean difference. These branches diagnose observed behavior. They cannot establish a general advantage for any specific timing choice. [Paired results and examples](reports/continual_adaptation.md)
 
+### A temporary change can leave a harmful record
+
+In a developmental comparison of identical visit histories with and without a temporary change to actuation, the benefit of collecting fresh feedback was .00491 during the change, −.00698 on return and −.00055 overall. Half-weighting old observations and clearing after large prediction errors both reduced work in stationary conditions. [Trajectory examples and control groups](reports/continual_adaptation.md) · [Figure](figures/x24_switchback.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
