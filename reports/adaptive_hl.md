@@ -216,10 +216,11 @@ Physical execution counts exclude reused identical readouts. The development scr
 | Component | Jobs | Failed | CPU s | Allocated core s | Sum of job durations (s) |
 |---|---:|---:|---:|---:|---:|
 | screen | 4 | 0 | 833.542 | 1112 | 62 |
-| infrastructure | 6 | 0 | 663.585 | 1057 | 283 |
+| infrastructure | 7 | 0 | 697.182 | 1116 | 342 |
 | discovery | 4 | 0 | 2239.839 | 14988 | 1455 |
 | pilot | 2 | 0 | 393.887 | 668 | 167 |
 | main | 3 | 0 | 11859.08 | 13832 | 892 |
+| diagnostic | 1 | 0 | 127.891 | 155 | 31 |
 
 Completed batch jobs only. Parallel jobs overlap. Discovery includes the simulator workers for both programs. Evaluation includes support, readouts and controls. GPU allocation and extra purchases were zero. Codex inference time, price and token counts are unavailable. Failures are physical outcomes with no assumed dollar penalty. There is no like-for-like break-even estimate.
 
@@ -242,6 +243,18 @@ The fourth tongs development check found 1 of 12 cold successes, 3 of 12 with on
 
 The later four Spin development comparisons were 0.949 versus 0.921, 0.964 versus 0.948, 0.951 versus 0.934 and 0.913 versus 0.919, using one support episode versus fixed control. Different development samples and protocols prevent a pooled estimate. The small differences motivate checking whether a competent within-episode controller leaves any additional value for retained memory.
 
+## Main Spin interpretation
+
+Memory helps relative to cold execution by 0.019 on average. Reset outperformed incorrect memory by 0.747. Thus most of the 0.766 correct-versus-swapped gap is a penalty for applying the wrong state. One of five sessions did worse than its own cold version. The mean contrast with robust fixed control includes zero in its interval. The new programs also differ from the historical controller, so the 0.711 advantage over that shifted controller cannot be credited to memory.
+
+All 320 session–device histories retained exactly the same values after the first update, including every intermediate episode. These results support a small one-episode calibration benefit. They do not show ongoing improvement with more observations. The reset contrast failed the predeclared 0.05 effect-size criterion, so there is no Turn transfer test in this cohort.
+
+The classical reference unexpectedly fell from 0.892 at one probe to 0.814 at ten. A retrospective evaluator-only check found that 2 of 64 devices exceeded 0.01 rad mean absolute encoder error after one probe, versus 19 of 64 after ten. The median error stayed below 0.000002 rad. Occasional large errors can affect the arithmetic mean even when the typical single probe is accurate. This diagnostic used ground truth only after evaluation. Any change to the estimator would require a new study.
+
+**Native-task cross-check.** On three development starts per task, replaying a nominal and two shifted conditions through both the evaluation wrapper and the original environments gave identical rewards and termination flags for all 3,000 Spin and 2,226 tongs transitions. Maximum absolute observation discrepancy was below 10⁻¹⁵. This check covers the sampled trajectories.
+
+An exploratory time split localized most of the small benefit. The first 100 actions account for 0.0162 of the 0.0191 full-episode gain over reset, about 85% of the point estimate. In the remaining 900 actions, the score difference was 0.0032 [−0.0118, 0.0260]. Cold execution largely catches up. The penalty for swapped state persists late into the episode. A prospective test could vary the allowed start-up time while keeping the physical shift fixed.
+
 ## Frozen discovery cohort
 
 | Task | Sessions | Commands | Rollouts | Reported candidate evaluations | Structure stages | Tuning stages |
@@ -250,3 +263,20 @@ The later four Spin development comparisons were 0.949 versus 0.921, 0.964 versu
 | Tongs | 5 | 423,583 | 2,399 | 1,827 | 38 | 21 |
 
 [All ten sessions](../tables/ahl_discovery.csv) · Each row covers two programs produced under a single joint budget. The elapsed column starts at the first simulator request and excludes earlier planning. Each solver classified its own stages. Counting conventions differ, so candidate counts are descriptive. No solver saw another session’s results. A common coding model family and development distribution may induce correlated solutions. Session resampling cannot represent all future model families.
+
+## Exploratory Spin replay by time window
+
+After examining the five-session main result, we specified a split between the first 100 commands and the remaining 900. The 2,560 readouts reuse the frozen task, programs, starts and archived memory at budget ten. No additional adaptation was allowed. Each original whole-episode reward reproduced exactly. Each window reports its own fraction of successful steps with the same paired resampling scheme.
+
+| Window | Condition | Mean [95%] | Correct minus condition [95%] |
+|---|---|---:|---:|
+| First 100 | Correct | 0.434 [0.290, 0.554] | — |
+| First 100 | Reset | 0.272 [0.160, 0.371] | 0.162 [0.092, 0.241] |
+| First 100 | Swapped | 0.077 [0.037, 0.129] | 0.357 [0.234, 0.476] |
+| First 100 | Robust fixed | 0.300 [0.178, 0.392] | 0.135 [0.066, 0.204] |
+| Last 900 | Correct | 0.951 [0.873, 0.995] | — |
+| Last 900 | Reset | 0.948 [0.859, 0.993] | 0.003 [-0.012, 0.026] |
+| Last 900 | Swapped | 0.140 [0.056, 0.243] | 0.811 [0.712, 0.900] |
+| Last 900 | Robust fixed | 0.950 [0.860, 0.993] | 0.002 [-0.015, 0.025] |
+
+[Segment results](../tables/ahl_spin_windows.csv) · Weight the early gap by 0.1 and the late gap by 0.9 to recover the full-episode gap. This reanalysis cannot validate a new policy or establish a causal mechanism.
