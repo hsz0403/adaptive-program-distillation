@@ -284,6 +284,10 @@ The three diagnostics used 3,028.13 measured CPU seconds and 3,793 reserved core
 
 The [discovery ledger](tables/x24_discovery.csv) now has 189 finished sessions, all with a final submission. It records 696,820,117 development commands, 9,375,768 resets, 84 failed requests and 144,591.45 summed session seconds. Parallel session time cannot be read as elapsed campaign time. The [revision ledger](tables/x24_effort.csv) separately records active search checkpoints and numerical edits. No measured token bill for individual discoveries. No additional API purchases.
 
+### Nominal response identification
+
+The main development screen used 5,472 commands, of which 3,168 recorded or checked nominal calibration and 2,304 sampled shifted devices. A separate driver repeated 3,360 commands across 105 launches. Response estimation and verification together used 51.37 measured CPU seconds and 63 allocated core seconds. The 221,184 noise-perturbed vectors are recomputations on measured data. They consumed no additional simulator jobs. No new paid calls or GPU usage.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

@@ -4,7 +4,9 @@
 
 **[Twelve-hour scientific assessment](reports/scientific_review.md)** · [Main results](RESULTS.md) · [Next experiments](ROADMAP.md) · [Measured cost](COSTS.md)
 
-**Current work.** Recurring-start discovery continues. Three independent tongs studies have been submitted, covering mixed offset signs, abbreviated calibration and sensitivity to early actions. A separate development screen tests whether a moving actuator can be identified before settling. The 11-task study is queued for its own window after this campaign.
+**Current work.** Three independent recurring-start searches are in progress. We are checking actual tongs operation after brief calibration, the sensitivity of early actions to contact changes, and generalization to different offset patterns. The separate 11-task study is queued for its own window after this campaign.
+
+**The first measured motion already carried calibration information.** On 24 new development devices the classical response estimate had 0.076 milliradian RMS error after one action. Adding 5 milliradians of measurement noise raised it to 16.755. The setup assumes highly repeatable motion and a known disturbance channel. [Identification experiment](reports/modular_adaptation.md) · [Figure](figures/x24_transient.png)
 
 **Numerical search erased useful calibration in one failure case.** On 64 fresh development devices, giving the final Spin controller its earlier record restored 65.13 points [57.46, 72.45]. Both readers issued identical actions on every same-record comparison. Changing only the device in the original numerical contests erased the average advantage of the selected changes. [Three mechanism tests](reports/hl_scaling.md) · [Search paths](figures/x24_numerical_path.png)
 

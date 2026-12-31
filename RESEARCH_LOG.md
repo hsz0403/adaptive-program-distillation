@@ -266,6 +266,10 @@ A 12-device calibration pilot and its two independent checks finished. We retain
 
 Reconstructed the record intervention, the complete common-device trajectories and the crossed replacement experiment for two selected Spin searches. No tested file was altered. Prior arithmetic checks failed because some zero-count fields were omitted from a sparse ledger. The checks were corrected and rerun, including independent raw-driver verification. The search ledger now covers 189 completed assignments and 84 failed development requests. One late validation completed after a solver signed off. The preceding mark was already sealed, and the request is included in the cost.
 
+### December 31 · Identify the initial response
+
+A nominal-response screen passed on both heterogeneous sign laws pooled across 24 fresh development devices. We repeated the nominal and designated shifted trajectories through a separate driver, verified every estimate using an independent least-squares calculation and rebuilt all 366 aggregate rows. The predeclared next control comparison includes the first and eighth commands.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

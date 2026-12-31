@@ -221,6 +221,10 @@ Under commitment `f6d8cdae3505e6d4`, compare the 32-command current probe with a
 
 Quantify the effect of independent time and simulator offers under the predeclared design. A separate future engineering comparison should ask whether paired cross-device checks prevent destructive revisions more effectively than additional proposals under the same simulation budget. The present replay comparisons cannot estimate the path the optimizer would have taken after a veto.
 
+### Test a competitive one-measurement alternative
+
+On a fresh development panel, compare early response correction with the same wait and no correction, truth after the same prefix, diagonal correction, an earlier record and noise. A follow-up requires at least .65 completion and a .20 advantage over waiting on one of two durations. A high identification score alone cannot trigger independent confirmation.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

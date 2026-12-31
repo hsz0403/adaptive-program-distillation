@@ -463,3 +463,7 @@ The [pilot](modular_adaptation.md) found a large effect from allowing separate e
 ### Can the loss be blamed on how a later motor reads its history?
 
 In the stronger of two [diagnostic cases](hl_scaling.md), swapping the reader while preserving its record reproduced every tested command. A single stored field had also become constant across devices. Restoring the legacy record gave a large improvement with the current reader. The fixed-panel audit localized large early losses while showing later recoveries. The original small contests often selected gains tied closely to their physical device. This is evidence of a specific mechanism for losing calibration even with a competent inherited motor. It does not identify the typical rate of such a failure. A reviewer should ask for independent optimizers before accepting claims about which numerical strategy performs best.
+
+### A strong classical alternative to persistent calibration
+
+In the [nominal-response study](modular_adaptation.md) the launch is unusually repeatable. A local model at one nominal layout carries information about the actual device response across all observed layouts. Under exact sensing the clean early response can identify a calibration vector after just one step. The same sensitivity to small commanded changes amplifies measurement noise. We should test the incremental value of a previous record over both early and later measurements. Any claim that this calibration requires persistent learning must address this alternative.

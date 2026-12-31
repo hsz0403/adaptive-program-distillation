@@ -1120,3 +1120,34 @@ Commitment `f6d8cdae3505e6d4` fixes 128 fresh devices in 64 pairs, two fresh tas
 A logging failure stopped the first pilot launch. We checked equality of the replacement development bank and preserved the original controller. An independent audit subsequently found a difference of less than one millionth of a command from serializing a standard deviation. Repeating that audit at the exact export precision verified all 64 rows and 96 contrasts. The independent physics driver reproduced all 96 designated readouts and six supports. A review question is whether a previous job should receive productive credit when comparing preparation with measurement at startup.
 
 [All pilot cells](../tables/x24_cold_pilot_cells.csv) · [All differences](../tables/x24_cold_pilot_effects.csv) · [Costs](../COSTS.md)
+
+## Does the hand need to settle before it reveals its calibration?
+
+An eight-command probe had hurt completion when the estimator treated tracking error as a permanent offset. One possibility is that the measurement is uninformative until the robot settles. Another is that the movement itself reveals the offset, provided we account for the expected transient. We tested these explanations on 24 fresh development devices. This is a classical system identification diagnostic devised by the researchers. The coding agents never received the response model.
+
+### Independent physical measurement
+
+A nominal simulator supplies the expected finger response to a prescribed legal command and the local sensitivity of that response to small changes in command. We obtained the sensitivities from matched command changes on a single nominal layout. Two additional layouts tested reproducibility. No offset labels or altered devices entered the fit. The acquisition used 99 nominal 32-command probes including both replications. A deployed estimator at one fixed time needs 2,176 bytes of response constants, apart from code and ordinary public command limits.
+
+At time $t$, the displacement of the measured angles relative to the nominal response is approximately the local response matrix times the unknown vector of offsets. We solved that linear system from one observation. This relies on offsets entering at the same point as the public joint commands, sufficient actuator response and a repeatable launch. A diagonal restriction tests if cross-finger terms matter. We also tested subtracting the nominal response without adjusting for sensitivity, a single raw error, the original recent median and a zero estimate. We used no motion of the task object or task outcome to form the estimate.
+
+![Error by measurement time, estimator and measurement noise](../figures/x24_transient.png)
+
+| Commands | Recent error | Nominal subtraction | Diagonal | Full response | Full with 5 mrad noise |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 151.632 | 38.806 | 2.000 | 0.076 | 16.755 |
+| 2 | 150.461 | 25.513 | 0.495 | 0.057 | 9.146 |
+| 4 | 145.010 | 11.077 | 0.257 | 0.032 | 6.168 |
+| 8 | 36.469 | 2.383 | 0.203 | 0.040 | 5.101 |
+| 16 | 6.475 | 0.643 | 0.267 | 0.046 | 4.961 |
+| 32 | 6.797 | 0.603 | 0.275 | 0.047 | 4.947 |
+
+Entries are mean per-job RMS error over 16 coordinates, in milliradians, equally weighting the two heterogeneous laws. Each device had a third common-offset condition reported separately. Noise is a diagnostic applied to the last measured packet only, with 128 matched innovations per device and law. The 24 devices remain the independent units. At eight commands the full estimate reduced error by 36.43 mrad [36.00, 36.82] versus recent tracking error and by 0.164 [0.119, 0.208] versus the diagonal version. All 24 paired device means improved on both comparisons. Intervals are pointwise 95% over 20,000 paired device resamples.
+
+### Why one measurement worked, and where it breaks
+
+All 16 response directions were measurable at the first 20 ms update. The ratio of strongest to weakest response was 1.31, but **even the strongest direction had responded by only 0.307 radian per radian of command**. Inverting a weak response amplifies measurement noise. The estimated RMS amplification fell from 3.45 at one action to 1.05 at eight. The nominal responses were exactly identical across all three layouts. No tool contact or physical target saturation occurred during the probes. The exceptional repeatability and known disturbance channel substantially limit extrapolation. This setting could be much easier than a real actuator with uncertain delay, dynamics and sensing.
+
+The primary error screen passed. The earliest passing shorter interval was one action. We are testing whether substituting these estimates actually improves completion and whether it beats simply waiting for the same number of actions. A task benefit is still unestablished. For scientific review, how much of the apparent need for history in this class of devices can be ruled out by a strong model of the first physical response?
+
+[Every estimate and interval](../tables/x24_transient_errors.csv) · [Pair differences](../tables/x24_transient_effects.csv) · [Conditioning and contacts](../tables/x24_transient_response.csv) · [Costs](../COSTS.md)

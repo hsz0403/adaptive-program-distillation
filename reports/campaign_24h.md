@@ -1,5 +1,9 @@
 # Can a frozen robot program keep learning?
 
+### Measuring information before the first grasp
+
+An [independent development screen](modular_adaptation.md) isolated error caused by treating a transient as a permanent tracking discrepancy. A control study is measuring whether this difference survives the physical task.
+
 ### Reconstructing a failed search
 
 The [record intervention, complete paths and crossed replacements](hl_scaling.md) show where two numerical search trajectories lost work. The more severe failure erased variation in a stored estimate while leaving decisions given a common record unchanged. These tests are exploratory.

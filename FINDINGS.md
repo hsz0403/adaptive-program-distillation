@@ -250,6 +250,10 @@ After 32 current measurements, separate corrections reached 23 of 24 heterogeneo
 
 AM81 had 406 favorable and 387 adverse revisions on an independent common panel, but lost 59.71 points between endpoints. A different device in the same development bank removed the average local advantage. Giving the final reader the earlier record largely repaired the result. A second path was less sensitive. These are two [diagnostic histories](reports/hl_scaling.md), too few for a law of search or a causal claim about time.
 
+### Is there enough information in the first action?
+
+In a repeatable simulation the hand need not settle for a measured response to be informative. A [classical local model](reports/modular_adaptation.md) recovered the tested offsets from the first measurement with less than 0.1 milliradian error. Early measurements amplified noise. This establishes identification under a specific disturbance law. The value of this information to the task requires a separate control experiment.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
