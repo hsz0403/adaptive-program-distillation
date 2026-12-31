@@ -106,6 +106,10 @@ Across ten programs and 24 paired development settings, a monitor gained 1.38 po
 
 On 128 fresh pairs, the short-job monitor gained 1.42 points [1.13, 1.70] over reset with wide differences in replacement risk. Uniform 40% risk instead lost 2.03 points. The difference of these effects was 3.45 [2.98, 3.92]. The monitor and a same-risk donor decision met equivalence within one point. Exchanging actual calibration values cost 8.55 points. All intervals above are adjusted for ten comparisons and conditional on the fixed program portfolio. [Discovery sensitivity](tables/x24_regime_tests.csv) · [Figure](figures/x24_regime.png)
 
+### Is it worth revisiting the decision?
+
+In the wide mixture, using a donor decision at an unrelated rate lost 1.65 points vs reset. Matching the replacement rate added 2.99. The recipient's own decision added another .08. A separate development test of clearing after slow motion and trying again did not pass. [Decomposition](tables/x24_allocation.csv) · [Negative result](reports/continual_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

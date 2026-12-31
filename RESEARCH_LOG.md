@@ -114,6 +114,10 @@ The calibration-consistency study passed the short development gate and failed a
 
 The independent comparison of replacement distributions completed. A second analysis from raw histories reproduced 20 uncertainty intervals and 492 summary rows. Borrowing only the decision at the same risk met equivalence, whereas borrowing the numerical value substantially hurt performance. Mean work improved over reset only for the wide mix at the stated margin, with more misses. [All ten comparisons](reports/continual_adaptation.md)
 
+### December 31, 12:02 UTC
+
+A secondary analysis checked all 23,040 early decisions and 324 utility scenarios. The repeated clearing intervention failed both development gates. An independent comparison of development ranking has begun. It uses the original full set of 15 candidates, with earlier held-out rankings excluded from the selection procedure.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

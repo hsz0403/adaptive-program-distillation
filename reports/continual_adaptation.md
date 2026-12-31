@@ -755,3 +755,22 @@ The rate explanation cleared all three of its tests in both analyses. The extra 
 [All ten tests](../tables/x24_regime_tests.csv) · [Conditions](../tables/x24_regime.csv) · [Effects and harm](../tables/x24_regime_effects.csv) · [Individual discoveries](../tables/x24_regime_programs.csv) · [Discovery roles](../tables/x24_regime_roles.csv)
 
 The retain column denotes the binary decision for the monitor and its decision exchanges. Other arms use their stated schedules. An announcement or a fixed motor does not estimate this binary choice. The memory columns describe numerical payloads, with program peaks averaged across histories. Review should address which estimand matters more for deployment, average discovery performance or the ability to select one strong controller on a separate development bank.
+
+## Can the controller reconsider its decision when a job goes poorly?
+
+The first monitor never revisited its choice. We tested a hand-designed alternative that requires agreement across a run of cold calibrations before retention. It can return to clearing when motion slows, then resume retention after enough new evidence. Selection used the same 24 physical development pairs, ten frozen adaptive discoveries, four rates and 21 short jobs as the earlier experiments. The independent evaluation was never used to fit these alternatives. The design was locked while that bank was masked. These are exploratory development results.
+
+We compared 21 alternatives to 21 fixed periods. Each of four folds excluded a physical pair's entire history across rates and programs. We optimized either work or work less one fully productive job per miss. Other controls disabled the return to clearing, disallowed a second entry, or used one irrevocable decision at the same prefix length. A donor with the same risk supplied the entire schedule as another control. It preserves both the number and timing of decisions across the pair. Both robots continued to use their own records.
+
+| Objective used to choose the rule | Mean work | Misses per 21 | Net gain over calendar | Net gain over matched donor | Net gain over one initial decision |
+|---|---:|---:|---:|---:|---:|
+| Work | .3685 | 5.97 | +.0134 | +.0030 | −.0011 |
+| One extra job per miss | .3651 | 5.76 | +.0075 | +.0033 | +.0005 |
+
+For work selection, the net difference versus a single decision at the same prefix length was −.0011 [−.0047, +.0030]. Under a penalty it was +.0005 [−.0140, +.0154]. Both failed the comparison with donor timing. Neither advanced. Disallowing any re-entry reduced work by .0036 [.0011, .0071] in the work-selected case. This looks favorable until the simpler one-time decision is included. Returning to cold reduced misses compared with disabling that exit by .41 [.13, .76], but the work-selected rule still missed .26 more jobs than clearing every time. This exceeded its .25 tolerance.
+
+These results use 20,000 pointwise resamples of pairs and discoveries by role. There are few discoveries, overlapping development analyses and no independent validation of the new rule. The original three-cold alternative was previously selected on all these settings, so the comparison with it has an unequal selection history. All 80,640 schedules in the two candidate families and 42,240 held-fold control assignments passed an independent chronological check. The first pilot had a missing environment binding before any simulation. Corrected workers used identical program fingerprints. Recovering missing calibration records required 1,872,000 new physical commands including the pilot. All measurement and analysis jobs used 194.6 CPU seconds and 330 allocated core-seconds, including the failed attempt. No GPU or additional paid API use.
+
+[Arms](../tables/x24_reentry.csv) · [Paired differences](../tables/x24_reentry_effects.csv) · [Per-program means](../tables/x24_reentry_programs.csv) · [Folds](../tables/x24_reentry_folds.csv) · [Full search](../tables/x24_reentry_candidates.csv)
+
+The remaining scientific question is whether frequent decisions help when the rate itself changes within a deployment. This setting would differ from the fixed-rate study. No additional confirmation of the failed candidates is planned here.

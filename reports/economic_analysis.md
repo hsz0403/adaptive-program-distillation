@@ -180,3 +180,30 @@ Independent integer counts verified all 72 rate rows and 90 contrasts. The analy
 With stable dynamics, retention from scratch earned 8.35 additional rewarded actions per 100 on repeated short jobs after charging the first job. At a 50% chance of a replacement, the same programs lost 8.55 actions and incurred 5.27 additional misses in 21 jobs relative to clearing. Modules went from +5.62 to −8.16 actions and incurred 4.49 additional misses at 50% risk. Both means favor clearing in the latter case even before assigning a separate cost to failures. These are measured opportunity differences. They exclude any cost of an external signal that could identify remounts. At equal implementation cost, a strategy with both less work and more failures cannot recover its disadvantage through a nonnegative penalty for failure.
 
 A break-even calculation must use the state distribution at the deployment frequency. The gain on a continuing device after a stable history was a poor estimate of the gain on a continuing device after many replacements. See [all risk levels and uncertainty](continual_adaptation.md). The study fixes no dollar value for a successful action and does not establish a field replacement rate.
+
+## Separating the cost of retention from the benefit of deciding when
+
+A wrong clearance decision and a missed job can each have a cost. We used the previously frozen [three-component comparison](continual_adaptation.md) on 128 pairs under nine replacement probabilities. These are additional analyses on the same histories. They add no new trials. An independent reconstruction using the underlying reports checked every one of 23,040 early decisions, 144 component estimates, 324 utility rows and 48 comparator rows. Intervals here are pointwise 95% from 20,000 whole-pair draws, conditional on the ten programs. Separate tables also resample independent discoveries within role.
+
+| Work contribution over clearing every job, percentage points | Wide | Interior | Same risk for all |
+|---|---:|---:|---:|
+| Retain at the same frequency without matching risk | −1.65 | −1.82 | −2.05 |
+| Match the rate of replacement | +2.99 | +2.14 | 0.00 |
+| Use the local decision within that rate | +0.08 | +0.04 | +0.03 |
+| Total | +1.42 | +0.35 | −2.03 |
+
+In the widest mixture the rate contribution was +2.99 points [2.90, 3.09]. It more than offset the cost of retaining at random. For a given rate the local decision added only .08 [−.005, .17]. Between-rate benefit must be zero when the rate never varies between histories. In this population the monitor retained records on 37.0% of histories, losing work and incurring more misses than reset. Sharing the decision never transfers another device's numerical values.
+
+![Estimated advantage after an additional charge for a missed job](../figures/x24_penalty.png)
+
+For 21 jobs, let W be observed work fraction and F the number of jobs earning fewer than 20 rewarded actions. Define net value as W − cF/21, where c is an additional cost measured in fully productive jobs. A penalty adds to work already lost. It might represent rework or a missed delivery window. We have no field estimate of c. No score went back to an operating program.
+
+| Additional cost | Wide, monitor minus clearing | Interior | Same risk for all |
+|---|---:|---:|---:|
+| None | +1.42 | +0.35 | −2.03 |
+| One full job | −0.56 | −2.92 | −8.24 |
+| Two full jobs | −2.53 | −6.19 | −14.46 |
+
+The estimated crossing with clearing was .72 jobs per miss for the wide mixture and .11 for the interior mixture. Under uniform risk the point estimates favored clearing at all nonnegative prices. At one job per miss, the wide difference was −.56 [−1.14, +.02] points. The point estimates for the crossings are sensitive to discovery, and extra fees, labor, hardware wear and acquisition costs are absent. A dollar break-even claim is unsupported. Among the tested portfolio averages the highest net score switched from monitoring to clearing. The strongest individual fixed candidate could change this decision.
+
+Analysis including the pilot cost 16.7 CPU seconds and 43 allocated core-seconds. No further simulator, GPU or paid API calls. [Contributions](../tables/x24_allocation.csv) · [Program contributions](../tables/x24_allocation_programs.csv) · [All utility scenarios](../tables/x24_penalty.csv) · [Crossings](../tables/x24_penalty_pairs.csv)

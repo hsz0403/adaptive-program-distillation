@@ -106,6 +106,10 @@ Cold measurements and actual causal deployment checks, including pilots, used 39
 
 The test used 292,426,100 commands on fresh histories. Pilot and test together used 297,115,600 commands, 10,196.0 CPU seconds and 11,888 allocated core-seconds, including audits. The main simulation took 568 seconds on 20 CPU cores. No additional API charges or GPU allocation. These are evaluation and verification costs, separate from offline motor synthesis. [Measured deployment costs](reports/continual_adaptation.md)
 
+### Failure penalties and repeated decisions
+
+The secondary utility analysis used 16.7 CPU seconds and 43 allocated core-seconds without new simulation. The repeated-decision screen including the failed launch and pilot used 194.6 CPU seconds, 330 allocated core-seconds and 1,872,000 new commands. Neither used a GPU or paid API. [Scenarios](reports/economic_analysis.md)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

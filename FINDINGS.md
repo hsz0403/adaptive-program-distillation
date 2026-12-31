@@ -104,6 +104,10 @@ At the short deadline, a reset decision borrowed from another history performed 
 
 Controllers at the same replacement risk could exchange a binary clearance decision with little cost. Exchanging the underlying numerical state harmed work by 8.55 points in the wide mixture. The gain over reset was only 1.42 points and did not generalize reliably over discovery resamples. This engineered intervention makes no claim about autonomous discovery or cross-task transfer. [Evidence](reports/continual_adaptation.md)
 
+### The value of a decision depends on the cost of failure
+
+The point estimate favors resetting once each additional miss costs more than .72 productive jobs in the wide mixture or .11 in the interior mixture. Confidence in a monetary recommendation would require actual failure charges, deployment frequencies and measured acquisition prices. [Sensitivity figure](figures/x24_penalty.png)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

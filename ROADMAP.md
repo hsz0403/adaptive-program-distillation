@@ -92,6 +92,10 @@ Carry forward only the short horizon and test all ten existing programs on fresh
 
 Check additional failure charges and the value of reconsidering a decision midstream. A fixed motor had an unusually high individual score in the independent comparison. A fair follow-up requires development-only selection in every role and a fresh evaluation. Continue unbroken one-hour searches and their fixed-structure comparisons. The transfer stop rules still apply.
 
+### Can ordinary development ranking select strong fixed control?
+
+Protocol fingerprint `f68d9d5dd1c7f688` was fixed before the new ranking bank. Compare five existing searches within each of standalone, module and fixed roles. Their original budgets were five minutes, two CPU cores and two million commands each. Monitor design and inherited control are additional costs. Rank exclusively on 16 fresh development pairs with the widest risk mixture. Rank by work, and separately by work with one extra full-job penalty per miss. Lock each winner before fresh evaluation at three risk mixtures. Every candidate remains in the report. Comparing the selected controller from each adaptive group with selected fixed feedback gives twelve comparisons. Require the entire Bonferroni interval above +1 or below −1 point to support a practical difference. Include uncertainty from development re-ranking separately. This is a test of new settings for a known group of programs.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

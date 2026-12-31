@@ -2,6 +2,8 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
+**Paying for misses can change which program to deploy.** The apparent advantage over reset vanished at an estimated .72 productive jobs per extra miss in the widest mixture. Repeatedly reconsidering the decision failed both development criteria. We are testing whether ranking each group's candidates on fresh development data identifies a stronger fixed alternative. [Failure costs](reports/economic_analysis.md) · [Negative result](reports/continual_adaptation.md) · [Next comparison](ROADMAP.md)
+
 **Independent result on 128 new pairs.** With 40% mean replacement risk, using early calibration agreement gained 1.42 points over resetting in a highly varied population and lost 2.03 when everyone faced the same risk. A decision borrowed at the same risk met equivalence. Exchanging numerical records cost 8.55 points. The engineered monitor missed more jobs, and its advantage over reset remains uncertain across independent discoveries. [Ten tests](tables/x24_regime_tests.csv) · [Figure](figures/x24_regime.png) · [Explanation and controls](reports/continual_adaptation.md)
 
 **Can the robot infer when to start over?** In development, early agreement between calibrations predicted when retaining them would help. The 100-action monitor gained 1.38 points over resetting, with .37 more missed jobs per 21. The 500-action rule failed. We locked a fresh test of what information matters. [Evidence and next test](reports/continual_adaptation.md) · [Figure](figures/x24_agreement.png) · [Search failures](reports/hl_scaling.md)
