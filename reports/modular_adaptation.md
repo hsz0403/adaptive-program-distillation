@@ -569,3 +569,26 @@ D4 won both unrestricted selection and selection requiring at most one additiona
 **Two failure mechanisms.** A later ascent raised the number of starts reaching the height threshold from 112 to 122 and those reaching a third pinch from 110 to 112. Joint success still fell by one. Within the lowest band, it increased lifts from 18/32 to 29/32 with no change in the 18 completions. The largest downward movement reached the height threshold on 114/128 attempts but finished three pinches in only 35. The largest upward movement retained 104 third pinches but reached the height threshold in only 76. Inspection of paired trajectories confirmed both distinct failures. Raising either milestone frequency is an unreliable way to optimize the required simultaneous hold.
 
 This screen tested one bounded family of fixed changes. It leaves more general fixed feedback and a different sequence of closing movements open. Before another synthesis budget, determine whether a missing pinch can be recovered without compromising an already stable grasp. [All measurements and intervals](../tables/x24_closure.csv)
+
+## Does another pinch help if we give the hand more time?
+
+We tested an alternative explanation for missed third pinches. A further opening and closing movement might help complete the sequence. It might also release a grasp that was already working. This researcher-designed comparison crossed an extra pinch with a later ascent, holding the frozen D4 motor constant. No condition used memory, a privileged signal or a demonstration.
+
+After two pilot poses, 32 fresh development poses each supplied a common start at nominal friction and one random setting in each of four intervals spanning .4 to 1.6 times baseline. The table separates the 128 varied settings from nominal. All movements used the same 1,000-action limit with official early termination. The earlier study had a different sample, so only comparisons within this table are paired.
+
+| Movement | Third pinch | Lift | Both reached but no sustained hold | Success | Lowest range | Nominal |
+|---|---:|---:|---:|---:|---:|---:|
+| Original | 108 | 91 | 0 | 91 | 12/32 | 27/32 |
+| Extra pinch | 108 | 89 | 74 | 14 | 0/32 | 1/32 |
+| Later ascent | 111 | 116 | 3 | 100 | 14/32 | 28/32 |
+| Both changes | 111 | 98 | 1 | 97 | 13/32 | 27/32 |
+
+![Grasp outcomes with and without movement retiming](../figures/x24_cycle.png)
+
+At the original timing the extra movement lost 77 successes and gained none. Of the losses, 74 reached both milestones at some point. In the first saved low-friction example, both versions had already recorded three pinches. The added movement broke the hold after ten frames. The object fell roughly six centimetres over four actions while the original continued upward. This is one observed mechanism. The aggregate failure category also allows milestones at different times.
+
+With ascent postponed, the added movement gained one and lost four relative to postponing alone. The interaction was +57.8 points [41.4, 73.2]. Delaying ascent alone gained 7.03 points [0, 19.53]. All nine gains involved a missing lift under the original movement, and they occurred on only three starting poses. Intervals resample the 32 whole poses 20,000 times, with two-sided 99.167% coverage for each of six comparisons. The tables also give pointwise 95% intervals. Little independent evidence supports a general improvement from the delay.
+
+**Decision.** A variant had to gain three points overall and ten in the lowest range while losing at most one nominal success. The best low-range gain was 6.25 points. Stop the movement search. These stress intervals have no known field prevalence. For scientific review, which combination of end-task success and drop risk should qualify a changed grasp for more testing?
+
+We checked all 170 original-motion replays and 1,360 pre-intervention trace comparisons, counting the pilot. All 680 study episodes were valid. The pilot and study with verification cost 434,566 simulator actions and 1,380 CPU seconds. No GPU or paid API was used. [All conditions](../tables/x24_cycle.csv) · [Six contrasts](../tables/x24_cycle_pairs.csv) · [Gained and lost outcomes](../tables/x24_cycle_failures.csv)

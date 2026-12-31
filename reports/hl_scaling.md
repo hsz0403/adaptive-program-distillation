@@ -167,3 +167,9 @@ The first 15 of 60 assignments produced submissions at both one and five minutes
 ## Four completed deadline blocks
 
 All 24 independent searches in the first four blocks submitted versions at both cutoffs. The meter recorded 45,882,394 commands and 319,601 simulator resets in 522 requests, seven of which failed. Every attempt stayed within its ceiling. The [archive tables](../tables/x24_discovery.csv) now span 118 sessions from the full campaign. The second paired Spin panel completed all 1,664 blocks, for two of the intended five comparisons. No scaling outcomes have been inspected.
+
+## Half of the deadline assignments have closed
+
+The first 30 assignments comprise ten standalone, ten modular and ten fixed-policy searches across the two deadlines. All 30 archived candidates at one and five minutes. Development used 57,450,304 actions and 402,244 simulator resets in 649 requests, seven of which failed. No search exceeded its interaction ceiling. The ten shared allocations used 2,667 CPU seconds and 26,268 allocated core-seconds. Agent inference costs and per-search token counts are unknown. Across all designs, the [checkpoint archive](../tables/x24_discovery.csv) now covers 124 closed sessions.
+
+These are completion and measurement results. The independent ranking and outcome trials require all 60 sessions. The next group consists of three separate one-hour searches, two on tongs and one on Spin. The first three paired scaling panels remain masked. Should efficient discovery be compared by time, simulator opportunities or measured work? Each gives a different denominator, so we retain all three.

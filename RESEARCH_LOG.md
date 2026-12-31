@@ -94,6 +94,8 @@ The interrupted-recovery experiment passed 8,640 prefix comparisons and 960 repe
 
 **December 31, 11:01 UTC.** All 1,440 development episodes in the movement study were verified. The original controller retained first place. The replacement pilot verified independent replay, including both histories in the exchange condition. Two analysis checks needed corrections. No policies or trajectories changed. The larger cohort has been submitted.
 
+December 31, 11:09 UTC. The 32-pose factorial study closed after exact parity with the original movement. We stopped the search because no alternative met the low-range criterion. The first 30 deadline-specific searches qualified. Three independent hour-budget searches began, and all held-out scaling scores remain masked.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

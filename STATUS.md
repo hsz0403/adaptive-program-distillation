@@ -2,7 +2,7 @@
 
 ## [Adaptive HL campaign](reports/campaign_24h.md) · December 31, 2026
 
-**Latest development result.** Eight fixed adjustments failed to improve tongs success. More lifts and more third pinches coexisted with fewer completed holds. The [movement comparison](reports/modular_adaptation.md) is closed. The [changing-device study](reports/continual_adaptation.md) has advanced to 24 new development pairs.
+**Latest development result.** An extra pinch interrupted 77 previously successful grasps. Delaying ascent reduced the damage, but no variant met the low-friction threshold. [Why the search stopped](reports/modular_adaptation.md) · [Paired effects](tables/x24_cycle_pairs.csv) · [Figure](figures/x24_cycle.png)
 
 **New cost comparison.** Ending failed grasps sooner raised fixed-control throughput from 2.23 to 3.29 completions per 1,000 actions. With equal deadlines, the prior-grasp selector gave 3.27. [Independent checks and uncertainty](reports/economic_analysis.md) · [Figure](figures/x24_cutoff.png) · [Changing-device pilot](reports/continual_adaptation.md)
 
@@ -10,7 +10,7 @@
 
 ![Friction results](figures/x24_continuous.png)
 
-**Running.** Deadline-specific discovery is underway. Twenty-four of 60 planned sessions have passed the first review. Nine hour-budget searches are archived. Two Spin panels and one tongs scaling panel finished without execution errors. All performance scores remain masked pending five panels per task. Longer searches resume after the first 30 deadline assignments.
+**Running.** The first 30 of 60 deadline-specific searches have closed. Three new hour-long assignments cover tongs from scratch and modules for both tasks. Nine earlier hour-long assignments are archived. Two Spin panels and one tongs scaling panel finished without execution errors. Scores remain masked until five panels and both independent checks close for a task.
 
 **What needs review.** Should a controller have to outperform a specialist fixed for an operating range when the operator can identify the range? Does success on a familiar return justify the cost of the intervening failure? [Return test](reports/continual_adaptation.md) · [Friction during closure](figures/x24_traction_phase.png) · [Scheduled comparisons](reports/hl_scaling.md)
 

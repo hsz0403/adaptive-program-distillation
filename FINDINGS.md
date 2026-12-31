@@ -88,6 +88,8 @@ Ending every observed unsuccessful D4 attempt at 350 actions would save 90,350 c
 
 More third pinches and more lifts can accompany fewer successful holds. By delaying ascent, third pinches increased from 110 to 112 and lifts from 112 to 122, while official completions declined from 109 to 108 across 128 new development trials. [Paired evidence](reports/modular_adaptation.md)
 
+**Milestones can conceal failure.** In the extra-pinch study, 74 of 77 lost grasps still reached both the third pinch and the requested height. Joint timing and the sustained hold determine utility. A later ascent reduced that harm but did not meet the low-friction improvement rule.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

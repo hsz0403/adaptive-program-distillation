@@ -155,3 +155,7 @@ No successful production grasp in either contact arm required more than 350 acti
 ## When two useful milestones improve and success declines
 
 A later ascent increased the marginal rates of third pinches and lifts, yet the probability of a completed hold did not increase. Joint success requires these events on the same start with sufficient overlap. A development reward that adds separate milestone scores can prefer the wrong motor. In [the fixed-movement comparison](modular_adaptation.md), the unmodified controller won even before imposing a nominal competence requirement. A remaining question is whether an additional controlled attempt can recover a missed pinch without reopening an already stable grip.
+
+### When more progress signals accompany poorer task completion
+
+In a paired developmental intervention, the extra pinch retained 108 third-pinches across 128 cases. It lost 77 completions. Of those, 74 still attained the required height and third pinch at some point. Delaying the lift nearly eliminated the extra movement's harm, but only three independent poses accounted for the advantage of delaying alone. Our stopping criterion rejects every modification in this screen. The strongest evidence concerns coordination and the risk of relying on marginal milestones. No discovery or adaptation claim follows from this engineering intervention.

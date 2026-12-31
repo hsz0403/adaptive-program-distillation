@@ -2,6 +2,10 @@
 
 ## Current priorities for January 8
 
+**Current decision at 11:09 UTC.** End the fixed-grasp search. Finish the replacement-risk comparison, test how much history is needed to retain useful behavior, and continue the paired search trajectories. The critical evidence review is due at 16:58 UTC on December 31. The manuscript target is January 8.
+
+### Earlier decisions in chronological order
+
 Separate motor acquisition from learning, test continued updates against freezing after one episode, replicate startup effects prospectively and compare genuinely different search budgets. Keep the earlier transfer gates closed. [Campaign and decisions](reports/campaign_24h.md)
 
 The first prospective replication is complete. Test nonstationary adaptation against freezing at one and an improved classical probe. Continue the long discovery trajectories. Replicate both motor pathways before drawing reliability conclusions. Keep the closed transfer studies separate.

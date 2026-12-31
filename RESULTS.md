@@ -90,6 +90,8 @@ In 1,024 matched starts on 256 devices, retention gained .29 points [−.78, 1.3
 
 Eight memory-free movement adjustments failed to improve the original tongs controller on 32 new development starts across four continuous settings each. The original achieved 109/128 and the closest alternative achieved 108. A delayed ascent raised lift counts without changing success on the lowest band. [Milestones](figures/x24_closure.png) · [All results](tables/x24_closure.csv)
 
+**A movement that broke an existing grasp.** An extra pinch reduced tongs success from 91 to 14 of 128 paired varied settings. With a later ascent, the same comparison was 100 versus 97. No variant met the lowest-range improvement criterion. [Paired results and uncertainty](reports/modular_adaptation.md)
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

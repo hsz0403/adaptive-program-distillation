@@ -90,6 +90,8 @@ The deadline sensitivity analysis and independent accounting check together used
 
 The fixed-movement screen, pilot and checks used 4,647 CPU seconds and 4,818 allocated core-seconds. The random replacement pilot used 1,469 CPU seconds and 1,581 allocated core-seconds including both failed checks. The existing CPU allocation covered both studies. There were no incremental paid API calls. [Pilot and limits](reports/continual_adaptation.md)
 
+The additional grasp study included 170 native repeats and 680 primary executions. With the pilot and checks these cost 434,566 actions, 1,380 CPU seconds and 1,455 allocated core-seconds. The first 30 deadline searches separately used 2,667 CPU seconds over 26,268 allocated core-seconds. These totals overlap the cumulative ledger. At 11:07 UTC the accounting snapshot had 263 closed allocations totaling 347,683 CPU seconds and 505,250 allocated core-seconds. Pending and recently closing allocations were excluded. No GPU or extra paid calls. Inference charges remain unknown.
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 
