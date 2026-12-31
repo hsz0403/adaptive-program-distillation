@@ -18,6 +18,8 @@ The 50-episode operational pilot, failed attempt and aggregation used 538.6 CPU 
 
 The renewal test and its trajectory audit used 1,483.1 CPU seconds, plus 4.2 seconds for development-simulator parity. No task knowledge was transferred to new solver contexts.
 
+The tongs sensitivity allocation used 9,032 CPU seconds over 1,194,996 commands. Four numerical branches cost 1,343.3 CPU seconds plus 2.5 for verification. Wall times and interactions were unequal even when ceilings for commands were matched. [Branch costs](tables/x24_numeric.csv)
+
 
 [Advisor briefing](STATUS.md) · [Economic analysis](reports/economics.md) · [Scenario grid](tables/costs.csv)
 

@@ -27,3 +27,7 @@ A perfect offset correction alone failed to rescue the fifth motor. A renewed pr
 ## Reset is a practical comparator
 
 The [online development test](continual_adaptation.md) provides a concrete failure case for using only a swap control. Under switching, matching beat swapping by .280 and lost to reset by .255. The six programs all preserved their original state. New independent synthesis sessions should face variation during development before concluding that continued updating is hard to discover. An observation-triggered reset and the best fixed alternative are especially important competitors.
+
+## Better estimates and worse control
+
+The tongs study rejects a simple monotonic account of information retention on the two development programs. The first one lowered mean absolute calibration error by more than half after a second support and lost six net successes on 48 paired starts. Tiny state perturbations produced changes in both directions. Replication on another allocation and explicit command precision checks have priority over attributing this sensitivity to contact mechanics. The [score and diagnostic tables](modular_adaptation.md) include the uninformative action-sequence hybrids.

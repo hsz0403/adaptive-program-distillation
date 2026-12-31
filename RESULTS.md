@@ -18,6 +18,8 @@ In the first [paired pilots](tables/x24_pilot.csv), keeping state gained .064 fo
 
 [Renewal experiment](tables/x24_renewal.csv) on 16 new 50-episode trajectories per condition. Recalibrating every other episode gained .0170 over reset under drift, .0055 under switching and .0028 with switching and gain uncertainty. One robust policy outperformed all six-program renewal averages.
 
+[Paired tongs study](tables/x24_tongs_stability.csv) on 24 new devices. The two standalone programs changed from 28 to 22 and 10 to 8 successes out of 48 after a second support. Errors decreased in both. A symmetric one-microradian state perturbation changed 11.5% and 12.5% of outcomes respectively.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

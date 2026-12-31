@@ -128,3 +128,28 @@ In the initial pilots the largest paired-block standard deviations of gains over
 **Primary contrasts.** The motor family consists of M minus S on nominal starts in each task. Require a point advantage over .05 and a two-sided 97.5% interval above zero. The ten-support family consists of S, M and T crossed with two tasks and three comparisons with reset, swapped and R. Use Bonferroni intervals at 1 − .05/18 confidence. A practical adaptation claim requires all three advantages over .05 and positive lower bounds. A new transfer screen requires both matched versus reset and matched versus swapped above .05 with both adjusted lower bounds positive. The fixed comparison remains visible. For continued updating use retained minus frozen-one for the same six task and role combinations with a threshold of .01 and confidence 1 − .05/6.
 
 Use 50,000 bootstrap draws resampling whole device pairs and independent discoveries within role. Keep N linked with T, repeat measurements together, historical programs fixed and device resamples common across methods. Report conditional device-only uncertainty, individual attempts, directional harms and task failures. With only five searches per role even these adjusted intervals may have poor coverage. No stopping on accuracy. No extrapolation to other coding models. The unresolved question is how often an apparent modular advantage comes entirely from higher starting competence.
+
+## The two-support tongs gain did not repeat
+
+The first standalone discovery improved from 8/12 to 10/12 on a second support in the opening pilot. Would a more accurate estimate reliably produce better contact? X17D tested **both** first-wave and second-wave standalone discoveries on a separate development panel of 24 new devices, two fresh readout starts each and ten supports. Use of a common start across interventions is essential for identifying reversals. Each controller obtained its state from observations. Only the evaluator compared it with hidden truth.
+
+![Paired calibration error and tongs success across support budgets](../figures/x24_calibration.png)
+
+| Program | Cold | One | Two | Five | Ten | Peer after two | Two minus one [95%] |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 23 | 28 | 22 | 28 | 27 | 24 | −.125 [−.188, −.063] |
+| 2 | 12 | 10 | 8 | 10 | 8 | 6 | −.042 [−.125, .042] |
+
+Every count is out of 48. Intervals are descriptive, from 10,000 paired resamples of 12 device pairs. Two programs cannot determine the reliability of discovery. Program 1 reduced mean absolute offset error from 1.179 to .497 milliradians after the second support. Seventeen of 24 estimates improved. Yet one start changed from failure to success and seven changed in the other direction. Program 2 improved from 2.014 to 1.905 milliradians, with three gains and five losses. One more supporting episode changed both policies' actions. It did not reliably improve the task.
+
+### How small a change can matter?
+
+Starting with the actual state after one support, we separately added and subtracted a small constant without accessing hidden truth. At just one microradian, Program 1 flipped the outcome in 11.5% of paired direction and start combinations [7.3%, 15.6%]. Program 2 flipped 12.5% [8.3%, 16.7%]. Both rates are averages over the two directions with all dependencies retained. At two milliradians the corresponding rates were 19.8% and 22.9%. The signed effects of real second updates relative to the average two-milliradian perturbation were −.073 [−.188, .042] and −.042 [−.135, .052]. These intervals overlap zero. The diagnostic does not establish that actual updates and random perturbations are equivalent.
+
+In one failed reversal a change of about .045 milliradians led to a hinge difference over .02 radians around action 93. Both runs lifted the object. Only one completed the third pinch. A different pair reversed favorably after a .162-milliradian change. Physical sensitivity can mask the direction of a small informational improvement. It is still possible that implementation or simulator precision contributes.
+
+All 42 identity replays matched including the selected reversals. Exchanging the later part of the two action sequences was inconclusive. Some original episodes terminated early. Holding the last command to finish a hybrid trial contributed 7 and 10 successful padded trials in the two exchange directions for Program 1. The table flags them explicitly. There is no attribution of failure to one action phase from this test.
+
+The run used 1,866 episodes, 1,194,996 commands, 9,032 CPU seconds and 13,312 reserved core seconds. Aggregation added .53 CPU seconds. No paid service or GPU. The next audit runs the same open development cases on another allocation and varies the precision of actuator commands. For review, how much robustness to command discretization is necessary before calling a small success gain transferable information?
+
+[All scores and milestones](../tables/x24_tongs_stability.csv) · [Estimator accuracy](../tables/x24_tongs_accuracy.csv) · [Signed and unsigned changes](../tables/x24_tongs_jitter.csv)

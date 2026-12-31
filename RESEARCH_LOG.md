@@ -22,6 +22,8 @@ X11A compared classical estimators across six schedules. X12A retested an unfavo
 
 **P10 · Two prospective designs.** Recorded the [motor and stationary memory comparison](reports/modular_adaptation.md) and [timing controls](reports/continual_adaptation.md) before new draws. All twenty five-minute submissions from the first two waves passed static inspection. Runtime checks are separate. The first numerical branches and longer independent discoveries are in progress.
 
+**P11 · Tongs calibration and precision.** A second-support gain in the early pilot reversed in 48 new starts. Both directions of several small state perturbations and all unsuccessful outcomes are retained. The first numerical continuation batch was checked against its per-candidate records. Submitted the prospective timing study after the P10 protocol and successful pilot checks.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

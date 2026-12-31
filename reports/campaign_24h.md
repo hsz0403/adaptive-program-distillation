@@ -44,3 +44,7 @@ The primary alternative explanations are strong within-episode feedback, a singl
 ## Renewal and operational alternatives
 
 Frequent recalibration recovered most of the lost work. The gain relative to each-episode reset was only .0055 on switches and was sensitive to one discovery. One of two fixed discoveries outperformed the renewal averages. [Controls, variability and costs](continual_adaptation.md)
+
+## Measurement counterexample
+
+The [tongs sensitivity experiment](modular_adaptation.md) failed to repeat the earlier second-support gain despite better estimation. A command-resolution check is underway. The [numerical comparison](hl_scaling.md) has initial compute records, with policy quality still to be measured independently.

@@ -18,6 +18,8 @@ An [operational swap test](figures/x24_comparators.png) reversed the practical c
 
 A program can [recover on return](tables/x24_renewal_event.csv) by never having updated. The original six averaged .204 at a remount and .889 at return. Updating in response to observed failure improved intermediate work but created a second exposure to loss. Measure both transitions.
 
+Better numerical estimation did not ensure better manipulation in the [24-device tongs check](figures/x24_calibration.png). Small action differences caused changes in both directions. The initially promising second-support result did not repeat.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 

@@ -1,0 +1,5 @@
+origin,cutoff_s,floats,limit,commands,charged,resets,evaluations,proposals,unique_proposals,accepted,invalid,increment_elapsed_s,available
+AS01,300,9,1654588,1654500,1654500,2206,553,442,442,62,0,154.349,1
+AM01,300,7,1878353,1878000,1878000,2504,627,501,501,41,0,175.002,1
+DS01,300,16,64931,64800,64800,96,48,38,38,1,0,434.335,1
+DM01,300,4,87501,85131,85131,236,118,94,94,5,0,594.244,1

@@ -20,6 +20,8 @@ The one Spin program with a net loss remained worse even with perfect sensor cor
 
 **Locked next questions.** See the [paired timing intervention](reports/continual_adaptation.md) and [stationary discovery comparison](reports/modular_adaptation.md). These protocols precede independent draws. The three long searches have crossed their 30-minute checkpoints. Final duration, availability and competence remain to be evaluated separately.
 
+**Tongs counterexample.** In [a new development study](reports/modular_adaptation.md), one program more than halved its calibration error but dropped from 28/48 to 22/48 successes. Both programs were sensitive to a one-microradian memory change. A separate precision audit is underway. The 128-device prospective switch test has been submitted. The first four [numerical branches](tables/x24_numeric.csv) have been independently reconstructed.
+
 
 ## [Adaptive heuristic learning](reports/adaptive_hl.md)
 
