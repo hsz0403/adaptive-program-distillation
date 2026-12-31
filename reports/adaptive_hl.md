@@ -56,11 +56,11 @@ On new development devices, each Spin encoder has an independent offset uniform 
 | Tongs | 16 | 2 | 0.875 | 0.156 | 0.844 | 0.688 [0.500, 0.875] |
 | Mouse | 16 | 2 | 1.000 | 0.719 | 1.000 | 0.281 [0.094, 0.469] |
 
-Both candidate shifts show loss and recovery on their source tasks. At the weaker Spin gain, inverse compensation recovers nothing. The four-step lag heuristic recovers little. Hand delay caused no loss on this small tongs screen. These findings motivate prioritizing calibration offsets. The large offsets are stress tests and have no measured prevalence in hardware. Some fixed perturbations respond to a policy change alone. A sizable gap to an informed controller does not imply the student can identify the cause.
+Both candidate distributions show loss and recovery on their source tasks. At the weaker Spin gain, inverse compensation recovers nothing. The four-step lag heuristic recovers little. Hand delay caused no loss on this small tongs screen. These findings motivate prioritizing calibration offsets. The large offsets are stress tests and have no measured prevalence in hardware. Some fixed perturbations respond to a policy change alone. A sizable gap to an informed controller does not imply the student can identify the cause.
 
 ## Cost, limitations and next tests
 
-Four CPU jobs used 833.5 CPU seconds and 1,112 allocated core seconds. No GPU, additional paid API or cloud use. The value of the coding sessions and exact model token counts are unknown. The pilot will separate discovery from support and deployment costs. Break-even analysis requires comparable task performance.
+Four CPU jobs used 833.5 CPU seconds and 1,112 allocated core seconds. No GPU, additional paid API or cloud use. The value of the coding sessions and exact model token counts are unknown. The cost ledger separates discovery and evaluation. The runtime table separates support and readout. Break-even analysis requires comparable task performance.
 
 Fresh solvers receive only one task and development simulator. The first setting permits observations and commands only. No binary success feedback is delivered during adaptation. Freeze source and evaluation choices before unseen devices. Compare 0, 1, 2, 5 and 10 support episodes with cloned, non-updating test episodes. Investigate transfer only after testing within-task memory. The secondary pen study retains the original score and the acknowledged oscillation caveat. No novelty is claimed for that caveat.
 
@@ -77,6 +77,12 @@ Support runs for exactly 500 Spin or 350 tongs commands, including after any suc
 Primary contrasts are the ten-episode score with correct memory minus reset, exchanged memory and robust fixed control. Compute area under the curve by trapezoidal integration divided by ten. Recovery divides improvement over reset by informed minus shifted performance of the historical controller when this gap exceeds 0.05. Different base programs make this a descriptive ratio. Bootstrap device pairs and independent sessions separately, preserving all repeated measures. Four-device pilot intervals condition on one program and only two pairs. Interpret them as diagnostics.
 
 To advance to transfer, require both reset and exchange contrasts above 0.05 with 95% intervals above zero on the main sample. Report the robust comparison separately. Do not pool the pilot with later testing. No session selection by evaluation outcomes.
+
+## Conditional transfer design
+
+Before the main device draws, we specified the same transfer test for every qualifying source. Spin transfers to Turn Easy, tongs to mouse. A separate linear readout for each frozen program maps its numerical memory to the average of ten observation-only classical calibration probes on each of 32 source development devices. The readout uses standardized inputs, a fixed squared-slope penalty of 0.01 and no simulator labels or target data. All five source programs remain in the analysis.
+
+Freeze the mapping before drawing another 64 devices with shared hidden offsets. After ten source episodes, pair target readouts across correct, swapped, uninitialized and development-average memory. Also measure no correction, a classical source probe, direct calibration on ten target episodes and privileged correction. Only the direct arm gets target adaptation. Use two new starts per Turn device or one per mouse device. This tests accessible information with an engineered interface and a previously frozen nominal target policy. It cannot establish autonomous discovery of that interface.
 
 ## Pilot · Spin
 
