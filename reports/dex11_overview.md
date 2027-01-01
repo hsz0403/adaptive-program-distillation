@@ -1,41 +1,37 @@
 # How far can heuristic learning go in dexterous manipulation?
 
-## State-based discovery across all 11 tasks
+All 11 first discoveries scored 100/100 on native nominal starts. With native dynamics randomization ten scored 100/100 and tongs scored 99/100. The benchmark covers precise simulator state and a narrow family of resets. Four of the 11 tasks showed hand contact depths exceeding 5 mm. Two of five two-arm tasks were completed using fixture support and only one active hand.
 
-11 of 11 tasks have verified nominal scores, with a task mean of 100.0%. Native randomized physics is verified for 9 tasks with a mean of 100.0%. These results cover one frozen discovery per task. The question is whether a coding agent can repeatedly discover convincing manipulation from a simulator and measured state. We expected geometry to aid alignment. We tested both sensitivity to hidden dynamics and the possibility that small measurement errors undermine high nominal scores.
+![Official successes, two sensor conditions and peak nominal overlap by task](../figures/dex11_frontier.png)
 
-The entries below are official successes **out of 100** per verified cell. Two types of pose error each use 1 mm displacement and 1 degree of rotation. Each policy uses paired starts across conditions. Missing scores are pending.
+[Figure data](../tables/dex11_frontier.csv) · [Task matrix](../tables/dex11_main_results.csv) · [Confidence intervals](../tables/dex11_evaluations.csv) · [Paired changes](../tables/dex11_paired_changes.csv)
 
-| Task | Nominal | Native dynamics | Fixed bias | Framewise noise |
-|---|---:|---:|---:|---:|
-| water_plant | 100 | 100 | 100 | 100 |
-| fold_glasses | 100 | 100 | 100 | 100 |
-| click_mouse | 100 | pending | pending | pending |
-| pinch_tongs | 100 | pending | pending | pending |
-| pick_bucket | 100 | 100 | 100 | 100 |
-| hammer_nail | 100 | 100 | 100 | 100 |
-| bimanual_microwave_cook | 100 | 100 | 100 | 100 |
-| bimanual_unlock_ipad | 100 | 100 | 12 | 18 |
-| bimanual_hanoi | 100 | 100 | pending | pending |
-| bimanual_assembly | 100 | 100 | 100 | 100 |
-| bimanual_photograph | 100 | 100 | pending | pending |
+## What does 100 out of 100 tell us?
 
-| Nominal threshold | One success | 10% | 50% | 80% | 90% | 95% |
-|---|---:|---:|---:|---:|---:|---:|
-| Tasks meeting it out of 11 evaluated | 11 | 11 | 11 | 11 | 11 | 11 |
+We asked whether an independent coding agent could discover an executable controller for every task without demonstrations. We expected precise state to help alignment. We also expected the geometry of contact to make some successes sensitive to small errors. The table counts tasks meeting each **point-estimate** threshold. Each condition uses 100 starts per evaluated task. A task mean gives each task equal weight.
 
-Threshold counts use point estimates. A 100/100 result has a 95% Wilson interval of 96.3% to 100%. [All confidence intervals](../tables/dex11_evaluations.csv) describe variation across starts for fixed candidates. They do not estimate the chance of rediscovering the controller. Later attempts remain separate. The [matrix](../tables/dex11_main_results.csv) counts attempts including active replications. Its score and worker cost columns refer to the first Track A candidate.
+| Condition | Tasks evaluated of 11 | Total successes | Task mean | Any | ≥10% | ≥50% | ≥80% | ≥90% | ≥95% |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Nominal | 11 | 1100/1100 | 100.00% | 11 | 11 | 11 | 11 | 11 | 11 |
+| Native dynamics | 11 | 1099/1100 | 99.91% | 11 | 11 | 11 | 11 | 11 | 11 |
+| Fixed bias | 11 | 1012/1100 | 92.00% | 11 | 11 | 10 | 10 | 10 | 10 |
+| Framewise noise | 11 | 1018/1100 | 92.55% | 11 | 11 | 10 | 10 | 10 | 10 |
 
-## What the score misses
+For each controller, 100/100 has a 95% Wilson interval of 96.3% to 100% and 99/100 has an interval of 94.6% to 99.8%. The 100 matched starts per task are reused across conditions. Since every nominal start succeeded, percentile intervals for each paired change follow directly from the binomial bootstrap distribution of the perturbed score. An observed zero change in all pairs gives a point interval and cannot establish equivalence. No family-wide confirmatory claims are made for the secondary comparisons.
 
-Tablet success fell from 100/100 to 12/100 under persistent pose error and 18/100 with errors resampled every step. Repeated key presses caused 77 of the 82 framewise-noise failures. [Read the contact diagnosis](dex11_tablet.md).
+## Scope and mechanisms
 
-[Physical review](dex11_failure_analysis.md) distinguishes three demonstrations of coordinated bimanual activity from two fixture-supported, one-hand solutions. Hammer strikes were reproduced at the physics rate, with deep finger contact. A [reset audit](dex11_generalization.md) shows how the same seed for geometry and dynamics can introduce a physical proxy. Decoupled physics tests and hand-suppression replays address these possible explanations.
+* **Sensing.** Both error conditions perturb the reported non-table poses by 1 mm and 1 degree. [Tablet entry](dex11_tablet.md) fell to 12/100 with persistent error and 18/100 with fresh errors per step. Repeated key presses accounted for 77 of 82 failures in the latter condition.
+* **Reset diversity.** All 100 initial configurations per task were distinct. Across these starts, tablet, Hanoi, photography, watering and tongs showed no change in initial object orientations. Only two to seven principal components per task explained 99% of the standardized variation in nonrobot state. We used Cartesian positions, rotation vectors relative to the first orientation and articulation readings. We excluded near-constant channels before standardization. This descriptive measure depends on representation. [Task summaries](../tables/dex11_geometry.csv) and [pose ranges](../tables/dex11_pose_spread.csv) show the measured support.
+* **Physics.** [Shared random streams](dex11_generalization.md) can make visible geometry a proxy for some hidden parameters. A separate experiment breaks the coupling. A single tongs failure involved a drop before closure three.
+* **Manipulation quality.** The engineered hammer preserved 100/100 successes while removing deep finger self-contact on 100 new paired starts. It took 53 extra commands per success. See the [paired hammer comparison](dex11_hammer.md) and [audit of all 11 tasks](dex11_failure_analysis.md). Neither native success nor these physical checks establish feasibility on real hardware.
 
-Agents used privileged state and received no demonstrations or scores. They could observe stopping time. Isolation was procedural on a shared filesystem. The first development selection per task was frozen before sampling held-out configurations. An inactive hand never scored during the small preflight. Its two distinct starts per task are insufficient for a matched effect estimate. We have no comparable visual policy evidence. This is an offline discovery study. Success alone does not establish post-deployment learning.
+The [wording audit](dex11_wording.md) documents missing hand roles in the abbreviated goals. A second independent tablet solution also scored 100/100 nominally with zero left-hand tablet contacts. The first-pass table excludes this replication.
 
-The 34 verified first-pass evaluation batches used 1,838,440 commands and 17,623.5 CPU seconds. These costs exclude discovery and audit workers. We used no GPUs or additional paid API services. Inference usage and cost are unknown.
+Track A used one independent first attempt per task with up to one hour and 80,000 commands. Solvers received no demonstrations, prior task solutions or success flags. Native stopping time could provide an indirect cue. Isolation was procedural on a shared filesystem. We froze each selection before drawing its blind starts. The near-ceiling scores estimate execution reliability given these programs. New independent attempts measure rediscovery. The matrix counts attempts including ongoing replications and retains the first selection in its Track A column. Track B has different budgets and inherited components. There is no matched comparison with vision-only models.
 
-Should a score reflect both fixture support and active two-hand coordination? How much measurement error should a reliable physical controller tolerate? Next we will test the same policies with stronger sensing errors and missing feedback, evaluate new independent discoveries and compare engineered changes on fresh starts.
+The 44 verified first-pass batches used 2,311,494 commands and 22,389.0 CPU seconds. These measurements exclude discovery and separate audits. We used no GPU or additional paid API service. Inference usage and cost remain unknown.
 
-[Evaluation protocol](dex11_protocol.md) · [Task registry](dex11_task_registry.md) · [Reset checks](../tables/dex11_preflight.csv) · [First results](dex11_capability_frontier.md) · [Resources](dex11_costs.md)
+Which physical checks should accompany official benchmark scores? Do additional independent attempts reproduce the same competence? Next we test the contribution of each arm, object feedback, stronger pose errors and independent physics streams. Persistent learning remains conditional on finding recoverable losses after strong fixed controls.
+
+[Protocol](dex11_protocol.md) · [Task registry](dex11_task_registry.md) · [Early snapshot](dex11_capability_frontier.md) · [Costs](dex11_costs.md)

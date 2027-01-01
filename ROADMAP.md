@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Prioritize independent rediscovery, pose sensitivity, paired feedback and arm interventions, and physical verification. Engineering candidates receive fresh matched comparisons with their inherited programs.
+Compare new independent discoveries, arm interventions, delayed observations, decoupled physics streams and control changes on fresh paired starts. Test whether strong fixed policies eliminate the need for persistent calibration.
 
 
 ## X24 final review

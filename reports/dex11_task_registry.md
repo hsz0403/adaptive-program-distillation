@@ -15,3 +15,7 @@ The robot field has 23 measured coordinates per arm, with the right arm first in
 | bimanual_hanoi | Stack the discs on post C in legal Hanoi order, largest at the bottom. | 1500 | 81 | robot (46), table (7), base (7), large (7), medium (7), small (7) |
 | bimanual_assembly | Insert the peg into the tray socket. | 1500 | 67 | robot (46), table (7), peg (7), tray (7) |
 | bimanual_photograph | Aim the camera at the logo and press the shutter. | 1000 | 67 | robot (46), table (7), camera (7), logo (7) |
+
+## Wording history
+
+The table gives the standard short goals used for subsequent launches. Some early task descriptions were shorter and two received goal clarifications. See the [wording audit and prospective comparison](dex11_wording.md).

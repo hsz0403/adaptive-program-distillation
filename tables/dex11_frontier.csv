@@ -1,0 +1,12 @@
+task,evaluation,nominal,dynamics,bias,noise,max_depth_mm
+water_plant,E09,100,100,100,100,5.5853
+fold_glasses,E02,100,100,100,100,3.7895
+click_mouse,E11,100,100,100,100,13.3022
+pinch_tongs,E10,100,99,100,100,3.5007
+pick_bucket,E01,100,100,100,100,5.331
+hammer_nail,E04,100,100,100,100,16.6959
+bimanual_microwave_cook,E05,100,100,100,100,4.9202
+bimanual_unlock_ipad,E06,100,100,12,18,3.713
+bimanual_hanoi,E07,100,100,100,100,1.5659
+bimanual_assembly,E03,100,100,100,100,1.5835
+bimanual_photograph,E08,100,100,100,100,1.4128

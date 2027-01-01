@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-11 of 11 tasks have verified nominal scores, with a task mean of 100.0%. Native randomized physics is verified for 9 tasks with a mean of 100.0%. These results cover one frozen discovery per task. [Measurement effects and uncertainty](reports/dex11_tablet.md).
+All 11 first discoveries scored 100/100 on native nominal starts. With native dynamics randomization ten scored 100/100 and tongs scored 99/100. The engineered hammer preserved 100/100 successes while removing deep finger self-contact on 100 new paired starts. It took 53 extra commands per success. [Paired effects](tables/dex11_paired_changes.csv).
 
 
 ## X24 final review

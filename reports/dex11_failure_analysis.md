@@ -2,7 +2,7 @@
 
 ## Question
 
-Does an official success demonstrate the intended physical behavior, especially cooperation between hands? We expected a score based on the final state to admit multiple strategies. We studied the first nine frozen state-based programs. Each result below uses the same 100 nominal starts as the primary score. No candidate was selected using the audit. Native success remains unchanged.
+Does an official success demonstrate the intended physical behavior, especially cooperation between hands? We expected a score based on the final state to admit multiple strategies. We studied the first 11 frozen state-based programs. Each result below uses the same 100 nominal starts as the primary score. No candidate was selected using the audit. Native success remains unchanged.
 
 | Task | Physical evidence in 100 nominal successes | Limitation |
 |---|---|---|
@@ -15,6 +15,8 @@ Does an official success demonstrate the intended physical behavior, especially 
 | Microwave | 100 with left-hand opening, right-hand transfer, closure and a new start-button contact | Geometry and support checks cannot establish realistic force. |
 | Hanoi | 100 ordered, supported stacks with two-hand disk transport | The largest disk already occupies the destination. |
 | Photography | 100 with held camera, visible target geometry and fresh shutter contact | Projected geometry and hand occlusion tests do not reproduce every possible optical effect. |
+| Tongs | 100 with three closures above 10 cm and hand contact with both jaws at each closure | Closure contact alone does not establish continuous force. |
+| Mouse | 100 with displacement, hand contact and a fresh supported press on the pad | Eight also depressed the button outside the pad. |
 
 For 100 of 100 the two-sided 95% Wilson interval is 96.3% to 100%. For zero of 100 it is 0% to 3.7%. Intervals describe start variation for each fixed controller. These are retrospective checks with different task definitions, so we do not combine them into an adjusted benchmark score.
 
@@ -22,11 +24,21 @@ For 100 of 100 the two-sided 95% Wilson interval is 96.3% to 100%. For zero of 1
 
 **Hammer.** None of the 100 saved control-end contact lists showed hammer to nail contact. The environment updates nail position and recomputes the scene before returning a credited observation. We replayed the same commands while recording the native 2 ms physics steps before that update. All 100 matched the recorded robot, hammer and nail trajectories exactly and showed two distinct bouts of contact. At both onsets the face moved down, the hand held the handle, and the nail head registered positive normal force. One of the two scored increments per run occurred when the hammer was no longer moving down at that precise sample. The evaluator retains recent velocity history. A 48 mm depth change is a scripted consequence of credit. It cannot validate realistic penetration physics.
 
-The deepest sampled overlap in each hammer episode involved two fingertips, reaching 16.7 mm. The deepest face or other striking surface to nail overlap at the physics rate was 1.65 mm. A separate engineering study targets lower self-contact depth on new development starts. The original policy and outcomes remain frozen.
+The deepest sampled overlap in each hammer episode involved two fingertips, reaching 16.7 mm. The deepest face or other striking surface to nail overlap at the physics rate was 1.65 mm. A [paired engineering study](dex11_hammer.md) removed the deep self-contact at a cost of 53 more commands. The original policy and outcomes remain frozen.
 
 **Hanoi.** An initial test required each assigned hand alone to maintain opposing contacts on its disk. All 100 episodes were indeterminate by this criterion. The actual policy uses both hands on each disk. A second analysis checked every frame in which each carried disk cleared the posts. The two hands touched simultaneously, with their mean contact vectors more than 120 degrees apart around the disk center. Each disk traveled more than 0.20 m in the plane during clearance. The medium disk arrived first and the tower stayed seated for the final 20 samples in all 100 episodes. This is evidence of coordinated transport. An intervention suppressing one hand is needed to test necessity.
 
 **Microwave.** An initial screen treated the door opening as an infinite plane and flagged 20 uncertain trajectories. Restricting the test to passage through the actual doorway supported all 100. Both analyses are retained. The revised geometric criterion is exploratory.
+
+**Tongs.** The only original loss under native dynamics involved two successful elevated closures. Hand contact with both jaws ended at step 271. The tongs fell below 10 cm at step 278, before the third closure. The paired nominal start completed all three. One event provides little evidence about which physical variable caused it.
+
+**Mouse.** The largest observed overlap occurred at the first control sample in 99 of 100 episodes. Depths involving the hand still exceeded 5 mm on 42 starts. An initial scene issue cannot explain all later contact depth.
+
+## Contact checks and observation integrity
+
+A [control-rate audit](../tables/dex11_contacts.csv) separates the first frame, the first 200 ms without hand involvement and contacts involving the hands. Bucket, water, mouse and hammer all had hand contact depths exceeding 5 mm on some starts. Only hammer had deep contact between parts of the hand itself. Reported contact distances depend on solver settings, collision geometry and sampling. They are evidence about the simulation, with no implied safe real-world threshold.
+
+We verified [568,344 nominal controller calls](../tables/dex11_interface.csv) against the observation whitelist. Each recorded input matched the corresponding current measurement. Each command was finite, within native limits and had a unit quaternion to numerical precision. The largest change between consecutive end-effector position commands was 102 mm on hammer. The commanded displacement is a setpoint change. It does not measure hand speed. Static dependency checks and a separate policy process reduce accidental access to evaluator information. The shared filesystem prevents any claim of adversarial isolation.
 
 ## Interpretation and review
 

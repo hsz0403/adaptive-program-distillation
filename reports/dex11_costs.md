@@ -6,9 +6,11 @@ The deployed programs act without model calls. These are simulated, privileged s
 
 Across the 11 first frozen discoveries, agents submitted 250 batches covering 157 distinct source artifacts within tasks, 1,365 development episodes and 627,069 control steps. The workers recorded 6,424.5 CPU seconds. Time between request and worker start summed to 8,346.5 seconds, including scheduling and startup. Times sum across agents. The median observed interval through selection or last worker return was 33.6 minutes. These endpoints omit unrecorded reasoning outside the window.
 
-The 34 verified first-pass evaluation batches used 1,838,440 commands and 17,623.5 CPU seconds. These costs exclude discovery and audit workers. We used no GPUs or additional paid API services. Inference usage and cost are unknown.
+The 44 verified first-pass batches used 2,311,494 commands and 22,389.0 CPU seconds. These measurements exclude discovery and separate audits. We used no GPU or additional paid API service. Inference usage and cost remain unknown.
 
-For the first nine controllers, median action times by task range from 63.8 to 657.8 microseconds. The largest task-level 95th percentile was 1404.9 microseconds. The control period is 20,000 microseconds. Actor latency excludes interprocess communication and physics. It does not bound worst-case latency.
+Through 19:41 UTC on January 1, the scheduler recorded 705 finished worker allocations. They used 15.86 allocated core hours and 15.33 measured CPU hours across experimental stages. These totals overlap with the detailed study costs. Twelve allocations stopped during initial loading or data validation before a usable rollout. We retained all twelve. Running workers and model inference are outside this snapshot.
+
+For the first 11 controllers, median action times ranged from 51.2 to 657.8 microseconds and the largest task-level 95th percentile was 1404.9 microseconds. The native control period is 20,000 microseconds. Action timing excludes communication and physics. Worst-case timing remains unknown.
 
 The [discovery table](../tables/dex11_discovery_runs.csv) reports each independent first attempt. Distinct sources are counted by content. Normalized syntax trees ignore numerical constants. Neither count measures conceptual novelty. Candidate evaluation includes runs that failed physically. A simulator or execution error is separate from a missed goal. The table excludes unsubmitted drafts, incomplete sessions, engineering follow-ups and offline validation. Queue and setup time can absorb a substantial part of an agent's elapsed budget.
 

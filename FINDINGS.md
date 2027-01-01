@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Tablet success fell from 100/100 to 12/100 under persistent pose error and 18/100 with errors resampled every step. Repeated key presses caused 77 of the 82 framewise-noise failures. The original physical audit found one-hand solutions in two of five nominally bimanual tasks.
+The engineered hammer preserved 100/100 successes while removing deep finger self-contact on 100 new paired starts. It took 53 extra commands per success. All five two-arm tasks scored perfectly but only three showed two active hand roles. Tablet entry remains sensitive to 1 mm and 1 degree pose errors.
 
 
 ## X24 final review

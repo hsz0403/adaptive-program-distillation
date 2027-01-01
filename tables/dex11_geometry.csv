@@ -1,0 +1,12 @@
+task,n,varying,distinct,pc99,pc999,max_rotation
+pick_bucket,100,9,100,7,7,19.5257
+fold_glasses,100,9,100,7,7,19.876
+bimanual_assembly,100,9,100,7,7,39.6732
+hammer_nail,100,9,100,6,6,19.2352
+bimanual_microwave_cook,100,7,100,4,4,39.9027
+bimanual_unlock_ipad,100,7,100,3,3,0.0
+bimanual_hanoi,100,9,100,2,2,0.0
+bimanual_photograph,100,6,100,5,5,0.0
+water_plant,100,7,100,5,5,0.0
+pinch_tongs,100,4,100,3,3,0.0
+click_mouse,100,8,100,4,4,19.7412

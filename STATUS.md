@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-11 of 11 tasks have verified nominal scores, with a task mean of 100.0%. Native randomized physics is verified for 9 tasks with a mean of 100.0%. These results cover one frozen discovery per task. Tablet success fell from 100/100 to 12/100 under persistent pose error and 18/100 with errors resampled every step. Repeated key presses caused 77 of the 82 framewise-noise failures. [Contact diagnosis](reports/dex11_tablet.md) · [All 11 tasks](tables/dex11_main_results.csv) · [Physical audit](reports/dex11_failure_analysis.md)
+All 11 first discoveries scored 100/100 on native nominal starts. With native dynamics randomization ten scored 100/100 and tongs scored 99/100. The engineered hammer preserved 100/100 successes while removing deep finger self-contact on 100 new paired starts. It took 53 extra commands per success. [All 11 tasks](reports/dex11_overview.md) · [Engineering comparison](reports/dex11_hammer.md) · [Physical audit](reports/dex11_failure_analysis.md) · [Wording and hand roles](reports/dex11_wording.md). Independent rediscovery, component tests of sensor error and feedback interventions are in progress.
 
 
 ## X24 final review and handoff
