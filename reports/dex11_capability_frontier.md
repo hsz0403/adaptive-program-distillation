@@ -1,5 +1,7 @@
 # First blind evaluations of privileged state policies
 
+Historical first release. See the [latest results](dex11_overview.md) and [completed physical review](dex11_failure_analysis.md).
+
 ## Question and evidence
 
 Can an independent coding agent discover reliable manipulation from a simulator without demonstrations? We expected precise geometry to help with alignment, with greater uncertainty about contact and tool use. Five of 11 tasks have verified nominal results. Each scored 100/100 on held-out starts and 100/100 under native dynamics randomization. The 95% Wilson interval for each proportion is 96.3% to 100%. Physical audits and independent discovery replications remain open.

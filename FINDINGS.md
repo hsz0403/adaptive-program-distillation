@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The assembly policy uses one active hand. Its native score cannot establish coordinated two-hand manipulation. Exact object poses and limited reset variation could explain strong performance.
+Microwave cooking, photography and Hanoi show coordinated two-hand behavior. Assembly and tablet entry reached the native goal with one active hand. Hammer impacts were real in the simulator, with substantial fingertip overlap. A shared reset seed couples visible height and hidden physics.
 
 
 ## X24 final review

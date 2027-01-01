@@ -1,19 +1,33 @@
 # How far can heuristic learning go in dexterous manipulation?
 
-## 1 January 2027 · First frozen scores
+## 1 January 2027 · First nine frozen policies
 
-Can an independent coding agent discover reliable contact-rich manipulation given object poses and a simulator? We expect that access to state can improve geometric alignment. Whether this translates to reliable tool use and two-hand coordination remains open. This campaign follows the completed adaptation study. It has a separate 24-hour window starting at 16:01:43 UTC.
+Nine of 11 tasks have audited nominal and native randomized evaluations. Each frozen controller scored 100/100 per condition, with a 95% Wilson interval of 96.3% to 100%. Two tasks await their first blind scores. The controlled study asks whether isolated coding agents can discover contact-rich manipulation through their own simulator experiments. Agents used privileged state, no demonstrations and no runtime model calls. We expected exact geometry to aid alignment. The strongest uncertainty concerns manipulation under imperfect sensing and how reliably another agent can discover a solution.
 
-### Simulator preflight
+| Task | Nominal | Native dynamics | Physical review |
+|---|---:|---:|---|
+| pick_bucket | 100/100 | 100/100 | loaded and lifted |
+| fold_glasses | 100/100 | 100/100 | folded and released |
+| bimanual_assembly | 100/100 | 100/100 | one hand insertion |
+| hammer_nail | 100/100 | 100/100 | impacts verified with fingertip overlap |
+| bimanual_microwave_cook | 100/100 | 100/100 | two hand sequence |
+| bimanual_unlock_ipad | 100/100 | 100/100 | stand supported entry |
+| bimanual_hanoi | 100/100 | 100/100 | joint carry |
+| bimanual_photograph | 100/100 | 100/100 | coordinated capture |
+| water_plant | 100/100 | 100/100 | trigger and forward aim |
 
-We tested whether randomized resets change the state, repeated starts reproduce the observed trajectory and an inactive hand can accidentally score. Each native task received two distinct randomized starts and one repeat. We held the initial robot configuration within the command bounds. All **11 of 11** tasks varied across starts and reproduced the recorded trace on the repeat. None of the 33 runs scored, including the 11 repeats. These are deterministic engineering checks. Two distinct starts per task cannot establish a small false-positive rate. No policy confidence interval is warranted here.
+The nominal score averages 100% across nine evaluated tasks. Nine of 11 have a native completion, and the same nine exceed each point-estimate threshold of 10%, 50%, 80%, 90% and 95%. Mouse and tongs remain unscored in this release. Both missing conditions and negative findings are retained. These are results of one solver per task. There are no independent rediscovery estimates yet.
 
-The checks took 38,700 controls and 289.0 measured CPU seconds. Measured per-worker rates ranged from 96.5 to 340.0 controls per second, excluding environment setup. These figures exclude discovery and policy messaging. The first loader failed before simulation because of an optional training dependency. Direct instantiation of the native task classes resolved it. No GPU or paid API was used. Inference costs are unknown.
+## Why the ceiling needs scrutiny
 
-### Discovery status
+Microwave cooking, photography and Hanoi show coordinated two-hand behavior. Assembly and tablet entry reached the native goal with one active hand. Hammer impacts were real in the simulator, with substantial fingertip overlap. The matched difference in official success was zero for every nominal versus dynamics pair. The paired bootstrap is degenerate under this ceiling. It cannot demonstrate equivalence. We verified 100 distinct nonrobot initial states per task, matched across physics conditions. A development audit found that shared random seeds can make table height a perfect predictor of a physical parameter in all 11 tasks. No evidence yet establishes whether a controller uses this association. 
 
-All 11 first-pass assignments have started. Nine development selections are frozen. Mouse and tongs are in development. Five of 11 tasks have verified nominal results. Each scored 100/100 on held-out starts and 100/100 under native dynamics randomization. The 95% Wilson interval for each proportion is 96.3% to 100%. Physical audits and independent discovery replications remain open.
+All main programs were frozen before drawing 100 fresh scenes per task. Solver isolation used separate contexts and directories on a shared filesystem. Development stopping times could indirectly reveal success. The preflight inactive-hand check never scored across two scenes and a repeat per task. It is too small for a comparative baseline. We do not compare these privileged observations with RGB-only policies.
 
-The assembly policy uses one active hand. Its native score cannot establish coordinated two-hand manipulation. Exact object poses and limited reset variation could explain strong performance. Audit motion and contacts, complete the remaining blind evaluations, then challenge the same frozen policies with decoupled dynamics, pose errors and feedback interventions.
+The 28 verified evaluation batches shown in this release used 1,622,323 controls and 15,609.7 measured CPU seconds, including policy execution. No GPU or separately paid API service. Model inference usage and prices are unknown.
 
-[First blind scores](dex11_capability_frontier.md) · [Task registry](dex11_task_registry.md) · [Protocol](dex11_protocol.md) · [Throughput](../tables/dex11_preflight.csv) · [Results matrix](../tables/dex11_main_results.csv)
+Test whether the same controllers succeed with independent dynamics streams, degraded measurements and missing feedback. Evaluate the original discovery checkpoints on new starts. Investigate lower-contact-depth hammering separately.
+
+For review, should fixture-supported completion count toward coordinated dexterity? How should contact depth and scripted interactions qualify the official score? What is a fair physical robustness comparison under coupled randomization?
+
+[Full matrix](../tables/dex11_main_results.csv) · [Protocol](dex11_protocol.md) · [Task registry](dex11_task_registry.md) · [Preflight](../tables/dex11_preflight.csv) · [Initial release](dex11_capability_frontier.md) · [Physical review](dex11_failure_analysis.md) · [Randomization finding](dex11_generalization.md) · [Costs](dex11_costs.md)

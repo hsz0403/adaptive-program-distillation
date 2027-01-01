@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Five of 11 tasks have verified nominal results. Each scored 100/100 on held-out starts and 100/100 under native dynamics randomization. The 95% Wilson interval for each proportion is 96.3% to 100%. Physical audits and independent discovery replications remain open.
+Nine of 11 tasks have audited nominal and native randomized evaluations. Each frozen controller scored 100/100 per condition, with a 95% Wilson interval of 96.3% to 100%. Two tasks await their first blind scores.
 
 
 ## X24 final review

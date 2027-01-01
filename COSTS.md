@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The first 16 verified batches used 1,142,306 controls and 9,670.9 measured CPU seconds, including actor execution and simulation. No GPU or additional paid API. Discovery, queue time and audit costs are excluded. Model usage and inference costs are unknown.
+Across the 9 first frozen discoveries, agents submitted 205 batches covering 127 distinct source artifacts within tasks, 1,095 development episodes and 495,923 control steps. The workers recorded 5,435.4 CPU seconds. Time between request and worker start summed to 7,491.8 seconds, including scheduling and startup. Times sum across agents. The median observed interval through selection or last worker return was 35.5 minutes. These endpoints omit unrecorded reasoning outside the window. The 28 verified evaluation batches shown in this release used 1,622,323 controls and 15,609.7 measured CPU seconds, including policy execution. No GPU or separately paid API service. Model inference usage and prices are unknown.
 
 
 ## X24 final review

@@ -1,0 +1,10 @@
+evaluation,task,n,distinct_initial_states,matched_initial_states,median_peak_mm,max_mm,episodes_above_5mm,observation
+E01,pick_bucket,100,100,100,5.267,5.331,100,loaded and lifted
+E02,fold_glasses,100,100,100,2.526,3.79,0,folded and released
+E03,bimanual_assembly,100,100,100,1.575,1.584,0,one hand insertion
+E04,hammer_nail,100,100,100,14.995,16.696,100,impacts verified with fingertip overlap
+E05,bimanual_microwave_cook,100,100,100,4.266,4.92,0,two hand sequence
+E06,bimanual_unlock_ipad,100,100,100,3.713,3.713,0,stand supported entry
+E07,bimanual_hanoi,100,100,100,1.488,1.566,0,joint carry
+E08,bimanual_photograph,100,100,100,1.383,1.413,0,coordinated capture
+E09,water_plant,100,100,100,5.502,5.585,100,trigger and forward aim

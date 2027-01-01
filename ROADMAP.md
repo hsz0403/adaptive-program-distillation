@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Audit motion and contacts, complete the remaining blind evaluations, then challenge the same frozen policies with decoupled dynamics, pose errors and feedback interventions.
+Test whether the same controllers succeed with independent dynamics streams, degraded measurements and missing feedback. Evaluate the original discovery checkpoints on new starts. Investigate lower-contact-depth hammering separately.
 
 
 ## X24 final review

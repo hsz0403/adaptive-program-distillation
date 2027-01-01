@@ -1,0 +1,35 @@
+# What counts as dexterous manipulation?
+
+## Question
+
+Does an official success demonstrate the intended physical behavior, especially cooperation between hands? We expected a score based on the final state to admit multiple strategies. We studied the first nine frozen state-based programs. Each result below uses the same 100 nominal starts as the primary score. No candidate was selected using the audit. Native success remains unchanged.
+
+| Task | Physical evidence in 100 nominal successes | Limitation |
+|---|---|---|
+| Bucket | 100 loaded before lifting, with the food supported and multiple fingers on the handle | The episode stops on success. No post-lift dwell test. |
+| Glasses | 100 folded, inside the case, in bottom contact and released | Final collision meshes, with a 3 mm tolerance. |
+| Hammer | 100 with two distinct downward contacts by the held hammer face | Finger self-overlap and scripted nail displacement. |
+| Water | 100 with held trigger and forward aim | No simulated fluid delivery. |
+| Assembly | 100 seated insertions, zero left-hand tray contacts | The table supports the tray. |
+| Tablet | 100 clean sequences of three distinct keys, zero left-hand case contacts | The stand supports the tablet. |
+| Microwave | 100 with left-hand opening, right-hand transfer, closure and a new start-button contact | Geometry and support checks cannot establish realistic force. |
+| Hanoi | 100 ordered, supported stacks with two-hand disk transport | The largest disk already occupies the destination. |
+| Photography | 100 with held camera, visible target geometry and fresh shutter contact | Projected geometry and hand occlusion tests do not reproduce every possible optical effect. |
+
+For 100 of 100 the two-sided 95% Wilson interval is 96.3% to 100%. For zero of 100 it is 0% to 3.7%. Intervals describe start variation for each fixed controller. These are retrospective checks with different task definitions, so we do not combine them into an adjusted benchmark score.
+
+## When a diagnostic fails
+
+**Hammer.** None of the 100 saved control-end contact lists showed hammer to nail contact. The environment updates nail position and recomputes the scene before returning a credited observation. We replayed the same commands while recording the native 2 ms physics steps before that update. All 100 matched the recorded robot, hammer and nail trajectories exactly and showed two distinct bouts of contact. At both onsets the face moved down, the hand held the handle, and the nail head registered positive normal force. One of the two scored increments per run occurred when the hammer was no longer moving down at that precise sample. The evaluator retains recent velocity history. A 48 mm depth change is a scripted consequence of credit. It cannot validate realistic penetration physics.
+
+The deepest sampled overlap in each hammer episode involved two fingertips, reaching 16.7 mm. The deepest face or other striking surface to nail overlap at the physics rate was 1.65 mm. A separate engineering study targets lower self-contact depth on new development starts. The original policy and outcomes remain frozen.
+
+**Hanoi.** An initial test required each assigned hand alone to maintain opposing contacts on its disk. All 100 episodes were indeterminate by this criterion. The actual policy uses both hands on each disk. A second analysis checked every frame in which each carried disk cleared the posts. The two hands touched simultaneously, with their mean contact vectors more than 120 degrees apart around the disk center. Each disk traveled more than 0.20 m in the plane during clearance. The medium disk arrived first and the tower stayed seated for the final 20 samples in all 100 episodes. This is evidence of coordinated transport. An intervention suppressing one hand is needed to test necessity.
+
+**Microwave.** An initial screen treated the door opening as an infinite plane and flagged 20 uncertain trajectories. Restricting the test to passage through the actual doorway supported all 100. Both analyses are retained. The revised geometric criterion is exploratory.
+
+## Interpretation and review
+
+Three of five bimanual task names come with positive evidence for both hands performing physical roles. The other two achieved the native goal using fixture support. The distinction matters when interpreting task coverage. We will test matched arm suppression and seek genuine tray handling in a separate engineering condition. Should one-hand shortcuts be reported as efficient task solutions alongside a separate cooperation score? What simulated penetration levels warrant rejecting a physical interpretation?
+
+The tests use evaluator-only geometry and contact traces. Controllers never receive these diagnostics. Action limits and orientations were checked. Controller timing and simulation cost appear in the [discovery cost report](dex11_costs.md). The additional hammer replay used 141.8 CPU seconds. No GPU or extra paid model service was used. The first witness implementation failed to observe the transient impacts, and the subsequent check required replay. [Contact depth summary](../tables/dex11_failure_modes.csv)
