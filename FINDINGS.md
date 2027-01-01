@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Microwave cooking, photography and Hanoi show coordinated two-hand behavior. Assembly and tablet entry reached the native goal with one active hand. Hammer impacts were real in the simulator, with substantial fingertip overlap. A shared reset seed couples visible height and hidden physics.
+Tablet success fell from 100/100 to 12/100 under persistent pose error and 18/100 with errors resampled every step. Repeated key presses caused 77 of the 82 framewise-noise failures. The original physical audit found one-hand solutions in two of five nominally bimanual tasks.
 
 
 ## X24 final review

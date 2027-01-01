@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Nine of 11 tasks have audited nominal and native randomized evaluations. Each frozen controller scored 100/100 per condition, with a 95% Wilson interval of 96.3% to 100%. Two tasks await their first blind scores. [Physical audit](reports/dex11_failure_analysis.md) · [Reset dependence](reports/dex11_generalization.md) · [All tasks](tables/dex11_main_results.csv)
+11 of 11 tasks have verified nominal scores, with a task mean of 100.0%. Native randomized physics is verified for 9 tasks with a mean of 100.0%. These results cover one frozen discovery per task. Tablet success fell from 100/100 to 12/100 under persistent pose error and 18/100 with errors resampled every step. Repeated key presses caused 77 of the 82 framewise-noise failures. [Contact diagnosis](reports/dex11_tablet.md) · [All 11 tasks](tables/dex11_main_results.csv) · [Physical audit](reports/dex11_failure_analysis.md)
 
 
 ## X24 final review and handoff

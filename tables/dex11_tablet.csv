@@ -1,0 +1,4 @@
+condition,n,k,wilson_lo,wilson_hi,delta_nominal,paired_lo,paired_hi,no_key,repeated_during_entry,wrong_other,incomplete,extra_after_entry,on_stand_at_end
+G0,100,100,0.96301,1.0,0.0,0.0,0.0,0,0,0,0,0,100
+G2_bias,100,12,0.06999,0.19812,-0.88,-0.94,-0.81,39,36,6,7,0,100
+G2_noise,100,18,0.117,0.26667,-0.82,-0.89,-0.74,0,77,4,1,12,100

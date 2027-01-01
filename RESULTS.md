@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Nine of 11 tasks have audited nominal and native randomized evaluations. Each frozen controller scored 100/100 per condition, with a 95% Wilson interval of 96.3% to 100%. Two tasks await their first blind scores.
+11 of 11 tasks have verified nominal scores, with a task mean of 100.0%. Native randomized physics is verified for 9 tasks with a mean of 100.0%. These results cover one frozen discovery per task. [Measurement effects and uncertainty](reports/dex11_tablet.md).
 
 
 ## X24 final review

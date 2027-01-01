@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Test whether the same controllers succeed with independent dynamics streams, degraded measurements and missing feedback. Evaluate the original discovery checkpoints on new starts. Investigate lower-contact-depth hammering separately.
+Prioritize independent rediscovery, pose sensitivity, paired feedback and arm interventions, and physical verification. Engineering candidates receive fresh matched comparisons with their inherited programs.
 
 
 ## X24 final review

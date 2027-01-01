@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-1 January 2027. Nine first-pass selections now have both primary and randomized results. A reset audit identified a geometric proxy for hidden dynamics on all 11 tasks. Physical review distinguished two-hand manipulation from one-hand completion.
+1 January 2027. All first-pass controllers are frozen. 11 of 11 tasks have verified nominal scores, with a task mean of 100.0%. Native randomized physics is verified for 9 tasks with a mean of 100.0%. These results cover one frozen discovery per task. Tablet success fell from 100/100 to 12/100 under persistent pose error and 18/100 with errors resampled every step. Repeated key presses caused 77 of the 82 framewise-noise failures.
 
 
 ## X24 final review recorded January 1, 2027

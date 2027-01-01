@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Across the 9 first frozen discoveries, agents submitted 205 batches covering 127 distinct source artifacts within tasks, 1,095 development episodes and 495,923 control steps. The workers recorded 5,435.4 CPU seconds. Time between request and worker start summed to 7,491.8 seconds, including scheduling and startup. Times sum across agents. The median observed interval through selection or last worker return was 35.5 minutes. These endpoints omit unrecorded reasoning outside the window. The 28 verified evaluation batches shown in this release used 1,622,323 controls and 15,609.7 measured CPU seconds, including policy execution. No GPU or separately paid API service. Model inference usage and prices are unknown.
+Across the 11 first frozen discoveries, agents submitted 250 batches covering 157 distinct source artifacts within tasks, 1,365 development episodes and 627,069 control steps. The workers recorded 6,424.5 CPU seconds. Time between request and worker start summed to 8,346.5 seconds, including scheduling and startup. Times sum across agents. The median observed interval through selection or last worker return was 33.6 minutes. These endpoints omit unrecorded reasoning outside the window. The 34 verified first-pass evaluation batches used 1,838,440 commands and 17,623.5 CPU seconds. These costs exclude discovery and audit workers. We used no GPUs or additional paid API services. Inference usage and cost are unknown.
 
 
 ## X24 final review

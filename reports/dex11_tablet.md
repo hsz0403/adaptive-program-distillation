@@ -1,0 +1,33 @@
+# When tiny pose errors dominate tablet entry
+
+## Question and experiment
+
+Does one frozen controller keep its nominal performance when estimates of tablet and stand pose are imperfect? We tested the same 100 scene configurations with exact state, fixed bias, and errors resampled every control step. Each pose independently received a 1 mm translation and a 1 degree world-axis rotation about its reported origin. The table and robot state remained unmodified. No internal progress or key acceptance flags reached the controller. The perturbation levels were specified before this evaluation. Classification of physical failure modes was exploratory.
+
+![Tablet outcomes from 100 matched starts per condition](../figures/dex11_tablet.png)
+
+| Measurement | Native success | 95% Wilson interval | Paired change from exact state | 95% paired interval |
+|---|---:|---:|---:|---:|
+| Exact | 100/100 | 96.3 to 100% | Reference | |
+| Persistent bias | 12/100 | 7.0 to 19.8% | −88 points | −94 to −81 |
+| Independent each step | 18/100 | 11.7 to 26.7% | −82 points | −89 to −74 |
+
+Each interval concerns starts for a single discovery. The nominal baseline always succeeded, so the empirical paired bootstrap for a change is a rescaled binomial draw. We used its exact percentile bounds. The same starts were reused across conditions. These are secondary estimates without a family-wide claim. We have no evidence here that either error process is universally harder.
+
+## Contact-level diagnosis
+
+The tablet remained on its stand at the final step in every trial. Under fixed bias, 39 starts recorded no press, 36 repeated a key before completing the sequence, seven stopped at an incomplete correct prefix and six took a different wrong path. With changing noise, 77 of 82 failures involved a repeated key. Four other failures took a different wrong path and one stopped at a prefix.
+
+The native benchmark accepts the correct prefix and then enters a confirmation phase. Twelve of the 18 temporal-noise successes included another press after the accepted sequence. Only six of the 100 noisy trials produced exactly the requested sequence with no extra press. The primary score remains 18/100. This distinction matters for uses where repeated input is costly.
+
+## Mechanisms to challenge
+
+A key roughly 0.32 m from the pose origin can shift by about 5.6 mm under a 1 degree rotation. This lever arm makes an angular error potentially more consequential than the added translation. We registered a matched translation-only and rotation-only comparison after observing the combined result. Repeated contacts provide a competing mechanism. The frequency of repeated contacts does not establish why they arose.
+
+A separate engineering condition will test whether stand geometry can regularize the measured pose. This could trade robustness to noise for brittleness to a changed apparatus. We therefore validated a custom reset rotating the stand and tablet together. Each of 0, ±3 and ±8 degrees retained stable support on four development scenes. The original policy succeeded in all four at each angle. This is a reachability check, with only four unique scenes and a 95% Wilson interval of 51.0% to 100% at each angle. Custom resets remain separate from official scores.
+
+Should scientific evaluation require reporting both prefix success and clean entry? Is robustness tied to known fixture alignment an acceptable assumption for benchmark comparisons? Any recovery under engineered geometry should be separated from between-episode learning.
+
+[Contact counts and paired estimates](../tables/dex11_tablet.csv) · [Evaluation resources](../tables/dex11_evaluations.csv) · [Broader physical audit](dex11_failure_analysis.md)
+
+The three tablet conditions consumed 94,562 control steps and 1,197.8 worker CPU seconds, excluding follow-up diagnostics. No GPU or separately billed model. Discovery inference cost is unknown.
