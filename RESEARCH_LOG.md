@@ -1,5 +1,9 @@
 # Research log
 
+## X24 final review recorded January 1, 2027
+
+The experimental cutoff was 04:58 UTC. Reporting resumed after an interruption. The final review preserves unstarted assignments and closed gates. No experimental work was added after the deadline. X173D remains unverified and excluded. The next campaign requires a verified public release followed by a private handoff.
+
 ## 2026-12-31 · New campaign
 
 Preserved the historical cohorts and verified the frozen evidence. Completed a Spin uncertainty screen and a tongs milestone diagnosis. Followed the masking result with a new paired trajectory intervention. Began independent coding sessions on both tasks. [Campaign overview](reports/campaign_24h.md)

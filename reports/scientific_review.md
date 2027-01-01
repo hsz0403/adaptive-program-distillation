@@ -1,5 +1,51 @@
 # Scientific review log
 
+## X24 final review
+
+The experimental window closed on January 1, 2027 at 04:58 UTC. Reporting resumed after an interruption. The last recorded work before the interruption was on December 31 at approximately 20:50 UTC. This review uses only evidence collected before the deadline. No additional X24 discovery or evaluation was launched during closeout.
+
+**Executive summary.** Generated robot programs can reuse calibration between runs. That reuse sometimes buys faster startup. For these tasks, a strong controller can also remove most of the need to carry information forward. A positive comparison against a mismatched device alone gives weak evidence for the value of memory. The strongest evidence for continued updating comes from changing dynamics, where the comparison depends critically on whether the alternative is stale memory or a fresh start.
+
+### Motor competence and adaptation
+
+In the five-minute tongs comparison, modules with the inherited motor controller reached 93.8% nominal success and standalone programs reached 26.3%. In the milestone audit, lift occurred on 1,056 of 1,280 trials and the final third pinch on only 375. Reaching and lifting do not resolve the full manipulation problem. In the longer search, standalone checkpoints at 30 and 60 minutes reached 99.69% after support and 99.84% with reset. Poor motor discovery can hide adaptation, and strong motor discovery can eliminate its apparent advantage. These are empirical comparisons under different discovery histories. Inherited controllers carry prior engineering costs.
+
+A device swap cost the modules 75.31 percentage points and the standalone programs less than one point in the long-budget comparison. A separate remount comparison cost 71.48 points with a paired 95% interval of 63.13 to 79.38. In 399 of 640 cases all five jobs failed. A large swap penalty can reflect damage from applying an incorrect correction. It need not imply that an accurate stored estimate beats fresh calibration.
+
+### An intervention on the value of previous information
+
+In X162, 128 hands, two starts and 22 conditions yielded 5,632 trials. With 16 independent joint offsets, a single 20 ms movement and a known transient model gave 228 successes in 256 trials, compared with 45 without correction. With 5 mrad measurement noise the one-step method reached 177 and the eight-step method reached 224. At matched timing, prior and fresh first estimates produced identical actions on all 256 comparisons. A wrong prior reached only 39 successes. The known response is consequential. Performance fell when that assumption failed, and the guarded alternative missed its prespecified gate. This is an engineered identification diagnostic. It cannot be credited to autonomous discovery.
+
+The distribution of calibration errors matters as well. At matched magnitude, moving from a common offset to digit and joint variation changed success from 2,043 of 2,048 to 751 and 731 respectively in X148. Conclusions about robustness to one scalar shift do not generalize to arbitrary joint errors.
+
+### Startup and continued learning
+
+The prospective Spin replication used 256 fresh devices. Mean performance rose from 0.8790 with reset to 0.8989 with memory. The first 100 actions accounted for 84.3% of the gain with a paired 95% interval of 71.6% to 102.9%. The ratio can exceed 100% if later gains reverse. On 63 of 256 devices the outcome worsened. First-event timing was unchanged on 87.3% of devices while the early stable-performance rate rose from 40.5% to 60.4%. These observations favor earlier stabilization. In the clean stationary test, 34,560 post-first transitions showed no further change.
+
+In the 500-action changing sequence, standalone updating gained 5.97 points over freezing after one observation and 0.96 over resetting. The corresponding modular contrasts were +4.27 and −0.15 points. Avoiding stale information explains much of the improvement. The short-horizon observer pilot also warns against assuming that a second copy of the program can infer what it would have observed under its own actions. The standalone observer lost 9.20 points against normal operation and 10.74 against an extra physical run. The inherited comparison against normal operation was −0.18 points. This pilot covered 12 devices, 20 programs, 50 jobs, two laws and six conditions. It remains exploratory.
+
+### Discovery budgets, independence and limitations
+
+Longer discovery enabled major gains in tongs motor competence. Improvements were uneven and sometimes reversed. A post hoc development intervention on one failed selection isolated the estimator change while holding the movement fixed. Performance fell from 0.932 to 0.001 across 39 settings. A checkpoint from the same search is a repeated measurement. Neither the number of simulated jobs nor the number of checkpoints estimates the number of independent discoveries. Report independent attempts, paired device contrasts and exploratory diagnostics separately. The detailed study reports retain the prespecified comparisons, intervals and negative outcomes. This retrospective synthesis introduces no new significance tests.
+
+An authentication failure prevented the last three short sessions from starting. The panel contains 27 of 30 sessions with all three cutoffs. The planned larger panel, gated follow-ups and late observer replications missed their launch windows. The final development batch X173D completed but lacked the required independent verification. Its outcomes remain unopened and excluded. No transfer gate was reopened. Missing observations are missing, including the three unstarted runs. No new test cases were drawn during closeout.
+
+### Reproducibility and economics
+
+The final accounting covers 803 settled allocations, 1,130,459.39 measured CPU seconds and 1,503,801 allocated core seconds with zero allocated GPU seconds. The last released interaction ledger covered 198 sessions, 750,509,958 metered commands, 10,055,719 resets and 94 failed requests. These totals have different scopes. Model inference prices and token counts remain unknown. Additional paid API expenditure was zero. In X159, stored and fresh 32-command calibration each scored 447 of 512, with five unique successes on each side. The estimated saving was 27.85 commands per job with a 95% interval of 13.67 to 40. A 350-command setup gives a point crossover at 13 jobs under those assumptions. In X172 the net estimate fell to 3.91 commands per job with an interval of −8 to 19. Neither result establishes a monetary advantage.
+
+### Paper assessment and handoff
+
+Weng’s Heuristic Learning motivates executable discovery. Code as Policies and CaP-X make broad claims of novelty for generated control programs difficult to defend. The narrower contribution is an experimental method for separating motor competence, harmful mismatch, startup savings and the value of continued updating. See [the literature review](literature_review.md) for the evidence and boundaries of that positioning.
+
+**Proposed titles.** “When Does a Robot Program Need Memory?” or “Separating Motor Discovery from Persistent Adaptation in Executable Robot Policies”.
+
+**Draft abstract.** We investigate whether robot programs discovered by coding agents improve across deployments without further model inference. We compare retained, reset, exchanged and frozen-after-one memory with robust feedback and classical calibration. On Finger Spin, a prospective study localizes most of the observed gain to startup. On dexterous tongs, inherited controllers confer a large short-budget motor advantage, while longer standalone discovery yields high competence even with reset. Matched interventions show that harmful memory swaps can coexist with identical actions under stored and fresh identification. Changing dynamics reward updating relative to stale estimates, with smaller and inconsistent gains over reset. These results motivate reporting motor competence and fresh-calibration costs alongside apparent adaptation.
+
+**Recommended figures and tables.** Lead with nominal competence by discovery budget, paired startup windows, the reset versus frozen-after-one contrasts under drift and the matched prior versus fresh intervention. Tabulate individual sessions, incomplete runs, device-level uncertainty and cost assumptions. Keep diagnostics separate from confirmatory comparisons.
+
+**Questions for review.** How much prior engineering should be charged to modular discovery? Which physical changes make current observations insufficient? Does improved manipulation competence remove opportunities for adaptation on harder tasks? The next campaign studies manipulation breadth across eleven tasks with an explicitly privileged object-state interface. It has a separate clock and fresh cohorts. Earlier proprioceptive results are historical controls only.
+
 ## Twelve-hour review · 16:58:20 UTC on December 31
 
 The campaign started at 04:58:18 UTC. We will use the remaining time through January 1 at 04:58:18 UTC to test learning on recurring starts and separate the value of discovery time from the simulator allowance. The first 139 closed sessions include 24 hour-long searches. Two more are in progress. Feedback can substitute for saved calibration on both tasks. A new target campaign has lower priority because the required source and sensitivity tests have not passed together. [Allocation](../ROADMAP.md) · [Discovery record](../tables/x24_discovery.csv)

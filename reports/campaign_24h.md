@@ -1,5 +1,9 @@
 # Can a frozen robot program keep learning?
 
+## X24 final review and closure
+
+The January 1, 2027 04:58 UTC experimental deadline has passed. The final review was prepared after an interruption. All X24 allocations have settled. Three short discoveries never started, late studies missed their gates, and one unverified development batch remains excluded. The [final scientific assessment](scientific_review.md) records the evidence, competing explanations, costs and handoff. The chronological entries below preserve the decisions taken during research.
+
 **Before new sampling.** The passive-copy Spin study and the tongs contact-timing study cleared their pilot screens. Protocols for [128 devices](continual_adaptation.md) and [256 layouts](modular_adaptation.md) preserve every original file and use simultaneous uncertainty for six effects each.
 
 **Measurement at startup.** The prior and current first readings produced the same action sequence in 256/256 timing-matched jobs. Waiting improved tolerance to estimator noise. A new development screen found that unknown actuator gains complicate inference. [Physical evidence](modular_adaptation.md) · [Cost sensitivity](economic_analysis.md)

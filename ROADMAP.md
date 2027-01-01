@@ -1,5 +1,9 @@
 # What survives program distillation?
 
+## X24 final review
+
+X24 ended at its original experimental cutoff. The remaining short sessions and gated follow-ups are deferred. The authorized successor will study eleven DexJoCo manipulation tasks under a new observation contract after release verification and handoff. The January 8, 2027 manuscript target remains unchanged.
+
 ## Current priorities for January 8
 
 The interruption length study has closed. Finish the separate test of measurement origin, check contact response across 128 fresh starts and quantify which changed motor requests matter. Keep the latter custom simulations separate from native scores.

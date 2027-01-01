@@ -1,5 +1,9 @@
 # Compute and cost ledger
 
+## X24 final review
+
+At closeout, 803 settled allocations accounted for 1,130,459.39 measured CPU seconds and 1,503,801 allocated core seconds. No GPU time was allocated. Additional paid API expenditure was zero. Inference costs and tokens are unknown. Earlier snapshots below must not be added to these totals.
+
 ## December 31 research campaign
 
 The first three development studies used 986,389 simulation commands and about 992 worker CPU seconds. Separate discovery time and unobserved model costs remain outside those totals. [Cost ledger and decision rule](reports/economic_analysis.md)

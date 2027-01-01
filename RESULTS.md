@@ -1,5 +1,9 @@
 # Results
 
+## X24 final review
+
+On 256 new Spin devices, 84.3% of the memory gain occurred in the first 100 actions, with a paired 95% interval of 71.6% to 102.9%. In the matched tongs identification diagnostic, fresh and stored estimates produced identical actions in 256 of 256 comparisons. See the [final assessment](reports/scientific_review.md) for scope, failures and unresolved tests.
+
 ## Current findings
 
 **A passive copy could lose much of a controller’s useful work.** On 12 development devices the loss averaged 9.20 points for standalone Spin programs and 0.18 with inherited motors. In a separate tongs pilot, changing contact response only late in a job hurt more than changing it throughout. Both findings need new data. [Spin](reports/continual_adaptation.md) · [Tongs](reports/modular_adaptation.md) · [Individual programs](figures/x24_observed.png)

@@ -1,5 +1,9 @@
 # Scientific findings
 
+## X24 final review
+
+A damaging memory exchange can coexist with no advantage over fresh calibration. Long-budget tongs discovery also produced high success with reset. Under changing Spin dynamics, improvement over a frozen first estimate was larger than improvement over reset. [Evidence and alternative explanations](reports/scientific_review.md).
+
 ## Within-episode feedback already explains part of the apparent difficulty
 
 On tongs, masking two readings retained all 64 lifts yet lost 40 third pinches. On Spin, a strong robust alternative tolerated large additive offsets. These development controls motivate a more demanding test of persistent adaptation. [Mechanism](reports/modular_adaptation.md) · [Novelty assessment](reports/literature_review.md)
