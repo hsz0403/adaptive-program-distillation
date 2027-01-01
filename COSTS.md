@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Sensing interventions used 900 runs, 693,023 commands and 8,500.1 worker CPU seconds. The two independent signal audits used 8.3 additional CPU seconds. At 22:54 UTC on January 1, cumulative settled allocations totaled 220,112 allocated core seconds and 213,289.9 measured CPU seconds over 1,983 scheduler records, including 17 unsuccessful records. These totals overlap the component counts. Model inference costs and tokens are unknown. No GPU or separately paid API was used.
+The mouse study used 640 trials, 454,015 commands and 3,249.0 worker CPU seconds. The watering study used 1,020 unique trials, 356,754 commands and 2,841.5 worker CPU seconds. Verification used 21.4 additional CPU seconds. Duplicate work during a repair is excluded from unique counts and included in scheduler accounting. The 200 interventions and replay checks used 147,166 commands and 1,833.0 CPU seconds. Verifying the results and stall mechanism used 6.9 more CPU seconds. At 23:29 UTC on January 1, settled allocations totaled 251,707 allocated core seconds and 244,039.4 measured CPU seconds over 2,186 scheduler records. These include 17 unsuccessful records and overlap component counts. No GPU or paid API was used. Token usage and inference costs remain unknown.
 
 
 ## X24 final review

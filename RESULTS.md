@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-With the same two object readings per second, hammering scored 25/25 with the freshest timing band and 1/25 with the oldest. Assembly failed at every tested clock offset. In two tasks, the full instructions coincided with both hands engaging on 100/100 new starts, compared with 0/100 under short goals. All four programs scored 100/100 officially. A force check showed both left hands pressed down on average. There is only one discovery per condition so far. [Timing experiment](reports/dex11_timing.md) · [Hand roles and new study](reports/dex11_wording.md)
+In 64 matched starts the mouse carry program scored 63 nominal clicks, 37 with a lighter body and only 3 with a heavier body. The sliding parent scored 64 at each mass. The revised watering program passed 40/40 starts under each of four measurement errors. With accurate sensing and a real −10° turn of the sprayer, it failed all 20 starts. With the left arm held at its starting command, tablet entry stayed at 20/20. Assembly fell from 20/20 to 12/20 with live feedback and to 0/20 under right-hand replay. [Mass and yaw](reports/dex11_robustness.md) · [Arm interventions](reports/dex11_wording.md)
 
 
 ## X24 final review

@@ -95,3 +95,13 @@ With the same two object readings per second, hammering scored 25/25 with the fr
 The next tests ask whether bracing helps with task completion and whether wrist motion can compensate for stale object poses. We also registered ten randomized pairs of independent discovery sessions to isolate the effect of explicitly assigning grasp roles. Independent discovery continues on photography and microwave manipulation. A separate engineering study measures how quickly the hand can fold and place glasses while preserving clearance and limiting collision depth. The matrix counts the original controlled attempts separately from the full-instruction follow-up.
 
 [Clock timing](dex11_timing.md) · [Hand instructions](dex11_wording.md) · [Discovery sessions](../tables/dex11_discovery_runs.csv) · [Follow-up cells](../tables/dex11_followup.csv)
+
+## Robustness and the cost of requiring two hands
+
+In 64 matched starts the mouse carry program scored 63 nominal clicks, 37 with a lighter body and only 3 with a heavier body. The sliding parent scored 64 at each mass. The revised watering program passed 40/40 starts under each of four measurement errors. With accurate sensing and a real −10° turn of the sprayer, it failed all 20 starts.
+
+With the left arm held at its starting command, tablet entry stayed at 20/20. Assembly fell from 20/20 to 12/20 with live feedback and to 0/20 under right-hand replay. Can a single change to a command limit rescue failed insertions? A new 64-scene test holds the instructions and motor program fixed apart from that change. Further studies test pose assumptions, heavy loads and recovery after movement before pickup.
+
+Third independent short-goal sessions have begun on water, glasses and mouse. The three newly frozen camera and microwave assignments await independent assessment. A revised glasses controller is also under evaluation. All historical selections remain separate.
+
+[Robustness by condition](dex11_robustness.md) · [Why did eight insertions fail?](dex11_wording.md) · [Sensitivity to small errors](dex11_generalization.md) · [Current matrix](../tables/dex11_main_results.csv)

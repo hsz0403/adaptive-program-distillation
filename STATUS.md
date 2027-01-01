@@ -2,9 +2,9 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-With the same two object readings per second, hammering scored 25/25 with the freshest timing band and 1/25 with the oldest. Assembly failed at every tested clock offset. In two tasks, the full instructions coincided with both hands engaging on 100/100 new starts, compared with 0/100 under short goals. All four programs scored 100/100 officially. A force check showed both left hands pressed down on average. There is only one discovery per condition so far. [Timing experiment](reports/dex11_timing.md) · [Hand roles and new study](reports/dex11_wording.md)
+With the left arm held at its starting command, tablet entry stayed at 20/20. Assembly fell from 20/20 to 12/20 with live feedback and to 0/20 under right-hand replay. In 64 matched starts the mouse carry program scored 63 nominal clicks, 37 with a lighter body and only 3 with a heavier body. The sliding parent scored 64 at each mass. [Mass and yaw](reports/dex11_robustness.md) · [Arm interventions](reports/dex11_wording.md)
 
-The next tests ask whether bracing helps with task completion and whether wrist motion can compensate for stale object poses. We also registered ten randomized pairs of independent discovery sessions to isolate the effect of explicitly assigning grasp roles.
+Can a single change to a command limit rescue failed insertions? A new 64-scene test holds the instructions and motor program fixed apart from that change. Further studies test pose assumptions, heavy loads and recovery after movement before pickup.
 
 
 ## X24 final review and handoff

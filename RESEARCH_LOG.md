@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 1, 2027. Audited 900 sensing interventions, two pairs of instructions and 40 force replays. Registered an independent, randomized follow-up on explicit grasp roles. [Timing experiment](reports/dex11_timing.md) · [Hand roles and new study](reports/dex11_wording.md)
+January 1, 2027. Verified 640 mass trials, 1,020 rotation and sensing trials, and 200 arm interventions or replays. Preserved a 0/100 tablet result under temporal noise. [Mass and yaw](reports/dex11_robustness.md) · [Arm interventions](reports/dex11_wording.md)
 
 
 ## X24 final review recorded January 1, 2027

@@ -77,3 +77,13 @@ These four discovery sessions used 262,871 commands and 3,921.3 CPU seconds. The
 The [discovery ledger](../tables/dex11_discovery_runs.csv) counts submissions through the standard interface. Three engineering sessions also used separate development probes. Their [combined costs](../tables/dex11_extra_search.csv) include both sources of work. Mouse discovery lacks a CPU measurement for three passive probes. The cost of the inherited program remains separate. Session elapsed times include waiting for simulation and do not measure model computation.
 
 At 22:54 UTC on January 1, cumulative settled allocations totaled 220,112 allocated core seconds and 213,289.9 measured CPU seconds over 1,983 scheduler records, including 17 unsuccessful records. These totals overlap the component counts. Model inference costs and tokens are unknown. No GPU or separately paid API was used.
+
+## Rotation, body mass and arm interventions
+
+The mouse study used 640 trials, 454,015 commands and 3,249.0 worker CPU seconds. The watering study used 1,020 unique trials, 356,754 commands and 2,841.5 worker CPU seconds. Verification used 21.4 additional CPU seconds. Duplicate work during a repair is excluded from unique counts and included in scheduler accounting.
+
+The 200 interventions and replay checks used 147,166 commands and 1,833.0 CPU seconds. Verifying the results and stall mechanism used 6.9 more CPU seconds.
+
+Engineering discovery for glasses added 109,574 commands across 156 development trials and 919.6 measured CPU seconds, including the additional sensing cases in the [supplementary ledger](../tables/dex11_extra_search.csv). The original controller cost remains separate.
+
+At 23:29 UTC on January 1, settled allocations totaled 251,707 allocated core seconds and 244,039.4 measured CPU seconds over 2,186 scheduler records. These include 17 unsuccessful records and overlap component counts. No GPU or paid API was used. Token usage and inference costs remain unknown.

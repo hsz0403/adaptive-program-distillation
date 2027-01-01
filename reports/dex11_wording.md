@@ -37,3 +37,26 @@ The primary estimate is the average within-block change in official completion w
 These four discovery sessions used 262,871 commands and 3,921.3 CPU seconds. Their nominal and randomized tests used 323,546 commands and 4,641.2 CPU seconds. The 40 force replays used 16,019 additional commands and 154.9 CPU seconds. Model inference usage is unknown. No GPU or additional paid API was used.
 
 [Controller outcomes and uncertainty](../tables/dex11_role_wording.csv) · [Forces and contact coverage](../tables/dex11_role_pressure.csv)
+
+## Was the left arm necessary?
+
+With the left arm held at its starting command, tablet entry stayed at 20/20. Assembly fell from 20/20 to 12/20 with live feedback and to 0/20 under right-hand replay. These are within-program interventions on the full-instruction controllers E36 and E37. They use the first 20 nominal starts from each program. Each intact replay and intact live execution reproduced the original outcome, motion and contacts. We kept the simulated arms free to move and replaced one arm's commands with its normalized starting posture. In the live condition the program kept receiving the actual measured state. Replay uses the original right-hand actions and holds the last action if execution continues longer.
+
+| Task | Intact live | Neutral left and live right | Neutral left and replayed right | Neutral right |
+|---|---:|---:|---:|---:|
+| Tablet | 20 | 20 | 20 | 0 |
+| Assembly | 20 | 12 | 0 | 0 |
+
+Counts are out of 20. With the left arm neutral, all trials necessarily failed our additional role check. Official completion with live right feedback fell by **40 percentage points [20, 60]** for assembly. That feedback rescued 12 of the 20 replay failures, a gain of **60 points [40, 80]**. Tablet completion was unchanged in both comparisons, even though right-hand commands changed on all 20 live runs. The stand remained available. The evidence is specific to these starts and these placements.
+
+The arm intervention also moved the target relative to the original right-hand path. In the full program mean peak tray displacement was 190.4 mm. Without left commands it was 0.07 mm. Right-hand replay could miss simply because it was reaching for a tray that was elsewhere. A change in bracing force alone cannot explain this test.
+
+### A competing explanation for all eight failures
+
+The eight failed live runs never brought peg and tray into contact. The peg tip ended more than 150 mm above the floor of the socket. On all eight runs the right hand commanded exactly its internal lateral limit for the last 50 actions. None of the 12 successes did so. The simulator allowed additional motion. This pattern emerged from inspecting the failures and does not establish causality.
+
+We froze a variant with only this command range widened. A fresh comparison on 64 scenes crosses the original and widened range with intact and withheld left commands. The primary contrast asks whether the change rescues at least 15 points of physically verified official completion with the left arm withheld and a positive paired lower limit. The change may also harm intact performance. A successful rescue would weaken the case for mechanical necessity and leave the role requirement intact.
+
+All intervals on changes use 10,000 paired whole-start resamples. Wilson 95% intervals are 83.9–100% for 20/20, 38.7–78.1% for 12/20 and 0–16.1% for 0/20. The physical assays and post hoc diagnosis are descriptive. The 200 interventions and replay checks used 147,166 commands and 1,833.0 CPU seconds. Verifying the results and stall mechanism used 6.9 more CPU seconds. No GPU or incremental API payment was used. Model costs are unknown.
+
+[Five conditions by task](../tables/dex11_arm_intervention.csv) · [Paired effects](../tables/dex11_arm_pairs.csv)

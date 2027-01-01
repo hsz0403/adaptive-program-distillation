@@ -1,0 +1,11 @@
+first,second,metric,delta,lo,hi,wins,losses
+E33 independent,E33 coupled,native,-0.109375,-0.28125,0.0625,12,19
+E33 light,E33 nominal,native,-0.40625,-0.53125,-0.28125,0,26
+E33 heavy,E33 nominal,native,-0.9375,-0.984375,-0.875,0,60
+E34 light,E34 nominal,native,0.0,0.0,0.0,0,0
+E34 heavy,E34 nominal,native,0.0,0.0,0.0,0,0
+E33 nominal,E34 nominal,joint,0.984375,0.953125,1.0,63,0
+E33 coupled,E34 coupled,joint,0.5625,0.4375,0.6875,36,0
+E33 independent,E34 independent,joint,0.453125,0.328125,0.578125,29,0
+E33 light,E34 light,joint,0.46875,0.34375,0.59375,30,0
+E33 heavy,E34 heavy,joint,0.0,0.0,0.0,0,0

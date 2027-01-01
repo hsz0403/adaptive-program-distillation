@@ -61,3 +61,9 @@ We compared three engineering revisions with their inherited programs at 1 mm an
 Tablet entry remained fragile. The revision gained 30 cases and lost 15 with fresh noise, a 15-point change [2, 28]. With sustained error the difference was two points [−6, 10]. The comparison changes the controller and the contact arrangement together. It cannot isolate the causal effect of holding a tablet. Separate pose correction experiments used a different controller. We used 10,000 paired resamples of starts with descriptive 95% intervals across six secondary contrasts, without multiplicity adjustment. Saturated outcomes can underestimate uncertainty. One program pair per task cannot establish an effect of engineering in general.
 
 [Paired sensing results](../tables/dex11_engineering_sensing.csv) · [Cell counts and Wilson intervals](../tables/dex11_followup.csv)
+
+## What happens when the task description specifies both hands?
+
+On independent program banks at 1 mm and 1° of error, E35, the short tablet goal, retained 51/100 under persistent bias and 100/100 under temporal noise. E36, the full goal, retained 22 and **zero**. Both had 100 nominal successes. On assembly, E38 (short) retained 100 and 99, while E37 (full) retained 76 and 100. These are four specific programs with distinct search histories. The differences cannot be attributed to wording alone. A new investigation should isolate which observations and switching decisions matter in the tablet collapse. See the [cell estimates](../tables/dex11_followup.csv) for Wilson intervals.
+
+In 64 matched starts the mouse carry program scored 63 nominal clicks, 37 with a lighter body and only 3 with a heavier body. The sliding parent scored 64 at each mass. The revised watering program passed 40/40 starts under each of four measurement errors. With accurate sensing and a real −10° turn of the sprayer, it failed all 20 starts. See [matched tests and limitations](dex11_robustness.md).

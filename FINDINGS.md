@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A favorable measurement clock concealed failures at the same update rate. Sustained grasp contact was compatible with downward pressure against a fixture. [Timing experiment](reports/dex11_timing.md) · [Hand roles and new study](reports/dex11_wording.md)
+The same success rate concealed different reliance on the second arm. The controller that consistently tolerated a biased sprayer observation failed when the physical sprayer started at one of the tested angles. [Mass and yaw](reports/dex11_robustness.md) · [Arm interventions](reports/dex11_wording.md)
 
 
 ## X24 final review

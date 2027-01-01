@@ -56,3 +56,8 @@ A separate custom yaw test for watering encountered an observation type check be
 ## Two ways to misread success
 
 With the same two object readings per second, hammering scored 25/25 with the freshest timing band and 1/25 with the oldest. Assembly failed at every tested clock offset. A single measurement clock can make a fixed controller look robust to slow sensing. Varying its phase exposed that dependence on the [hammer task](dex11_timing.md). Even correct hand contact can be sustained entirely on a fixture, as seen in the [force checks](dex11_wording.md). The next causal comparison withholds the left arm.
+
+
+## Is the left hand holding the object or putting it within reach?
+
+All eight unsuccessful live right-hand trials after left-arm withdrawal ended without peg–tray contact. Every one reached an internal command limit. This prompted [a new prospective comparison](dex11_wording.md). The earlier tablet program also lost every temporally noisy trial under the full instruction in one discovery. See [the condition breakdown](dex11_generalization.md). The physical yaw panel has now passed all 1,020 checks with the original scenes and duplicate-work qualification preserved.
