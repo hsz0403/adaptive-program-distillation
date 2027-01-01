@@ -1,25 +1,39 @@
-# When does task wording change how a robot uses its hands?
+# Does stating the hand roles change the manipulation?
 
-We shortened the public discovery goals. This removed some role requirements in the simulator descriptions. A program can satisfy the supplied goal and receive native credit while leaving a hand unused. The discrepancy changes what we can infer from high scores.
+All four new paired-instruction programs scored 100/100 nominally. Both full-instruction programs met their hand-role check on 100/100 starts. Neither short-goal program ever moved its left hand command. The contact result leaves a mechanical ambiguity. Either hand could steady an object while a fixture bears its weight.
 
-| Task | Detail omitted from the short goal | First nominal execution audit |
-|---|---|---|
-| Tablet | Grasp the device as well as entering the digits | Stand provided support. No left-hand case contact in 100 starts. |
-| Assembly | Left hand takes tray and right hand takes peg | Seated 100 insertions using a table-supported tray without left-hand contact. |
-| Hanoi | Right hand on medium and left on small for the final two moves | Both hands carried each disk in all 100 starts. The stronger single-hand grasp check was inconclusive. |
-| Photograph | Left-hand camera grasp and right-hand shutter press | Both roles observed in 100 starts. |
-| Microwave | Explicitly open the door before placing the food | Two hands played distinct roles in 100 starts. The original description does not assign hands. |
+## Exploratory comparison
 
-For tablet a second independent discovery also scored 100/100 on new nominal starts and 100/100 on matched native randomized dynamics. In each of the 100 nominal trials the device remained on the stand during entry and the left hand never touched it. For each fixed program the 95% Wilson interval for zero contacts is 0% to 3.7%, and for 100 successes it is 96.3% to 100%. There are two discovery sessions. A repeated outcome cannot identify whether the wording caused it.
+We paired one independently synthesized controller per goal description for each task. Both conditions provided the same privileged geometric interface, with no demonstration, inherited policy or official reward. Solvers received either a short goal or the installed task description, which asks them to hold the tablet or to grasp the tray and peg with the specified hands. The change also affects other details. Each session had up to 3,600 elapsed seconds and 80,000 development commands. The order was randomized within each pair. After each selection and freeze, we drew 100 new native starts, with separate banks between programs.
 
-The initial sheets for bucket and glasses also omitted loading and placing the folded glasses into the case. The two agents recorded a public goal clarification during discovery. The first assembly description was more general than the follow-up insertion instruction. Neither described left-hand grasp. These variations are a limitation of discovery standardization. The task registry lists the later short formulations.
+| Task and goal | Program | Official | Official and roles | Official with randomized dynamics | Development commands |
+|---|---|---:|---:|---:|---:|
+| Tablet, short | E35 | 100 | 0 | 100 | 25,217 |
+| Tablet, full | E36 | 100 | 100 | 100 | 78,182 |
+| Assembly, short | E38 | 100 | 0 | 99 | 79,735 |
+| Assembly, full | E37 | 100 | 100 | 100 | 79,737 |
 
-## A prospective comparison
+Counts are out of 100. Wilson 95% limits are 96.3–100% for a perfect score, 94.6–99.8% for 99, and 0–3.7% for zero. Each contrast clears our descriptive 20-point screen without a nominal loss. We have **one discovery per cell**. Within-program limits cannot establish a reliable instruction effect. On tablet the full description coincided with more than three times as many development commands.
 
-We have registered fresh controlled sessions with either the short formulation or the installed benchmark task description. Other materials, budgets and allowed development observations stay the same. The two primary cases are tablet and assembly. We will measure official success alongside clean tablet entry with continuous grasp, and peg insertion with both grips at entry. We will report contact, bracing and lifting separately. A tray can be grasped on a table. Continuous grasp can miss valid bracing. The other three two-arm tasks provide secondary checks. No change to existing cohorts.
+The tablet check requires a clean entry sequence with continuous measured left grasp. Left handedness is our diagnostic choice. The assembly check requires physical peg insertion by the right hand with both grasps at entry. In every full-description case, the stand still touched the tablet or the tray still touched the table. On assembly the full-description program transported the tray before entry but retained the peg at seating in all 100 cases. The short-goal program released the peg every time. All four programs remained below 5 mm of sampled overlap. Release and unsupported grasp are additional diagnostics.
 
-We will use up to 3,600 seconds and 80,000 commands per solver, freeze before drawing 100 new nominal starts per program, and show every independent outcome. We randomized which wording is launched first within task while balancing the two primary tasks. One pair per task is exploratory. A 20-point gain in the physical role measure with at most five points lost on native completion would motivate replication. The descriptions also differ in wording beyond hand roles. If effects emerge, would a comparison changing just the hand requirement isolate the cause?
+## What did the second hand do?
 
-[Task registry](dex11_task_registry.md) · [Physical checks](dex11_failure_analysis.md) · [Native evaluation protocol](dex11_protocol.md)
+We replayed the first 20 nominal starts of each full-description program, retaining every physics sample at 500 Hz. We checked static load direction before contact. We integrated over key entry for the tablet and the final 25 control ticks through insertion for the tray. The left hand remained in contact throughout both windows. With upward positive, mean vertical forces in units of object weight were as follows.
 
-The second tablet search used 18,412 controls and 279.4 worker CPU seconds. The two evaluation conditions used 32,800 controls and 562.4 CPU seconds. No GPU or paid API calls. Inference cost is unknown. The first attempt appears in the [discovery table](../tables/dex11_discovery_runs.csv).
+| Object | Left hand | Fixture | Cases supported clear of fixture |
+|---|---:|---:|---:|
+| Tablet | −0.032 | 1.037 | 0/20 |
+| Tray | −4.352 | 5.352 | 0/20 |
+
+In both cases the left hand pressed down on average. The assembly program applied a surprisingly large compressive load. A supported contact can still prevent sliding. None met the stricter screen of majority left support with sustained contact and no fixture support, with a Wilson upper limit of 16.1% for each program. We registered a comparison that withholds the left arm during both action replay and live feedback. Can the right hand complete the original task without that bracing? Does the answer depend on online corrections?
+
+## Registered follow-up with a single added sentence
+
+In a new randomized study, two fresh sessions per block receive the same short goal, with one additional sentence specifying grasp roles in a randomly assigned session. Each task has five blocks, for 20 sessions in total. Every session has the same resource ceilings as above. Sessions have disjoint development banks. We freeze before drawing 100 nominal scenes per submitted program. An exhausted discovery without a solution counts as zero for capability. An infrastructure failure is missing. All assigned sessions remain in the record.
+
+The primary estimate is the average within-block change in official completion with the role check, weighting tasks equally. We seek a gain of at least 30 points with at most a five-point observed loss on official completion. This loss guard is descriptive. The primary test uses all 1,024 block sign assignments, two-sided. We will report 10,000 bootstrap resamples of blocks within tasks, intervals that also resample scenes, and all individual controller outcomes. No significance claim will be made for an incomplete or inequivalent design. Earlier pairs are excluded. A remaining question is how often explicit role instructions buy meaningful control rather than mechanically redundant contact.
+
+These four discovery sessions used 262,871 commands and 3,921.3 CPU seconds. Their nominal and randomized tests used 323,546 commands and 4,641.2 CPU seconds. The 40 force replays used 16,019 additional commands and 154.9 CPU seconds. Model inference usage is unknown. No GPU or additional paid API was used.
+
+[Controller outcomes and uncertainty](../tables/dex11_role_wording.csv) · [Forces and contact coverage](../tables/dex11_role_pressure.csv)

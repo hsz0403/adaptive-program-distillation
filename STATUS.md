@@ -2,9 +2,9 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A revised mouse controller carried the device and then clicked it in 97/100 native starts, falling to 57/100 with randomized dynamics. The original sliding strategy kept 100/100 official successes in both conditions. Watering kept 100/100 official successes with both programs. The revision reduced mean peak hand overlap by 1.55 mm at a cost of 18.94 commands on nominal starts. [Mouse](reports/dex11_mouse.md) · [Watering](reports/dex11_watering.md) · [Search histories](reports/dex11_scaling.md) · [Hanoi forces](reports/dex11_hanoi.md)
+With the same two object readings per second, hammering scored 25/25 with the freshest timing band and 1/25 with the oldest. Assembly failed at every tested clock offset. In two tasks, the full instructions coincided with both hands engaging on 100/100 new starts, compared with 0/100 under short goals. All four programs scored 100/100 officially. A force check showed both left hands pressed down on average. There is only one discovery per condition so far. [Timing experiment](reports/dex11_timing.md) · [Hand roles and new study](reports/dex11_wording.md)
 
-Independent third attempts and full-instruction searches continue. The next checks separate mouse mass from geometry, test puzzle layouts under rotation and examine faster loaded bucket lifts.
+The next tests ask whether bracing helps with task completion and whether wrist motion can compensate for stale object poses. We also registered ten randomized pairs of independent discovery sessions to isolate the effect of explicitly assigning grasp roles.
 
 
 ## X24 final review and handoff

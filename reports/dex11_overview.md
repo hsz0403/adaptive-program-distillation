@@ -87,3 +87,11 @@ Both hands shared vertical load in all 126 disk transfers sampled across the 26 
 The engineering entries for mouse and watering use fixed development selections. The mouse revision is included even though its official score is lower. Each program is compared with its own parent on fresh matched starts. The first-pass and second-pass controlled results stay separate. Independent third attempts and full-instruction searches continue. The next checks separate mouse mass from geometry, test puzzle layouts under rotation and examine faster loaded bucket lifts.
 
 [Mouse airlift](dex11_mouse.md) · [Aimed watering](dex11_watering.md) · [Hanoi loads](dex11_hanoi.md) · [All first-pass submissions](dex11_scaling.md) · [Pose errors](dex11_generalization.md)
+
+## What the controller measures and what the goal asks it to do
+
+With the same two object readings per second, hammering scored 25/25 with the freshest timing band and 1/25 with the oldest. Assembly failed at every tested clock offset. In two tasks, the full instructions coincided with both hands engaging on 100/100 new starts, compared with 0/100 under short goals. All four programs scored 100/100 officially. A force check showed both left hands pressed down on average. There is only one discovery per condition so far.
+
+The next tests ask whether bracing helps with task completion and whether wrist motion can compensate for stale object poses. We also registered ten randomized pairs of independent discovery sessions to isolate the effect of explicitly assigning grasp roles. Independent discovery continues on photography and microwave manipulation. A separate engineering study measures how quickly the hand can fold and place glasses while preserving clearance and limiting collision depth. The matrix counts the original controlled attempts separately from the full-instruction follow-up.
+
+[Clock timing](dex11_timing.md) · [Hand instructions](dex11_wording.md) · [Discovery sessions](../tables/dex11_discovery_runs.csv) · [Follow-up cells](../tables/dex11_followup.csv)

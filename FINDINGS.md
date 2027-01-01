@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Across all 250 submissions from the first eleven searches, we observed eight declines on paired starts. They clustered in three tasks. The median time to a first 8/8 result was 7 minutes 57 seconds. A revised mouse controller carried the device and then clicked it in 97/100 native starts, falling to 57/100 with randomized dynamics. The original sliding strategy kept 100/100 official successes in both conditions. [Mouse](reports/dex11_mouse.md) · [Watering](reports/dex11_watering.md) · [Search histories](reports/dex11_scaling.md) · [Hanoi forces](reports/dex11_hanoi.md)
+A favorable measurement clock concealed failures at the same update rate. Sustained grasp contact was compatible with downward pressure against a fixture. [Timing experiment](reports/dex11_timing.md) · [Hand roles and new study](reports/dex11_wording.md)
 
 
 ## X24 final review

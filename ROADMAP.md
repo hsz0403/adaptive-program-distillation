@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Independent third attempts and full-instruction searches continue. The next checks separate mouse mass from geometry, test puzzle layouts under rotation and examine faster loaded bucket lifts. [Scientific review](reports/dex11_scientific_review.md)
+The next tests ask whether bracing helps with task completion and whether wrist motion can compensate for stale object poses. We also registered ten randomized pairs of independent discovery sessions to isolate the effect of explicitly assigning grasp roles. [Timing experiment](reports/dex11_timing.md) · [Hand roles and new study](reports/dex11_wording.md)
 
 
 ## X24 final review

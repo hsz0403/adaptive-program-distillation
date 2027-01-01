@@ -67,3 +67,13 @@ Scoring 157 distinct files on eight starts each required 961,836 commands and 9,
 Mechanical verification used 22,008 replay commands and 571.4 worker CPU seconds.
 
 At 22:28 UTC on January 1, cumulative settled allocations totaled 195,946 allocated core seconds and 189,712.1 measured CPU seconds over 1,830 scheduler records, including 17 unsuccessful records. These totals overlap the component counts. Model inference costs and tokens are unknown. No GPU or separately paid API was used.
+
+## Sensing and instruction studies
+
+Sensing interventions used 900 runs, 693,023 commands and 8,500.1 worker CPU seconds. The two independent signal audits used 8.3 additional CPU seconds.
+
+These four discovery sessions used 262,871 commands and 3,921.3 CPU seconds. Their nominal and randomized tests used 323,546 commands and 4,641.2 CPU seconds. The 40 force replays used 16,019 additional commands and 154.9 CPU seconds.
+
+The [discovery ledger](../tables/dex11_discovery_runs.csv) counts submissions through the standard interface. Three engineering sessions also used separate development probes. Their [combined costs](../tables/dex11_extra_search.csv) include both sources of work. Mouse discovery lacks a CPU measurement for three passive probes. The cost of the inherited program remains separate. Session elapsed times include waiting for simulation and do not measure model computation.
+
+At 22:54 UTC on January 1, cumulative settled allocations totaled 220,112 allocated core seconds and 213,289.9 measured CPU seconds over 1,983 scheduler records, including 17 unsuccessful records. These totals overlap the component counts. Model inference costs and tokens are unknown. No GPU or separately paid API was used.

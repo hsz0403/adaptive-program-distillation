@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The 20 newly listed engineering and matched baseline cells used 875,717 commands and 8,484.3 worker CPU seconds on 2,000 episodes. At 22:28 UTC on January 1, cumulative settled allocations totaled 195,946 allocated core seconds and 189,712.1 measured CPU seconds over 1,830 scheduler records, including 17 unsuccessful records. These totals overlap the component counts. Model inference costs and tokens are unknown. No GPU or separately paid API was used.
+Sensing interventions used 900 runs, 693,023 commands and 8,500.1 worker CPU seconds. The two independent signal audits used 8.3 additional CPU seconds. At 22:54 UTC on January 1, cumulative settled allocations totaled 220,112 allocated core seconds and 213,289.9 measured CPU seconds over 1,983 scheduler records, including 17 unsuccessful records. These totals overlap the component counts. Model inference costs and tokens are unknown. No GPU or separately paid API was used.
 
 
 ## X24 final review

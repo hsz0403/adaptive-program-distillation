@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 1, 2027. Verified paired carry and watering studies, 126 disk transfers at full physics rate, engineering sensitivity and all 250 first-pass submissions. [Mouse](reports/dex11_mouse.md) · [Watering](reports/dex11_watering.md) · [Search histories](reports/dex11_scaling.md) · [Hanoi forces](reports/dex11_hanoi.md)
+January 1, 2027. Audited 900 sensing interventions, two pairs of instructions and 40 force replays. Registered an independent, randomized follow-up on explicit grasp roles. [Timing experiment](reports/dex11_timing.md) · [Hand roles and new study](reports/dex11_wording.md)
 
 
 ## X24 final review recorded January 1, 2027
