@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-With twice the nominal tongs density, a fixed revision recovered 49 of 50 starts from 0 of 50 for the parent. The gain was 98 percentage points [94, 100]. The informed selector chose the very same program. A separate fixed tablet revision gained 87.5 points [82, 92.5] across two measurement-error conditions without losing nominal success. In 20 paired assembly replays the revised left hand bore essentially the full weight of the tray before insertion. The parent left the tray on the table. Both succeeded every time. [Tongs and density](reports/dex11_density.md) · [Tablet and measurement geometry](reports/dex11_tablet.md) · [Assembly and force](reports/dex11_assembly.md) · [11-task matrix](tables/dex11_main_results.csv)
+The first discovery on each of 11 tasks yielded a combined score of 43/176 on the five-minute submissions and 176/176 at minute 15. Each task had 16 paired, previously unseen starts. The two later cuts were also perfect, but by minute 60 every search had already stopped. Second solvers for Hanoi, hammer and bucket each scored 100/100 on nominal starts and 100/100 under official dynamics. The new Hanoi controller used only the right hand on the disks. All 100 hammer trials had a held strike but failed the 5 mm hand self-contact screen. [Time checkpoints](reports/dex11_scaling.md) · [Observation tests](reports/dex11_feedback.md) · [Replication](reports/dex11_discovery.md) · [Task matrix](tables/dex11_main_results.csv)
 
 
 ## X24 final review

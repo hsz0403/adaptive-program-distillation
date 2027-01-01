@@ -59,3 +59,11 @@ In 20 paired assembly replays the revised left hand bore essentially the full we
 Do the two fixed revisions survive simultaneous physical change and pose error? A paired 576-trial test is registered. Independent discovery replications, a suspended-tablet engineering study and harder Hanoi layouts remain separate.
 
 [Two load conditions that separated the controllers](dex11_density.md) · [A point of reference for pose errors](dex11_tablet.md) · [Assembly forces](dex11_assembly.md) · [When to pursue memory](dex11_adaptation.md)
+
+## Timing, feedback and independent rediscovery
+
+The first discovery on each of 11 tasks yielded a combined score of 43/176 on the five-minute submissions and 176/176 at minute 15. Each task had 16 paired, previously unseen starts. The two later cuts were also perfect, but by minute 60 every search had already stopped. Holding all nonrobot readings at their initial values reduced native completion from 220/220 to 75/220. Delaying them by five commands preserved 220/220 even though actions changed on 200 starts. Second solvers for Hanoi, hammer and bucket each scored 100/100 on nominal starts and 100/100 under official dynamics. The new Hanoi controller used only the right hand on the disks. All 100 hammer trials had a held strike but failed the 5 mm hand self-contact screen.
+
+[Time checkpoints](dex11_scaling.md) · [Which observations mattered](dex11_feedback.md) · [Independent replication](dex11_discovery.md)
+
+Independent discoveries, comparisons of assigned hand roles, feedback frequency, combined stress and harder layouts are under study. We are comparing fixed-structure tuning with continued code discovery on new prefixes. The first scientific review is due at 22:01 UTC. The matrix counts launched controlled short-instruction attempts. The role comparison has separate instructions and is excluded from this count. Main success rates still refer to first discoveries.

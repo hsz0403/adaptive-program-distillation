@@ -40,3 +40,31 @@ The arm intervention used 255,407 control steps and 2,628.6 CPU seconds. The fiv
 Next we will vary the refresh rate and isolate measurements before and after grasp. Does object feedback matter under actual physical disturbances? Should a successful coordination benchmark require evidence from an intervention on both arms in addition to the native task outcome?
 
 [Arm outcomes](../tables/dex11_arm_roles.csv) · [Paired observation interventions](../tables/dex11_feedback.csv) · [Hand roles and task wording](dex11_wording.md)
+
+## Complete observation experiment across all eleven tasks
+
+How much does success depend on information acquired after the first action? We expected updated scene information to matter most when the controller must relocate a moving object. We finished the original six tasks and the registered extension to the other five. The combined evidence supersedes partial counts for this same intervention. Each frozen first policy receives the first 20 of its existing nominal evaluation starts under nine conditions. Within a condition each task has equal weight.
+
+![Matched observation interventions and discovery checkpoints](../figures/dex11_time_feedback.png)
+
+Holding all nonrobot readings at their initial values reduced native completion from 220/220 to 75/220. Delaying them by five commands preserved 220/220 even though actions changed on 200 starts. The 65.9 point loss under frozen readings had a conditional paired 95% interval of 63.2 to 68.6 points. Holding poses while continuing articulated readings produced the same 75 successes, case by case. Bucket, microwave and Hanoi each retained 20/20 with initial readings alone. Only microwave had no detectable action change under this substitution. Bucket and Hanoi both changed commands on every start. The experiment preserves live robot readings throughout those tests.
+
+| Intervention | Completions | What it controls |
+|---|---:|---|
+| Full feedback | 220/220 | Repeated controller execution |
+| Own actions replayed | 220/220 | Matched deterministic playback |
+| Five-command delay | 220/220 | 100 ms of nonrobot latency |
+| First sample only | 75/220 | No new nonrobot data |
+| Frozen poses | 75/220 | Articulated readings still live |
+| Different scene | 45/220 | Synchronized nonrobot readings from donor |
+| Donor actions | 46/220 | Open-loop playback from a different start |
+| Constant example | 28/220 | Robot-only input plus fixed substitute scene |
+| Temporary corruption | 206/220 | 10 mm and 10° on commands 100–149 |
+
+The apparent one-case difference between donor controls conceals five discordant starts. All five were mouse trials, two won by donor readings and three by donor actions. Their agreement on the other tasks does not establish that the policies ignore robot state. A constant scene is a deployment intervention and can be internally inconsistent. Independent discovery under restricted sensing is a separate control.
+
+Only tablet, mouse and Hanoi changed commands under the temporary error. Among these 60 trials, 46 ended successfully. Tablet fell to 6/20. Mouse and Hanoi retained 20/20 each. Final completion after an action change does not establish active recovery. A future intervention should measure departure from the task trajectory, then return. Which tasks truly require frequent feedback, and which require only occasional reliable observations?
+
+We count action differences over 0.000001 in any component. Timing, failures, command changes and pointwise 95% Wilson limits are available by task. Resampling uses 10,000 draws within each task, pairing the two directions of donor exchange. Descriptive bounds condition on eleven programs and have no family-wide error guarantee. Perfect outcomes have degenerate bootstrap bounds. Each 20/20 task has a Wilson interval of 83.9–100%. Checkpoint testing used 40 distinct files on 640 starts, 519,710 control steps and 5,619.2 worker CPU seconds. Feedback testing used 1,980 replays, 1,481,852 steps and 15,730.7 worker CPU seconds. Each count is incremental to the original discovery and release tests.
+
+[Task results](../tables/dex11_feedback.csv) · [Paired disagreements](../tables/dex11_feedback_pairs.csv) · [Equal-task summaries](../tables/dex11_feedback_summary.csv)

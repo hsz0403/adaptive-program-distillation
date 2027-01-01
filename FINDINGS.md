@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A large shift-induced drop can exaggerate the potential benefit of learning. With twice the nominal tongs density, a fixed revision recovered 49 of 50 starts from 0 of 50 for the parent. The gain was 98 percentage points [94, 100]. The informed selector chose the very same program. A separate fixed tablet revision gained 87.5 points [82, 92.5] across two measurement-error conditions without losing nominal success. A separate physics-rate audit detected real changes in load support despite identical completion scores. [Tongs and density](reports/dex11_density.md) · [Tablet and measurement geometry](reports/dex11_tablet.md) · [Assembly and force](reports/dex11_assembly.md) · [11-task matrix](tables/dex11_main_results.csv)
+Holding all nonrobot readings at their initial values reduced native completion from 220/220 to 75/220. Delaying them by five commands preserved 220/220 even though actions changed on 200 starts. The new Hanoi solver used one hand and the second hammer solver reproduced excessive finger overlap despite perfect native scores. [Time checkpoints](reports/dex11_scaling.md) · [Observation tests](reports/dex11_feedback.md) · [Replication](reports/dex11_discovery.md) · [Task matrix](tables/dex11_main_results.csv)
 
 
 ## X24 final review

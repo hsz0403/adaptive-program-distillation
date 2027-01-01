@@ -1,0 +1,9 @@
+evaluation,task,event,n,observed,low,high
+E19,bimanual_hanoi,completed tower geometry,100,100,0.9630065017930163,1.0
+E19,bimanual_hanoi,left disk contact,100,0,0.0,0.036993498206983715
+E19,bimanual_hanoi,right small disk contact,100,100,0.9630065017930163,1.0
+E19,bimanual_hanoi,right medium disk contact,100,100,0.9630065017930163,1.0
+E19,bimanual_hanoi,both prescribed roles,100,0,0.0,0.036993498206983715
+E25,hammer_nail,held tool strike,100,100,0.9630065017930163,1.0
+E25,hammer_nail,strike and hand overlap at most 5 mm,100,0,0.0,0.036993498206983715
+E26,pick_bucket,loaded lift and physical witness,100,100,0.9630065017930163,1.0

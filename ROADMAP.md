@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Do the two fixed revisions survive simultaneous physical change and pose error? A paired 576-trial test is registered. Independent discovery replications, a suspended-tablet engineering study and harder Hanoi layouts remain separate. Next report the checkpoint study and full manipulation audits. Replicate the discovery process across all eleven tasks, with separate estimates for official success and physical role compliance.
+Independent discoveries, comparisons of assigned hand roles, feedback frequency, combined stress and harder layouts are under study. We are comparing fixed-structure tuning with continued code discovery on new prefixes. The first scientific review is due at 22:01 UTC. The strongest alternatives to a timing explanation include search probes at early cutoffs, early stopping, task wording and easy native starts.
 
 
 ## X24 final review
