@@ -49,3 +49,13 @@ The engineering revision and its inherited parent each completed 100/100 paired 
 A custom Hanoi program passed physical checks in 24/24 development trials, including eight seven-move towers. Independent tests on previously unseen layouts are pending. The official benchmark score is unchanged. We are testing the limits of fixed control under changed tool weight before investigating persistent memory.
 
 [Assembly and supported insertion](dex11_assembly.md) · [Seven moves](dex11_hanoi.md) · [Independent tablet discovery](dex11_tablet.md) · [Tongs recovery](dex11_density.md)
+
+## Strong fixed baselines narrow the case for memory
+
+With twice the nominal tongs density, a fixed revision recovered 49 of 50 starts from 0 of 50 for the parent. The gain was 98 percentage points [94, 100]. The informed selector chose the very same program. A separate fixed tablet revision gained 87.5 points [82, 92.5] across two measurement-error conditions without losing nominal success.
+
+In 20 paired assembly replays the revised left hand bore essentially the full weight of the tray before insertion. The parent left the tray on the table. Both succeeded every time. These physical checks test the role of a hand separately from whether the simulator accepted the action sequence. The nominal results for the first controlled attempts remain 100/100 on every task. In a separate native check, the engineering Hanoi variant reached the physical goal on 100/100 new starts. Its shared carry did not pass the stricter check for designated individual grasps. Performance on held-out puzzle layouts is a separate question. The engineering experiments used different budgets. The matrix gives their own nominal sample sizes and Wilson intervals. The earlier observation, error, latency and size columns refer to the first controlled program.
+
+Do the two fixed revisions survive simultaneous physical change and pose error? A paired 576-trial test is registered. Independent discovery replications, a suspended-tablet engineering study and harder Hanoi layouts remain separate.
+
+[Two load conditions that separated the controllers](dex11_density.md) · [A point of reference for pose errors](dex11_tablet.md) · [Assembly forces](dex11_assembly.md) · [When to pursue memory](dex11_adaptation.md)

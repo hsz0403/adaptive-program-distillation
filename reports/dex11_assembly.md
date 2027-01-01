@@ -37,3 +37,20 @@ The parent used 16 distinct files in 24 submissions, 129 development episodes, 5
 A second independent solver under the short goal reached 100/100 on nominal starts and 100/100 with native randomized dynamics. The 95% Wilson interval in each condition is 96.3–100%. On all 100 nominal starts we verified physical insertion, with no left-hand contact with the tray. This repeats the original tabletop behavior despite the second instruction clarifying insertion. Neither short description required a left-hand grasp. The full wording is being studied separately. We kept separate development and evaluation banks, with up to 3,600 seconds and 80,000 commands for discovery.
 
 This attempt used 11 distinct files in 21 submissions, 122 development episodes, 57,781 commands and 749.5 worker CPU seconds. Its two verified evaluation conditions used 87,575 steps and 1,334.9 CPU seconds. Other controllers’ results and additional conditions remain distinct. [Evaluation receipts](../tables/dex11_followup.csv)
+
+## Did the left hand actually bear the weight?
+
+A hand can touch the tray without supporting it. To check whether that explains the earlier grasp result, we replayed the first 20 paired starts at the physics rate, retaining the original action streams. We verified the measured poses and native outcome against the originals. This is an additional diagnostic of existing episodes. No further independent policies or starts are included.
+
+Over the 0.5 seconds ending at insertion, we measured upward contact impulse delivered to the tray by each hand, the table and other bodies. Each impulse was divided by the weight of the tray times 0.5 seconds. At rest before manipulation the tabletop measurement recovered the expected weight within the specified 10% tolerance. We required the left hand to carry more than half the load on average, with pressure on at least 95% of physics steps and no supporting fixture pressure.
+
+| Diagnostic | Parent | Revised |
+|---|---:|---:|
+| Native completion | 20/20 | 20/20 |
+| Left hand carries the tray | 0/20 | 20/20 |
+| Average fraction of weight borne by left hand | 0 | 0.99998 |
+| Average fraction borne by the table | 1 | 0 |
+
+The paired mean change in left support was 0.99998 [0.99994, 1.00002] from 10,000 whole-scene resamples. At every 2 ms sample in each revised window the hand maintained pressure and the table supplied none. Wilson 95% limits on the corresponding binary event are 83.9–100% for the revision versus 0–16.1% for the parent. The small range of force estimates reflects the short, nearly stationary hold in this simulator. It supplies no estimate of real-world grip safety. An arm-removal intervention addresses the separate question of whether this physical role was necessary for the commands to succeed.
+
+The physical assembly audit replayed 15,852 commands in 96.1 CPU seconds. No new discovery cost. [Load decomposition](../tables/dex11_assembly_load.csv)

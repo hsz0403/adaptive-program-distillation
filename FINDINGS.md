@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A high native assembly score can hide distinct physical solutions. The engineering revision and its inherited parent each completed 100/100 paired assemblies. Only the revision carried the tray above the table during insertion, in all 100 cases. Mean final alignment error increased by 0.39 mm. Both initial tablet discoveries used the fixture. The full-instruction study will examine whether wording affects this behavior.
+A large shift-induced drop can exaggerate the potential benefit of learning. With twice the nominal tongs density, a fixed revision recovered 49 of 50 starts from 0 of 50 for the parent. The gain was 98 percentage points [94, 100]. The informed selector chose the very same program. A separate fixed tablet revision gained 87.5 points [82, 92.5] across two measurement-error conditions without losing nominal success. A separate physics-rate audit detected real changes in load support despite identical completion scores. [Tongs and density](reports/dex11_density.md) · [Tablet and measurement geometry](reports/dex11_tablet.md) · [Assembly and force](reports/dex11_assembly.md) · [11-task matrix](tables/dex11_main_results.csv)
 
 
 ## X24 final review

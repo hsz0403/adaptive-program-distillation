@@ -2,9 +2,9 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The eleven original programs remain frozen. Each reached 100/100 on native nominal starts. The engineering revision and its inherited parent each completed 100/100 paired assemblies. Only the revision carried the tray above the table during insertion, in all 100 cases. Mean final alignment error increased by 0.39 mm. Independent second discoveries for assembly and tablet each achieved 100/100 nominally, again without using the left hand on the tray or tablet. At 1 mm and 1° of fixed measurement error the second tablet program achieved 28/100. [Assembly](reports/dex11_assembly.md) · [Hanoi](reports/dex11_hanoi.md) · [Tablet](reports/dex11_tablet.md) · [Tongs](reports/dex11_density.md)
+With twice the nominal tongs density, a fixed revision recovered 49 of 50 starts from 0 of 50 for the parent. The gain was 98 percentage points [94, 100]. The informed selector chose the very same program. A separate fixed tablet revision gained 87.5 points [82, 92.5] across two measurement-error conditions without losing nominal success. [Tongs and density](reports/dex11_density.md) · [Tablet and measurement geometry](reports/dex11_tablet.md) · [Assembly and force](reports/dex11_assembly.md) · [11-task matrix](tables/dex11_main_results.csv)
 
-A custom Hanoi program passed physical checks in 24/24 development trials, including eight seven-move towers. Independent tests on previously unseen layouts are pending. Engineering work on a suspended tablet, independent discovery and post-freeze robustness tests are under way.
+In 20 paired assembly replays the revised left hand bore essentially the full weight of the tray before insertion. The parent left the tray on the table. Both succeeded every time. Do the two fixed revisions survive simultaneous physical change and pose error? A paired 576-trial test is registered. Independent discovery replications, a suspended-tablet engineering study and harder Hanoi layouts remain separate.
 
 
 ## X24 final review and handoff

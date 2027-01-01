@@ -1,0 +1,9 @@
+density,contrast,primary,same,n,gain,low,high,wins,losses,p
+1.0,fixed vs inherited,False,False,50,0.0,0.0,0.0,0,0,1.0
+1.0,informed vs fixed,False,False,50,0.0,0.0,0.0,0,0,1.0
+0.5,fixed vs inherited,False,False,50,0.0,0.0,0.0,0,0,1.0
+0.5,informed vs fixed,False,False,50,0.0,0.0,0.0,0,0,1.0
+1.5,fixed vs inherited,False,False,50,0.94,0.86,1.0,47,0,1.4210854715202004e-14
+1.5,informed vs fixed,False,False,50,0.0,0.0,0.0,0,0,1.0
+2.0,fixed vs inherited,True,False,50,0.98,0.94,1.0,49,0,3.552713678800501e-15
+2.0,informed vs fixed,False,True,50,0.0,0.0,0.0,0,0,1.0

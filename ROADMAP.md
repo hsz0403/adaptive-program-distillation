@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Verify physical contacts on unseen puzzle layouts, investigate whether the tablet can be held free of the stand during code entry, and compare the remaining independent discoveries. Keep the held-out native benchmark separate from custom layouts and development diagnostics.
+Do the two fixed revisions survive simultaneous physical change and pose error? A paired 576-trial test is registered. Independent discovery replications, a suspended-tablet engineering study and harder Hanoi layouts remain separate. Next report the checkpoint study and full manipulation audits. Replicate the discovery process across all eleven tasks, with separate estimates for official success and physical role compliance.
 
 
 ## X24 final review

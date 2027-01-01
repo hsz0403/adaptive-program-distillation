@@ -23,3 +23,9 @@ The first five object-feedback tests used 689,239 control steps and 7,552.7 CPU 
 ## Additional engineering and rediscovery
 
 The engineering assembly study used 30,366 additional discovery commands after 52,484 inherited commands. Its two matched nominal evaluations used 79,248 commands and 997.3 CPU seconds. The longer Hanoi puzzle added 29,843 discovery commands including qualification. The tongs engineering screen used 58,992 commands. No GPU or separate paid model service was used. Model usage and economic cost remain unknown. The [discovery table](../tables/dex11_discovery_runs.csv) includes both search and additional fixed validation time through the last activity. The selection file write time can include retrospective bookkeeping. Elapsed time alone does not measure reasoning. Paired parent replays incur evaluation cost only.
+
+## Fixed alternatives to calibration
+
+The 550 validation trials added 238,378 commands and 1,892.9 measured CPU seconds. The 20 diagnostic replays added 8,295 commands and 28.2 CPU seconds. Worker times exclude scheduling, verification outside replay and inference. The physical assembly audit replayed 15,852 commands in 96.1 CPU seconds. The paired tablet study, its fixture rotation check and four additional error interventions together used 366,725 commands and 5,615.4 CPU seconds. The engineering revision added 20 distinct files in 24 submissions, 185 development episodes, 36,380 commands and 567.9 worker CPU seconds.
+
+At 20:51 UTC on January 1, completed or otherwise settled campaign allocations totaled 113,588 allocated core seconds and 109,889.9 measured CPU seconds, including 14 unsuccessful workers across preflight and instrumentation. This cumulative figure includes science and verification jobs. It overlaps the worker measurements above. No GPU was allocated and no separately paid API was used. Model calls, tokens and inference cost are unknown.

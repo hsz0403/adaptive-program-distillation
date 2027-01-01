@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 1, 2027. Completed the paired assembly audit, second tablet and assembly nominal evaluations, and development screens for heavier tongs and longer puzzles. [Assembly](reports/dex11_assembly.md) · [Hanoi](reports/dex11_hanoi.md) · [Tablet](reports/dex11_tablet.md) · [Tongs](reports/dex11_density.md)
+January 1, 2027. Verified 550 tongs validation episodes, 800 paired tablet episodes, the fixture and measurement interventions and 40 physics-rate assembly replays. The tongs sensor clock differed from the observed hinge-based reconstruction on eight stop times. Replay resolved all eight. [Tongs and density](reports/dex11_density.md) · [Tablet and measurement geometry](reports/dex11_tablet.md) · [Assembly and force](reports/dex11_assembly.md) · [11-task matrix](tables/dex11_main_results.csv)
 
 
 ## X24 final review recorded January 1, 2027
