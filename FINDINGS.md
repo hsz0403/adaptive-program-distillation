@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The engineered hammer preserved 100/100 successes while removing deep finger self-contact on 100 new paired starts. It took 53 extra commands per success. All five two-arm tasks scored perfectly but only three showed two active hand roles. Tablet entry remains sensitive to 1 mm and 1 degree pose errors.
+Heavier tongs dropped after two pinches. Doubling density left 0/20 tongs successes and 20/20 bucket successes. Three of five two-arm command sequences lost all 20 successes when either arm was held still. The assembly and tablet motions kept all 20 successes with the left arm held still. The microwave sequence used both arms while making the same commands with every later object reading withheld.
 
 
 ## X24 final review

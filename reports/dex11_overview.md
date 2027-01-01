@@ -35,3 +35,9 @@ The 44 verified first-pass batches used 2,311,494 commands and 22,389.0 CPU seco
 Which physical checks should accompany official benchmark scores? Do additional independent attempts reproduce the same competence? Next we test the contribution of each arm, object feedback, stronger pose errors and independent physics streams. Persistent learning remains conditional on finding recoverable losses after strong fixed controls.
 
 [Protocol](dex11_protocol.md) · [Task registry](dex11_task_registry.md) · [Early snapshot](dex11_capability_frontier.md) · [Costs](dex11_costs.md)
+
+## Mechanism tests after the initial evaluations
+
+Three of five two-arm command sequences lost all 20 successes when either arm was held still. The assembly and tablet motions kept all 20 successes with the left arm held still. Heavier tongs dropped after two pinches. Doubling density left 0/20 tongs successes and 20/20 bucket successes. Independent geometry and physics draws yielded 1,098 successes in 1,100 trials. Two paired starts worsened and one improved relative to native randomization.
+
+[Arm replay and object measurements](dex11_feedback.md) · [Density stress](dex11_density.md) · [Paired physics](dex11_generalization.md) · [Angular error](dex11_tablet.md)

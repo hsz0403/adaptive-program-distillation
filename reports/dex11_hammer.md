@@ -32,3 +32,11 @@ The engineering revision took 36% more simulated time. Its extra discovery used 
 Should native benchmark numbers be accompanied by contact-depth audits for every hand? Would a comparison with physically settled starts preserve the difference without changing the task? The next check is to separate passive settling from controller-induced overlap across tasks.
 
 [Paired measurement table](../tables/dex11_hammer.csv) · [Initial physical audit](dex11_failure_analysis.md)
+
+## Did lower overlap require more abrupt movement?
+
+On the same 100 paired starts, the revised controller reduced the mean of the peak measured flange speeds from 1.223 to 0.849 m/s. The paired change was −0.374 m/s with a 95% interval of −0.377 to −0.371. We used position differences sampled at 50 Hz. Peak finger speed fell from 22.79 to 3.77 rad/s on average. The revised trajectory was longer by about 17 cm and took 53 more commands.
+
+One apparent counterexample illustrates why command timing matters. The largest successive position target change increased from 102 to 172 mm. However, the original first command was already 500 mm from the initial measured position, while the revised first position matched the initial position. These are setpoints sent to the native arm controllers. They can move much farther than the physical hand in a single step. A 50 Hz record cannot detect every within-step peak or establish hardware safety. No new rollouts were needed. Intervals use 10,000 resamples of paired starts.
+
+[All measured motions](../tables/dex11_motion.csv) · [Paired hammer comparison](../tables/dex11_hammer_motion.csv)

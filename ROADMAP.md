@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Compare new independent discoveries, arm interventions, delayed observations, decoupled physics streams and control changes on fresh paired starts. Test whether strong fixed policies eliminate the need for persistent calibration.
+Test stronger fixed controls before investing in memory. Compare scheduled sparse sensing with continuous state, complete independent replications and assess legal longer puzzles separately from native benchmark coverage.
 
 
 ## X24 final review

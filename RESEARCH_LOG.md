@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 1, 2027. Completed the native dynamics comparison. All 11 first discoveries scored 100/100 on native nominal starts. With native dynamics randomization ten scored 100/100 and tongs scored 99/100. The engineered hammer preserved 100/100 successes while removing deep finger self-contact on 100 new paired starts. It took 53 extra commands per success.
+January 1, 2027. Completed matched arm interventions, independent physics, density and tablet component studies. Three of five two-arm command sequences lost all 20 successes when either arm was held still. The assembly and tablet motions kept all 20 successes with the left arm held still. [Arm and object feedback](reports/dex11_feedback.md) · [Density and slip](reports/dex11_density.md) · [Physics](reports/dex11_generalization.md) · [Sensing](reports/dex11_tablet.md)
 
 
 ## X24 final review recorded January 1, 2027

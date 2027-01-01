@@ -31,3 +31,11 @@ Should scientific evaluation require reporting both prefix success and clean ent
 [Contact counts and paired estimates](../tables/dex11_tablet.csv) · [Evaluation resources](../tables/dex11_evaluations.csv) · [Broader physical audit](dex11_failure_analysis.md)
 
 The three tablet conditions consumed 94,562 control steps and 1,197.8 worker CPU seconds, excluding follow-up diagnostics. No GPU or separately billed model. Discovery inference cost is unknown.
+
+## How much of the loss comes from angular error?
+
+We isolated the two perturbations on the same 100 scenes and directions. With fixed error the original program succeeded 11 times with 1° rotation alone and 80 times with 1 mm translation alone. The paired change was −69 percentage points, 95% interval −79 to −59. Rotation helped in three pairs and hurt in 72. With fresh errors each step the comparison was 16 versus 99, a change of −83 points with interval −90 to −75. It hurt in 83 pairs and helped in none.
+
+The intervals resample 100 paired starts 10,000 times per mode. Both exact two-sided paired discordance tests have Holm-adjusted p below 0.001 across two comparisons. This follow-up was motivated by the original failures. It uses the same program and scenes. One degree about the object origin can displace the key row by 5.6 mm. Comparing it with 1 mm translation does not hold fingertip target displacement constant. We will separate orientation from displacement at the button.
+
+The four component conditions used 134,493 control steps and 1,752.5 CPU seconds. [Paired component results](../tables/dex11_pose_components.csv)

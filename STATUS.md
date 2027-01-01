@@ -2,7 +2,9 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-All 11 first discoveries scored 100/100 on native nominal starts. With native dynamics randomization ten scored 100/100 and tongs scored 99/100. The engineered hammer preserved 100/100 successes while removing deep finger self-contact on 100 new paired starts. It took 53 extra commands per success. [All 11 tasks](reports/dex11_overview.md) · [Engineering comparison](reports/dex11_hammer.md) · [Physical audit](reports/dex11_failure_analysis.md) · [Wording and hand roles](reports/dex11_wording.md). Independent rediscovery, component tests of sensor error and feedback interventions are in progress.
+All eleven first submissions achieved 100/100 on native nominal evaluation. Three of five two-arm command sequences lost all 20 successes when either arm was held still. The assembly and tablet motions kept all 20 successes with the left arm held still. Heavier tongs dropped after two pinches. Doubling density left 0/20 tongs successes and 20/20 bucket successes. [Arm and object feedback](reports/dex11_feedback.md) · [Density and slip](reports/dex11_density.md) · [Physics](reports/dex11_generalization.md) · [Sensing](reports/dex11_tablet.md)
+
+Independent rediscovery, sparse sensor updates, physical disturbance tests and engineering comparisons remain active. The seven-move Hanoi extension is a separate custom feasibility study.
 
 
 ## X24 final review and handoff
