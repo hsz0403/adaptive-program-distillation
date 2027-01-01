@@ -53,3 +53,17 @@ Layout engineering added 8 distinct files in 15 submissions, 38 development epis
 The 576 combined stress evaluations used 155,927 commands and 1,780.5 worker CPU seconds.
 
 At 22:00 UTC on January 1, settled campaign allocations totaled 174,172 allocated core seconds and 168,565.6 measured CPU seconds across 1,642 allocations, including 15 unsuccessful workers. The cumulative allocation totals overlap the component counts. No GPU or separately paid API was used. Model token counts and inference costs are unknown.
+
+## Additional manipulation objectives and complete search histories
+
+Mouse development used 160 distinct files, 117,202 executed commands and 118,983 charged against the cap, including 140 supplementary search trials and three passive probes. We measured 981.5 worker CPU seconds outside the passive probes. The force check used 23,109 commands and 217.6 CPU seconds.
+
+Watering used nine distinct programs across 18 development batches, 424 episodes, 107,681 commands and 1,000.9 CPU seconds. The physics check used 9,801 replay commands and 76.7 CPU seconds.
+
+The 20 newly listed engineering and matched baseline cells used 875,717 commands and 8,484.3 worker CPU seconds on 2,000 episodes.
+
+Scoring 157 distinct files on eight starts each required 961,836 commands and 9,631.6 worker CPU seconds. These are independent scoring costs outside discovery.
+
+Mechanical verification used 22,008 replay commands and 571.4 worker CPU seconds.
+
+At 22:28 UTC on January 1, cumulative settled allocations totaled 195,946 allocated core seconds and 189,712.1 measured CPU seconds over 1,830 scheduler records, including 17 unsuccessful records. These totals overlap the component counts. Model inference costs and tokens are unknown. No GPU or separately paid API was used.

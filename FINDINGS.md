@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-In 200 failed photographs the camera body was in the scoring volume but its forward viewing point missed the axial boundary by at least 19.3 mm during otherwise qualifying contact. At double tool density the revised tongs program passed 44/48 clean starts, 48/48 at 1 mm and 1° persistent pose error and 40/48 at 3 mm and 3°. The stand-based tablet revision passed 48, 48 and 45 of 48 rotated scenes, respectively. [Six-hour review](reports/dex11_scientific_review.md) · [All 22 programs](tables/dex11_rediscovery.csv) · [Photography failure](reports/dex11_photography.md) · [Handheld tablet](reports/dex11_tablet.md)
+Across all 250 submissions from the first eleven searches, we observed eight declines on paired starts. They clustered in three tasks. The median time to a first 8/8 result was 7 minutes 57 seconds. A revised mouse controller carried the device and then clicked it in 97/100 native starts, falling to 57/100 with randomized dynamics. The original sliding strategy kept 100/100 official successes in both conditions. [Mouse](reports/dex11_mouse.md) · [Watering](reports/dex11_watering.md) · [Search histories](reports/dex11_scaling.md) · [Hanoi forces](reports/dex11_hanoi.md)
 
 
 ## X24 final review

@@ -33,3 +33,25 @@ Track all submitted versions, including failures between cuts. Compare declared 
 Checkpoint testing used 40 distinct files on 640 starts, 519,710 control steps and 5,619.2 worker CPU seconds. Feedback testing used 1,980 replays, 1,481,852 steps and 15,730.7 worker CPU seconds. Each count is incremental to the original discovery and release tests. Model use and inference cost are unknown.
 
 [Task and checkpoint counts](../tables/dex11_scaling.csv) · [Threshold coverage](../tables/dex11_scaling_coverage.csv) · [Incremental evaluation costs](../tables/dex11_scaling_cost.csv) · [Discovery resources](../tables/dex11_discovery_runs.csv)
+
+## Did the search ever lose a working solution?
+
+Across all 250 submissions from the first eleven searches, we observed eight declines on paired starts. They clustered in three tasks. The median time to a first 8/8 result was 7 minutes 57 seconds. The five-minute to fifteen-minute jump in the original time study above could have hidden reversals. We locked the chronological submission order and tested every distinct file from those sessions on a new eight-start bank per task. All submissions were included, even early probes. Scores never changed program selection. The eight-start bank is separate from both the 16-start time study and the main 100-start evaluation.
+
+![Complete ordered first-pass development trajectories](../figures/dex11_revisions.png)
+
+The first observed 8/8 appeared between 1 minute 44 seconds for tablet and 13 minutes 28 seconds for bucket. At these points the median number of prior simulator commands was 4,770. These are retrospective first observations, conditional on eight starts. The solver had no evaluator access. An 8/8 result has a 95% Wilson interval of 67.6–100% for a fixed program prior to selection. Taking the first favorable reading from a sequence adds selection bias.
+
+| Change from previous submission | Submissions | Higher score | Lower score | Same score |
+|---|---:|---:|---:|---:|
+| Numbers only | 36 | 4 | 2 | 30 |
+| Other syntax changes | 113 | 17 | 6 | 90 |
+| Exact repeats | 90 | 0 | 0 | 90 |
+
+There were 11 initial files with no previous score. Exact repeats reuse the original outcomes on that bank. Other syntax changes can include incidental edits. Nine first 8/8 results followed changes beyond numeric literals, two followed purely numeric changes. This does not imply that a larger revision is more effective. The timing, observed failures, objectives and candidate choices differ. A separate numerical search tests what can be gained from fixed five-minute programs.
+
+Tablet fell from 8/8 to zero once. Tongs had four declines and watering had three, including temporary returns to zero. All ended at 8/8. A change that reduces native success may be a deliberate probe or an attempt to improve physical behavior. Further comparisons should preserve both the last submission and the development-selected incumbent. Do longer independent searches preserve high physical quality if the native score has saturated? One trajectory per task cannot answer that question.
+
+Scoring 157 distinct files on eight starts each required 961,836 commands and 9,631.6 worker CPU seconds. These are independent scoring costs outside discovery. No additional paid API or GPU was used. Model costs and tokens are unknown.
+
+[Submission scores](../tables/dex11_revisions.csv) · [Timing and cost](../tables/dex11_revision_cost.csv) · [Edit categories](../tables/dex11_revision_types.csv)

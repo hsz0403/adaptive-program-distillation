@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A third controlled pass and full-instruction sessions are underway. New checks address tool carrying under randomized dynamics, pose uncertainty, update frequency and puzzle layout. [Open questions](reports/dex11_scientific_review.md)
+Independent third attempts and full-instruction searches continue. The next checks separate mouse mass from geometry, test puzzle layouts under rotation and examine faster loaded bucket lifts. [Scientific review](reports/dex11_scientific_review.md)
 
 
 ## X24 final review

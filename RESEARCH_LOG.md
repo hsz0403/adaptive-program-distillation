@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 1, 2027. Completed the six-hour scientific review. Verified the second pass on all eleven tasks, decomposed a complete discovery failure, checked tablet load support and examined board rotation and combined stress. [Six-hour review](reports/dex11_scientific_review.md) · [All 22 programs](tables/dex11_rediscovery.csv) · [Photography failure](reports/dex11_photography.md) · [Handheld tablet](reports/dex11_tablet.md)
+January 1, 2027. Verified paired carry and watering studies, 126 disk transfers at full physics rate, engineering sensitivity and all 250 first-pass submissions. [Mouse](reports/dex11_mouse.md) · [Watering](reports/dex11_watering.md) · [Search histories](reports/dex11_scaling.md) · [Hanoi forces](reports/dex11_hanoi.md)
 
 
 ## X24 final review recorded January 1, 2027

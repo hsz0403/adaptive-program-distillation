@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A second independent discovery succeeded on all 100 nominal starts for 10 of 11 tasks. Photography fell from 100/100 to 0/100. The second program kept the logo in frame at shutter contact in all 100 trials. A single engineering revision completed all 160 new scenes on 20 withheld Hanoi layouts with audited legal, coordinated moves. Its parent passed the native score in 24 but passed the combined audit in none. At ±3° of board rotation the original and revised Hanoi controllers both finished on every start. At ±6° the original finished on none and the revision finished on all 20 starts in each direction. [Six-hour review](reports/dex11_scientific_review.md) · [All 22 programs](tables/dex11_rediscovery.csv) · [Photography failure](reports/dex11_photography.md) · [Handheld tablet](reports/dex11_tablet.md)
+A revised mouse controller carried the device and then clicked it in 97/100 native starts, falling to 57/100 with randomized dynamics. The original sliding strategy kept 100/100 official successes in both conditions. Watering kept 100/100 official successes with both programs. The revision reduced mean peak hand overlap by 1.55 mm at a cost of 18.94 commands on nominal starts. Both hands shared vertical load in all 126 disk transfers sampled across the 26 Hanoi layouts. Each hand supplied at least 40% of disk weight on average during every sampled crossing. [Mouse](reports/dex11_mouse.md) · [Watering](reports/dex11_watering.md) · [Search histories](reports/dex11_scaling.md) · [Hanoi forces](reports/dex11_hanoi.md)
 
 
 ## X24 final review

@@ -58,3 +58,21 @@ The primary change was +100 points, 160 wins and no losses. The 95% stratified i
 Layout engineering added 8 distinct files in 15 submissions, 38 development episodes, 29,843 commands and 594.9 worker CPU seconds to the original 15 distinct files in 23 submissions, 126 development episodes, 69,986 commands and 1,185.2 worker CPU seconds. The 416 custom trials used 277,091 commands and 4,581.8 CPU seconds. Token counts and inference costs are unknown. No extra paid API was used. Would performance survive board rotation on these longer sequences, and does both-hand contact represent shared load? Those questions require new tests.
 
 [All 26 layouts](../tables/dex11_layouts.csv) · [Groups and costs](../tables/dex11_layout_groups.csv) · [Paired effects](../tables/dex11_layout_effects.csv)
+
+## Are both hands actually bearing weight?
+
+Both hands shared vertical load in all 126 disk transfers sampled across the 26 Hanoi layouts. Each hand supplied at least 40% of disk weight on average during every sampled crossing. We registered a mechanical diagnostic after the layout scores were available but before viewing reaction forces. We used the first indexed scene in each layout with the revised program. All replayed disk poses and native scores agreed with their archived values. We measured the vertical component of each hand's contact forces at 500 Hz over the interval from first to last sampled clearance above the posts.
+
+| Disk | Transfers | Median left load | Median right load | Median combined load |
+|---|---:|---:|---:|---:|
+| Small | 72 | 45.0% | 45.0% | 89.3% |
+| Medium | 36 | 44.6% | 44.1% | 88.2% |
+| Large | 18 | 45.5% | 42.7% | 88.9% |
+
+For each transfer, we required at least 10% of weight from each hand on average, half the weight in total, at least 95% simultaneous positive normal contact and at most 1% external support. Both hands exerted positive pressure at every sampled physics step, with zero external load. The total hand force averaged below one weight because the disk entered this interval moving up and left it moving down. The measured force impulse matched the change in vertical momentum after accounting for gravity. A stationary sign check was within 0.1% of weight. Medians need not add.
+
+The independent replay unit is the layout trajectory. All 26 passed every move. A descriptive Wilson interval is 87.1–100% for 26/26, conditional on comparable trajectories. Multiple moves in a sequence are correlated. The layouts are a fixed census and there is only one program. These results do not establish that two hands are necessary. A one-hand solution may be possible on the same boards. Would the same load balance survive a larger geometry change, and does the frame correction compose with layout planning? A new paired study tests the second question without further joint tuning.
+
+Mechanical verification used 22,008 replay commands and 571.4 worker CPU seconds. Inference use and charges are unknown. No additional paid service was used.
+
+[Contact and force summaries](../tables/dex11_layout_force.csv)

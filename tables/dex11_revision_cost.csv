@@ -1,0 +1,12 @@
+task,attempt,submissions,unique,cases,commands,cpu,declines,first_score,last_score,first1_at,first1_s,first1_commands,first1_change,first4_at,first4_s,first4_commands,first4_change,first8_at,first8_s,first8_commands,first8_change
+pick_bucket,E01,23,18,8,156644,1151.9099999999999,0,0,8,12,808.414,19420,other,12,808.414,19420,other,12,808.414,19420,other
+fold_glasses,E02,25,22,8,203271,1402.0299999999997,0,0,8,12,715.265,14290,other,12,715.265,14290,other,13,799.025,16454,numeric
+bimanual_assembly,E03,24,16,8,89649,1128.3499999999995,0,0,8,5,359.79,2690,other,5,359.79,2690,other,5,359.79,2690,other
+hammer_nail,E04,15,7,8,23608,264.82000000000016,0,0,8,3,180.024,849,other,3,180.024,849,other,3,180.024,849,other
+bimanual_microwave_cook,E05,12,9,8,64800,892.1000000000001,0,0,8,5,482.098,4790,numeric,5,482.098,4790,numeric,5,482.098,4790,numeric
+bimanual_unlock_ipad,E06,21,12,8,30105,393.84,1,0,8,2,103.8,650,other,2,103.8,650,other,2,103.8,650,other
+bimanual_hanoi,E07,23,15,8,88084,1392.4900000000005,0,0,8,3,755.236,652,other,3,755.236,652,other,3,755.236,652,other
+bimanual_photograph,E08,22,9,8,57233,723.9599999999999,0,0,8,6,503.041,12390,other,6,503.041,12390,other,6,503.041,12390,other
+water_plant,E09,40,19,8,68684,746.6100000000001,3,0,8,3,212.506,736,other,3,212.506,736,other,3,212.506,736,other
+pinch_tongs,E10,24,17,8,96465,847.9999999999997,4,0,8,6,387.268,7360,other,6,387.268,7360,other,7,476.604,9893,other
+click_mouse,E11,21,13,8,83293,687.5300000000001,0,0,8,5,271.706,2880,other,5,271.706,2880,other,6,340.25,4770,other

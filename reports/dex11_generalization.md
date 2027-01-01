@@ -47,3 +47,17 @@ A useful follow-up would test whether the heavy tool is close to a contact trans
 The 576 combined stress evaluations used 155,927 commands and 1,780.5 worker CPU seconds. Model usage and costs are unavailable. No additional paid API was used.
 
 [Six conditions per task](../tables/dex11_compound.csv) · [Paired effects](../tables/dex11_compound_pairs.csv)
+
+## Do harder hand roles change sensitivity to pose error?
+
+We compared three engineering revisions with their inherited programs at 1 mm and 1° per observed object or target pose. Each line uses the same 100 new starts and error directions across its two programs. Other measurements, including table pose, remain exact. Errors persist during a trial or are redrawn independently each tick. The endpoint here is official success. Physical role audits above or in the task reports apply to their specified conditions only.
+
+| Revision | Sustained error, parent → revision | Independent noise, parent → revision |
+|---|---:|---:|
+| Holding the tablet | 14 → 16 | 22 → 37 |
+| Carrying the mouse | 100 → 100 | 100 → 99 |
+| Watering with shallower contact | 100 → 100 | 100 → 100 |
+
+Tablet entry remained fragile. The revision gained 30 cases and lost 15 with fresh noise, a 15-point change [2, 28]. With sustained error the difference was two points [−6, 10]. The comparison changes the controller and the contact arrangement together. It cannot isolate the causal effect of holding a tablet. Separate pose correction experiments used a different controller. We used 10,000 paired resamples of starts with descriptive 95% intervals across six secondary contrasts, without multiplicity adjustment. Saturated outcomes can underestimate uncertainty. One program pair per task cannot establish an effect of engineering in general.
+
+[Paired sensing results](../tables/dex11_engineering_sensing.csv) · [Cell counts and Wilson intervals](../tables/dex11_followup.csv)

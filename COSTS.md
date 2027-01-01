@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Across the first two controlled passes, 22 discovery sessions used 1,355,933 development commands and 14,329.2 worker CPU seconds. The 2,600 newly reported follow-up trials used 1,344,512 commands and 14,366.6 CPU seconds. These totals include the 400 matched tablet evaluations. At 22:00 UTC on January 1, settled campaign allocations totaled 174,172 allocated core seconds and 168,565.6 measured CPU seconds across 1,642 allocations, including 15 unsuccessful workers. The cumulative allocation totals overlap the component counts. No GPU or separately paid API was used. Model token counts and inference costs are unknown.
+The 20 newly listed engineering and matched baseline cells used 875,717 commands and 8,484.3 worker CPU seconds on 2,000 episodes. At 22:28 UTC on January 1, cumulative settled allocations totaled 195,946 allocated core seconds and 189,712.1 measured CPU seconds over 1,830 scheduler records, including 17 unsuccessful records. These totals overlap the component counts. Model inference costs and tokens are unknown. No GPU or separately paid API was used.
 
 
 ## X24 final review

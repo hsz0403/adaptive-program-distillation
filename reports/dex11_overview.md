@@ -77,3 +77,13 @@ At ±3° of board rotation the original and revised Hanoi controllers both finis
 The main matrix retains the original first-pass programs and reports engineering examples separately. Two controller discoveries per task are in the full replication table. Follow-up hand-role variants and development probes do not replace original discoveries. A third controlled pass and full-instruction sessions are underway. New checks address tool carrying under randomized dynamics, pose uncertainty, update frequency and puzzle layout.
 
 [Critical review](dex11_scientific_review.md) · [Replication](dex11_discovery.md) · [Photography](dex11_photography.md) · [Tablet](dex11_tablet.md) · [Board rotation](dex11_hanoi.md) · [Combined conditions](dex11_generalization.md)
+
+## When the same official score conceals a different manipulation
+
+A revised mouse controller carried the device and then clicked it in 97/100 native starts, falling to 57/100 with randomized dynamics. The original sliding strategy kept 100/100 official successes in both conditions. Watering kept 100/100 official successes with both programs. The revision reduced mean peak hand overlap by 1.55 mm at a cost of 18.94 commands on nominal starts.
+
+Both hands shared vertical load in all 126 disk transfers sampled across the 26 Hanoi layouts. Each hand supplied at least 40% of disk weight on average during every sampled crossing. Across all 250 submissions from the first eleven searches, we observed eight declines on paired starts. They clustered in three tasks. The median time to a first 8/8 result was 7 minutes 57 seconds.
+
+The engineering entries for mouse and watering use fixed development selections. The mouse revision is included even though its official score is lower. Each program is compared with its own parent on fresh matched starts. The first-pass and second-pass controlled results stay separate. Independent third attempts and full-instruction searches continue. The next checks separate mouse mass from geometry, test puzzle layouts under rotation and examine faster loaded bucket lifts.
+
+[Mouse airlift](dex11_mouse.md) · [Aimed watering](dex11_watering.md) · [Hanoi loads](dex11_hanoi.md) · [All first-pass submissions](dex11_scaling.md) · [Pose errors](dex11_generalization.md)

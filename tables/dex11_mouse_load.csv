@@ -1,0 +1,3 @@
+evaluation,n,eligible,supported,confirmed_joint,steps,substeps,cpu,max_pose_difference,mean_lift_min,mean_lift_max,mean_lift_mean,pressure_min,pressure_max,pressure_mean,gap_ms_min,gap_ms_max,gap_ms_mean,other_peak_min,other_peak_max,other_peak_mean,peak_depth_min,peak_depth_max,peak_depth_mean,low,high
+E33,20,20,20,20,10593,105930,97.31524463400001,0.0,0.9640797244514142,0.9700516140488034,0.9662356483814776,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2.493081144263368,3.1986739453656527,2.9068594726062753,0.838874841947188,0.9999999999999998
+E34,20,0,0,0,12516,125160,120.24913673300001,0.0,,,,,,,,,,,,,,,,1.1641727053856966e-17,0.1611251580528119
