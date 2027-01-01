@@ -68,3 +68,7 @@ Only tablet, mouse and Hanoi changed commands under the temporary error. Among t
 We count action differences over 0.000001 in any component. Timing, failures, command changes and pointwise 95% Wilson limits are available by task. Resampling uses 10,000 draws within each task, pairing the two directions of donor exchange. Descriptive bounds condition on eleven programs and have no family-wide error guarantee. Perfect outcomes have degenerate bootstrap bounds. Each 20/20 task has a Wilson interval of 83.9–100%. Checkpoint testing used 40 distinct files on 640 starts, 519,710 control steps and 5,619.2 worker CPU seconds. Feedback testing used 1,980 replays, 1,481,852 steps and 15,730.7 worker CPU seconds. Each count is incremental to the original discovery and release tests.
 
 [Task results](../tables/dex11_feedback.csv) · [Paired disagreements](../tables/dex11_feedback_pairs.csv) · [Equal-task summaries](../tables/dex11_feedback_summary.csv)
+
+## Feedback under applied force
+
+All 400 hammer and Hanoi runs passed with or without the tested correction. The stronger pulse added 0.79 mm of placement benefit in Hanoi but made the hammer correction 0.32 mm worse after subtracting its nominal effect. See the [paired physical tests](dex11_disturbances.md).

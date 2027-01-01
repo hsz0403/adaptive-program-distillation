@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 1, 2027. Verified 640 mass trials, 1,020 rotation and sensing trials, and 200 arm interventions or replays. Preserved a 0/100 tablet result under temporal noise. [Mass and yaw](reports/dex11_robustness.md) · [Arm interventions](reports/dex11_wording.md)
+January 1, 2027. Verified 1,600 bucket trials, 40 fine-grained bucket replays, 400 force trials and a diagnosis of 300 earlier tablet trajectories. Preserved another zero in photography. [Loaded lifts](reports/dex11_bucket.md) · [Disturbances](reports/dex11_disturbances.md) · [Tablet diagnosis](reports/dex11_tablet.md)
 
 
 ## X24 final review recorded January 1, 2027

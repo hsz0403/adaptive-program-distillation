@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-In 64 matched starts the mouse carry program scored 63 nominal clicks, 37 with a lighter body and only 3 with a heavier body. The sliding parent scored 64 at each mass. The revised watering program passed 40/40 starts under each of four measurement errors. With accurate sensing and a real −10° turn of the sprayer, it failed all 20 starts. With the left arm held at its starting command, tablet entry stayed at 20/20. Assembly fell from 20/20 to 12/20 with live feedback and to 0/20 under right-hand replay. [Mass and yaw](reports/dex11_robustness.md) · [Arm interventions](reports/dex11_wording.md)
+All 400 hammer and Hanoi runs passed with or without the tested correction. The stronger pulse added 0.79 mm of placement benefit in Hanoi but made the hammer correction 0.32 mm worse after subtracting its nominal effect. With 1 mm and 1° errors changing every tick, a tablet controller advanced past the first digit before any sampled first-key touch on 94/100 starts. It completed none. [Loaded lifts](reports/dex11_bucket.md) · [Disturbances](reports/dex11_disturbances.md) · [Tablet diagnosis](reports/dex11_tablet.md)
 
 
 ## X24 final review

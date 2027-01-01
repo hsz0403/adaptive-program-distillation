@@ -2,9 +2,9 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-With the left arm held at its starting command, tablet entry stayed at 20/20. Assembly fell from 20/20 to 12/20 with live feedback and to 0/20 under right-hand replay. In 64 matched starts the mouse carry program scored 63 nominal clicks, 37 with a lighter body and only 3 with a heavier body. The sliding parent scored 64 at each mass. [Mass and yaw](reports/dex11_robustness.md) · [Arm interventions](reports/dex11_wording.md)
+The revised bucket lift took 43% fewer commands. Both programs scored 100/100 under randomized dynamics, but the faster one crossed 10 mm of hand overlap in four cases. The third independent short-goal photography controller scored 0/100 in both nominal and randomized physics. Across three nominal discoveries the individual results are 100, 0 and 0 out of 100. The latest failure involved a sustained shutter contact. A supervised repair of the second controller is in development. [Loaded lifts](reports/dex11_bucket.md) · [Disturbances](reports/dex11_disturbances.md) · [Tablet diagnosis](reports/dex11_tablet.md)
 
-Can a single change to a command limit rescue failed insertions? A new 64-scene test holds the instructions and motor program fixed apart from that change. Further studies test pose assumptions, heavy loads and recovery after movement before pickup.
+The third water and glasses selections are frozen. Engineering evaluation for microwave recovery is queued or running. A strategy that waited for the load to settle failed all 12 noisy development probes, including all four without a push. The selected alternative completed the physical sequence in 10 of those 12. No independent test outcomes were used to choose it.
 
 
 ## X24 final review and handoff

@@ -105,3 +105,13 @@ With the left arm held at its starting command, tablet entry stayed at 20/20. As
 Third independent short-goal sessions have begun on water, glasses and mouse. The three newly frozen camera and microwave assignments await independent assessment. A revised glasses controller is also under evaluation. All historical selections remain separate.
 
 [Robustness by condition](dex11_robustness.md) · [Why did eight insertions fail?](dex11_wording.md) · [Sensitivity to small errors](dex11_generalization.md) · [Current matrix](../tables/dex11_main_results.csv)
+
+## New evidence on contact, sensing and motion
+
+The revised bucket lift took 43% fewer commands. Both programs scored 100/100 under randomized dynamics, but the faster one crossed 10 mm of hand overlap in four cases. All 400 hammer and Hanoi runs passed with or without the tested correction. The stronger pulse added 0.79 mm of placement benefit in Hanoi but made the hammer correction 0.32 mm worse after subtracting its nominal effect.
+
+With 1 mm and 1° errors changing every tick, a tablet controller advanced past the first digit before any sampled first-key touch on 94/100 starts. It completed none. The third independent short-goal photography controller scored 0/100 in both nominal and randomized physics. Across three nominal discoveries the individual results are 100, 0 and 0 out of 100. The latest failure involved a sustained shutter contact. A supervised repair of the second controller is in development.
+
+The third water and glasses selections are frozen. Engineering evaluation for microwave recovery is queued or running. A strategy that waited for the load to settle failed all 12 noisy development probes, including all four without a push. The selected alternative completed the physical sequence in 10 of those 12. No independent test outcomes were used to choose it.
+
+[Bucket measurements](dex11_bucket.md) · [Applied forces](dex11_disturbances.md) · [Tablet transitions](dex11_tablet.md) · [Discovery outcomes](../tables/dex11_main_results.csv)

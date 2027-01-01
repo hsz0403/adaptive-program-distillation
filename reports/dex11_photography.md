@@ -26,3 +26,9 @@ The post hoc audit of 400 traces included 8,880 replay commands and used 110.4 w
 The strongest follow-up is a prospective engineering repair on fresh starts. A position change may also change the finger contacts and alignment. Would a more explicit task description on its own produce reliable camera handling? The independent instruction study receives no scoring feedback. Keep a supervised repair separate from discovery reliability.
 
 [Position and contact statistics](../tables/dex11_camera_geometry.csv) · [All independent discoveries](../tables/dex11_rediscovery.csv)
+
+## A third independent attempt
+
+The third independent short-goal photography controller scored 0/100 in both nominal and randomized physics. Across three nominal discoveries the individual results are 100, 0 and 0 out of 100. The latest failure involved a sustained shutter contact. A supervised repair of the second controller is in development. All 100 nominal traces showed shutter contact before the episode ended. No trace satisfied the two-hand role check. Early contact alone cannot prove the reason for failure. We will reconstruct the other geometric conditions separately. The pointwise 95% Wilson interval for each 0/100 result is 0–3.7%. Trials are clustered within three discovery trajectories.
+
+The third discovery used 19 distinct files in 23 submissions, 88 development episodes, 80,000 commands and 1,182.5 worker CPU seconds. The planned position repair changes only the viewing reference on the second controller before a separate attempt at two-hand manipulation. Its development uses the earlier diagnostic. Those results belong to the engineering track.

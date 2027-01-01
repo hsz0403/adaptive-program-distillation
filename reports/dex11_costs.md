@@ -87,3 +87,13 @@ The 200 interventions and replay checks used 147,166 commands and 1,833.0 CPU se
 Engineering discovery for glasses added 109,574 commands across 156 development trials and 919.6 measured CPU seconds, including the additional sensing cases in the [supplementary ledger](../tables/dex11_extra_search.csv). The original controller cost remains separate.
 
 At 23:29 UTC on January 1, settled allocations totaled 251,707 allocated core seconds and 244,039.4 measured CPU seconds over 2,186 scheduler records. These include 17 unsuccessful records and overlap component counts. No GPU or paid API was used. Token usage and inference costs remain unknown.
+
+## Loaded lifts, disturbances and microwave development
+
+The January 1 snapshot at 23:51 UTC covers 2,362 settled allocations, including 17 unsuccessful records, with 276,136 allocated core seconds and 267,806.2 measured CPU seconds. These campaign totals already include the settled components below. GPU allocations and new paid API charges were zero. Token usage and model inference costs are unknown.
+
+The bucket comparisons used 800 standard trials and 800 measurement trials, 1,019,835 commands and 8,362.0 worker CPU seconds. Trace checks used 29.7 CPU seconds and the 40 fine-grained replays used 449.7.
+
+Paired disturbances used 400 trials, 135,179 commands and 1,602.9 worker CPU seconds. The hammer replays added 384.4 CPU seconds. Preflights and analysis are separate.
+
+Microwave engineering used 106,052 commands over 139 development episodes, seven distinct files and 1,345.1 measured worker CPU seconds. This includes the auxiliary disturbance probes. Original discovery costs are additional.

@@ -61,3 +61,15 @@ With the same two object readings per second, hammering scored 25/25 with the fr
 ## Is the left hand holding the object or putting it within reach?
 
 All eight unsuccessful live right-hand trials after left-arm withdrawal ended without peg–tray contact. Every one reached an internal command limit. This prompted [a new prospective comparison](dex11_wording.md). The earlier tablet program also lost every temporally noisy trial under the full instruction in one discovery. See [the condition breakdown](dex11_generalization.md). The physical yaw panel has now passed all 1,020 checks with the original scenes and duplicate-work qualification preserved.
+
+## Four distinct limits
+
+The revised bucket lift took 43% fewer commands. Both programs scored 100/100 under randomized dynamics, but the faster one crossed 10 mm of hand overlap in four cases.
+
+With 1 mm and 1° errors changing every tick, a tablet controller advanced past the first digit before any sampled first-key touch on 94/100 starts. It completed none.
+
+The third independent short-goal photography controller scored 0/100 in both nominal and randomized physics. Across three nominal discoveries the individual results are 100, 0 and 0 out of 100. The latest failure involved a sustained shutter contact. A supervised repair of the second controller is in development.
+
+The third water and glasses selections are frozen. Engineering evaluation for microwave recovery is queued or running. A strategy that waited for the load to settle failed all 12 noisy development probes, including all four without a push. The selected alternative completed the physical sequence in 10 of those 12. No independent test outcomes were used to choose it.
+
+[Contact and timing](dex11_bucket.md) · [Failed task transitions](dex11_tablet.md) · [Physical perturbations](dex11_disturbances.md)

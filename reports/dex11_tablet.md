@@ -120,3 +120,17 @@ The revised tablet routine took 479 commands on average versus 194, about 2.47 t
 Handheld engineering added 16 distinct files in 25 submissions, 124 development episodes, 60,177 commands and 691.6 worker CPU seconds. Its inherited controller used 12 distinct files in 21 submissions, 119 development episodes, 25,103 commands and 356.8 worker CPU seconds. The matched tablet comparisons used 136,605 commands and 1,982.3 worker CPU seconds. The 40 tablet force replays added 13,460 commands and 191.3 CPU seconds. No paid API was added. Model tokens and inference cost are unknown.
 
 [Paired outcomes](../tables/dex11_held_effects.csv) · [Failures](../tables/dex11_held_failures.csv) · [Role counts](../tables/dex11_role_support.csv) · [Forces](../tables/dex11_role_force.csv) · [Replay cost](../tables/dex11_role_audit_cost.csv)
+
+## Did the program move on before making contact?
+
+With 1 mm and 1° errors changing every tick, a tablet controller advanced past the first digit before any sampled first-key touch on 94/100 starts. It completed none. This retrospective check follows the failure of the new full-instruction discovery E36. We used the original measurement packets to reconstruct when the program moved on, and compared that time to the sampled fingertip touches. Independent re-execution reproduced every action within 10⁻¹¹ and matched all reconstructed program transitions. The final successful touch may end the rollout before the code would next switch.
+
+| Condition | Official | Advanced before first touch | No transition | No sampled digit contact | Repeated a digit |
+|---|---:|---:|---:|---:|---:|
+| Clean | 100/100 | 0/100 | 0/100 | 0/100 | 0/100 |
+| Fixed error | 22/100 | 39/100 | 25/100 | 28/100 | 28/100 |
+| Fresh error each tick | 0/100 | 94/100 | 0/100 | 62/100 | 3/100 |
+
+The 95% Wilson interval for the 94 early advances is 87.5–97.2%. The categories overlap. A missed touch at 50 Hz cannot exclude brief physical contact. Motion error might explain both an apparent early transition and the task failure. A registered follow-up uses 64 new starts to change temporal filtering independently in the finger movement and the decision to advance. It asks whether fixing recognition alone improves completion by at least 25 points under temporal noise without losing more than five observed points in clean scenes. We make no inference about other agents or learning across starts.
+
+The offline check reused 300 previously evaluated trajectories and consumed 42.4 worker CPU seconds. No new simulations or model calls were required by this audit. [Counts and pointwise intervals](../tables/dex11_tablet_timing.csv)
