@@ -1,12 +1,12 @@
 task,arms,status,independent_attempts,discovery_budget_s,track_a,track_b,development_selected_version,nominal,dynamics_official,dynamics_independent,noisy,ood,recovery,evaluation_n,ci_low,ci_high,bytes,median_us,p95_us,discovery_cost,dominant_failure,semantic_audit
-water_plant,1,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending
-fold_glasses,1,discovery_running,1,3600,,,,,,,,,,0,,,,,,,,pending
-click_mouse,1,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending
-pinch_tongs,1,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending
-pick_bucket,1,discovery_running,1,3600,,,,,,,,,,0,,,,,,,,pending
-hammer_nail,1,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending
-bimanual_microwave_cook,2,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending
-bimanual_unlock_ipad,2,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending
-bimanual_hanoi,2,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending
-bimanual_assembly,2,discovery_running,1,3600,,,,,,,,,,0,,,,,,,,pending
-bimanual_photograph,2,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending
+water_plant,1,blind_evaluation,1,3600,,,E09,,,,,,,0,,,,,,,,pending
+fold_glasses,1,evaluated,1,3600,1.0,,E02,1.0,1.0,,1.0,,,100,0.96301,1.0,5779,149.14,324.9864999999999,,none observed,pending
+click_mouse,1,discovery_running,1,3600,,,,,,,,,,0,,,,,,,,pending
+pinch_tongs,1,discovery_running,1,3600,,,,,,,,,,0,,,,,,,,pending
+pick_bucket,1,evaluated,1,3600,1.0,,E01,1.0,1.0,,1.0,,,100,0.96301,1.0,4578,287.6915,498.80330000000004,,none observed,pending
+hammer_nail,1,evaluated,1,3600,1.0,,E04,1.0,1.0,,,,,100,0.96301,1.0,2690,499.392,714.51055,,none observed,pending
+bimanual_microwave_cook,2,evaluated,1,3600,1.0,,E05,1.0,1.0,,,,,100,0.96301,1.0,4403,173.3505,195.52620000000002,,none observed,pending
+bimanual_unlock_ipad,2,blind_evaluation,1,3600,,,E06,,,,,,,0,,,,,,,,pending
+bimanual_hanoi,2,blind_evaluation,1,3600,,,E07,,,,,,,0,,,,,,,,pending
+bimanual_assembly,2,evaluated,1,3600,1.0,,E03,1.0,1.0,,,,,100,0.96301,1.0,5662,640.443,819.886,,none observed,pending
+bimanual_photograph,2,blind_evaluation,1,3600,,,E08,,,,,,,0,,,,,,,,pending

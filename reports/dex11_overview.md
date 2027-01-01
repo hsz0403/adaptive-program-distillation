@@ -1,6 +1,6 @@
 # How far can heuristic learning go in dexterous manipulation?
 
-## First release · 1 January 2027, 16:52 UTC
+## 1 January 2027 · First frozen scores
 
 Can an independent coding agent discover reliable contact-rich manipulation given object poses and a simulator? We expect that access to state can improve geometric alignment. Whether this translates to reliable tool use and two-hand coordination remains open. This campaign follows the completed adaptation study. It has a separate 24-hour window starting at 16:01:43 UTC.
 
@@ -12,8 +12,8 @@ The checks took 38,700 controls and 289.0 measured CPU seconds. Measured per-wor
 
 ### Discovery status
 
-Three independent controlled runs are in development on folding glasses, loading and lifting a bucket, and bimanual assembly. No new frozen controller has a blind score yet. Threshold coverage is unavailable at every cutoff with zero evaluated tasks. Historical scores used different observation contracts.
+All 11 first-pass assignments have started. Nine development selections are frozen. Mouse and tongs are in development. Five of 11 tasks have verified nominal results. Each scored 100/100 on held-out starts and 100/100 under native dynamics randomization. The 95% Wilson interval for each proportion is 96.3% to 100%. Physical audits and independent discovery replications remain open.
 
-Next we will audit candidate dependencies and physical behavior, freeze development selections, and extend discovery to the other eight tasks. The scientific review should consider whether early native termination can indirectly inform discovery and how to interpret legitimate success that uses only one hand on a two-arm task.
+The assembly policy uses one active hand. Its native score cannot establish coordinated two-hand manipulation. Exact object poses and limited reset variation could explain strong performance. Audit motion and contacts, complete the remaining blind evaluations, then challenge the same frozen policies with decoupled dynamics, pose errors and feedback interventions.
 
-[All tasks](dex11_task_registry.md) · [Evaluation protocol](dex11_protocol.md) · [Throughput](../tables/dex11_preflight.csv) · [Results matrix](../tables/dex11_main_results.csv)
+[First blind scores](dex11_capability_frontier.md) · [Task registry](dex11_task_registry.md) · [Protocol](dex11_protocol.md) · [Throughput](../tables/dex11_preflight.csv) · [Results matrix](../tables/dex11_main_results.csv)

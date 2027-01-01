@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-1 January 2027 · The adaptation study closed. A separate state-based campaign verified all native environments and opened three controlled discovery sessions.
+1 January 2027. All 11 controlled assignments launched. Five of 11 tasks have verified nominal results. Each scored 100/100 on held-out starts and 100/100 under native dynamics randomization. The 95% Wilson interval for each proportion is 96.3% to 100%. Physical audits and independent discovery replications remain open.
 
 
 ## X24 final review recorded January 1, 2027

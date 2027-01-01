@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Matched preflight traces reproduced on every task. The limited hold checks cannot rule out unintended success pathways under active manipulation.
+The assembly policy uses one active hand. Its native score cannot establish coordinated two-hand manipulation. Exact object poses and limited reset variation could explain strong performance.
 
 
 ## X24 final review

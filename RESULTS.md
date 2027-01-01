@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-11 of 11 environments passed matched replay and reset checks. The hold control scored zero times on 22 distinct starts plus 11 repeats. No blind policy results yet.
+Five of 11 tasks have verified nominal results. Each scored 100/100 on held-out starts and 100/100 under native dynamics randomization. The 95% Wilson interval for each proportion is 96.3% to 100%. Physical audits and independent discovery replications remain open.
 
 
 ## X24 final review

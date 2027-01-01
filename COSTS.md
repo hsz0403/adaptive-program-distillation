@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Headless preflight used 38,700 controls and 289.0 measured CPU seconds. Discovery costs are separate. Model usage is unpriced.
+The first 16 verified batches used 1,142,306 controls and 9,670.9 measured CPU seconds, including actor execution and simulation. No GPU or additional paid API. Discovery, queue time and audit costs are excluded. Model usage and inference costs are unknown.
 
 
 ## X24 final review

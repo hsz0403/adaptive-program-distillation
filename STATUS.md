@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Three controlled discovery sessions are active on glasses, bucket and assembly. All 11 simulator checks passed. Blind policy evaluations pending.
+Nine selections frozen, two in development. Five of 11 tasks have verified nominal results. Each scored 100/100 on held-out starts and 100/100 under native dynamics randomization. The 95% Wilson interval for each proportion is 96.3% to 100%. Physical audits and independent discovery replications remain open. [Read the first evaluation](reports/dex11_capability_frontier.md).
 
 
 ## X24 final review and handoff

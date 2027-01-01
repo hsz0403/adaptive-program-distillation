@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Finish a controlled attempt on each of the 11 tasks. Freeze development selections before independent evaluation, then measure generalization and feedback dependence.
+Audit motion and contacts, complete the remaining blind evaluations, then challenge the same frozen policies with decoupled dynamics, pose errors and feedback interventions.
 
 
 ## X24 final review
