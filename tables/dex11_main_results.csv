@@ -1,0 +1,12 @@
+task,arms,status,independent_attempts,discovery_budget_s,track_a,track_b,development_selected_version,nominal,dynamics_official,dynamics_independent,noisy,ood,recovery,evaluation_n,ci_low,ci_high,bytes,median_us,p95_us,discovery_cost,dominant_failure,semantic_audit
+water_plant,1,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending
+fold_glasses,1,discovery_running,1,3600,,,,,,,,,,0,,,,,,,,pending
+click_mouse,1,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending
+pinch_tongs,1,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending
+pick_bucket,1,discovery_running,1,3600,,,,,,,,,,0,,,,,,,,pending
+hammer_nail,1,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending
+bimanual_microwave_cook,2,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending
+bimanual_unlock_ipad,2,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending
+bimanual_hanoi,2,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending
+bimanual_assembly,2,discovery_running,1,3600,,,,,,,,,,0,,,,,,,,pending
+bimanual_photograph,2,environment_verified,0,,,,,,,,,,,0,,,,,,,,pending

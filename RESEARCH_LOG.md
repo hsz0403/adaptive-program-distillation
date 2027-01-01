@@ -1,5 +1,10 @@
 # Research log
 
+## [Dexterous manipulation frontier](reports/dex11_overview.md)
+
+1 January 2027 · The adaptation study closed. A separate state-based campaign verified all native environments and opened three controlled discovery sessions.
+
+
 ## X24 final review recorded January 1, 2027
 
 The experimental cutoff was 04:58 UTC. Reporting resumed after an interruption. The final review preserves unstarted assignments and closed gates. No experimental work was added after the deadline. X173D remains unverified and excluded. The next campaign requires a verified public release followed by a private handoff.

@@ -1,5 +1,10 @@
 # Scientific findings
 
+## [Dexterous manipulation frontier](reports/dex11_overview.md)
+
+Matched preflight traces reproduced on every task. The limited hold checks cannot rule out unintended success pathways under active manipulation.
+
+
 ## X24 final review
 
 A damaging memory exchange can coexist with no advantage over fresh calibration. Long-budget tongs discovery also produced high success with reset. Under changing Spin dynamics, improvement over a frozen first estimate was larger than improvement over reset. [Evidence and alternative explanations](reports/scientific_review.md).

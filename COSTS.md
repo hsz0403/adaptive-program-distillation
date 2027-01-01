@@ -1,5 +1,10 @@
 # Compute and cost ledger
 
+## [Dexterous manipulation frontier](reports/dex11_overview.md)
+
+Headless preflight used 38,700 controls and 289.0 measured CPU seconds. Discovery costs are separate. Model usage is unpriced.
+
+
 ## X24 final review
 
 At closeout, 803 settled allocations accounted for 1,130,459.39 measured CPU seconds and 1,503,801 allocated core seconds. No GPU time was allocated. Additional paid API expenditure was zero. Inference costs and tokens are unknown. Earlier snapshots below must not be added to these totals.

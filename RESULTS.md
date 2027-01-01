@@ -1,5 +1,10 @@
 # Results
 
+## [Dexterous manipulation frontier](reports/dex11_overview.md)
+
+11 of 11 environments passed matched replay and reset checks. The hold control scored zero times on 22 distinct starts plus 11 repeats. No blind policy results yet.
+
+
 ## X24 final review
 
 On 256 new Spin devices, 84.3% of the memory gain occurred in the first 100 actions, with a paired 95% interval of 71.6% to 102.9%. In the matched tongs identification diagnostic, fresh and stored estimates produced identical actions in 256 of 256 comparisons. See the [final assessment](reports/scientific_review.md) for scope, failures and unresolved tests.

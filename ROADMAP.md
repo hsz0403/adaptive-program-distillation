@@ -1,5 +1,10 @@
 # What survives program distillation?
 
+## [Dexterous manipulation frontier](reports/dex11_overview.md)
+
+Finish a controlled attempt on each of the 11 tasks. Freeze development selections before independent evaluation, then measure generalization and feedback dependence.
+
+
 ## X24 final review
 
 X24 ended at its original experimental cutoff. The remaining short sessions and gated follow-ups are deferred. The authorized successor will study eleven DexJoCo manipulation tasks under a new observation contract after release verification and handoff. The January 8, 2027 manuscript target remains unchanged.

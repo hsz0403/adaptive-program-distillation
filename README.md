@@ -1,5 +1,10 @@
 # What Survives Program Distillation?
 
+## [Dexterous manipulation frontier](reports/dex11_overview.md)
+
+A new state-based benchmark study covers six single-arm and five bimanual tasks. The earlier adaptation results remain frozen.
+
+
 **Latest campaign**  [Can frozen programs continue learning?](reports/campaign_24h.md) · [Current advisor briefing](STATUS.md)
 
 

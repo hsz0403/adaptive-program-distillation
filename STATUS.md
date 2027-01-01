@@ -1,5 +1,10 @@
 # Advisor briefing
 
+## [Dexterous manipulation frontier](reports/dex11_overview.md)
+
+Three controlled discovery sessions are active on glasses, bucket and assembly. All 11 simulator checks passed. Blind policy evaluations pending.
+
+
 ## X24 final review and handoff
 
 X24 is closed to new experiments. The cutoff was January 1, 2027 at 04:58 UTC. All 803 allocations have settled. The [final review](reports/scientific_review.md) explains the evidence on motor competence, first-episode identification, continued updating and discovery budgets. The final three short sessions never started. X173D remains excluded for lack of independent verification. DEX11 is queued separately pending verification of this release and the private handoff. Earlier progress entries below are historical.
