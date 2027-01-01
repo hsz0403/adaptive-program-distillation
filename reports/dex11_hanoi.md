@@ -1,0 +1,21 @@
+# From a two-move preset to a full three-disk puzzle
+
+**Development evidence only.** The native goal is an ordered stack on post C, with the largest disk already there. Can an engineering revision solve full towers and handle different initial arrangements without extending the native 1,500-command horizon? A policy that executes two well-rehearsed transfers could fail when it needs to move the largest disk.
+
+The new custom test changes only the initial disk placements. There are 27 assignments of three disks to three posts, including the solved goal. We excluded that goal. Four passive checks per remaining layout verified post alignment, object support, bounded settling and no unintended completion, 104 checks in all. We retained the 50 Hz command rate, physics, robot pose, table and base distributions, standard observations and native scoring. These layouts are a separate engineering study. They do not change benchmark coverage.
+
+## Discoveries and failures
+
+The unchanged parent scattered all three disks on the first full tower from A. It lifted multiple disks together and produced 12.6 mm sampled overlap. The engineering revision inherited its coordinated motor skill and selected a legal move sequence from the measured geometry. The first working version finished seven transfers in 1,419 to 1,439 commands on three development examples. Speeding up the motion enough to finish one example in 846 commands increased maximum sampled penetration to 9.0 mm. That trial reached the stack and failed our physical screen. Extra release clearance did not remove the alignment error. We then changed the timing of approach and descent and kept a clearance margin.
+
+We qualified one program on four fresh development starts in each of six layouts. All 24 ended in a released stack with the shortest number of legal transfers and passed the physical audit. Eight required seven moves, using 1,214 to 1,230 commands. Peak sampled penetration across these 24 traces was 2.02 mm. The same revision reached the ordered stack from the native layout in 372 to 373 commands on four development starts. These are trajectory diagnostics without official score feedback. Some earlier alternatives share starts. Qualification was part of program selection. A confidence interval from those 24 episodes would understate uncertainty about performance on other layouts.
+
+## What counts as physical evidence?
+
+We reconstructed all stable stacks from geometry and sampled support contacts. We required legal changes to the top disk, passage above the post, no simultaneous lifts, other disk displacement within 5 mm, hand contact throughout free passage and both hands in contact for at least 95% of that interval. Overlap above 5 mm failed this engineering screen. We independently enumerated adjacent legal positions to recover shortest distances. These observations can miss events between commands. Contact does not establish the load carried by each hand.
+
+## Independent tests after the freeze
+
+The revised program has a separate 100-start native check. The custom study compares the parent with the revision on 208 new matched starts per method, eight per layout. The primary contrast uses 160 pairs from 20 layouts wholly withheld from policy development. We will report changes in native success and in success with supported legal execution separately. The latter is the primary engineering endpoint. We will resample complete pairs within each fixed layout 10,000 times. This is a census of a particular three-disk system, with one revised controller. Which physical changes or longer sequences would distinguish broadly useful coordination from a narrow solution to this geometry?
+
+The parent used 15 distinct files in 23 submissions, 126 development episodes, 69,986 commands and 1,185.2 worker CPU seconds. Revision and qualification added 8 distinct files in 15 submissions, 38 development episodes, 29,843 commands and 594.9 worker CPU seconds. No GPU or separately billed model service. Model cost remains unknown. The [development table](../tables/dex11_hanoi_engineering.csv) retains each batch, including both physical failures. Layout letters denote posts from largest disk to smallest.

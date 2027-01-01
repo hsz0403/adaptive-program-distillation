@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Test stronger fixed controls before investing in memory. Compare scheduled sparse sensing with continuous state, complete independent replications and assess legal longer puzzles separately from native benchmark coverage.
+Verify physical contacts on unseen puzzle layouts, investigate whether the tablet can be held free of the stand during code entry, and compare the remaining independent discoveries. Keep the held-out native benchmark separate from custom layouts and development diagnostics.
 
 
 ## X24 final review

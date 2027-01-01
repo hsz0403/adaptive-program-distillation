@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Three of five two-arm command sequences lost all 20 successes when either arm was held still. The assembly and tablet motions kept all 20 successes with the left arm held still. Independent geometry and physics draws yielded 1,098 successes in 1,100 trials. Two paired starts worsened and one improved relative to native randomization. Heavier tongs dropped after two pinches. Doubling density left 0/20 tongs successes and 20/20 bucket successes. [Arm and object feedback](reports/dex11_feedback.md) · [Density and slip](reports/dex11_density.md) · [Physics](reports/dex11_generalization.md) · [Sensing](reports/dex11_tablet.md)
+The engineering revision and its inherited parent each completed 100/100 paired assemblies. Only the revision carried the tray above the table during insertion, in all 100 cases. Mean final alignment error increased by 0.39 mm. Independent second discoveries for assembly and tablet each achieved 100/100 nominally, again without using the left hand on the tray or tablet. At 1 mm and 1° of fixed measurement error the second tablet program achieved 28/100. A custom Hanoi program passed physical checks in 24/24 development trials, including eight seven-move towers. Independent tests on previously unseen layouts are pending. [Assembly](reports/dex11_assembly.md) · [Hanoi](reports/dex11_hanoi.md) · [Tablet](reports/dex11_tablet.md) · [Tongs](reports/dex11_density.md)
 
 
 ## X24 final review

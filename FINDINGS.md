@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Heavier tongs dropped after two pinches. Doubling density left 0/20 tongs successes and 20/20 bucket successes. Three of five two-arm command sequences lost all 20 successes when either arm was held still. The assembly and tablet motions kept all 20 successes with the left arm held still. The microwave sequence used both arms while making the same commands with every later object reading withheld.
+A high native assembly score can hide distinct physical solutions. The engineering revision and its inherited parent each completed 100/100 paired assemblies. Only the revision carried the tray above the table during insertion, in all 100 cases. Mean final alignment error increased by 0.39 mm. Both initial tablet discoveries used the fixture. The full-instruction study will examine whether wording affects this behavior.
 
 
 ## X24 final review

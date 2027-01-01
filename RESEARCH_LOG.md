@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 1, 2027. Completed matched arm interventions, independent physics, density and tablet component studies. Three of five two-arm command sequences lost all 20 successes when either arm was held still. The assembly and tablet motions kept all 20 successes with the left arm held still. [Arm and object feedback](reports/dex11_feedback.md) · [Density and slip](reports/dex11_density.md) · [Physics](reports/dex11_generalization.md) · [Sensing](reports/dex11_tablet.md)
+January 1, 2027. Completed the paired assembly audit, second tablet and assembly nominal evaluations, and development screens for heavier tongs and longer puzzles. [Assembly](reports/dex11_assembly.md) · [Hanoi](reports/dex11_hanoi.md) · [Tablet](reports/dex11_tablet.md) · [Tongs](reports/dex11_density.md)
 
 
 ## X24 final review recorded January 1, 2027

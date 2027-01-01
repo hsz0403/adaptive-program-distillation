@@ -1,0 +1,8 @@
+outcome,revised,inherited,gain,lo,hi,more,less
+native_success,1.0,1.0,0.0,0.0,0.0,0,0
+physical_insertion,1.0,1.0,0.0,0.0,0.0,0,0
+both_roles,1.0,0.0,1.0,1.0,1.0,100,0
+tray_off_table_at_entry,1.0,0.0,1.0,1.0,1.0,100,0
+supported_insertion,1.0,0.0,1.0,1.0,1.0,100,0
+steps,400.0,392.48,7.52,7.14,7.89,100,0
+final_center_offset_mm,0.6324885850876107,0.2422582816712988,0.3902303034163118,0.33842788379383937,0.4428194267140619,91,9

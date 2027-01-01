@@ -39,3 +39,18 @@ We isolated the two perturbations on the same 100 scenes and directions. With fi
 The intervals resample 100 paired starts 10,000 times per mode. Both exact two-sided paired discordance tests have Holm-adjusted p below 0.001 across two comparisons. This follow-up was motivated by the original failures. It uses the same program and scenes. One degree about the object origin can displace the key row by 5.6 mm. Comparing it with 1 mm translation does not hold fingertip target displacement constant. We will separate orientation from displacement at the button.
 
 The four component conditions used 134,493 control steps and 1,752.5 CPU seconds. [Paired component results](../tables/dex11_pose_components.csv)
+
+## Does a second independent discovery have the same weakness?
+
+A new controlled solver received the same short goal, 3,600-second and 80,000-command limits, a disjoint development bank and no access to the first program or its scores. Each independently selected controller was frozen before drawing its own 100 evaluation scenes. The two discovery sessions used separate evaluation starts, so the comparison between solvers is unpaired. Isolation used fresh contexts and scoped workspaces on shared infrastructure.
+
+| Condition | First discovery | Second discovery |
+|---|---:|---:|
+| Native nominal | 100% [96.3, 100] | 100% [96.3, 100] |
+| Native randomized dynamics | 100% [96.3, 100] | 100% [96.3, 100] |
+| Fixed measurement error | 12% [7.0, 19.8] | 28% [20.1, 37.5] |
+| Fresh error each step | 18% [11.7, 26.7] | 46% [36.6, 55.7] |
+
+Intervals are 95% Wilson intervals over starts conditional on each frozen program. At 1 mm and 1° the second program also suffered a large loss, with less severe degradation. Two discoveries cannot establish a typical sensitivity or its cause. In the second nominal cohort all 100 entries had clean key contacts, all used the stand throughout entry and none had sampled left-hand contact with the case. This repeats a shortcut allowed by the abbreviated instruction. The separate full-description condition will test how often explicit roles change the solution.
+
+The second discovery used 8 distinct files in 15 submissions, 95 development episodes, 18,412 commands and 279.4 worker CPU seconds. Evaluation across its four conditions used 173,619 steps and 2,219.7 CPU seconds before audits. No extra paid inference or accelerator. Model usage is unknown. [Both discoveries](../tables/dex11_tablet_rediscovery.csv)

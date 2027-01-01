@@ -41,3 +41,11 @@ Which physical checks should accompany official benchmark scores? Do additional 
 Three of five two-arm command sequences lost all 20 successes when either arm was held still. The assembly and tablet motions kept all 20 successes with the left arm held still. Heavier tongs dropped after two pinches. Doubling density left 0/20 tongs successes and 20/20 bucket successes. Independent geometry and physics draws yielded 1,098 successes in 1,100 trials. Two paired starts worsened and one improved relative to native randomization.
 
 [Arm replay and object measurements](dex11_feedback.md) · [Density stress](dex11_density.md) · [Paired physics](dex11_generalization.md) · [Angular error](dex11_tablet.md)
+
+## When the score hides a change in manipulation
+
+The engineering revision and its inherited parent each completed 100/100 paired assemblies. Only the revision carried the tray above the table during insertion, in all 100 cases. Mean final alignment error increased by 0.39 mm. Independent second discoveries for assembly and tablet each achieved 100/100 nominally, again without using the left hand on the tray or tablet. At 1 mm and 1° of fixed measurement error the second tablet program achieved 28/100.
+
+A custom Hanoi program passed physical checks in 24/24 development trials, including eight seven-move towers. Independent tests on previously unseen layouts are pending. The official benchmark score is unchanged. We are testing the limits of fixed control under changed tool weight before investigating persistent memory.
+
+[Assembly and supported insertion](dex11_assembly.md) · [Seven moves](dex11_hanoi.md) · [Independent tablet discovery](dex11_tablet.md) · [Tongs recovery](dex11_density.md)

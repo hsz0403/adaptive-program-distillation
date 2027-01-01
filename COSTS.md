@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The first five object-feedback tests used 689,239 control steps and 7,552.7 CPU seconds. Arm interventions used 255,407 control steps and 2,628.6 CPU seconds, independent physics 569,883 control steps and 6,855.9 CPU seconds, density tests 124,937 control steps and 879.9 CPU seconds and sensing components 134,493 control steps and 1,752.5 CPU seconds. These episode totals exclude additional audit workers. We used no GPU or separately billed API service. Inference costs remain unknown. As of January 1 at 20:04 UTC, 839 settled allocations had used 73,856 allocated core seconds and 71,371.8 measured CPU seconds across the campaign. These totals overlap the episode counts. Fourteen allocations ended unsuccessfully, including the two interrupted sham-control checks. Those failed before any commands and were retained. We completed the missing control on all four starts after correcting the environment selection error. Pending and active work is excluded.
+The engineering assembly study used 30,366 additional discovery commands after 52,484 inherited commands. Its two matched nominal evaluations used 79,248 commands and 997.3 CPU seconds. The longer Hanoi puzzle added 29,843 discovery commands including qualification. The tongs engineering screen used 58,992 commands. No GPU or separate paid model service was used. Model usage and economic cost remain unknown.
 
 
 ## X24 final review
