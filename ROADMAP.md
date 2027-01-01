@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Independent discoveries, comparisons of assigned hand roles, feedback frequency, combined stress and harder layouts are under study. We are comparing fixed-structure tuning with continued code discovery on new prefixes. The first scientific review is due at 22:01 UTC. The strongest alternatives to a timing explanation include search probes at early cutoffs, early stopping, task wording and easy native starts.
+A third controlled pass and full-instruction sessions are underway. New checks address tool carrying under randomized dynamics, pose uncertainty, update frequency and puzzle layout. [Open questions](reports/dex11_scientific_review.md)
 
 
 ## X24 final review

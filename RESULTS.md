@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The first discovery on each of 11 tasks yielded a combined score of 43/176 on the five-minute submissions and 176/176 at minute 15. Each task had 16 paired, previously unseen starts. The two later cuts were also perfect, but by minute 60 every search had already stopped. Second solvers for Hanoi, hammer and bucket each scored 100/100 on nominal starts and 100/100 under official dynamics. The new Hanoi controller used only the right hand on the disks. All 100 hammer trials had a held strike but failed the 5 mm hand self-contact screen. [Time checkpoints](reports/dex11_scaling.md) · [Observation tests](reports/dex11_feedback.md) · [Replication](reports/dex11_discovery.md) · [Task matrix](tables/dex11_main_results.csv)
+A second independent discovery succeeded on all 100 nominal starts for 10 of 11 tasks. Photography fell from 100/100 to 0/100. The second program kept the logo in frame at shutter contact in all 100 trials. A single engineering revision completed all 160 new scenes on 20 withheld Hanoi layouts with audited legal, coordinated moves. Its parent passed the native score in 24 but passed the combined audit in none. At ±3° of board rotation the original and revised Hanoi controllers both finished on every start. At ±6° the original finished on none and the revision finished on all 20 starts in each direction. [Six-hour review](reports/dex11_scientific_review.md) · [All 22 programs](tables/dex11_rediscovery.csv) · [Photography failure](reports/dex11_photography.md) · [Handheld tablet](reports/dex11_tablet.md)
 
 
 ## X24 final review

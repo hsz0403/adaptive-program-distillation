@@ -1,0 +1,9 @@
+task,evaluation,condition,n,native,physical,peak_over_5mm
+water_plant,E27,G0,100,100,100,100
+water_plant,E27,G1,100,100,100,100
+fold_glasses,E28,G0,100,100,100,100
+fold_glasses,E28,G1,100,100,100,100
+pinch_tongs,E29,G0,100,100,100,0
+pinch_tongs,E29,G1,100,98,98,1
+click_mouse,E30,G0,100,100,100,100
+click_mouse,E30,G1,100,100,100,100

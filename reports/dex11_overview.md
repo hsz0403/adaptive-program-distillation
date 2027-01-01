@@ -67,3 +67,13 @@ The first discovery on each of 11 tasks yielded a combined score of 43/176 on th
 [Time checkpoints](dex11_scaling.md) · [Which observations mattered](dex11_feedback.md) · [Independent replication](dex11_discovery.md)
 
 Independent discoveries, comparisons of assigned hand roles, feedback frequency, combined stress and harder layouts are under study. We are comparing fixed-structure tuning with continued code discovery on new prefixes. The first scientific review is due at 22:01 UTC. The matrix counts launched controlled short-instruction attempts. The role comparison has separate instructions and is excluded from this count. Main success rates still refer to first discoveries.
+
+## Six hours and two complete discovery passes
+
+A second independent discovery succeeded on all 100 nominal starts for 10 of 11 tasks. Photography fell from 100/100 to 0/100. The second program kept the logo in frame at shutter contact in all 100 trials. In 200 failed photographs the camera body was in the scoring volume but its forward viewing point missed the axial boundary by at least 19.3 mm during otherwise qualifying contact. On matched nominal starts, the inherited and revised controllers each unlocked the tablet 100/100 times. Only the revision supported it during entry. The stricter combined check rose from 0/100 to 99/100. Under randomized dynamics the revision unlocked it 95/100 times and passed the combined check 88/100 times.
+
+At ±3° of board rotation the original and revised Hanoi controllers both finished on every start. At ±6° the original finished on none and the revision finished on all 20 starts in each direction. A single engineering revision completed all 160 new scenes on 20 withheld Hanoi layouts with audited legal, coordinated moves. Its parent passed the native score in 24 but passed the combined audit in none. At double tool density the revised tongs program passed 44/48 clean starts, 48/48 at 1 mm and 1° persistent pose error and 40/48 at 3 mm and 3°. The stand-based tablet revision passed 48, 48 and 45 of 48 rotated scenes, respectively.
+
+The main matrix retains the original first-pass programs and reports engineering examples separately. Two controller discoveries per task are in the full replication table. Follow-up hand-role variants and development probes do not replace original discoveries. A third controlled pass and full-instruction sessions are underway. New checks address tool carrying under randomized dynamics, pose uncertainty, update frequency and puzzle layout.
+
+[Critical review](dex11_scientific_review.md) · [Replication](dex11_discovery.md) · [Photography](dex11_photography.md) · [Tablet](dex11_tablet.md) · [Board rotation](dex11_hanoi.md) · [Combined conditions](dex11_generalization.md)

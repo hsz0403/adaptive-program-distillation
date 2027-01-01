@@ -1,0 +1,21 @@
+task,error,contrast,n,mean,lo,hi,adjusted_lo,adjusted_hi,wins,losses
+pinch_tongs,1,interaction,48,0.08333333333333333,0.020833333333333332,0.16666666666666666,0.0,0.1875,4,0
+pinch_tongs,1,geometry only,48,-0.08333333333333333,-0.16666666666666666,-0.020833333333333332,-0.1875,0.0,0,4
+pinch_tongs,1,bias only,48,0.0,0.0,0.0,0.0,0.0,0,0
+pinch_tongs,1,combined vs geometry,48,0.08333333333333333,0.020833333333333332,0.16666666666666666,0.0,0.1875,4,0
+pinch_tongs,1,combined vs bias,48,0.0,0.0,0.0,0.0,0.0,0,0
+pinch_tongs,3,interaction,48,-0.08333333333333333,-0.20833333333333334,0.041666666666666664,-0.22916666666666666,0.0625,3,7
+pinch_tongs,3,geometry only,48,-0.08333333333333333,-0.16666666666666666,-0.020833333333333332,-0.1875,0.0,0,4
+pinch_tongs,3,bias only,48,0.0,0.0,0.0,0.0,0.0,0,0
+pinch_tongs,3,combined vs geometry,48,-0.08333333333333333,-0.20833333333333334,0.041666666666666664,-0.22916666666666666,0.0625,3,7
+pinch_tongs,3,combined vs bias,48,-0.16666666666666666,-0.2708333333333333,-0.0625,-0.2916666666666667,-0.0625,0,8
+bimanual_unlock_ipad,1,interaction,48,0.0,0.0,0.0,0.0,0.0,0,0
+bimanual_unlock_ipad,1,geometry only,48,0.0,0.0,0.0,0.0,0.0,0,0
+bimanual_unlock_ipad,1,bias only,48,0.0,0.0,0.0,0.0,0.0,0,0
+bimanual_unlock_ipad,1,combined vs geometry,48,0.0,0.0,0.0,0.0,0.0,0,0
+bimanual_unlock_ipad,1,combined vs bias,48,0.0,0.0,0.0,0.0,0.0,0,0
+bimanual_unlock_ipad,3,interaction,48,-0.0625,-0.14583333333333334,0.0,-0.14583333333333334,0.0,0,3
+bimanual_unlock_ipad,3,geometry only,48,0.0,0.0,0.0,0.0,0.0,0,0
+bimanual_unlock_ipad,3,bias only,48,0.0,0.0,0.0,0.0,0.0,0,0
+bimanual_unlock_ipad,3,combined vs geometry,48,-0.0625,-0.14583333333333334,0.0,-0.14583333333333334,0.0,0,3
+bimanual_unlock_ipad,3,combined vs bias,48,-0.0625,-0.14583333333333334,0.0,-0.14583333333333334,0.0,0,3

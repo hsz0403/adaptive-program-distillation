@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Checkpoint testing used 40 distinct files on 640 starts, 519,710 control steps and 5,619.2 worker CPU seconds. Feedback testing used 1,980 replays, 1,481,852 steps and 15,730.7 worker CPU seconds. Each count is incremental to the original discovery and release tests. The new replication checks cover three nominal and dynamics pairs and three pairs of measurement conditions. These 1,200 additional episodes consumed 589,464 commands and 6,621.6 worker CPU seconds, excluding diagnostic replay. The hammer contact verification added 192.9 CPU seconds. At 21:20 UTC on January 1, settled campaign allocations totaled 140,882 allocated core seconds and 136,331.2 measured CPU seconds across 1,343 allocations, including 14 unsuccessful workers. These cumulative totals overlap the component counts above. No GPU or additional paid API was used. Model use and inference costs are unknown.
+Across the first two controlled passes, 22 discovery sessions used 1,355,933 development commands and 14,329.2 worker CPU seconds. The 2,600 newly reported follow-up trials used 1,344,512 commands and 14,366.6 CPU seconds. These totals include the 400 matched tablet evaluations. At 22:00 UTC on January 1, settled campaign allocations totaled 174,172 allocated core seconds and 168,565.6 measured CPU seconds across 1,642 allocations, including 15 unsuccessful workers. The cumulative allocation totals overlap the component counts. No GPU or separately paid API was used. Model token counts and inference costs are unknown.
 
 
 ## X24 final review

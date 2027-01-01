@@ -37,3 +37,19 @@ Checkpoint testing used 40 distinct files on 640 starts, 519,710 control steps a
 The new replication checks cover three nominal and dynamics pairs, plus three pairs of measurement conditions. These 1,200 additional episodes consumed 589,464 commands and 6,621.6 worker CPU seconds, excluding diagnostic replay. The hammer contact verification added 192.9 CPU seconds.
 
 At 21:20 UTC on January 1, settled campaign allocations totaled 140,882 allocated core seconds and 136,331.2 measured CPU seconds across 1,343 allocations, including 14 unsuccessful workers. These cumulative totals overlap the component counts above. No GPU or additional paid API was used. Model use and inference costs are unknown.
+
+## Two passes, physical verification and combined shifts
+
+Across the first two controlled passes, 22 discovery sessions used 1,355,933 development commands and 14,329.2 worker CPU seconds. The 2,600 newly reported follow-up trials used 1,344,512 commands and 14,366.6 CPU seconds. These totals include the 400 matched tablet evaluations.
+
+Handheld engineering added 16 distinct files in 25 submissions, 124 development episodes, 60,177 commands and 691.6 worker CPU seconds. Its inherited controller used 12 distinct files in 21 submissions, 119 development episodes, 25,103 commands and 356.8 worker CPU seconds. The matched tablet comparisons used 136,605 commands and 1,982.3 worker CPU seconds. The 40 tablet force replays added 13,460 commands and 191.3 CPU seconds.
+
+The post hoc audit of 400 traces included 8,880 replay commands and used 110.4 worker CPU seconds. An initial check halted before replay because the object mask omitted child bodies. We retained the failure, included the whole camera and checked it against the simulator.
+
+The board experiment ran 360 trials, 181,432 commands and 3,018.2 worker CPU seconds. The revision added 5 distinct files in 8 submissions, 34 development episodes, 15,714 commands and 248.7 worker CPU seconds to the inherited 15 distinct files in 23 submissions, 126 development episodes, 69,986 commands and 1,185.2 worker CPU seconds.
+
+Layout engineering added 8 distinct files in 15 submissions, 38 development episodes, 29,843 commands and 594.9 worker CPU seconds to the original 15 distinct files in 23 submissions, 126 development episodes, 69,986 commands and 1,185.2 worker CPU seconds. The 416 custom trials used 277,091 commands and 4,581.8 CPU seconds.
+
+The 576 combined stress evaluations used 155,927 commands and 1,780.5 worker CPU seconds.
+
+At 22:00 UTC on January 1, settled campaign allocations totaled 174,172 allocated core seconds and 168,565.6 measured CPU seconds across 1,642 allocations, including 15 unsuccessful workers. The cumulative allocation totals overlap the component counts. No GPU or separately paid API was used. Model token counts and inference costs are unknown.

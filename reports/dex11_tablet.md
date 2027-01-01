@@ -89,3 +89,34 @@ We rotated the stand and tablet as a unit around a vertical axis. In a separate 
 The paired tablet study, its fixture rotation check and four additional error interventions together used 366,725 commands and 5,615.4 CPU seconds. The engineering revision added 20 distinct files in 24 submissions, 185 development episodes, 36,380 commands and 567.9 worker CPU seconds. The parent used 12 distinct files in 21 submissions, 119 development episodes, 25,103 commands and 356.8 worker CPU seconds. No GPU or separately billed inference. The coding model's usage and cost are unknown. How much of the gain survives an imperfect fixture model or a genuinely mobile screen? Those limit how far this result can generalize.
 
 [All engineered outcomes](../tables/dex11_tablet_engineering.csv) · [Paired estimates](../tables/dex11_tablet_paired.csv) · [Fixture rotations](../tables/dex11_tablet_yaw.csv)
+
+## Can a controller actually hold the tablet while entering the code?
+
+The short task description asked for an unlock. The installed task also asks for holding the device. The first two solvers relied on the stand. We asked whether a separate engineering revision could carry it with the left hand while the right enters the code. This test inherits the first controller, with up to 90 minutes and 120,000 new commands. It does not inherit the measurement correction from the other tablet study. Programs received only the allowed state and no official scoring during discovery.
+
+On matched nominal starts, the inherited and revised controllers each unlocked the tablet 100/100 times. Only the revision supported it during entry. The stricter combined check rose from 0/100 to 99/100. Under randomized dynamics the revision unlocked it 95/100 times and passed the combined check 88/100 times.
+
+![Paired hand roles and measured load](../figures/dex11_role_support.png)
+
+The primary supplementary check requires native success, one clean sequence of entries, left-hand carry before the first key, continuous left grasp and no stand or tabletop contact between first and third key onset. We set a 50 percentage point improvement with at most five points loss of nominal score as the engineering target. We selected on development traces, then drew 100 native starts, repeating both controllers on the same starts and the native dynamics variant. The force panel is a verification subset.
+
+| Outcome | Original | Revised | Paired change in points, 95% interval |
+|---|---:|---:|---:|
+| Nominal unlock | 100/100 | 100/100 | 0 [0, 0] |
+| Nominal plus clean handheld entry | 0/100 | 99/100 | +99 [97, 100] |
+| Randomized unlock | 100/100 | 95/100 | −5 [−10, −1] |
+| Randomized plus clean handheld entry | 0/100 | 88/100 | +88 [81, 94] |
+
+Intervals resample 100 paired scenes 10,000 times. A saturated sample can give a zero-width interval. Wilson 95% limits on the nominal combined outcome are 94.6–99.8% for the revision and 0–3.7% for the original. The 95/100 randomized native rate has a Wilson interval of 88.8–97.8%. Secondary analyses are descriptive. Five paired losses with no reverse wins would give a two-sided exact sign test of 0.0625. The percentile interval alone would exaggerate evidence for a dynamics penalty.
+
+### What changed physically?
+
+In the revised nominal trials, the tablet rose an average of 101.5 mm at peak. Before typing, 34 trials included a renewed fixture or table contact. All 100 were free of that support throughout entry. A second contact with the last key disqualified one trial under the strict rule, even though the simulator accepted it. With randomized dynamics there were five failed unlocks, six otherwise successful trials with a second contact on the last key and one with incomplete grasp evidence. One of the failed attempts turned the tablet through 176° at peak without a key event. We retained all of these trials.
+
+We replayed the first 20 paired nominal starts per task at 500 Hz, checking measured state, flags and stop times against the recorded actions. During the key sequence, the revised left hand supported a mean 100.2% of tablet weight, with no support from the stand. For the original the stand supplied 102.6% and the left hand zero. The right hand applied a small downward force. The values are signed vertical forces relative to weight. The static calibration check required the stand to provide 90–110% of weight before contact. We also verified the assembly load over the half second ending at insertion. All 20 revised trials on each task passed the load check, with a Wilson interval of 83.9–100% per task.
+
+The revised tablet routine took 479 commands on average versus 194, about 2.47 times as many. The additional capability comes at a substantial time cost. We cannot infer typical independent discovery performance from one targeted revision, or hardware safety from simulated contact geometry. Would a solver given the full task wording support the load without inheriting any controller? Would a stable grasp against the stand meet the intended instruction? The next comparison separates those questions.
+
+Handheld engineering added 16 distinct files in 25 submissions, 124 development episodes, 60,177 commands and 691.6 worker CPU seconds. Its inherited controller used 12 distinct files in 21 submissions, 119 development episodes, 25,103 commands and 356.8 worker CPU seconds. The matched tablet comparisons used 136,605 commands and 1,982.3 worker CPU seconds. The 40 tablet force replays added 13,460 commands and 191.3 CPU seconds. No paid API was added. Model tokens and inference cost are unknown.
+
+[Paired outcomes](../tables/dex11_held_effects.csv) · [Failures](../tables/dex11_held_failures.csv) · [Role counts](../tables/dex11_role_support.csv) · [Forces](../tables/dex11_role_force.csv) · [Replay cost](../tables/dex11_role_audit_cost.csv)

@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 1, 2027. Completed the first checkpoint study on all 11 tasks and nine matched observation conditions per task. Verified second Hanoi, hammer and bucket scores and hand checks. [Time checkpoints](reports/dex11_scaling.md) · [Observation tests](reports/dex11_feedback.md) · [Replication](reports/dex11_discovery.md) · [Task matrix](tables/dex11_main_results.csv)
+January 1, 2027. Completed the six-hour scientific review. Verified the second pass on all eleven tasks, decomposed a complete discovery failure, checked tablet load support and examined board rotation and combined stress. [Six-hour review](reports/dex11_scientific_review.md) · [All 22 programs](tables/dex11_rediscovery.csv) · [Photography failure](reports/dex11_photography.md) · [Handheld tablet](reports/dex11_tablet.md)
 
 
 ## X24 final review recorded January 1, 2027

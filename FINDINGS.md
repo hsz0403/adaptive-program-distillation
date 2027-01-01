@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Holding all nonrobot readings at their initial values reduced native completion from 220/220 to 75/220. Delaying them by five commands preserved 220/220 even though actions changed on 200 starts. The new Hanoi solver used one hand and the second hammer solver reproduced excessive finger overlap despite perfect native scores. [Time checkpoints](reports/dex11_scaling.md) · [Observation tests](reports/dex11_feedback.md) · [Replication](reports/dex11_discovery.md) · [Task matrix](tables/dex11_main_results.csv)
+In 200 failed photographs the camera body was in the scoring volume but its forward viewing point missed the axial boundary by at least 19.3 mm during otherwise qualifying contact. At double tool density the revised tongs program passed 44/48 clean starts, 48/48 at 1 mm and 1° persistent pose error and 40/48 at 3 mm and 3°. The stand-based tablet revision passed 48, 48 and 45 of 48 rotated scenes, respectively. [Six-hour review](reports/dex11_scientific_review.md) · [All 22 programs](tables/dex11_rediscovery.csv) · [Photography failure](reports/dex11_photography.md) · [Handheld tablet](reports/dex11_tablet.md)
 
 
 ## X24 final review
