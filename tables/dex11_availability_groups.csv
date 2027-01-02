@@ -1,0 +1,4 @@
+group,sessions,total_jobs,total_sources,total_valid,errors,episodes,total_commands,on_time_commands,by_select_commands,visible_valid_commands,cpu_s,core_s,eligible_queue_s,median_wait_fraction
+assembly,3,31,13,13,0,157,67221,63682,63682,63682,807.813,895,6724.0,0.8764281722008431
+refined,3,55,23,20,3,300,47216,47216,47216,47216,721.611,861,3331.0,0.4935631331037639
+direct,3,57,18,18,0,330,54743,53867,52991,52991,813.931,967,4477.0,0.7179416085124546

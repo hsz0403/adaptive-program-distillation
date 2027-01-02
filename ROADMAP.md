@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Independent puzzle discoveries and prospective sensing studies continue. The next cost audit separates the experiments available at selection from all simulation work charged. [Geometry audit](reports/dex11_projection.md) · [Randomized test](reports/dex11_marker.md) · [Tablet timing](reports/dex11_signal.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Cross-task tests, native sensing sweeps and independent puzzle searches continue. A new tablet diagnostic compares temporal smoothing with a simple delay. [Search costs](reports/dex11_availability.md) · [Photography geometry](reports/dex11_projection.md) · [Tablet timing](reports/dex11_signal.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

@@ -1,5 +1,9 @@
 # What did the coding agents infer between observations?
 
+## Estimator discovery costs
+
+Nine estimator searches each had 45 minutes and 52,000 simulator commands. Only two had a valid execution after one minute, four after five minutes and all nine after fifteen. By selection, valid results covered 3,065 to 46,212 commands per search. Of 169,180 charged commands, 4,415 finished after the deadline and another 876 finished after selection but before the deadline. [Resource audit](dex11_availability.md)
+
 January 2, 2027 · RQ1 and RQ2 · Source development and a causal replay check
 
 Three independent HL searches produced frozen assembly estimators. At steps between 2 Hz measurements, the mean peg position errors were 0.313, 0.764 and 0.311 mm on six development trajectories per search. Holding the last pose gave 61.5 to 63.0 mm on those same movements. This is a replay of selected development programs. All 157 recorded development episodes reproduced their estimates exactly with unrequested poses removed. We have no blind estimate of task benefit from these results.

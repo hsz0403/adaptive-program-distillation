@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Every one of the 500 official photography failures missed the axial tolerance at first shutter contact. In 343 the direction also failed. The full optical frame still contained the logo on all 1,600 starts. Measuring a different point on the camera would reverse the ordering of the two descriptions. First-contact counts would change from 300 versus 800 to 457 versus 51 out of 800 each. Official scores remain unchanged. [Geometry audit](reports/dex11_projection.md) · [Randomized test](reports/dex11_marker.md) · [Tablet timing](reports/dex11_signal.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Nine estimator searches each had 45 minutes and 52,000 simulator commands. Only two had a valid execution after one minute, four after five minutes and all nine after fifteen. By selection, valid results covered 3,065 to 46,212 commands per search. Of 169,180 charged commands, 4,415 finished after the deadline and another 876 finished after selection but before the deadline. [Search costs](reports/dex11_availability.md) · [Photography geometry](reports/dex11_projection.md) · [Tablet timing](reports/dex11_signal.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

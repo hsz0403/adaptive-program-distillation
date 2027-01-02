@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Measuring a different point on the camera would reverse the ordering of the two descriptions. First-contact counts would change from 300 versus 800 to 457 versus 51 out of 800 each. Official scores remain unchanged. The randomized test still has eight independent pairs and a two-sided probability of 0.0625. This retrospective geometry check adds no discoveries. [Geometry audit](reports/dex11_projection.md) · [Randomized test](reports/dex11_marker.md) · [Tablet timing](reports/dex11_signal.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+By selection, valid results covered 3,065 to 46,212 commands per search. Of 169,180 charged commands, 4,415 finished after the deadline and another 876 finished after selection but before the deadline. A usable result can arrive while the solver works on something else. The timestamps establish availability. They cannot tell us whether a solver read the result or whether it improved performance. [Search costs](reports/dex11_availability.md) · [Photography geometry](reports/dex11_projection.md) · [Tablet timing](reports/dex11_signal.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
