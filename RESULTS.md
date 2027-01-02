@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-All three HL searches produced a program reaching 90/100 official passes on ten of eleven tasks. The corresponding counts were eight tasks for task events, six for assigned roles and one for the additional 5 mm screen. An independent reviewer matched all 33 discovery IDs, task names and trial counts. Two different checks account for the gap between 3,100 official and 2,264 role passes. The task-event check removes 236 trials. Additional hand roles remove 600. [Replication and uncertainty](reports/dex11_replication.md) · [Camera timing](reports/dex11_arrival.md) · [Task matrix](tables/dex11_main_results.csv) · [HL questions](reports/dex11_hl.md)
+At the same finger noise level, averaging three readings beat a one-step delay by 58 percentage points with independent errors and 12 points with persistent errors. The paired difference between these advantages was 46 points, with a 97.5% interval of 30 to 62. The live detector improved from 4 to 16 strict passes out of 50 when the errors became correlated. The average fell from 34 to 20. The fixed schedule remained at 11. [Finger timing](reports/dex11_lag.md) · [Three-search coverage](reports/dex11_replication.md) · [RGB timing](reports/dex11_arrival.md) · [Research questions](reports/dex11_hl.md)
 
 
 ## X24 final review

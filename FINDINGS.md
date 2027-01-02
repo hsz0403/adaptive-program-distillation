@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-An independent reviewer matched all 33 discovery IDs, task names and trial counts. Two different checks account for the gap between 3,100 official and 2,264 role passes. The task-event check removes 236 trials. Additional hand roles remove 600. Three searches per task give only a small sample of program discovery. Even a perfect 100/100 score gives a 92.42% simultaneous lower bound under the conservative four-endpoint analysis, below a 95% reliability target. [Replication and uncertainty](reports/dex11_replication.md) · [Camera timing](reports/dex11_arrival.md) · [Task matrix](tables/dex11_main_results.csv) · [HL questions](reports/dex11_hl.md)
+The live detector improved from 4 to 16 strict passes out of 50 when the errors became correlated. The average fell from 34 to 20. The fixed schedule remained at 11. The study varies the time structure of synthetic sensor noise on one tablet motor. An offline design change improves some conditions but does not show learning after deployment. [Finger timing](reports/dex11_lag.md) · [Three-search coverage](reports/dex11_replication.md) · [RGB timing](reports/dex11_arrival.md) · [Research questions](reports/dex11_hl.md)
 
 
 ## X24 final review

@@ -43,3 +43,7 @@ The filter pilot and its verification used 56,471 commands, 860.87 CPU seconds a
 [All cells](../tables/dex11_smooth_cells.csv) · [Pooled counts](../tables/dex11_smooth_summary.csv) · [Costs](../tables/dex11_smooth_costs.csv)
 
 In the tables, anticipated refers to a first unconfirmed decision. Wrong counts trajectories with any unconfirmed decision. Delays are in commands and use the first sampled contact for the corresponding digit when it exists. The two counts use different risk sets.
+
+## Timing control and correlation
+
+At the same finger noise level, averaging three readings beat a one-step delay by 58 percentage points with independent errors and 12 points with persistent errors. The paired difference between these advantages was 46 points, with a 97.5% interval of 30 to 62. [Matched lag comparison](dex11_lag.md)

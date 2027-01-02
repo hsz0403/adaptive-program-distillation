@@ -2,16 +2,16 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 11:03 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 11:11 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**Reproducibility.** All three HL searches produced a program reaching 90/100 official passes on ten of eleven tasks. The corresponding counts were eight tasks for task events, six for assigned roles and one for the additional 5 mm screen.
+**Sensor noise.** At the same finger noise level, averaging three readings beat a one-step delay by 58 percentage points with independent errors and 12 points with persistent errors. The paired difference between these advantages was 46 points, with a 97.5% interval of 30 to 62.
 
-**Denominator check.** An independent reviewer matched all 33 discovery IDs, task names and trial counts. Two different checks account for the gap between 3,100 official and 2,264 role passes. The task-event check removes 236 trials. Additional hand roles remove 600.
+**Unexpected result.** The live detector improved from 4 to 16 strict passes out of 50 when the errors became correlated. The average fell from 34 to 20. The fixed schedule remained at 11.
 
-**Precision.** Three searches per task give only a small sample of program discovery. Even a perfect 100/100 score gives a 92.42% simultaneous lower bound under the conservative four-endpoint analysis, below a 95% reliability target.
+**Scope.** The study varies the time structure of synthetic sensor noise on one tablet motor. An offline design change improves some conditions but does not show learning after deployment.
 
-**In progress.** The independent visual mouse study and unseen Hanoi layouts are under evaluation or development. The sensing and transfer panels await their registered checks. Short-job queues restrict development time.
+**In progress.** Testing false triggers on common movements. The eleven-task frequency study awaits final checks. Estimator transfer, visual discovery and new Hanoi layouts continue under the original clocks.
 
-[Replication and uncertainty](reports/dex11_replication.md) · [Camera timing](reports/dex11_arrival.md) · [Task matrix](tables/dex11_main_results.csv) · [HL questions](reports/dex11_hl.md)
+[Finger timing](reports/dex11_lag.md) · [Three-search coverage](reports/dex11_replication.md) · [RGB timing](reports/dex11_arrival.md) · [Research questions](reports/dex11_hl.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)

@@ -39,3 +39,7 @@ The two prospective tablet comparisons used 812 episodes and 336,822 commands. S
 [Counts and event checks](../tables/dex11_signal_counts.csv) · [Paired contrasts](../tables/dex11_signal_pairs.csv) · [Losses and gains](../tables/dex11_signal_losses.csv) · [Resources](../tables/dex11_signal_fees.csv)
 
 TT7 and TT8 denote the 64 and 50 layout studies. G0 denotes exact tablet pose and G2 bias a persistent pose error. Zero and n25 describe the finger channel. Fixed denotes calendar timing and mean3 the selected filter. In the first study a positive paired estimate is a **reduction** of the live advantage. In the second it is a **gain** over the named comparator. Delays count observed contacts with a timing decision, in control steps. Missing event fields are unavailable.
+
+## Timing control and correlation
+
+At the same finger noise level, averaging three readings beat a one-step delay by 58 percentage points with independent errors and 12 points with persistent errors. The paired difference between these advantages was 46 points, with a 97.5% interval of 30 to 62. [Matched lag comparison](dex11_lag.md)

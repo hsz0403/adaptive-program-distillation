@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The independent visual mouse study and unseen Hanoi layouts are under evaluation or development. The sensing and transfer panels await their registered checks. Short-job queues restrict development time. [Replication and uncertainty](reports/dex11_replication.md) · [Camera timing](reports/dex11_arrival.md) · [Task matrix](tables/dex11_main_results.csv) · [HL questions](reports/dex11_hl.md)
+Testing false triggers on common movements. The eleven-task frequency study awaits final checks. Estimator transfer, visual discovery and new Hanoi layouts continue under the original clocks. [Finger timing](reports/dex11_lag.md) · [Three-search coverage](reports/dex11_replication.md) · [RGB timing](reports/dex11_arrival.md) · [Research questions](reports/dex11_hl.md)
 
 
 ## X24 final review

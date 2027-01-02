@@ -1,0 +1,7 @@
+gained,hi,kind,lo,lost,mean,met,metric,primary,enumerated_low,enumerated_high,down2,down1,tie,up1,up2
+29,0.74,white,0.42,0,0.58,True,qualified,True,0.42,0.74,0,0,21,29,0
+24,0.62,erosion,0.3,1,0.46,True,qualified,True,0.28,0.62,0,1,25,24,0
+6,0.24,correlated,0.02,0,0.12,,qualified,False,0.02,0.24,0,0,44,6,0
+42,0.94,white,0.72,0,0.84,,native,False,0.72,0.94,0,0,8,42,0
+37,0.86,erosion,0.56,1,0.72,,native,False,0.56,0.86,0,1,12,37,0
+6,0.24,correlated,0.02,0,0.12,,native,False,0.02,0.24,0,0,44,6,0
