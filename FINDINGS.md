@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-If a search stopped at the first program to meet the hand-role threshold, the three-try ceiling would cost 1.93 million discovery and validation commands across eleven tasks, averaged over all orders. This is a retrospective scenario. Three estimators tracked the assembly peg on development paths. Transfer to other motors and tasks is still being tested. An accurate replay does not establish better control. [Six-hour review](reports/dex11_world.md) · [Search budget](reports/dex11_effort.md) · [Related work](reports/dex11_world_review.md) · [Observation groups](reports/dex11_channel.md) · [Costs](COSTS.md)
+No trial passed the separate two-hand check. The sensing rule was engineered after an earlier negative result. It used a frozen Heuristic Learning motor and predictor. The saving depends on precise finger readings. Under an illustrative independent noise model, a standard deviation of 0.05 mrad per joint leaves less than one chance in a billion to skip the third reading. This calculation concerns the measurement decision alone. [Assembly](reports/dex11_decision.md) · [Six-hour review](reports/dex11_world.md) · [Review of HL](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

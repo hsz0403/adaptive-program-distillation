@@ -357,3 +357,9 @@ January 2 at 08:58 UTC. Dexterity totals cover 663,993 settled core seconds and 
 The retry analysis reuses 33 historical searches and their validation records. There are no new simulation commands. The three-try role scenario includes 1,053,432 development commands, 877,216 validation commands and 12,672 measured discovery worker CPU seconds on average. Counts are rounded separately. These scenario costs overlap the original expenses. Model inference cost is unknown. [Diagnostic](dex11_effort.md)
 
 January 2 at 09:05 UTC. Dexterity totals cover 666,569 settled core seconds and 647,818.0 CPU seconds. Sensing experiments recorded 180,458 settled core seconds and 175,258.7 CPU seconds as of 09:05 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Selective assembly measurement
+
+Simulation and verification of 24 pilot episodes with 12,818 commands used 238.22 CPU seconds and 248 allocated core seconds. The five allocations accrued 1,931 eligible queue seconds in total. The noise check used 2.03 more CPU seconds and four allocated core seconds after a 665-second queue. The fixed-schedule lottery and noise check add no physical trials. Earlier motor and observer discovery are excluded. No GPU time or new paid inference. Model usage and dollar cost are unknown. [Analysis](dex11_decision.md)
+
+January 2 at 09:12 UTC. Dexterity totals cover 668,197 settled core seconds and 649,363.7 CPU seconds. Sensing experiments recorded 187,927 settled core seconds and 182,569.3 CPU seconds as of 09:14 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

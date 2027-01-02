@@ -1,0 +1,3 @@
+study,episodes,commands,allocations,failures,cpu_s,cpu_missing,allocated_core_s,gpu_allocations,eligible_queue_s,timed
+physical,24,12818,5,0,238.223,0,248,0,1931.0,5
+counterfactual,0,0,1,0,2.031,0,4,0,665.0,1

@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The two remaining discoveries per task are being checked on fresh paired starts. Transfer, camera and selective sensing studies are under way. Long queues limit interactive discovery. The next decision is whether measurement savings survive imperfect finger readings. [Six-hour review](reports/dex11_world.md) · [Search budget](reports/dex11_effort.md) · [Related work](reports/dex11_world_review.md) · [Observation groups](reports/dex11_channel.md) · [Costs](COSTS.md)
+A locked 64-layout comparison tests this decision against a cost-matched lottery and borrowed schedules. Independent motor discovery continues for altered tasks. Queue delays limit interaction. [Assembly](reports/dex11_decision.md) · [Six-hour review](reports/dex11_world.md) · [Review of HL](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

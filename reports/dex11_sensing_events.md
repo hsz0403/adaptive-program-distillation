@@ -1,5 +1,9 @@
 # Can the robot tell when another object measurement would help?
 
+## A conditional measurement
+
+In four assembly layouts tested with and without a push, a conditional third measurement preserved all eight physical insertions with 20 readings. Always measuring used 24 readings. Two per episode gave five insertions with 16 readings. No trial passed the separate two-hand check. The sensing rule was engineered after an earlier negative result. It used a frozen Heuristic Learning motor and predictor. [Sensitivity and cost](dex11_decision.md)
+
 January 2, 2027 · RQ2 and RQ3 · Development studies in Heuristic Learning
 
 Three independently discovered assembly observers changed motor commands 20 ms after a strong push, before any new object reading. Two supported four physical insertions out of four. The third supported two. None established a simultaneous two-hand hold at entry. In a separate microwave pilot the active eight-reading rule passed 10/10 pushes, compared with 9/10 for uniform and late fixed readings. One layout accounts for that difference. Reserving the last reading did not improve the four-reading result.
