@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The revised bucket lift took 43% fewer commands. Both programs scored 100/100 under randomized dynamics, but the faster one crossed 10 mm of hand overlap in four cases. All 400 hammer and Hanoi runs passed with or without the tested correction. The stronger pulse added 0.79 mm of placement benefit in Hanoi but made the hammer correction 0.32 mm worse after subtracting its nominal effect. [Loaded lifts](reports/dex11_bucket.md) · [Disturbances](reports/dex11_disturbances.md) · [Tablet diagnosis](reports/dex11_tablet.md)
+A software reach limit explained ten failed insertions when we withheld the left arm. Widening it restored all ten. The tray barely moved and the one-arm variant still violated the assigned hand roles. Holding finger control fixed, the two angle rules each passed 24/36 development trials. A simple blend reached 32/36. The remaining 11.1-point gap to an informed reference fell below the 15-point threshold for investing in memory. Choosing a mouse controller with true mass gained 2.8 points over the best pooled fixed alternative [−5.6, 11.1]. The heavy setting defeated every attempted carry, even with parameter information. [Watering](reports/dex11_watering.md) · [Assembly](reports/dex11_assembly.md) · [Camera](reports/dex11_photography.md) · [Mouse](reports/dex11_mouse.md)
 
 
 ## X24 final review

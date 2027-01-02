@@ -73,3 +73,21 @@ The third independent short-goal photography controller scored 0/100 in both nom
 The third water and glasses selections are frozen. Engineering evaluation for microwave recovery is queued or running. A strategy that waited for the load to settle failed all 12 noisy development probes, including all four without a push. The selected alternative completed the physical sequence in 10 of those 12. No independent test outcomes were used to choose it.
 
 [Contact and timing](dex11_bucket.md) · [Failed task transitions](dex11_tablet.md) · [Physical perturbations](dex11_disturbances.md)
+
+## When metrics disagree
+
+The third independent watering controller scored 100/100 but placed the center of its simulated thumb tip below the tabletop on all 100 layouts. We retain its score and flag the motion as physically questionable.
+
+Two watering programs each scored 192/288. One failed every time the sprayer was turned −10°. The other failed every time the sensor added +10°. A single average concealed both failure boundaries.
+
+A software reach limit explained ten failed insertions when we withheld the left arm. Widening it restored all ten. The tray barely moved and the one-arm variant still violated the assigned hand roles.
+
+The third short-goal camera program and the role-specific program each scored 0/100 in both nominal and randomized physics. Both consistently missed the same axial requirement. The role-specific program still grasped with the left hand, carried the camera and actuated the shutter with the right in every nominal trial.
+
+Both new microwave programs scored 100/100 under each of nominal and randomized physics. Both passed the full sequence and two-hand checks on all 100 nominal trials. One crossed the 5 mm overlap monitor on 10 starts, the other on none.
+
+Choosing a mouse controller with true mass gained 2.8 points over the best pooled fixed alternative [−5.6, 11.1]. The heavy setting defeated every attempted carry, even with parameter information.
+
+Should a task count as credible when an aimed pull succeeds with a thumb below the tabletop? Can a description specify the camera goal precisely without giving away a solution? Which repeated shifts still require memory after fixed motors improve?
+
+[First principles check of thumb position](dex11_watering.md) · [Geometric origin of missed photos](dex11_photography.md) · [Reach diagnosis](dex11_assembly.md)

@@ -115,3 +115,15 @@ With 1 mm and 1° errors changing every tick, a tablet controller advanced past 
 The third water and glasses selections are frozen. Engineering evaluation for microwave recovery is queued or running. A strategy that waited for the load to settle failed all 12 noisy development probes, including all four without a push. The selected alternative completed the physical sequence in 10 of those 12. No independent test outcomes were used to choose it.
 
 [Bucket measurements](dex11_bucket.md) · [Applied forces](dex11_disturbances.md) · [Tablet transitions](dex11_tablet.md) · [Discovery outcomes](../tables/dex11_main_results.csv)
+
+## When a successful pull is physically questionable
+
+The third independent watering controller scored 100/100 but placed the center of its simulated thumb tip below the tabletop on all 100 layouts. We retain its score and flag the motion as physically questionable. Two watering programs each scored 192/288. One failed every time the sprayer was turned −10°. The other failed every time the sensor added +10°. A single average concealed both failure boundaries.
+
+A software reach limit explained ten failed insertions when we withheld the left arm. Widening it restored all ten. The tray barely moved and the one-arm variant still violated the assigned hand roles. Both new microwave programs scored 100/100 under each of nominal and randomized physics. Both passed the full sequence and two-hand checks on all 100 nominal trials. One crossed the 5 mm overlap monitor on 10 starts, the other on none.
+
+The third short-goal camera program and the role-specific program each scored 0/100 in both nominal and randomized physics. Both consistently missed the same axial requirement. The role-specific program still grasped with the left hand, carried the camera and actuated the shutter with the right in every nominal trial.
+
+All 33 independent short-instruction attempts have started across the eleven tasks. Counts include active attempts. The first two sessions of the randomized instruction study are underway. A supervised camera repair is frozen for paired evaluation. Additional work examines contact stiffness, angle ambiguity and separating object mass from placement. Should a task count as credible when an aimed pull succeeds with a thumb below the tabletop? Can a description specify the camera goal precisely without giving away a solution? Which repeated shifts still require memory after fixed motors improve?
+
+[Contact geometry and sensor errors](dex11_watering.md) · [Reach intervention](dex11_assembly.md) · [Camera roles](dex11_photography.md) · [Screen for recoverable loss](dex11_mouse.md) · [Verified comparisons](../tables/dex11_followup.csv)

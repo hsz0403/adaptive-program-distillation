@@ -67,3 +67,7 @@ Tablet entry remained fragile. The revision gained 30 cases and lost 15 with fre
 On independent program banks at 1 mm and 1° of error, E35, the short tablet goal, retained 51/100 under persistent bias and 100/100 under temporal noise. E36, the full goal, retained 22 and **zero**. Both had 100 nominal successes. On assembly, E38 (short) retained 100 and 99, while E37 (full) retained 76 and 100. These are four specific programs with distinct search histories. The differences cannot be attributed to wording alone. A new investigation should isolate which observations and switching decisions matter in the tablet collapse. See the [cell estimates](../tables/dex11_followup.csv) for Wilson intervals.
 
 In 64 matched starts the mouse carry program scored 63 nominal clicks, 37 with a lighter body and only 3 with a heavier body. The sliding parent scored 64 at each mass. The revised watering program passed 40/40 starts under each of four measurement errors. With accurate sensing and a real −10° turn of the sprayer, it failed all 20 starts. See [matched tests and limitations](dex11_robustness.md).
+
+## Real rotation and angular sensor error
+
+Two watering programs each scored 192/288. One failed every time the sprayer was turned −10°. The other failed every time the sensor added +10°. A single average concealed both failure boundaries. These settings use a privileged numeric pose stream. [Full grid and timing](dex11_watering.md)

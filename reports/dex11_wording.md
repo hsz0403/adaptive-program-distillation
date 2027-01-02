@@ -60,3 +60,9 @@ We froze a variant with only this command range widened. A fresh comparison on 6
 All intervals on changes use 10,000 paired whole-start resamples. Wilson 95% intervals are 83.9–100% for 20/20, 38.7–78.1% for 12/20 and 0–16.1% for 0/20. The physical assays and post hoc diagnosis are descriptive. The 200 interventions and replay checks used 147,166 commands and 1,833.0 CPU seconds. Verifying the results and stall mechanism used 6.9 more CPU seconds. No GPU or incremental API payment was used. Model costs are unknown.
 
 [Five conditions by task](../tables/dex11_arm_intervention.csv) · [Paired effects](../tables/dex11_arm_pairs.csv)
+
+## Camera and microwave
+
+The third short-goal camera program and the role-specific program each scored 0/100 in both nominal and randomized physics. Both consistently missed the same axial requirement. The role-specific program still grasped with the left hand, carried the camera and actuated the shutter with the right in every nominal trial.
+
+Both new microwave programs scored 100/100 under each of nominal and randomized physics. Both passed the full sequence and two-hand checks on all 100 nominal trials. One crossed the 5 mm overlap monitor on 10 starts, the other on none. These are separate independent programs. One pair per task cannot identify an effect of wording. [Nominal checks](../tables/dex11_two_hand_rechecks.csv) · [Camera geometry](dex11_photography.md)

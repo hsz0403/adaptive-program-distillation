@@ -32,3 +32,28 @@ The strongest follow-up is a prospective engineering repair on fresh starts. A p
 The third independent short-goal photography controller scored 0/100 in both nominal and randomized physics. Across three nominal discoveries the individual results are 100, 0 and 0 out of 100. The latest failure involved a sustained shutter contact. A supervised repair of the second controller is in development. All 100 nominal traces showed shutter contact before the episode ended. No trace satisfied the two-hand role check. Early contact alone cannot prove the reason for failure. We will reconstruct the other geometric conditions separately. The pointwise 95% Wilson interval for each 0/100 result is 0–3.7%. Trials are clustered within three discovery trajectories.
 
 The third discovery used 19 distinct files in 23 submissions, 88 development episodes, 80,000 commands and 1,182.5 worker CPU seconds. The planned position repair changes only the viewing reference on the second controller before a separate attempt at two-hand manipulation. Its development uses the earlier diagnostic. Those results belong to the engineering track.
+
+## Two more failures share one geometric discrepancy
+
+The third short-goal camera program and the role-specific program each scored 0/100 in both nominal and randomized physics. Both consistently missed the same axial requirement. The role-specific program still grasped with the left hand, carried the camera and actuated the shutter with the right in every nominal trial.
+
+We examined every contact with the shutter on all 400 archived trials, recovering each official flag from recorded poses and contacts. The original region, orientation and action limits were unchanged. We tested whether a displaced reference could explain zero official scores even with the logo in view. We counted a hit on the camera body as a diagnostic only. The declared evaluation uses the forward viewing point.
+
+| Independent program | Setting | Right shutter | Cropped logo fits at first press | Left grasp and carry with right press | Smallest axial miss, mean across scenes |
+|---|---|---:|---:|---:|---:|
+| Short, third | Nominal | 100/100 | 35/100 | 0/100 | 20.99 mm |
+| Short, third | Dynamics | 100/100 | 41/100 | 0/100 | 21.12 mm |
+| Specified roles | Nominal | 100/100 | 100/100 | 100/100 | 19.86 mm |
+| Specified roles | Dynamics | 100/100 | 100/100 | 100/100 | 19.84 mm |
+
+All 400 trials satisfied direction and transverse placement at some shutter contact. None simultaneously met the axial requirement. All would have met the same geometric conditions applied to the body. At first contact in the role-specific program the mean signed body error was -0.11 mm, while the viewing point lay 119.90 mm past the center against a 100 mm tolerance. The average visual pointing error was 0.06°. The sampled rays found no hand blockage. Projection alone cannot certify the resulting photograph. Both programs kept pressing before the episode ended, so the full nominal sequence witness also failed.
+
+The 95% Wilson limits for an individual 0/100 and 100/100 are 0–3.7% and 96.3–100%. The sample size for discovery is still three short independent sessions and one separate role-specific session. The pattern suggests an ambiguity between the visual goal and the precise location being scored. It does not remove the failures or isolate the effect of instructions.
+
+A prospective engineering test applies the same fixed geometric adjustment to both newly audited programs without further tuning. The intervention is informed by the evaluated frame. We will compare both originals against their frozen descendants on 100 new matched starts and check the physical roles again.
+
+The four bimanual replications used 800 nominal and randomized trials, 669,925 commands and 8,647.6 measured worker CPU seconds. The added camera reconstruction used 17.5 CPU seconds. The earlier short-goal camera scores are included in these totals once. [Geometry and field margins](../tables/dex11_camera_geometry.csv) · [Nominal two-hand audit](../tables/dex11_two_hand_rechecks.csv)
+
+## Separate engineering effort
+
+The supervised camera revision used 94,059 commands over 118 development rollouts and 18 force replays. Across nine distinct files including the inherited motor, the workers used 1,420.3 CPU seconds. The original discovery effort is additional. All 12 nominal development checks passed the final physical screen. A persistent 3 mm and 3° error still broke the left hold at shutter contact once in six new starts. The right hand made the initial pickup, and the left joined for a later shared movement. These are development observations without official success feedback. Paired independent scoring is pending.

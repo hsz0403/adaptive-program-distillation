@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 1, 2027. Verified 1,600 bucket trials, 40 fine-grained bucket replays, 400 force trials and a diagnosis of 300 earlier tablet trajectories. Preserved another zero in photography. [Loaded lifts](reports/dex11_bucket.md) · [Disturbances](reports/dex11_disturbances.md) · [Tablet diagnosis](reports/dex11_tablet.md)
+January 2, 2027. Verified the 576-trial watering grid, 256 arm-range trials and the physical review of two more camera failures. Closed the mouse mass screen without evidence to justify persistent adaptation. The third independent watering controller scored 100/100 but placed the center of its simulated thumb tip below the tabletop on all 100 layouts. We retain its score and flag the motion as physically questionable. [Watering](reports/dex11_watering.md) · [Assembly](reports/dex11_assembly.md) · [Camera](reports/dex11_photography.md) · [Mouse](reports/dex11_mouse.md)
 
 
 ## X24 final review recorded January 1, 2027

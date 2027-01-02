@@ -1,0 +1,5 @@
+outcome,n_scenes,effect,lo,hi,positive,negative
+native,32,1.0,1.0,1.0,32,0
+joint,32,1.265625,1.1875,1.359375,32,0
+physical,32,1.0,1.0,1.0,32,0
+shallow,32,0.265625,0.171875,0.359375,17,0

@@ -1,0 +1,5 @@
+evaluation,condition,task,n,success,roles,supported,contradicted,over5,over10,peak_mm
+E41,G0,bimanual_photograph,100,0,0,0,100,0,0,1.8853482173936984
+E42,G0,bimanual_photograph,100,0,100,0,100,0,0,2.9217620624916347
+E43,G0,bimanual_microwave_cook,100,100,100,100,0,10,0,5.998570416978044
+E44,G0,bimanual_microwave_cook,100,100,100,100,0,0,0,4.93408284446195

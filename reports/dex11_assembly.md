@@ -54,3 +54,20 @@ Over the 0.5 seconds ending at insertion, we measured upward contact impulse del
 The paired mean change in left support was 0.99998 [0.99994, 1.00002] from 10,000 whole-scene resamples. At every 2 ms sample in each revised window the hand maintained pressure and the table supplied none. Wilson 95% limits on the corresponding binary event are 83.9–100% for the revision versus 0–16.1% for the parent. The small range of force estimates reflects the short, nearly stationary hold in this simulator. It supplies no estimate of real-world grip safety. An arm-removal intervention addresses the separate question of whether this physical role was necessary for the commands to succeed.
 
 The physical assembly audit replayed 15,852 commands in 96.1 CPU seconds. No new discovery cost. [Load decomposition](../tables/dex11_assembly_load.csv)
+
+## Does a failure after removing one arm establish that both were needed?
+
+A software reach limit explained ten failed insertions when we withheld the left arm. Widening it restored all ten. The tray barely moved and the one-arm variant still violated the assigned hand roles.
+
+An earlier intervention stopped the left arm of a controller that normally brings the tray towards the right arm. Eight failures on 20 exploratory starts all occurred at an internal limit on the right wrist. We froze a second version that extends the permissible reach by 60 mm along the world Y axis. Both limits fall inside the simulator's native range. That was the only policy change. We paired both versions on 64 fresh nominal starts, with and without left-arm commands. Live right-hand feedback was retained throughout.
+
+| Arm condition | Original limit | Wider limit | Both assigned roles |
+|---|---:|---:|---:|
+| Both active | 64/64 | 64/64 | 64/64 each |
+| Left held neutral | 54/64 | 64/64 | 0/64 each |
+
+The entries require official success and independently detected insertion. The two measures agreed in all four cells. The prespecified gain with the left arm neutral was +15.6 percentage points [7.8, 25.0], ten gains and no losses. It cleared the 15-point target and positive lower-limit rule. Pointwise 95% Wilson limits are 73.6–91.3% for 54/64, 94.3–100% for 64/64 and 0–5.7% for 0/64. We resampled 10,000 whole layouts for the paired interval. With both arms active no command changed, so the interaction was also +15.6 points. We cannot infer equivalence on other scenes.
+
+With the left arm held neutral the original bound was reached in 50 trials. All 50 first action differences were confined to the constrained coordinate when the original bound applied. Twelve trials stayed at the bound for the final 50 commands, including all ten failures. The wider version had no such stalls. Maximum tray motion before insertion or timeout was 0.192 mm in the original neutral condition. Mean peak motion with both arms active was 184.2 mm. The original left hand performed useful transport. Reaching a stationary tray was also feasible. This mechanism concerns one program, separate from the randomized instruction study.
+
+The four assembly conditions used 256 trials, 127,585 commands, 1,900.1 simulation CPU seconds and 4.6 analysis CPU seconds. [Counts and displacement](../tables/dex11_assembly_range.csv) · [Paired outcomes](../tables/dex11_assembly_range_pairs.csv)
