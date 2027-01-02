@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The photography geometry audit examines whether the target reference point explains the change in scores. Independent Hanoi discoveries and cross-task estimator tests continue. [Tablet study](reports/dex11_signal.md) · [Cost of early stopping](reports/dex11_routing.md) · [Photography](reports/dex11_marker.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Independent puzzle discoveries and prospective sensing studies continue. The next cost audit separates the experiments available at selection from all simulation work charged. [Geometry audit](reports/dex11_projection.md) · [Randomized test](reports/dex11_marker.md) · [Tablet timing](reports/dex11_signal.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

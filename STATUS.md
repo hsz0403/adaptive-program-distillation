@@ -2,14 +2,14 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 09:44 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 09:46 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**RQ2.** With a biased tablet pose, 0.25 mrad of finger measurement noise reduced strict passes from 49 to 7 on 64 paired layouts. The fixed schedule retained 13 in each condition.
+**RQ1.** Every one of the 500 official photography failures missed the axial tolerance at first shutter contact. In 343 the direction also failed. The full optical frame still contained the logo on all 1,600 starts.
 
-**Independent test.** On 50 further layouts a three-reading average recovered 32 strict passes versus 8 with raw timing and 15 with a fixed schedule. It lost two clean-signal grips. The joint requirement failed.
+**Sensitivity.** Measuring a different point on the camera would reverse the ordering of the two descriptions. First-contact counts would change from 300 versus 800 to 457 versus 51 out of 800 each. Official scores remain unchanged. The randomized test still has eight independent pairs and a two-sided probability of 0.0625. This retrospective geometry check adds no discoveries.
 
-**In progress.** The photography geometry audit examines whether the target reference point explains the change in scores. Independent Hanoi discoveries and cross-task estimator tests continue.
+**In progress.** Independent puzzle discoveries and prospective sensing studies continue. The next cost audit separates the experiments available at selection from all simulation work charged.
 
-[Tablet study](reports/dex11_signal.md) · [Cost of early stopping](reports/dex11_routing.md) · [Photography](reports/dex11_marker.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+[Geometry audit](reports/dex11_projection.md) · [Randomized test](reports/dex11_marker.md) · [Tablet timing](reports/dex11_signal.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)

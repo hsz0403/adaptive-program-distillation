@@ -1,5 +1,9 @@
 # Which point on the camera must reach the goal?
 
+## Checking the geometry
+
+Every one of the 500 official photography failures missed the axial tolerance at first shutter contact. In 343 the direction also failed. The full optical frame still contained the logo on all 1,600 starts. The randomized test still has eight independent pairs and a two-sided probability of 0.0625. This retrospective geometry check adds no discoveries. [Reconstruction](dex11_projection.md)
+
 January 2, 2027 UTC · Heuristic Learning · RQ1 · Closed randomized specification experiment
 
 In a randomized comparison of 16 independent photography discoveries, 8/8 programs reached at least 95 official passes in 100 starts with an explicit geometric goal. With standard wording, 3/8 did. Five pairs improved and three tied. The observed gain was 62.5 percentage points. The two-sided exact randomization probability was 0.0625, above the registered 0.05 threshold. The primary test did not pass.
