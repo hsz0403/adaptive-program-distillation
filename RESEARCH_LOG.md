@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 10:24 UTC. After one full peg update, three position readings gave 64/64 physical insertions. Three rotation readings at the same times gave 2/64. The paired advantage was 96.9 percentage points, with a 95% interval from 92.2 to 100. No condition passed the additional two-hand requirement, including continuous state feedback. This separates successful insertion from the specified division of labor. [Assembly](reports/dex11_peg_fields.md) · [Photographs](reports/dex11_second_view.md) · [Three HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+January 2, 2027 at 10:31 UTC. A second arm reduced mean target displacement after a 60 ms push from 11.09 to 0.91 mm. Every one of the 500 program and layout combinations had less motion after averaging both directions. Ten independent HL programs contributed to this test. Physical completions under a push were 950/1,000 with both arms and 984/1,000 with the second arm neutral. The estimated difference was −3.4 percentage points. The 95% interval across programs and layouts spanned −15.0 to +4.5. Two tablet programs accounted for the entire disagreement, in opposite directions. [Second-arm study](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review recorded January 1, 2027

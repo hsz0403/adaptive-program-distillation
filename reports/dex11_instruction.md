@@ -63,3 +63,7 @@ The short and expanded goals used 524,862 and 636,916 development commands and 7
 ## Questions for review
 
 Should bracing on a fixture be accepted as fulfillment of the manipulation goal? Can an intervention isolate pressure from repositioning without making an impossible physical state? Should a role instruction that preserves benchmark performance but changes the cost and semantics be evaluated as a different task? These questions affect the interpretation of the study. They do not change the locked benchmark or the randomized result.
+
+## Independent lateral force intervention
+
+A second arm reduced mean target displacement after a 60 ms push from 11.09 to 0.91 mm. Every one of the 500 program and layout combinations had less motion after averaging both directions. Ten independent HL programs contributed to this test. Physical completions under a push were 950/1,000 with both arms and 984/1,000 with the second arm neutral. The estimated difference was −3.4 percentage points. The 95% interval across programs and layouts spanned −15.0 to +4.5. Two tablet programs accounted for the entire disagreement, in opposite directions. [Full comparison](dex11_stabilization.md)

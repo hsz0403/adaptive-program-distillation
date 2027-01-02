@@ -2,16 +2,16 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 10:24 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 10:31 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**RQ2.** After one full peg update, three position readings gave 64/64 physical insertions. Three rotation readings at the same times gave 2/64. The paired advantage was 96.9 percentage points, with a 95% interval from 92.2 to 100.
+**Mechanical response.** A second arm reduced mean target displacement after a 60 ms push from 11.09 to 0.91 mm. Every one of the 500 program and layout combinations had less motion after averaging both directions. Ten independent HL programs contributed to this test.
 
-**Physical audit.** No condition passed the additional two-hand requirement, including continuous state feedback. This separates successful insertion from the specified division of labor.
+**Task completion.** Physical completions under a push were 950/1,000 with both arms and 984/1,000 with the second arm neutral. The estimated difference was −3.4 percentage points. The 95% interval across programs and layouts spanned −15.0 to +4.5. Two tablet programs accounted for the entire disagreement, in opposite directions.
 
-**Limits.** The result concerns one frozen HL motor with a hand-designed schedule, exact simulator measurements and a wrist-based predictor. It does not establish a minimum observation budget or autonomous learning.
+**Interpretation.** The second arm could reposition the object before the push. Less motion establishes a mechanical effect of the policy from reset. It does not identify active correction, lifting or learning.
 
-**In progress.** Testing which measurements help after a push. Two of three independent Hanoi controllers have frozen. The final discovery and an independent RGB search remain active. Cross-task and observation-rate panels are still under evaluation.
+**In progress.** Replaying the same forces with the original unpushed commands. The independent Hanoi study, RGB discovery, cross-task transfer and observation-rate studies continue. No revised controller is being selected on these trials.
 
-[Assembly](reports/dex11_peg_fields.md) · [Photographs](reports/dex11_second_view.md) · [Three HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+[Second-arm study](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)

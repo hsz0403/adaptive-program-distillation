@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Testing which measurements help after a push. Two of three independent Hanoi controllers have frozen. The final discovery and an independent RGB search remain active. Cross-task and observation-rate panels are still under evaluation. [Assembly](reports/dex11_peg_fields.md) · [Photographs](reports/dex11_second_view.md) · [Three HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Replaying the same forces with the original unpushed commands. The independent Hanoi study, RGB discovery, cross-task transfer and observation-rate studies continue. No revised controller is being selected on these trials. [Second-arm study](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
