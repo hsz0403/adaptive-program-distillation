@@ -137,3 +137,9 @@ On new development scenes a common height error left Hanoi and photography at 24
 ## Moving a stationary estimate
 
 Every successful watering trial in the transfer comparison exceeded 5 mm of sampled hand overlap. All strikes by the original hammer controller exceeded the separate self-contact threshold. The revised hammer controller passed both the strike and self-contact checks in 100/100 lift-triggered trials. On 100 fresh hammer layouts, delaying propagation until lift restored every strike with each of two related motors. A fixed clock matched it. The measured lift times varied by just one command per motor. [Transfer tests](dex11_observer.md)
+
+## Where an average hides a miss
+
+The sole failed fitted correction still had a late residual of 0.402 mm. In one retrospective replay this residual was sufficient to reproduce a wall strike under the altered load. [Mechanism analysis](dex11_calibration.md)
+
+On 22 development starts across 11 tasks, a switching estimator produced 20 official successes against 17 for holding the last observation. Both achieved seven passes under the strict hand contact screen. A fixed ego camera located the peg and tray within 5 mm on 10/12 images each. With the same calibration under official visual randomization the counts fell to 0/12 for both. [Sensor evidence](dex11_sensor_pilots.md) · [RGB localization](dex11_ego.md) · [Grasp calibration](dex11_calibration.md)

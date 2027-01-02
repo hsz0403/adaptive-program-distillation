@@ -77,3 +77,7 @@ The four assembly conditions used 256 trials, 127,585 commands, 1,900.1 simulati
 With object readings at 2 Hz, tracking the peg with the moving wrist recovered 50/50 physical insertions from 0/50 with stale poses. Updating position alone produced two official successes and one physically verified insertion. [Motion and input checks](dex11_feedback.md)
 
 Both assembly programs completed 4/4 clean insertions. A 3 mm tray localization error left 6/16 and a 6 mm error left 0/16 for each program. The smaller error allowed all 16 pegs to enter the opening. Ten of those insertions per program failed the sustained seating test. These are four development layouts in a separate stress test. [Misregistration study](dex11_adaptation.md)
+
+## Independent localization test
+
+A correction estimated from a single tray grasp restored 128/128 supported insertions at nominal mass and 127/128 with randomized mass. Simple displacement correction yielded 81/128 and 76/128. No memory passed between trials. [Evidence and failure replay](dex11_calibration.md)

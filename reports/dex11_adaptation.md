@@ -91,3 +91,13 @@ We froze this **classical calibration** for 32 further development trials at fou
 The first 64 calibration probes used 12,848 commands and 207.6 worker CPU seconds, excluding wrapper and audit overhead. [All three development stages](../tables/dex11_height_probe.csv)
 
 The probe consumes 239 commands, or 4.78 seconds. We are checking whether it leaves time for the actual task. The 84-trial development comparison includes repeated motion with the estimate discarded and with the exact state restored after probing. These comparisons can separate an inaccurate estimate from the cost of the motion itself. A successful calibration on a single start could reduce the incremental value of persistent memory.
+
+## Can a fresh measurement replace stored calibration?
+
+A correction estimated from a single tray grasp restored 128/128 supported insertions at nominal mass and 127/128 with randomized mass. Simple displacement correction yielded 81/128 and 76/128. No memory passed between trials. [Insertion study](dex11_calibration.md)
+
+A separate development test used finger motion to measure table height before four tasks. It costs 239 commands, or 4.78 seconds, inside each official horizon. On the first mouse integration test nine episodes produced illegal handoff commands. We retained all nine failures. A bounded revision passed four of four new active tests, versus one of four with the same motion but no correction.
+
+On 12 additional validation cases across mouse, Hanoi, photography and watering, the probe completed 12/12 with assigned roles versus 6/12 for the matched sham and 12/12 for exact post-probe readings. Every mouse probe still exceeded 5 mm of sampled hand overlap. Across development we charged 95,520 commands against the 120,000 ceiling. These are engineering checks. [Aggregates including failures](../tables/dex11_height_validation.csv)
+
+A separate 64-device test has seven methods per task and 1,792 paired executions. Unknown vertical errors span ±10 mm and are shared across the four tasks. The primary comparisons require gains over the sham and the strongest population fixed alternative per task, with whole-device resampling and two-comparison adjustment. A persistent transfer test requires at least 80% role-qualified competence with exact inputs and ten points of room above both fresh and fixed calibration. No memory claim follows from changing an estimate.

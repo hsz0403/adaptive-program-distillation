@@ -1,0 +1,9 @@
+condition,motor,n,official_without_physical,sampled_over5,sampled_over10,valid,no_entry,no_bottom,lost_path,role,short_seat,native_miss
+G0,raw,128,22,92,78,15,36,59,7,11,0,0
+G0,plain,128,11,39,27,81,4,32,11,0,0,0
+G0,linear,128,0,0,0,128,0,0,0,0,0,0
+G0,oracle,128,0,0,0,128,0,0,0,0,0,0
+G1,raw,128,21,88,73,19,40,53,8,8,0,0
+G1,plain,128,13,40,24,76,8,31,12,1,0,0
+G1,linear,128,0,1,1,127,0,1,0,0,0,0
+G1,oracle,128,0,0,0,128,0,0,0,0,0,0

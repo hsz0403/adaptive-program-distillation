@@ -1,3 +1,29 @@
+# Twelve-hour scientific review
+
+January 2, 2027. The strongest result concerns the gap between benchmark completion and how a program completes the task. The most informative new question is how much external information the same motor requires during execution.
+
+## What repeated discovery established
+
+Across three separate coding sessions on each of 11 tasks, 31 of 33 frozen selections achieved 100/100 native passes. The other two failed on every start. Both were photography programs. All ten remaining tasks repeated the nominal result across three sessions. The equal-task mean of 93.94% has a descriptive 95% interval of 90.91% to 100% under the recorded resampling scheme. Official dynamics randomization gave 3,093 successes in 3,300 trials. Privileged object and fixture state and shared simulator conventions make comparisons to RGB-only programs inappropriate.
+
+The contact audit changes the interpretation. Of 3,300 nominal executions, 2,864 met the physical task event check, 2,264 also met assigned hand roles and 1,146 survived a 5 mm sampled hand-overlap screen. The last figure ranges from 591 to 1,957 as the threshold varies from 3 to 10 mm. Contact depth is sensitive to simulation and sampling. The separate figures are essential. None alone measures safe hardware performance. [Replication and intervals](dex11_replication.md) · [Physical audits](dex11_failure_analysis.md)
+
+## Which explanations survived?
+
+* **More computation.** On the first pass, the five-minute selections achieved 43/176 on a small separate evaluation bank, rising to 176/176 at 15 minutes. Checkpoints share search histories, and late cuts often carry the same policy. A selected first cohort cannot establish a general scaling law. [Time and action budgets](dex11_scaling.md)
+* **Bimanual competence.** An inherited puzzle controller now handles all tested rotated arrangements after a local clearance change. Its 208/208 coverage trials span only 104 independent layouts with paired signs. Earlier successes included a one-handed strategy. Repeated autonomous discovery of coordinated long sequences is still open. [Puzzle](dex11_hanoi.md)
+* **Calibration.** A single grasp gave a 28.1-point improvement over simple correction on a prespecified nominal-mass comparison. One failure under a randomized load could be reproduced by applying the residual only late. This result concerns an engineered in-episode correction. It leaves little room for a success-rate benefit from persistent memory in this condition. [Matched experiment](dex11_calibration.md)
+* **Transfer.** Always following the wrist helped watering and assembly but damaged hammering. Delaying the update helped hammering, yet a fixed clock did just as well. The alternative that timing alone explains the result is still viable. Reuse of an estimator with known target motors is a narrower claim than reuse of an entire policy. [Transfer](dex11_observer.md)
+* **Costs and sensing.** Image formation can dominate simulated control cost. Initial RGB localization on nominal geometry looked promising on assembly and deteriorated under visual randomization. With state inputs, the first switching pilot gained three official passes over holding, with no improvement under the strictest reported pilot screen. These pilots cannot identify minimum rates or establish active sensing. [RGB](dex11_ego.md) · [Pilots](dex11_sensor_pilots.md) · [Resources](dex11_costs.md)
+
+## Decisions for the next six hours
+
+Keep the randomized role and goal-description panels blind through their planned checks. Preserve the dedicated independent puzzle attempts. The 20 role assignments have launched. Give the integrated sensing study the next free discovery slot. Freeze every source estimator, including failures, before any new target comparison. Test sensor timing against an independent schedule, account for actual packet counts and measure whether disturbances decouple motion from timing. The largest single weakness of the program discovery claim is the small number of sessions per task. The largest weakness of the physical claim is the gap between events, intended roles and acceptable contact.
+
+A skeptical reviewer should ask which role constraints the task description requires, whether geometry predicts the proposed hidden physical variable, and whether estimation survives variation in the visual channel. Keep official and physical outcomes parallel. Require an appropriate fixed and fresh-calibration gap before investing in persistent memory. Public evidence for competing approaches already covers coding-agent control, pose estimation and active viewpoints. The current paper case is strongest for a controlled measurement of these distinctions. [Related work](dex11_world_review.md)
+
+---
+
 # Six-hour scientific review
 
 January 1, 2027. The first six hours of the 24-hour campaign cover the full task set twice under short instructions. These are interim findings. Every result concerns privileged object and robot state. The deployed programs receive neither ground-truth dynamics nor scoring feedback.

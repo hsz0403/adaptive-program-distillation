@@ -1,5 +1,11 @@
 # How far can heuristic learning go in dexterous manipulation?
 
+## What changed at twelve hours?
+
+A correction estimated from a single tray grasp restored 128/128 supported insertions at nominal mass and 127/128 with randomized mass. Simple displacement correction yielded 81/128 and 76/128. No memory passed between trials. On two difficult rotated Hanoi layouts a change in finger clearance raised coordinated completion from 60/128 to 128/128. The revision also passed all 208 checks covering every unfinished arrangement at both tested rotations. [Correction and replay](dex11_calibration.md) · [Puzzle repair](dex11_hanoi.md) · [Scientific review](dex11_scientific_review.md)
+
+On 22 development starts across 11 tasks, a switching estimator produced 20 official successes against 17 for holding the last observation. Both achieved seven passes under the strict hand contact screen. A fixed ego camera located the peg and tray within 5 mm on 10/12 images each. With the same calibration under official visual randomization the counts fell to 0/12 for both. [Sensor evidence](dex11_sensor_pilots.md) · [RGB localization](dex11_ego.md) · [Grasp calibration](dex11_calibration.md)
+
 ## What must a robot program know?
 
 Moving an estimated object pose with the wrist raised watering from 39/100 to 100/100 official passes. The same frozen transformation reduced hammering from 48/100 to 0/100. On a different assembly motor, updating the peg alone restored 50/50 supported insertions. On 100 fresh hammer layouts, delaying propagation until lift restored every strike with each of two related motors. A fixed clock matched it. The measured lift times varied by just one command per motor. [Transfer evidence](dex11_observer.md) · [New study](dex11_world.md) · [Competing work](dex11_world_review.md) · [RGB checks](dex11_ego.md)

@@ -1,6 +1,6 @@
 # What must a robot program know?
 
-January 2, 2027 at 03:26 UTC. Integrated study window from January 2 at 03:05:35 UTC to January 3 at 03:05:35 UTC. The earlier dexterity study retains its January 2 deadline. Manuscript target January 8.
+January 2, 2027 at 04:01 UTC. Integrated study window from January 2 at 03:05:35 UTC to January 3 at 03:05:35 UTC. The earlier dexterity study retains its January 2 deadline. Manuscript target January 8.
 
 **New evidence from the existing transfer experiments.** Moving an estimated object pose with the wrist raised watering from 39/100 to 100/100 official passes. The same frozen transformation reduced hammering from 48/100 to 0/100. On a different assembly motor, updating the peg alone restored 50/50 supported insertions. On 100 fresh hammer layouts, delaying propagation until lift restored every strike with each of two related motors. A fixed clock matched it. The measured lift times varied by just one command per motor.
 
@@ -15,6 +15,8 @@ January 2, 2027 at 03:26 UTC. Integrated study window from January 2 at 03:05:35
 5. **Prediction versus timing.** An isolated program commits its measurement request before it can receive the frame. A pilot verified four 400-command sequences on two matched layouts. Periodic sensing delivered 17 packets on each, a capped test delivered eight on each. The pilot establishes plumbing only. Compare active timing to periodic, random, development-selected and replayed schedules using matched estimators. Compare realized costs as well as hard caps.
 6. **Disturbances and memory.** Test reaction to unannounced perturbations without revealing the perturbation. Keep within-episode corrections, fresh calibration and persistent memory separate. Only pursue persistent learning where strong fixed and fresh calibration leave room. Preserve native success, physical role evidence and contact diagnostics as distinct outcomes.
 
-The 154-trial observation pilot has finished simulation. A missing import interrupted result serialization. Verification is being rerun on the unchanged traces. The original randomized discovery assignments and independent evaluations continue. The next formal DEX11 review is due at 04:01 UTC.
+On 22 development starts across 11 tasks, a switching estimator produced 20 official successes against 17 for holding the last observation. Both achieved seven passes under the strict hand contact screen. A fixed ego camera located the peg and tray within 5 mm on 10/12 images each. With the same calibration under official visual randomization the counts fell to 0/12 for both. [Sensor evidence](dex11_sensor_pilots.md) · [RGB localization](dex11_ego.md) · [Grasp calibration](dex11_calibration.md)
+
+The 7,700-execution rate study is in progress. Query timing and disturbance tests continue. One RGB audit worker could not reproduce an initial estimate within the recorded numerical tolerance. We are measuring that discrepancy before releasing closed-loop outcomes. All 20 randomized role assignments have launched. Their outcomes remain blinded until the panel closes.
 
 Open issues include selection across discoveries, conditions in which early prediction errors affect actions and the difference between observing an exact pose and obtaining it from a real image. No economic superiority is assumed. The competing work already includes programmatic control, sparse visual sensing, object estimation and recovery. A candidate contribution is a controlled test of what transfers when each of these components is separated.

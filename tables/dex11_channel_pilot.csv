@@ -1,0 +1,40 @@
+task,group,variable,changed,large,minimal,n
+water_plant,X,2,2,2,XRA,2
+water_plant,R,2,2,2,XRA,2
+water_plant,A,2,2,2,XRA,2
+water_plant,F,0,0,0,XRA,2
+fold_glasses,X,2,2,2,XR,2
+fold_glasses,R,2,2,2,XR,2
+fold_glasses,A,2,0,0,XR,2
+fold_glasses,F,0,0,0,XR,2
+click_mouse,X,2,2,2,XR,2
+click_mouse,R,2,2,2,XR,2
+click_mouse,A,2,0,0,XR,2
+click_mouse,F,0,0,0,XR,2
+pinch_tongs,X,2,2,2,XRA,2
+pinch_tongs,R,2,2,2,XRA,2
+pinch_tongs,A,2,2,2,XRA,2
+pinch_tongs,F,0,0,0,XRA,2
+pick_bucket,X,2,2,2,XRA,2
+pick_bucket,R,2,2,2,XRA,2
+pick_bucket,A,2,2,2,XRA,2
+pick_bucket,F,2,0,0,XRA,2
+hammer_nail,X,2,2,2,XR,2
+hammer_nail,R,2,2,2,XR,2
+hammer_nail,F,2,0,0,XR,2
+bimanual_microwave_cook,X,2,0,0,initial only,2
+bimanual_microwave_cook,R,2,0,0,initial only,2
+bimanual_microwave_cook,A,2,0,0,initial only,2
+bimanual_microwave_cook,F,0,0,0,initial only,2
+bimanual_unlock_ipad,X,2,2,2,XR,2
+bimanual_unlock_ipad,R,2,2,2,XR,2
+bimanual_unlock_ipad,F,0,0,0,XR,2
+bimanual_hanoi,X,2,2,2,X,2
+bimanual_hanoi,R,2,0,0,X,2
+bimanual_hanoi,F,0,0,0,X,2
+bimanual_assembly,X,2,2,2,XRF,2
+bimanual_assembly,R,2,2,2,XRF,2
+bimanual_assembly,F,2,2,2,XRF,2
+bimanual_photograph,X,2,2,2,XR,2
+bimanual_photograph,R,2,2,2,XR,2
+bimanual_photograph,F,0,0,0,XR,2

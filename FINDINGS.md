@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Every successful watering trial in the transfer comparison exceeded 5 mm of sampled hand overlap. All strikes by the original hammer controller exceeded the separate self-contact threshold. The revised hammer controller passed both the strike and self-contact checks in 100/100 lift-triggered trials. On 100 fresh hammer layouts, delaying propagation until lift restored every strike with each of two related motors. A fixed clock matched it. The measured lift times varied by just one command per motor. [Study](reports/dex11_world.md) · [Transfer](reports/dex11_observer.md) · [RGB](reports/dex11_ego.md) · [Prior work](reports/dex11_world_review.md) · [All tasks](tables/dex11_main_results.csv)
+On 22 development starts across 11 tasks, a switching estimator produced 20 official successes against 17 for holding the last observation. Both achieved seven passes under the strict hand contact screen. A fixed ego camera located the peg and tray within 5 mm on 10/12 images each. With the same calibration under official visual randomization the counts fell to 0/12 for both. [Review](reports/dex11_scientific_review.md) · [Assembly](reports/dex11_calibration.md) · [Sensing](reports/dex11_sensor_pilots.md) · [RGB](reports/dex11_ego.md) · [Puzzle](reports/dex11_hanoi.md) · [Matrix](tables/dex11_main_results.csv)
 
 
 ## X24 final review

@@ -26,3 +26,9 @@ The requested social post was inaccessible during this review. It supplies no ev
 ## What would change the paper?
 
 A source estimator that works only with target-specific phase choices would support an engineering result. Similar gains from a generic fixed rule would reduce evidence for autonomous discovery. A fixed timing rule matching a reactive rule under native starts motivates a timing perturbation before claiming adaptive sensing. An observer that raises official scores while missing physical grasp or contact checks is insufficient evidence of real manipulation. The main opportunity is to quantify these boundaries, including negative transfer, on the same frozen controllers.
+
+## January 2 follow-up at the twelve-hour dexterity review
+
+The second search covered public code, abstracts and indexed social posts. The requested post still could not be read. Two additional preprints narrow the scope. Shao and colleagues (arXiv 2608.17601) estimate six-dimensional pose from dense hand tactile data in static or short quasi-static grasps. Our estimator lacks that tactile evidence. An, Xie and Hsieh (arXiv 2612.20083) study selective acquisition of additional views by a multimodal model during deployment. The proposed test here instead charges external pose packets requested by a frozen program before each release. These papers preclude broad claims to novelty for maintaining a physical estimate or choosing whether to observe.
+
+The Open-RUA hybrid DexJoCo documentation uses a task-specific neural actor for the bucket task. The SenseNova RoboRSI adapter advertises an eleven-task evaluation service with five cases per task and leaves the choice of agent open. Neither description provides a matched observation, motor and cost comparison for this study. External reports have not been used to select our source programs. A search cannot establish priority.
