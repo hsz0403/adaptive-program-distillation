@@ -2,17 +2,17 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 11:28 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 11:36 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**External observations.** At 10 Hz, frozen HL programs retained all 1,000 task events seen at 50 Hz and used 79.9% fewer external packets. Both schedules scored 1,100/1,100 officially.
+**Transfer.** Three estimators discovered for assembly scored 50/50 each there. Without modification they achieved 13, 13 and 49 verified hammer strikes out of 50. Transferring in the other direction gave zero insertions for each of three hammer estimators.
 
-**What the score hides.** Adding the hand-role and 5 mm overlap checks reduced the 50 Hz count to 453. At 10 Hz only 400 passed. All 53 lost cases came from the mouse task.
+**Primary result.** All six hammer searches achieved 50/50, with or without an inherited estimator. A classical switch matched them. Starting with an assembly program gave no measured advantage in the primary comparison.
 
-**Scope.** The comparison uses one frozen discovery per task and 100 paired starts per discovery. The rates are empirical thresholds for these programs and measurements.
+**Scope.** The estimator moved between tasks. Each task retained its own frozen motor controller. No assembly arm met both hand roles. No newly discovered hammer estimator passed the 5 mm screen on the hammer trials.
 
-**In progress.** Checking the mouse at 500 Hz and testing the effect of measurement timing. Estimator transfer, independent visual discovery and held-out Hanoi arrangements remain under study.
+**In progress.** Auditing the object mappings and action traces. The eleven-task observation replication, broader transfer comparison and independent visual discovery continue.
 
-[All 11 tasks](reports/dex11_frequency_study.md) · [Thresholds](tables/dex11_retention.csv) · [Independent discovery](reports/dex11_replication.md) · [Research questions](reports/dex11_hl.md)
+[Transfer and refinement](reports/dex11_reverse.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Research questions](reports/dex11_hl.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)
 

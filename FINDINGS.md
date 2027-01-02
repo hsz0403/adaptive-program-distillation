@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Adding the hand-role and 5 mm overlap checks reduced the 50 Hz count to 453. At 10 Hz only 400 passed. All 53 lost cases came from the mouse task. The comparison uses one frozen discovery per task and 100 paired starts per discovery. The rates are empirical thresholds for these programs and measurements. [All 11 tasks](reports/dex11_frequency_study.md) · [Thresholds](tables/dex11_retention.csv) · [Independent discovery](reports/dex11_replication.md) · [Research questions](reports/dex11_hl.md)
+All six hammer searches achieved 50/50, with or without an inherited estimator. A classical switch matched them. Starting with an assembly program gave no measured advantage in the primary comparison. The estimator moved between tasks. Each task retained its own frozen motor controller. No assembly arm met both hand roles. No newly discovered hammer estimator passed the 5 mm screen on the hammer trials. [Transfer and refinement](reports/dex11_reverse.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Research questions](reports/dex11_hl.md)
 
 
 ## X24 final review

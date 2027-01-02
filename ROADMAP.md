@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Checking the mouse at 500 Hz and testing the effect of measurement timing. Estimator transfer, independent visual discovery and held-out Hanoi arrangements remain under study. [All 11 tasks](reports/dex11_frequency_study.md) · [Thresholds](tables/dex11_retention.csv) · [Independent discovery](reports/dex11_replication.md) · [Research questions](reports/dex11_hl.md)
+Auditing the object mappings and action traces. The eleven-task observation replication, broader transfer comparison and independent visual discovery continue. [Transfer and refinement](reports/dex11_reverse.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Research questions](reports/dex11_hl.md)
 
 
 ## X24 final review

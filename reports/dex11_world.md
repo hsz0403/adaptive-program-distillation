@@ -66,3 +66,7 @@ Open issues include selection across discoveries, conditions in which early pred
 ## How often must a frozen program see the world?
 
 At 10 Hz, frozen HL programs retained all 1,000 task events seen at 50 Hz and used 79.9% fewer external packets. Both schedules scored 1,100/1,100 officially. Adding the hand-role and 5 mm overlap checks reduced the 50 Hz count to 453. At 10 Hz only 400 passed. All 53 lost cases came from the mouse task. [Observation budgets across eleven tasks](dex11_frequency_study.md)
+
+## Bidirectional module transfer
+
+Three estimators discovered for assembly scored 50/50 each there. Without modification they achieved 13, 13 and 49 verified hammer strikes out of 50. Transferring in the other direction gave zero insertions for each of three hammer estimators. [Independent target searches](dex11_reverse.md)

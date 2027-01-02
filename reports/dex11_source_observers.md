@@ -63,3 +63,7 @@ Before drawing fresh scenes we locked all three modules, the assignment of objec
 Other rates, velocity, engineering alternatives, simpler channel assignments and individual tasks are secondary. The programs receive no target development. Their motors already solve task-specific control problems. We will keep transfer outcomes closed until the six separate target discovery and refinement choices are locked.
 
 For scientific review, how should we value gains in estimation that leave physical completion unchanged? Which comparisons could distinguish a causal role for finger motion from an accurate source-specific clock? [Related work and overlap](dex11_world_review.md)
+
+## Bidirectional module transfer
+
+Three estimators discovered for assembly scored 50/50 each there. Without modification they achieved 13, 13 and 49 verified hammer strikes out of 50. Transferring in the other direction gave zero insertions for each of three hammer estimators. [Independent target searches](dex11_reverse.md)

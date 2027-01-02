@@ -14,6 +14,8 @@ In ten randomized pairs of Heuristic Learning searches, adding an explicit grasp
 
 ## RQ2. Generalization and adaptation
 
+Three estimators discovered for assembly scored 50/50 each there. Without modification they achieved 13, 13 and 49 verified hammer strikes out of 50. Transferring in the other direction gave zero insertions for each of three hammer estimators. [Paired target discovery](reports/dex11_reverse.md)
+
 At 10 Hz, frozen HL programs retained all 1,000 task events seen at 50 Hz and used 79.9% fewer external packets. Both schedules scored 1,100/1,100 officially. Adding the hand-role and 5 mm overlap checks reduced the 50 Hz count to 453. At 10 Hz only 400 passed. All 53 lost cases came from the mouse task. [Frequency and physical checks](reports/dex11_frequency_study.md)
 
 With full state the first frozen Heuristic Learning program on each of eleven tasks scored 550/550. Holding object position at reset cost 350 successes. Holding orientation instead cost 200. [Which measurements matter?](reports/dex11_channel.md) · [Prior work on the cost of sensing](reports/dex11_world_review.md)
