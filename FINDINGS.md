@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Smoothing only the decision to advance to the next digit restored 14 of 64 tablet entries under framewise noise. The 21.9-point gain fell short of the 25-point target. Smoothing only finger motion restored none. Changing only thumb–table contact compliance took one watering program from 32/32 to 0/32. A second controller stayed at 32/32. The first lost substantial tool height before it changed its commands. [Rotated puzzles](reports/dex11_hanoi.md) · [Contact intervention](reports/dex11_watering.md) · [Entry decisions](reports/dex11_tablet.md) · [New camera comparison](reports/dex11_wording.md)
+Numerical tuning gained 41 official completions over the starting versions but gained no net completions with the required hand roles. The camera alone accounted for 30 additional official completions, all without the specified left-hand hold. [Discovery and tuning](reports/dex11_scaling.md) · [Paired figure](figures/dex11_search.png) · [Puzzle protocol](reports/dex11_hanoi.md)
 
 
 ## X24 final review

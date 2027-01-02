@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-At ±6° board rotation, combining two existing engineering revisions raised audited Hanoi completion from 0/312 to 299/312. The combined controller passed all 96 seven-move trials. All 12 official failures came from a single four-move layout. Changing only thumb–table contact compliance took one watering program from 32/32 to 0/32. A second controller stayed at 32/32. The first lost substantial tool height before it changed its commands. [Rotated puzzles](reports/dex11_hanoi.md) · [Contact intervention](reports/dex11_watering.md) · [Entry decisions](reports/dex11_tablet.md) · [New camera comparison](reports/dex11_wording.md)
+On ten eligible tasks, continuing code discovery from minute 5 to 15 produced 285/320 native completions. A fixed-structure numerical search from the same programs produced 206/320. The paired gain was 24.7 percentage points (95% interval 21.6 to 27.8). The agent used about twice the simulator commands. Numerical search received success feedback and often stopped early. This difference measures the two procedures as run. It cannot isolate the value of structural edits. [Discovery and tuning](reports/dex11_scaling.md) · [Paired figure](figures/dex11_search.png) · [Puzzle protocol](reports/dex11_hanoi.md)
 
 
 ## X24 final review

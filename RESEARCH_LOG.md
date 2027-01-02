@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027. Registered the randomized camera goal comparison before launch. At ±6° board rotation, combining two existing engineering revisions raised audited Hanoi completion from 0/312 to 299/312. The combined controller passed all 96 seven-move trials. All 12 official failures came from a single four-move layout. Smoothing only the decision to advance to the next digit restored 14 of 64 tablet entries under framewise noise. The 21.9-point gain fell short of the 25-point target. Smoothing only finger motion restored none. [Rotated puzzles](reports/dex11_hanoi.md) · [Contact intervention](reports/dex11_watering.md) · [Entry decisions](reports/dex11_tablet.md) · [New camera comparison](reports/dex11_wording.md)
+January 2, 2027. Registered variable-layout discovery before launch. On ten eligible tasks, continuing code discovery from minute 5 to 15 produced 285/320 native completions. A fixed-structure numerical search from the same programs produced 206/320. The paired gain was 24.7 percentage points (95% interval 21.6 to 27.8). Numerical tuning gained 41 official completions over the starting versions but gained no net completions with the required hand roles. The camera alone accounted for 30 additional official completions, all without the specified left-hand hold. [Discovery and tuning](reports/dex11_scaling.md) · [Paired figure](figures/dex11_search.png) · [Puzzle protocol](reports/dex11_hanoi.md)
 
 
 ## X24 final review recorded January 1, 2027

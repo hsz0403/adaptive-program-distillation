@@ -1,0 +1,24 @@
+accepted_changes,agent,agent_changed_shape,agent_cpu_s,agent_episodes,agent_errors,agent_new,agent_new_shapes,agent_submissions,cap,changed_after_count,charged,cpu_s,editable,eligibility,episodes,errors,identical,initial_three,iterations_to_choice,mutants,proposals,restart,steps,stop,task
+3,E45,True,181.49,34,0,6,6,8,19753,True,19000,147.9,18,eligible,19,0,False,False,10,10,11,1,19000,insufficient commands,water_plant
+3,E45,True,181.49,34,0,6,6,8,19753,False,18786,147.28,18,eligible,20,0,False,False,4,11,12,2,18786,insufficient commands,water_plant
+4,E45,True,181.49,34,0,6,6,8,19753,True,18877,151.01,18,eligible,28,0,False,False,17,17,18,3,18877,insufficient commands,water_plant
+5,E46,True,331.73,42,0,4,3,8,38136,True,38082,328.79,40,eligible,32,1,False,False,14,15,16,1,36945,insufficient commands,fold_glasses
+3,E46,True,331.73,42,0,4,3,8,38136,True,37200,299.39,40,eligible,31,3,False,False,12,20,21,2,34051,insufficient commands,fold_glasses
+1,E46,True,331.73,42,0,4,3,8,38136,False,7316,64.33,40,eligible,7,0,False,False,2,2,3,3,7316,three successes,fold_glasses
+0,E47,True,162.97,47,0,7,7,7,17982,False,2046,18.28,24,eligible,3,0,True,True,0,0,1,1,2046,three successes,click_mouse
+1,E47,True,162.97,47,0,7,7,7,17982,False,4484,36.23,24,eligible,6,0,False,False,1,1,2,2,4484,three successes,click_mouse
+5,E47,True,162.97,47,0,7,7,7,17982,True,16908,137.35,24,eligible,23,0,False,False,12,12,13,3,16908,insufficient commands,click_mouse
+3,E48,True,199.55,32,0,6,5,8,23018,True,23000,166.07,19,eligible,23,3,False,False,12,14,15,1,20649,insufficient commands,pinch_tongs
+4,E48,True,199.55,32,0,6,5,8,23018,True,23000,174.73,19,eligible,23,1,False,False,14,14,15,2,22098,insufficient commands,pinch_tongs
+2,E48,True,199.55,32,0,6,5,8,23018,False,23000,170.02,19,eligible,23,2,False,False,3,12,13,3,21764,insufficient commands,pinch_tongs
+0,E49,True,208.49,36,0,5,2,7,22661,False,2278,21.39,62,eligible,3,0,True,True,0,0,1,1,2278,three successes,pick_bucket
+0,E49,True,208.49,36,0,5,2,7,22661,False,2278,19.68,62,eligible,3,0,True,True,0,0,1,2,2278,three successes,pick_bucket
+0,E49,True,208.49,36,0,5,2,7,22661,False,2279,19.66,62,eligible,3,0,True,True,0,0,1,3,2279,three successes,pick_bucket
+0,E50,True,220.83,80,0,8,5,10,23077,False,1545,15.45,50,eligible,3,0,True,True,0,0,1,1,1545,three successes,hammer_nail
+0,E50,True,220.83,80,0,8,5,10,23077,False,1545,13.63,50,eligible,3,0,True,True,0,0,1,2,1545,three successes,hammer_nail
+0,E50,True,220.83,80,0,8,5,10,23077,False,1545,13.53,50,eligible,3,0,True,True,0,0,1,3,1545,three successes,hammer_nail
+0,E44,True,276.4,23,0,5,3,6,19644,False,2709,26.09,95,eligible,3,0,True,True,0,0,1,1,2709,three successes,bimanual_microwave_cook
+0,E35,True,250.33,72,0,3,3,9,15696,False,709,13.96,15,eligible,3,0,True,True,0,0,1,1,709,three successes,bimanual_unlock_ipad
+,E40,True,298.38,23,0,5,5,7,16961,,,,0,no eligible literals,,,,,,,,1,,,bimanual_hanoi
+1,E38,True,250.16,28,0,5,2,6,18276,False,17929,228.46,28,eligible,14,1,False,False,4,9,10,1,16429,insufficient commands,bimanual_assembly
+1,E41,True,312.38,24,0,6,6,6,21065,False,4568,67.87,7,eligible,6,0,False,False,1,1,2,1,4568,three successes,bimanual_photograph

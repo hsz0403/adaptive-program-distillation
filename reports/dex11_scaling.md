@@ -55,3 +55,39 @@ Tablet fell from 8/8 to zero once. Tongs had four declines and watering had thre
 Scoring 157 distinct files on eight starts each required 961,836 commands and 9,631.6 worker CPU seconds. These are independent scoring costs outside discovery. No additional paid API or GPU was used. Model costs and tokens are unknown.
 
 [Submission scores](../tables/dex11_revisions.csv) · [Timing and cost](../tables/dex11_revision_cost.csv) · [Edit categories](../tables/dex11_revision_types.csv)
+
+## Can numerical search catch up to continued discovery?
+
+On ten eligible tasks, continuing code discovery from minute 5 to 15 produced 285/320 native completions. A fixed-structure numerical search from the same programs produced 206/320. The paired gain was 24.7 percentage points (95% interval 21.6 to 27.8). The agent used about twice the simulator commands. Numerical search received success feedback and often stopped early. This difference measures the two procedures as run. It cannot isolate the value of structural edits.
+
+![Paired task scores, intervals and actual simulator usage](../figures/dex11_search.png)
+
+### What changed after minute five
+
+The first discovery series suggested most of the early gain came between minutes 5 and 15. We registered this comparison on a different series, the third independent discovery on each task. We expected at least a 20-point advantage for continued discovery. Each branch started from the last program submitted by minute five. The agent could revise any part of it using physical development feedback. We evaluated its last submission by minute 15. The competing engineering procedure could edit eligible real constants only. On up to three paired development starts it ranked the native success flag first, then task-specific motion, with speed or contact depth for ties. It retained its development incumbent and stopped at three successes or when unable to reserve another horizon. Invalid actions consumed a full horizon. All deployed versions used only the same state interface.
+
+The challenger could spend up to the agent's incremental simulator commands in each task. The original program passed all three development trials in five of ten eligible searches. Those searches stopped without an edit. Two of those seeds later completed only 20/32 mouse trials and 28/32 microwave trials. In Hanoi the operator excluded the loop containing the available constants. **One task is missing.** Its performance does not enter either average.
+
+We froze both continuations, the seed and secondary versions before drawing 32 paired native starts per eligible task. We checked scene equality, action validity and outcomes, and reused identical programs on identical starts. All 32 runs of the final unselected tongs mutation errored and count as failures. No selected primary program errored. The main estimate weights tasks equally. We resampled whole starts within each of these ten tasks 10,000 times. Intervals condition on these ten discoveries. They omit uncertainty across new agents or task samples. Wilson intervals for individual completion rates accompany the counts.
+
+| Version | Official | Physical event | With hand roles | Also within 5 mm |
+|---|---:|---:|---:|---:|
+| Five-minute seed | 165/320 | 157 | 105 | 4 |
+| Numerical incumbent | 206/320 | 159 | 105 | 4 |
+| Agent at 15 minutes | 285/320 | 265 | 206 | 106 |
+
+The physical checks require native success plus evidence specific to each task. Examples include a held hammer impact checked at the physics rate, a clean tablet key sequence and actual insertion. For two-hand tasks the next column also checks the assigned roles, including a sustained left tablet grasp or a dual hold during peg entry. The final column adds a sampled hand contact depth limit. That threshold screens for deep overlap. It cannot establish safety or exclude brief contact peaks.
+
+### Where the gain came from
+
+The primary contrast exceeded the 20-point criterion. On 112 paired starts only the later agent completed the task and on 33 only numerical search did. Six tasks improved, three tied and one declined. The median task gain was 12.5 points. Leaving out one task at a time gave gains from 16.3 to 37.8 points. The camera reversed the typical ordering. Numerical tuning gained 41 official completions over the starting versions but gained no net completions with the required hand roles. The camera alone accounted for 30 additional official completions, all without the specified left-hand hold. On the same 30 scenes the seed also pressed the shutter. The manipulation audit therefore changes the interpretation of the numerical gain. The agent itself still failed every official camera trial at minute 15.
+
+The following contrasts are descriptive. Relative to the five-minute seed the agent gained 37.5 points (34.7 to 40.3) and numerical tuning gained 12.8 (10.6 to 15.3). Relative to the numerical incumbent the later agent gained 31.6 points with the hand roles required (28.8 to 34.4) and 31.9 with the additional contact screen (29.7 to 34.1). Limiting numerical proposals to the number of new agent sources where available gave 199/320. Taking the last numerical proposal regardless of validation gave 194/320. Across the six single-arm tasks, the three numerical searches reached 91, 90 and 126 completions out of 192. Those restarts share both initial code and test cases. The later agent reached 192/192.
+
+### What would falsify this interpretation?
+
+The result warrants a stronger numerical comparison with the early stopping rule removed, more validation scenes and a richer set of editable parameters. Does the gap persist when actual command counts are closer? Could a better task score remove it even without changing controller structure? Each agent's final program differed in syntax from its seed after numeric normalization. The count can include incidental edits. These data cannot assign credit to a particular edit or establish a scaling law.
+
+From minutes 5 to 15 the agents made 75 submissions with 55 new sources, 42 distinct new syntax patterns across tasks, 418 development episodes, 219,308 commands and 2,394.3 measured CPU seconds. Numerical search tested 59 programs including the ten seeds, with 109 episodes, 106,878 executed commands, 111,866 charged and 1,034.3 CPU seconds. Five failed episodes were charged full horizons. Two additional numerical restarts per single-arm task used 101 programs, 173 episodes including six failures, 151,931 executed commands, 157,218 charged and 1,246.8 CPU seconds. Evaluation used 46 distinct versions within tasks, 1,472 starts including repeats across programs, 1,212,194 commands and 11,064.3 CPU seconds. The audit and statistical analysis used 238.9 more CPU seconds, including 23,584 replay commands. These totals exclude common prefix discovery and overlap campaign accounting. Token counts and model costs are unknown. No additional paid API was used.
+
+[Per-task outcomes and Wilson intervals](../tables/dex11_search_outcomes.csv) · [Paired estimates](../tables/dex11_search_summary.csv) · [Task differences](../tables/dex11_search_comparisons.csv) · [Camera behavior](../tables/dex11_search_camera.csv) · [Search resources](../tables/dex11_search_resources.csv) · [Evaluation resources](../tables/dex11_search_evaluation.csv)

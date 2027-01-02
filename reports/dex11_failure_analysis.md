@@ -119,3 +119,7 @@ At ±6° board rotation, combining two existing engineering revisions raised aud
 Changing only thumb–table contact compliance took one watering program from 32/32 to 0/32. A second controller stayed at 32/32. The first lost substantial tool height before it changed its commands. The force also increased. The experiment cannot isolate the depth effect. [Contact response](dex11_watering.md)
 
 Smoothing only the decision to advance to the next digit restored 14 of 64 tablet entries under framewise noise. The 21.9-point gain fell short of the 25-point target. Smoothing only finger motion restored none. [Repeated presses and the practical threshold](dex11_tablet.md)
+
+## When three development successes were insufficient
+
+Numerical tuning gained 41 official completions over the starting versions but gained no net completions with the required hand roles. The camera alone accounted for 30 additional official completions, all without the specified left-hand hold. Five of ten numerical searches stopped immediately after three successful starts. Two of those programs then failed on 12/32 mouse starts and 4/32 microwave starts. [All failed and selected versions](dex11_scaling.md)

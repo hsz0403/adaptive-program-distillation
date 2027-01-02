@@ -1,5 +1,13 @@
 # How far can heuristic learning go in dexterous manipulation?
 
+## What did another ten minutes of discovery buy?
+
+On ten eligible tasks, continuing code discovery from minute 5 to 15 produced 285/320 native completions. A fixed-structure numerical search from the same programs produced 206/320. The paired gain was 24.7 percentage points (95% interval 21.6 to 27.8). The agent used about twice the simulator commands. Numerical search received success feedback and often stopped early. This difference measures the two procedures as run. It cannot isolate the value of structural edits.
+
+Numerical tuning gained 41 official completions over the starting versions but gained no net completions with the required hand roles. The camera alone accounted for 30 additional official completions, all without the specified left-hand hold. [Task results, uncertainty and costs](dex11_scaling.md)
+
+Independent tablet and assembly discoveries are underway. A separate tablet test is comparing finger response and extra travel on 80 fresh scenes. We registered three future independent Hanoi discoveries on variable layouts. The next scientific review is due at 04:01 UTC on January 2. [Full puzzle design](dex11_hanoi.md)
+
 ## What broke under controlled changes?
 
 At ±6° board rotation, combining two existing engineering revisions raised audited Hanoi completion from 0/312 to 299/312. The combined controller passed all 96 seven-move trials. All 12 official failures came from a single four-move layout. [Figure and paired analysis](dex11_hanoi.md)
@@ -7,8 +15,6 @@ At ±6° board rotation, combining two existing engineering revisions raised aud
 Changing only thumb–table contact compliance took one watering program from 32/32 to 0/32. A second controller stayed at 32/32. The first lost substantial tool height before it changed its commands. [Pressure, motion and task results](dex11_watering.md)
 
 Smoothing only the decision to advance to the next digit restored 14 of 64 tablet entries under framewise noise. The 21.9-point gain fell short of the 25-point target. Smoothing only finger motion restored none. [Factorial intervention](dex11_tablet.md)
-
-Independent solvers are testing whether an explicit hand-role instruction changes tablet and assembly behavior. A separate test of the first Hanoi grasp is in progress. The next scientific review is due at 04:01 UTC on January 2. We also registered a [randomized camera goal comparison](dex11_wording.md).
 
 ## Three independent discoveries per task
 

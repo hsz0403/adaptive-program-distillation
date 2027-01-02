@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Independent solvers are testing whether an explicit hand-role instruction changes tablet and assembly behavior. A separate test of the first Hanoi grasp is in progress. The next scientific review is due at 04:01 UTC on January 2. [Rotated puzzles](reports/dex11_hanoi.md) · [Contact intervention](reports/dex11_watering.md) · [Entry decisions](reports/dex11_tablet.md) · [New camera comparison](reports/dex11_wording.md)
+Independent tablet and assembly discoveries are underway. A separate tablet test is comparing finger response and extra travel on 80 fresh scenes. We registered three future independent Hanoi discoveries on variable layouts. The next scientific review is due at 04:01 UTC on January 2. [Discovery and tuning](reports/dex11_scaling.md) · [Paired figure](figures/dex11_search.png) · [Puzzle protocol](reports/dex11_hanoi.md)
 
 
 ## X24 final review

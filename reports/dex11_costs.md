@@ -159,3 +159,9 @@ The thumb intervention used 133,092 commands, 1,737.6 worker CPU seconds and 6.9
 The 768 trials used 507,067 commands and 6,806.1 worker CPU seconds. Verification and reconstruction used 40.2 CPU seconds.
 
 Study charges overlap scheduler accounting. Active jobs are excluded from the settled totals.
+
+## Fixed-structure continuation and code discovery
+
+At 02:05 UTC on January 2, DEX11 had 3,480 settled allocations, including 22 unsuccessful records. They used 441,627 allocated core seconds and 429,408.0 measured CPU seconds. No GPUs or additional paid API calls were used. Inference cost and token usage are unknown.
+
+From minutes 5 to 15 the agents made 75 submissions with 55 new sources, 42 distinct new syntax patterns across tasks, 418 development episodes, 219,308 commands and 2,394.3 measured CPU seconds. Numerical search tested 59 programs including the ten seeds, with 109 episodes, 106,878 executed commands, 111,866 charged and 1,034.3 CPU seconds. Five failed episodes were charged full horizons. Two additional numerical restarts per single-arm task used 101 programs, 173 episodes including six failures, 151,931 executed commands, 157,218 charged and 1,246.8 CPU seconds. Evaluation used 46 distinct versions within tasks, 1,472 starts including repeats across programs, 1,212,194 commands and 11,064.3 CPU seconds. The audit and statistical analysis used 238.9 more CPU seconds, including 23,584 replay commands. These totals exclude common prefix discovery and overlap campaign accounting.
