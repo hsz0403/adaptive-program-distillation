@@ -1,0 +1,11 @@
+dose,method,layouts,episodes,native,qualified,first_earlier,all_three,change,changed_action
+zero,live,4,8,8,8,0,8,0,0
+zero,fixed,4,8,7,6,0,7,0,0
+plus,live,4,8,8,8,0,8,7,8
+plus,fixed,4,8,7,6,0,7,0,8
+minus,live,4,8,8,8,4,8,8,8
+minus,fixed,4,8,7,6,0,7,0,8
+n25,live,4,8,0,0,8,0,8,8
+n25,fixed,4,8,7,6,0,7,0,8
+n50,live,4,8,0,0,8,8,8,8
+n50,fixed,4,8,7,6,0,7,0,8

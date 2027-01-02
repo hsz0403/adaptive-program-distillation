@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A new assembly pilot asks whether finger motion can determine the need for a late observation. Joint precision and hammer tests are in the queue or in progress. Matched target discovery and camera discovery remain separate. Queue delays limit interactive trials. [Finger measurement](reports/dex11_joint.md) · [Assembly sensing](reports/dex11_trigger.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+The larger tablet replication and filter development use separate layouts. We are checking the effects of withholding one observation channel at a time across eleven tasks. Independent hammer and camera discovery are subject to queue delays. [Closed-loop pilot](reports/dex11_precision.md) · [Assembly sensing](reports/dex11_trigger.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

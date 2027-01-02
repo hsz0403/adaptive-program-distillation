@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-On 240 archived tablet paths, all 720 finger responses followed sampled contact with the intended key. The median delay was 40 ms. Adding 0.25 milliradians of Gaussian noise to the decision signal changed at least one event time on 236/240 paths. The effect reached all 80 layouts in at least one condition. [Finger measurement](reports/dex11_joint.md) · [Assembly sensing](reports/dex11_trigger.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+A tablet pilot found 8/8 strict passes with exact finger angles and 8/8 under either sign of constant 0.25 milliradian bias. With 0.25 milliradian frame noise the same controller passed 0/8. A fixed schedule passed 6/8 under every finger condition. A change in press timing alone is a poor proxy for failure. [Closed-loop pilot](reports/dex11_precision.md) · [Assembly sensing](reports/dex11_trigger.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

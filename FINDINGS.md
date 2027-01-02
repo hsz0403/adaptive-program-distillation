@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Adding 0.25 milliradians of Gaussian noise to the decision signal changed at least one event time on 236/240 paths. The effect reached all 80 layouts in at least one condition. The actions in this analysis are fixed. A change in an event time alone cannot establish a loss of task success. A separate closed-loop pilot tests that possibility on new layouts. [Finger measurement](reports/dex11_joint.md) · [Assembly sensing](reports/dex11_trigger.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+A fixed schedule passed 6/8 under every finger condition. A change in press timing alone is a poor proxy for failure. Four independent layouts contributed two trials each per condition. A larger test was locked before we read these pilot success counts. [Closed-loop pilot](reports/dex11_precision.md) · [Assembly sensing](reports/dex11_trigger.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
