@@ -2,16 +2,14 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 09:15 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 09:25 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**Development pilot.** In four assembly layouts tested with and without a push, a conditional third measurement preserved all eight physical insertions with 20 readings. Always measuring used 24 readings. Two per episode gave five insertions with 16 readings.
+**Independent check.** In a fresh 64-layout microwave comparison, active timing passed 59 physical checks and the same schedule with its trigger disabled passed 60. The paired difference was −1.56 percentage points (95% interval −4.69 to 0). Each passed 63 official trials.
 
-**Scope.** No trial passed the separate two-hand check. The sensing rule was engineered after an earlier negative result. It used a frozen Heuristic Learning motor and predictor.
+**Mechanism.** The program changed its delivery schedule in 60 layouts. The single additional physical failure was a sampled overlap above 5 mm. No layout improved against the fixed parent. All five physical failures under active timing followed late pushes. Even dense food feedback failed three of those ten layouts. Other state channels remained live throughout.
 
-**Sensitivity.** The saving depends on precise finger readings. Under an illustrative independent noise model, a standard deviation of 0.05 mrad per joint leaves less than one chance in a billion to skip the third reading. This calculation concerns the measurement decision alone.
+**In progress.** An exploratory contact audit checks sensitivity to the 5 mm screen. Sixteen photography programs are frozen. Their joint evaluation awaits the final independent checks. Two Hanoi searches are under way. Transfer testing continues under heavy queue pressure.
 
-**In progress.** A locked 64-layout comparison tests this decision against a cost-matched lottery and borrowed schedules. Independent motor discovery continues for altered tasks. Queue delays limit interaction.
-
-[Assembly](reports/dex11_decision.md) · [Six-hour review](reports/dex11_world.md) · [Review of HL](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+[Paired microwave test](reports/dex11_calendar.md) · [Assembly pilot](reports/dex11_decision.md) · [Six-hour review](reports/dex11_world.md) · [HL research](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)

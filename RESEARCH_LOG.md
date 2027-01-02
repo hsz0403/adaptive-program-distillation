@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 09:15 UTC. In four assembly layouts tested with and without a push, a conditional third measurement preserved all eight physical insertions with 20 readings. Always measuring used 24 readings. Two per episode gave five insertions with 16 readings. No trial passed the separate two-hand check. The sensing rule was engineered after an earlier negative result. It used a frozen Heuristic Learning motor and predictor. [Assembly](reports/dex11_decision.md) · [Six-hour review](reports/dex11_world.md) · [Review of HL](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+January 2, 2027 at 09:25 UTC. In a fresh 64-layout microwave comparison, active timing passed 59 physical checks and the same schedule with its trigger disabled passed 60. The paired difference was −1.56 percentage points (95% interval −4.69 to 0). Each passed 63 official trials. The program changed its delivery schedule in 60 layouts. The single additional physical failure was a sampled overlap above 5 mm. No layout improved against the fixed parent. [Paired microwave test](reports/dex11_calendar.md) · [Assembly pilot](reports/dex11_decision.md) · [Six-hour review](reports/dex11_world.md) · [HL research](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review recorded January 1, 2027

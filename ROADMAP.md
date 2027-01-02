@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A locked 64-layout comparison tests this decision against a cost-matched lottery and borrowed schedules. Independent motor discovery continues for altered tasks. Queue delays limit interaction. [Assembly](reports/dex11_decision.md) · [Six-hour review](reports/dex11_world.md) · [Review of HL](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+An exploratory contact audit checks sensitivity to the 5 mm screen. Sixteen photography programs are frozen. Their joint evaluation awaits the final independent checks. Two Hanoi searches are under way. Transfer testing continues under heavy queue pressure. [Paired microwave test](reports/dex11_calendar.md) · [Assembly pilot](reports/dex11_decision.md) · [Six-hour review](reports/dex11_world.md) · [HL research](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

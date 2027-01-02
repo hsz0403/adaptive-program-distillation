@@ -1,0 +1,2 @@
+episodes,commands,allocations,failures,cpu_s,cpu_missing,allocated_core_s,gpu_allocations,eligible_queue_s,timed
+448,356456,65,0,4684.57,0,4873,0,1338.0,65

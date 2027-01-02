@@ -363,3 +363,9 @@ January 2 at 09:05 UTC. Dexterity totals cover 666,569 settled core seconds and 
 Simulation and verification of 24 pilot episodes with 12,818 commands used 238.22 CPU seconds and 248 allocated core seconds. The five allocations accrued 1,931 eligible queue seconds in total. The noise check used 2.03 more CPU seconds and four allocated core seconds after a 665-second queue. The fixed-schedule lottery and noise check add no physical trials. Earlier motor and observer discovery are excluded. No GPU time or new paid inference. Model usage and dollar cost are unknown. [Analysis](dex11_decision.md)
 
 January 2 at 09:12 UTC. Dexterity totals cover 668,197 settled core seconds and 649,363.7 CPU seconds. Sensing experiments recorded 187,927 settled core seconds and 182,569.3 CPU seconds as of 09:14 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Microwave timing
+
+The 448 simulations took 356,456 commands. Simulation, independent replay and verification used 4,684.57 CPU seconds and 4,873 allocated core seconds across 65 allocations. Eligible queue times summed to 1,338 seconds. No new paid model use or GPU time. Prior program discovery, model tokens and inference costs are outside these measurements. [Comparison](dex11_calendar.md)
+
+January 2 at 09:24 UTC. Dexterity totals cover 672,402 settled core seconds and 653,413.5 CPU seconds. Sensing experiments recorded 196,107 settled core seconds and 190,594.3 CPU seconds as of 09:24 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
