@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Assembly recovery and independent photography discovery continue. Hammer and camera trials are in verification. Transfer outcomes stay closed during target selection. [Mouse contact timing](reports/dex11_mouse_vision.md) · [Bucket search](reports/dex11_bucket_grip.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Paired timing studies are under way on 64 microwave and 50 assembly layouts. Optical verification is checking what the simulated camera saved. Transfer outcomes remain closed during target selection. [Disturbances](reports/dex11_sensing_events.md) · [Mouse timing](reports/dex11_mouse_vision.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

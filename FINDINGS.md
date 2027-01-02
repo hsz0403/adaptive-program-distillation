@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-At 500 Hz, 11 of the 12 image-guided pushes had already exceeded 5 mm of hand overlap before the second reading. Even an exact mouse pose at that time produced only 1/12 late clicks within the limit. These are development results from a fixed camera, a known relative layout and one inherited Heuristic Learning (HL) controller. Three runs ended before the second image opportunity and count in all performance rates. [Mouse contact timing](reports/dex11_mouse_vision.md) · [Bucket search](reports/dex11_bucket_grip.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+In a separate microwave pilot the active eight-reading rule passed 10/10 pushes, compared with 9/10 for uniform and late fixed readings. One layout accounts for that difference. Reserving the last reading did not improve the four-reading result. These are small, matched development experiments. A changed command alone does not show successful correction or learning across episodes. All three observers used a common motor. [Disturbances](reports/dex11_sensing_events.md) · [Mouse timing](reports/dex11_mouse_vision.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

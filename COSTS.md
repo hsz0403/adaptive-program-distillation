@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2 at 07:26 UTC. Dexterity totals cover 631,522 settled core seconds and 613,754.4 CPU seconds. Sensing experiments recorded 110,866 settled core seconds and 107,385.0 CPU seconds as of 07:26 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use. Two separate 12-layout development panels used 84 simulated trials. Geometry fitting reused the first panel. The audit replayed all 84 paths at physics resolution. These stages consumed 1,571.97 settled CPU seconds across 1,697 allocated core seconds, including six unsuccessful verifier allocations. The two-image condition received 21 images across 12 starts. Computing resources and the earlier motor development are distinct costs. No GPU or additional paid API was used. Model usage and monetary cost remain unknown.
+January 2 at 07:31 UTC. Dexterity totals cover 634,004 settled core seconds and 616,174.8 CPU seconds. Sensing experiments recorded 115,870 settled core seconds and 112,236.8 CPU seconds as of 07:31 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use. The microwave and assembly pilots used 4,891.34 CPU seconds and 4,991 allocated core seconds including verification and diagnostics. The 370 microwave records include ten matched no-force references. All 64 assembly trajectories were replayed to verify physics. There were no new paid API calls or GPU allocations. Discovery costs for the inherited programs are separate and inference costs are unknown.
 
 
 ## X24 final review

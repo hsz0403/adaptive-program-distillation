@@ -1,5 +1,9 @@
 # Does it matter when the program looks?
 
+## Responding to an unexpected push
+
+Three independently discovered assembly observers changed motor commands 20 ms after a strong push, before any new object reading. Two supported four physical insertions out of four. The third supported two. None established a simultaneous two-hand hold at entry. In a separate microwave pilot the active eight-reading rule passed 10/10 pushes, compared with 9/10 for uniform and late fixed readings. One layout accounts for that difference. Reserving the last reading did not improve the four-reading result. [Timing and alternatives](dex11_sensing_events.md)
+
 ## January 2. Two prospective timing experiments
 
 Predicting object motion may help even when the choice of measurement times is unimportant. In the first study, we cross holding or predicting poses with five timing rules for assembly and hammering. We compare requests triggered by the current trial with a development-selected fixed calendar, times borrowed from another trial, uniform spacing and random times. The hard caps are 4, 8, 16 and 32 external packets, including reset. One initial reading and full feedback anchor the curves.

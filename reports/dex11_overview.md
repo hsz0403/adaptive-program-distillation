@@ -1,5 +1,9 @@
 # Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation
 
+## Responding to an unexpected push
+
+Three independently discovered assembly observers changed motor commands 20 ms after a strong push, before any new object reading. Two supported four physical insertions out of four. The third supported two. None established a simultaneous two-hand hold at entry. In a separate microwave pilot the active eight-reading rule passed 10/10 pushes, compared with 9/10 for uniform and late fixed readings. One layout accounts for that difference. Reserving the last reading did not improve the four-reading result. [Timing and alternatives](dex11_sensing_events.md)
+
 ## Does a late image arrive in time?
 
 A second RGB image reduced median mouse click-point error from 18.54 to 1.65 mm in the nine layouts that reached it. All 12 layouts produced physical clicks in both conditions. Adding a late-click and contact screen left 0/12 passes with one image and 1/12 with two. At 500 Hz, 11 of the 12 image-guided pushes had already exceeded 5 mm of hand overlap before the second reading. Even an exact mouse pose at that time produced only 1/12 late clicks within the limit. [Mouse experiment](dex11_mouse_vision.md)
