@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-With full state the first frozen Heuristic Learning program on each of eleven tasks scored 550/550. Holding object position at reset cost 350 successes. Holding orientation instead cost 200. A material command change occurred in 1,150 sensor interventions. In 600 of those the robot still passed. Of the 550 reference passes, 500 had a physical event witness, 400 met the role check and 232 also fell within the sampled hand-depth screen. [Observation groups](reports/dex11_channel.md) · [Tablet pilot](reports/dex11_precision.md) · [HL questions](reports/dex11_hl.md) · [Prior work](reports/dex11_world_review.md) · [Costs](COSTS.md)
+In four new tablet layouts, averaging three finger readings yielded 7/8 strict passes under 0.25 milliradian noise. The original controller passed 2/8 and a fixed schedule passed 5/8. Doubling the simulated noise left only 1/8 passes with averaging. At this level the fixed schedule still passed 5/8. [History pilot](reports/dex11_smooth.md) · [Eleven tasks](reports/dex11_channel.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

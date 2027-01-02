@@ -1,5 +1,9 @@
 # Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation
 
+## Short contact histories
+
+In four new tablet layouts, averaging three finger readings yielded 7/8 strict passes under 0.25 milliradian noise. The original controller passed 2/8 and a fixed schedule passed 5/8. Doubling the simulated noise left only 1/8 passes with averaging. At this level the fixed schedule still passed 5/8. [Decision analysis](dex11_smooth.md)
+
 ## Closed-loop finger noise
 
 A tablet pilot found 8/8 strict passes with exact finger angles and 8/8 under either sign of constant 0.25 milliradian bias. With 0.25 milliradian frame noise the same controller passed 0/8. A fixed schedule passed 6/8 under every finger condition. A change in press timing alone is a poor proxy for failure. [Decision analysis](dex11_precision.md)

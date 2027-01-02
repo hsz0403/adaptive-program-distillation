@@ -339,3 +339,9 @@ January 2 at 08:39 UTC. Dexterity totals cover 656,200 settled core seconds and 
 The paired study used 2,100 episodes, 1,438,600 actions, 14,733.59 CPU seconds and 15,136 allocated core seconds. Across 111 allocations, eligible queue time summed to 2,578 seconds, overlapping across workers. No new agent search, paid API calls or GPU allocations. Historical inference costs remain unknown. [Diagnostic](dex11_channel.md)
 
 January 2 at 08:45 UTC. Dexterity totals cover 659,000 settled core seconds and 640,505.9 CPU seconds. Sensing experiments recorded 168,606 settled core seconds and 163,703.6 CPU seconds as of 08:45 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Short contact histories
+
+The filter pilot and its verification used 56,471 commands, 860.87 CPU seconds and 880 allocated core seconds. Existing controllers are inherited. No new paid API or GPU use. Agent inference usage and economic cost are unknown. [Diagnostic](dex11_smooth.md)
+
+January 2 at 08:52 UTC. Dexterity totals cover 661,692 settled core seconds and 643,125.3 CPU seconds. Sensing experiments recorded 172,037 settled core seconds and 167,053.9 CPU seconds as of 08:52 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

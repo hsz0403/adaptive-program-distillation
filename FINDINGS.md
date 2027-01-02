@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A material command change occurred in 1,150 sensor interventions. In 600 of those the robot still passed. Of the 550 reference passes, 500 had a physical event witness, 400 met the role check and 232 also fell within the sampled hand-depth screen. This isolates a single measurement group after initialization in each trial. Different discoveries could use different cues, and individual omissions do not identify a minimum joint sensor set. [Observation groups](reports/dex11_channel.md) · [Tablet pilot](reports/dex11_precision.md) · [HL questions](reports/dex11_hl.md) · [Prior work](reports/dex11_world_review.md) · [Costs](COSTS.md)
+Doubling the simulated noise left only 1/8 passes with averaging. At this level the fixed schedule still passed 5/8. These 120 development trials selected the filter. A separate 50-layout test is locked. Changing the controller during engineering and using a fixed history at deployment are distinct from persistent learning. [History pilot](reports/dex11_smooth.md) · [Eleven tasks](reports/dex11_channel.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

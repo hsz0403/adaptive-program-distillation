@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The other 22 frozen programs are queued for a prospective test of the same pose dependencies. Periodic sensing, module transfer, tablet noise and challenged vision are under evaluation. Motor and observer discoveries have separate deadlines. Resource queues limit interactive trials. [Observation groups](reports/dex11_channel.md) · [Tablet pilot](reports/dex11_precision.md) · [HL questions](reports/dex11_hl.md) · [Prior work](reports/dex11_world_review.md) · [Costs](COSTS.md)
+A fresh assembly test pairs three frozen source estimators with ten other independently discovered motors. Both camera searches and the last independent hammer observer search have fixed deadlines. Scheduler waits limit development. [History pilot](reports/dex11_smooth.md) · [Eleven tasks](reports/dex11_channel.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

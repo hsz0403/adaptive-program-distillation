@@ -1,0 +1,16 @@
+method,dose,layouts,episodes,native,qualified,anticipated,wrong,change,changed_action,delay_count,median_delay,early,no_corresponding_contact
+live,zero,4,8,8,7,0,0,0,0,24,2.0,0,0
+live,n25,4,8,2,2,5,6,8,8,8,1.0,0,11
+live,n50,4,8,0,0,8,8,8,8,0,,0,24
+fixed,zero,4,8,6,5,2,2,0,0,18,6.0,0,4
+fixed,n25,4,8,6,5,2,2,0,8,18,6.0,0,4
+fixed,n50,4,8,6,5,2,2,0,8,18,6.0,0,4
+two,zero,4,8,8,7,0,0,0,0,24,3.0,0,0
+two,n25,4,8,8,7,0,0,8,8,24,3.0,0,0
+two,n50,4,8,1,0,7,8,8,8,5,0,2,14
+mean3,zero,4,8,8,7,0,0,0,0,24,3.0,0,0
+mean3,n25,4,8,8,7,0,0,4,8,24,3.0,0,0
+mean3,n50,4,8,2,1,4,6,8,8,8,2.5,0,10
+mean4,zero,4,8,8,7,0,0,0,0,24,3.0,0,0
+mean4,n25,4,8,8,7,0,0,4,8,24,3.0,0,0
+mean4,n50,4,8,2,1,4,6,7,8,8,3.0,0,8
