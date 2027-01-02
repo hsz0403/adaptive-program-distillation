@@ -39,3 +39,7 @@ The 320 trials and their checks used 162,313 commands, 560 RGB frames, 3,682.71 
 A separately registered replay decomposes the position errors by direction. For review, would a controller that replans after late delivery recover without changing the exposure schedule? The present experiment cannot answer that question.
 
 [Arm counts and time](../tables/dex11_arrival_counts.csv) · [Rates](../tables/dex11_arrival_rates.csv) · [All paired contrasts](../tables/dex11_arrival_pairs.csv) · [Pose errors](../tables/dex11_arrival_tracking.csv) · [Compute](../tables/dex11_arrival_cost.csv)
+
+## Decision-time errors
+
+In the hammer study, earlier sensing reduced the estimated height error relative to the nail in 56 of 60 visible layouts at planning. By the swing the count was 31 of 60. [Replay and error decomposition](dex11_height.md)

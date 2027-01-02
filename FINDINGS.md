@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-For the three-reading average, the same change raised the risk from 1.33% to 22.10%. Holding the variance after averaging fixed reversed that increase. This secondary analysis reuses prior movements. It identifies a sensor effect before first contact. It cannot predict the rest of the closed-loop trajectory. [Fixed paths](reports/dex11_prefix.md) · [Closed-loop timing](reports/dex11_lag.md) · [Prior work](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md)
+The two median height errors were 2.26 and 14.93 mm at planning, then 2.37 and 2.41 mm at the swing. Accurate late estimates coexisted with missed strikes. This diagnostic replays the original camera trials. It motivates a fresh test of whether recomputing the plan can recover the lost strikes. [Hammer errors](reports/dex11_height.md) · [Original comparison](reports/dex11_arrival.md) · [Sensor timing](reports/dex11_prefix.md) · [Research questions](reports/dex11_hl.md)
 
 
 ## X24 final review

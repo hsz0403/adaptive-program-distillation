@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The frequency sweep passed its first audit and awaits independent checks on coverage and cost. Transfer, visual discovery and altered Hanoi layouts are under study. The remaining question is when fresh information arrives too late to change an action. [Fixed paths](reports/dex11_prefix.md) · [Closed-loop timing](reports/dex11_lag.md) · [Prior work](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md)
+The hammer replanning test, independent observation audit, estimator transfer, visual discovery and Hanoi checks remain in the research queue. [Hammer errors](reports/dex11_height.md) · [Original comparison](reports/dex11_arrival.md) · [Sensor timing](reports/dex11_prefix.md) · [Research questions](reports/dex11_hl.md)
 
 
 ## X24 final review
