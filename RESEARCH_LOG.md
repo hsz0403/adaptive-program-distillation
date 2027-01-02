@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 05:47 UTC. Across 33 five-minute programs on 11 DexJoCo tasks, the coding agents’ 15-minute versions passed 984/1,056 new paired starts. Numerical search on the same starting programs passed 535/1,056. The official gain was 42.5 percentage points (95% interval 31.8 to 54.1). In an exploratory split, 17 programs failed all three initial development checks. They accounted for 433 of 449 net extra successes from further coding. A good start could change the return on more discovery time. [Search comparison](reports/dex11_continuation.md) · [Sensing](reports/dex11_sparse_pose.md) · [Calibration](reports/dex11_touch.md) · [Instruction experiment](reports/dex11_instruction.md) · [Costs](COSTS.md)
+January 2, 2027 at 06:02 UTC. On 50 fresh hammer layouts, triggering pose prediction from measured motion and starting it on a fixed clock both gave 150/150 loaded strikes across three wrist delays. No layout favored either rule. A trigger changed many actions without improving completion. With stale poses alone, the primary motor improved from 23/50 without delay to 50/50 at each delay. Slowing the lift reduced the median error in the estimated striking face from 53.2 to 11.8 mm at the two longest delays. This is an exploratory explanation. [Lift and sensing](reports/dex11_lift.md) · [Discovery comparison](reports/dex11_continuation.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review recorded January 1, 2027

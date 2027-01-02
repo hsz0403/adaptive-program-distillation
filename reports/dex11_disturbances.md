@@ -1,5 +1,9 @@
 # What does the controller correct after a push?
 
+## A prospective test of delayed lift
+
+On 50 fresh hammer layouts, triggering pose prediction from measured motion and starting it on a fixed clock both gave 150/150 loaded strikes across three wrist delays. No layout favored either rule. A trigger changed many actions without improving completion. With stale poses alone, the primary motor improved from 23/50 without delay to 50/50 at each delay. Slowing the lift reduced the median error in the estimated striking face from 53.2 to 11.8 mm at the two longest delays. This is an exploratory explanation. [Delayed lift, RGB and food sensing](dex11_lift.md)
+
 ## A failed measurement run
 
 The prospective camera response test is incomplete. A retained evaluator hook concatenated robot poses across successive scenes and stopped 800 of 1,000 episodes before their first command. All 800 failure traces pointed to the same adapter. We kept the 200 executed trials and all failures, with no primary estimate. An independent repeat on 50 fresh layouts isolates each layout in a new process. The controller, interventions, endpoints and analysis remain frozen. No original trial enters that repeat. [Charged resources](../tables/dex11_camera_interruption.csv)

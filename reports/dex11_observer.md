@@ -1,5 +1,9 @@
 # When does a hand-relative estimate transfer?
 
+## A prospective test of delayed lift
+
+On 50 fresh hammer layouts, triggering pose prediction from measured motion and starting it on a fixed clock both gave 150/150 loaded strikes across three wrist delays. No layout favored either rule. A trigger changed many actions without improving completion. With stale poses alone, the primary motor improved from 23/50 without delay to 50/50 at each delay. Slowing the lift reduced the median error in the estimated striking face from 53.2 to 11.8 mm at the two longest delays. This is an exploratory explanation. [Delayed lift, RGB and food sensing](dex11_lift.md)
+
 January 2, 2027. Two frozen engineering comparisons, followed by a separate observer discovery study.
 
 **Moving an estimated object pose with the wrist raised watering from 39/100 to 100/100 official passes. The same frozen transformation reduced hammering from 48/100 to 0/100. On a different assembly motor, updating the peg alone restored 50/50 supported insertions.**

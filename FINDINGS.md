@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-In an exploratory split, 17 programs failed all three initial development checks. They accounted for 433 of 449 net extra successes from further coding. A good start could change the return on more discovery time. The comparison reused existing discovery sessions. Both branches had the same simulator command ceiling. Feedback, reasoning and actual commands differed. The test concerns one numerical procedure and one benchmark. [Search comparison](reports/dex11_continuation.md) · [Sensing](reports/dex11_sparse_pose.md) · [Calibration](reports/dex11_touch.md) · [Instruction experiment](reports/dex11_instruction.md) · [Costs](COSTS.md)
+With stale poses alone, the primary motor improved from 23/50 without delay to 50/50 at each delay. Slowing the lift reduced the median error in the estimated striking face from 53.2 to 11.8 mm at the two longest delays. This is an exploratory explanation. One calibrated RGB frame gave 0/12 loaded strikes with each of two estimators. Adding one exact hammer pose during lift gave 12/12. This diagnostic used privileged information. All trials failed a separate hand-overlap screen. [Lift and sensing](reports/dex11_lift.md) · [Discovery comparison](reports/dex11_continuation.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

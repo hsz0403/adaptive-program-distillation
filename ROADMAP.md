@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The observation sweep, camera response study and independent discovery sessions continue. Queuing is delaying development feedback. Next we will examine whether a rule for stopping early preserves physical task quality. No new result on persistent cross-task learning. [Search comparison](reports/dex11_continuation.md) · [Sensing](reports/dex11_sparse_pose.md) · [Calibration](reports/dex11_touch.md) · [Instruction experiment](reports/dex11_instruction.md) · [Costs](COSTS.md)
+Independent searches, held-out assembly channel tests and cross-task calibration costs are in progress. We are checking a renderer mismatch and a floating-point accounting failure in the early stopping study. Neither is counted as an experimental failure by the robot. [Lift and sensing](reports/dex11_lift.md) · [Discovery comparison](reports/dex11_continuation.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
