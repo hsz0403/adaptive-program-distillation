@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Discovery continues on photography and sparse hammer estimation. Fresh load experiments test why heavier cartons slip or remain in contact. The 64-layout visual hammer comparison is underway. Cross-task estimator outcomes remain closed during target development. [Measurement audit](reports/dex11_contact_sampling.md) · [Source replay](reports/dex11_source_observers.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+A 64-layout paired hammer trial is running. We are checking an observation replay failure in the mouse pilot. Assembly-to-tool transfer outcomes stay closed during independent target discovery. [Ego camera](reports/dex11_hammer_vision.md) · [Physical audit](reports/dex11_contact_sampling.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

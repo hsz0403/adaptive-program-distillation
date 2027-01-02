@@ -2,16 +2,16 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 06:40 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 06:52 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**Measurement sensitivity.** The faster glasses program completed all 100 layouts. With a 5 mm overlap screen it qualified on 99 at the usual 50 Hz check and 81 at 500 Hz. In the 80 pairs reserved for the follow-up measurement, the revision had 14 more missed violations than the parent (+17.5 points, paired 95% interval 10.0 to 26.3).
+**Visual pilot.** On six new development layouts a second ego image reduced median hammer face error at planning from 20.8 to 5.3 mm. One frame produced 1/6 loaded strikes within the hand contact limit. Two frames produced 6/6, as did privileged control.
 
-**New load intervention.** Increasing only the simulated carton mass by 25% raised hand overlap above 5 mm in 45/48 bucket lifts, up from 0/48 (+93.8 points, 95% interval 85.4 to 100). All 96 still passed the delivery check.
+**Generalization limit.** The reset detector localized both landmarks within 15 mm on 10/12 fixed scenes and 0/12 under official visual randomization. Changing just the viewpoint or just the lighting and table appearance also gave 0/12. This second panel measures localization only.
 
-**Calibration.** A fixed watering revision qualified on 160/160 perturbed layouts at 50 Hz and 158/160 with the finer contact check. Accurate sensing qualified on 160/160 at both rates. This comparison leaves little measured room for calibration.
+**Scope.** The visual branches use calibrated RGB, nominal geometry, proprioception and inherited HL motors. The second image arrives at a fixed time. Neither experiment demonstrates learned timing, persistent adaptation or independent visual policy discovery.
 
-**In progress.** Discovery continues on photography and sparse hammer estimation. Fresh load experiments test why heavier cartons slip or remain in contact. The 64-layout visual hammer comparison is underway. Cross-task estimator outcomes remain closed during target development.
+**In progress.** A 64-layout paired hammer trial is running. We are checking an observation replay failure in the mouse pilot. Assembly-to-tool transfer outcomes stay closed during independent target discovery.
 
-[Measurement audit](reports/dex11_contact_sampling.md) · [Source replay](reports/dex11_source_observers.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+[Ego camera](reports/dex11_hammer_vision.md) · [Physical audit](reports/dex11_contact_sampling.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)
