@@ -1,12 +1,18 @@
 # How far can heuristic learning go in dexterous manipulation?
 
+## Does the benchmark score the photograph that was saved?
+
+Three independent camera controllers went from 0/100 to 100/100 official completions after an evaluator-informed change to their aiming reference. Only one of those three corrected programs passed the full physical audit. One corrected program held the shutter for an average of 789 ms before receiving credit. The logo touched the edge in 38/100 saved images but in only 15/100 live views at scoring. Inspecting the last frame alone misses 23 cases. [Evidence from geometry, force and rendered displays](dex11_photography.md)
+
+The corrected camera program E59 passed the physical capture checks in all 100 nominal trials. Its right hand lifted the camera first. Its left hand supported 39.6% of the weight around shutter contact.
+
+Independent assembly and tablet discoveries continue. A paired camera disturbance experiment tests whether the second hand actually limits displacement. Numerical search is continuing past early success across all 33 archived discoveries. The shared height error screen covers all 11 tasks. The next review is due at 04:01 UTC on January 2. [Search design](dex11_scaling.md) · [Calibration screen](dex11_adaptation.md) · [Variable-layout protocol](dex11_hanoi.md)
+
 ## What did another ten minutes of discovery buy?
 
 On ten eligible tasks, continuing code discovery from minute 5 to 15 produced 285/320 native completions. A fixed-structure numerical search from the same programs produced 206/320. The paired gain was 24.7 percentage points (95% interval 21.6 to 27.8). The agent used about twice the simulator commands. Numerical search received success feedback and often stopped early. This difference measures the two procedures as run. It cannot isolate the value of structural edits.
 
 Numerical tuning gained 41 official completions over the starting versions but gained no net completions with the required hand roles. The camera alone accounted for 30 additional official completions, all without the specified left-hand hold. [Task results, uncertainty and costs](dex11_scaling.md)
-
-Independent tablet and assembly discoveries are underway. A separate tablet test is comparing finger response and extra travel on 80 fresh scenes. We registered three future independent Hanoi discoveries on variable layouts. The next scientific review is due at 04:01 UTC on January 2. [Full puzzle design](dex11_hanoi.md)
 
 ## What broke under controlled changes?
 

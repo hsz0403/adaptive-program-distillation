@@ -2,11 +2,13 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027. On ten eligible tasks, continuing code discovery from minute 5 to 15 produced 285/320 native completions. A fixed-structure numerical search from the same programs produced 206/320. The paired gain was 24.7 percentage points (95% interval 21.6 to 27.8). The agent used about twice the simulator commands. Numerical search received success feedback and often stopped early. This difference measures the two procedures as run. It cannot isolate the value of structural edits.
+January 2, 2027. Three independent camera controllers went from 0/100 to 100/100 official completions after an evaluator-informed change to their aiming reference. Only one of those three corrected programs passed the full physical audit.
 
-Numerical tuning gained 41 official completions over the starting versions but gained no net completions with the required hand roles. The camera alone accounted for 30 additional official completions, all without the specified left-hand hold. [Discovery and tuning](reports/dex11_scaling.md) · [Paired figure](figures/dex11_search.png) · [Puzzle protocol](reports/dex11_hanoi.md)
+One corrected program held the shutter for an average of 789 ms before receiving credit. The logo touched the edge in 38/100 saved images but in only 15/100 live views at scoring. Inspecting the last frame alone misses 23 cases. [Optical and load evidence](reports/dex11_photography.md) · [Comparison figure](figures/dex11_optics.png) · [Numerical study](reports/dex11_scaling.md) · [Shared height errors](reports/dex11_adaptation.md)
 
-Independent tablet and assembly discoveries are underway. A separate tablet test is comparing finger response and extra travel on 80 fresh scenes. We registered three future independent Hanoi discoveries on variable layouts. The next scientific review is due at 04:01 UTC on January 2.
+The corrected camera program E59 passed the physical capture checks in all 100 nominal trials. Its right hand lifted the camera first. Its left hand supported 39.6% of the weight around shutter contact.
+
+Independent assembly and tablet discoveries continue. A paired camera disturbance experiment tests whether the second hand actually limits displacement. Numerical search is continuing past early success across all 33 archived discoveries. The shared height error screen covers all 11 tasks. The next review is due at 04:01 UTC on January 2.
 
 
 ## X24 final review and handoff

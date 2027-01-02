@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027. Registered variable-layout discovery before launch. On ten eligible tasks, continuing code discovery from minute 5 to 15 produced 285/320 native completions. A fixed-structure numerical search from the same programs produced 206/320. The paired gain was 24.7 percentage points (95% interval 21.6 to 27.8). Numerical tuning gained 41 official completions over the starting versions but gained no net completions with the required hand roles. The camera alone accounted for 30 additional official completions, all without the specified left-hand hold. [Discovery and tuning](reports/dex11_scaling.md) · [Paired figure](figures/dex11_search.png) · [Puzzle protocol](reports/dex11_hanoi.md)
+January 2, 2027. Three independent camera controllers went from 0/100 to 100/100 official completions after an evaluator-informed change to their aiming reference. Only one of those three corrected programs passed the full physical audit. One corrected program held the shutter for an average of 789 ms before receiving credit. The logo touched the edge in 38/100 saved images but in only 15/100 live views at scoring. Inspecting the last frame alone misses 23 cases. [Optical and load evidence](reports/dex11_photography.md) · [Comparison figure](figures/dex11_optics.png) · [Numerical study](reports/dex11_scaling.md) · [Shared height errors](reports/dex11_adaptation.md)
 
 
 ## X24 final review recorded January 1, 2027

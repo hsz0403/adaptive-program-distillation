@@ -33,3 +33,9 @@ The socket screen used 41,028 commands and 606.6 simulation CPU seconds. The fou
 ## Fixed-control alternative on watering
 
 A fixed watering revision met all 54 physical checks across six development layouts and nine angle combinations per layout. Two alternatives passed 49 and 45. Their trigger pulls succeeded just as often. The difference came from contact depth. [Development comparisons](dex11_watering.md)
+
+## Does a shared height error create a useful calibration problem?
+
+In all eleven tasks the surface height varies across starts. A common vertical registration error can preserve every displacement between visible objects while changing the hand's approach to the surface. We moved the measured heights of every object, fixture and the table together, keeping the underlying scene and robot readings exact. These are custom 5 and 10 mm shifts in both directions. The magnitudes are sensitivity tests. We have no specific hardware calibration measurements.
+
+The development screen pairs five conditions on six starts per task using one prior engineering controller each. We will consider up to four tasks with at least five physical completions on six clean starts and a mean decline of at least 15 percentage points under the shifted measurements. Perfect correction is equivalent to restoring the unmodified inputs. A robust fixed strategy or calibration from one interaction may already suffice. The limited range of table heights could itself support a statistical estimate. We will test such alternatives before attributing a gain to persistent manipulation memory.

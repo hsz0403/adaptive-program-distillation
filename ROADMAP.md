@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Independent tablet and assembly discoveries are underway. A separate tablet test is comparing finger response and extra travel on 80 fresh scenes. We registered three future independent Hanoi discoveries on variable layouts. The next scientific review is due at 04:01 UTC on January 2. [Discovery and tuning](reports/dex11_scaling.md) · [Paired figure](figures/dex11_search.png) · [Puzzle protocol](reports/dex11_hanoi.md)
+Independent assembly and tablet discoveries continue. A paired camera disturbance experiment tests whether the second hand actually limits displacement. Numerical search is continuing past early success across all 33 archived discoveries. The shared height error screen covers all 11 tasks. The next review is due at 04:01 UTC on January 2. [Optical and load evidence](reports/dex11_photography.md) · [Comparison figure](figures/dex11_optics.png) · [Numerical study](reports/dex11_scaling.md) · [Shared height errors](reports/dex11_adaptation.md)
 
 
 ## X24 final review

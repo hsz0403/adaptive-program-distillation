@@ -56,4 +56,55 @@ The four bimanual replications used 800 nominal and randomized trials, 669,925 c
 
 ## Separate engineering effort
 
-The supervised camera revision used 94,059 commands over 118 development rollouts and 18 force replays. Across nine distinct files including the inherited motor, the workers used 1,420.3 CPU seconds. The original discovery effort is additional. All 12 nominal development checks passed the final physical screen. A persistent 3 mm and 3° error still broke the left hold at shutter contact once in six new starts. The right hand made the initial pickup, and the left joined for a later shared movement. These are development observations without official success feedback. Paired independent scoring is pending.
+The supervised camera revision used 94,059 commands over 118 development rollouts and 18 force replays. Across nine distinct files including the inherited motor, the workers used 1,420.3 CPU seconds. The original discovery effort is additional. All 12 nominal development checks passed the final physical screen. A persistent 3 mm and 3° error still broke the left hold at shutter contact once in six new starts. The right hand made the initial pickup, and the left joined for a later shared movement. These are development observations without official success feedback. The new paired results follow.
+
+## Can a program take the right picture without holding the camera as requested?
+
+Three independent camera controllers went from 0/100 to 100/100 official completions after an evaluator-informed change to their aiming reference. Only one of those three corrected programs passed the full physical audit. For a second program a separate grip revision raised strict completion from 0/100 to 100/100 without changing the official count. We preserved every original result.
+
+![Camera reference point, shutter behavior and measured support](../figures/dex11_optics.png)
+
+### Hypotheses and comparisons
+
+The nominal target is specified relative to the logo, but the simulator checks a point about 120 mm forward of the camera body. The permitted axial distance from the target center is 100 mm in each direction. A body centered at the goal can miss the boundary with the camera aimed correctly. We predicted that moving the intended pose 60 mm backward would restore at least 50 percentage points of official success. We used knowledge of this check to design an offline intervention. None of the controllers could see an evaluator signal, contact reading or true error at runtime.
+
+* **A** is the second short-instruction discovery, E24, evaluated again on fresh scenes as E60. We froze a one-parameter aiming change before engineering a new grip. We then aimed for at least 30 more points on the strict outcome relative to the aiming change alone. We selected E59 by physical development checks. We paired all three versions on 100 new nominal layouts. Each was also tested on the same starts under native dynamics randomization, persistent 1 mm and 1° pose error, and independent framewise error of that size.
+* **B and C** are independent controllers, E41 from the third short instruction and E42 from the separate hand-role study. For each, we adjusted the internal target by the same amount, with no new search. We tested the four programs together on another 100 scenes. The scoring reference and the physical target remained unchanged in both experiments.
+
+**Strict completion** requires official success plus left-hand transport and a sustained grasp at the first shutter contact, right-hand triggering, full and cropped logo framing, no earlier activation before the final contact, and clear sampled lines of sight. We checked frame geometry from measured poses and verified the simulator score separately on each step. A rendered screen audit below checks what those geometry tests can miss. A left-hand hold during transport does not imply left-hand pickup.
+
+| Family and intervention | Official | Full logo in display crop at first touch | Hand roles | Strict |
+|---|---:|---:|---:|---:|
+| A original | 0 | 100 | 0 | 0 |
+| A aiming | 100 | 100 | 0 | 0 |
+| A aiming and grip | 100 | 100 | 100 | 100 |
+| B original | 0 | 37 | 0 | 0 |
+| B aiming | 100 | 62 | 0 | 0 |
+| C original | 0 | 100 | 100 | 0 |
+| C aiming | 100 | 100 | 100 | 100 |
+
+Each cell counts 100 nominal starts. The three A rows had identical counts under each of the other three conditions. The four registered primary contrasts each had 100 improvements and zero regressions. They comprise the official aiming gain in each family and the strict grip gain within A. Two-sided paired exact tests gave Holm-adjusted probabilities below 10⁻²⁸ within each two-test family. The 10,000-draw paired bootstrap collapses at +100 points because every observed difference is identical. The Wilson 95% intervals are 0 to 3.7% for zero successes and 96.3 to 100% for all successes. Repeated starts do not quantify uncertainty over new algorithms. We chose three previously failed families, so this is a test of one explanation for failure.
+
+### Contact and weight support differ
+
+For five program versions we replayed the first 20 matched nominal scenes and checked every recorded pose. We projected contact forces onto world vertical at 500 Hz, summed by hand, and divided by camera assembly weight. Downward bracing produces a negative value. Acceleration can make the instantaneous sum differ from one. During the 400 ms ending at first shutter contact, A with only corrected aim exerted left normal pressure throughout but pushed downward by 3.1% of camera weight on average. Its revised grip supported 39.6% (95% interval 38.7 to 40.5%). The paired change was +42.7 points (41.8 to 43.6). Both hands supported at least 10% each, with pressure at least 95% of the time and negligible external support, on 20/20 revised trials and 0/20 with only the aiming change.
+
+The right hand still made the initial pickup in A. Under the stricter reading that the left hand must lift the camera first, this engineering version fails. In C the left hand bore about 99% during lift and 100% at the shutter, even before the correction. Both revisions had the same official rate. The recorded force identifies a mechanical contribution. A paired intervention is needed to determine whether the grip actually prevents failure.
+
+[Complete outcomes and pose ranges](../tables/dex11_photo_adjustment.csv) · [Paired contrasts](../tables/dex11_photo_effects.csv) · [Load checks](../tables/dex11_photo_support.csv) · [Paired loads](../tables/dex11_photo_support_delta.csv) · [Aggregate force curves](../tables/dex11_photo_support_curve.csv) · [Replay verification](../tables/dex11_photo_support_replays.csv)
+
+### Does the display retain an earlier photograph?
+
+One corrected program held the shutter for an average of 789 ms before receiving credit. The logo touched the edge in 38/100 saved images but in only 15/100 live views at scoring. Inspecting the last frame alone misses 23 cases.
+
+**Why this happens.** The official benchmark checks pose and shutter contact on each action. In the display renderer, the first contact stores a picture. Family B still placed the viewing point 118.4 to 133.0 mm ahead of center at first contact after the correction. Every first contact fell outside the 100 mm forward boundary. In all 100 trials the camera moved into the scored region without releasing the button. Completion followed 660 to 1,240 ms after capture. For C the corrected viewing point was about 60 mm ahead of center and capture coincided with success.
+
+**Exploratory verification.** The scored trials ran headlessly. We replayed recorded actions with CPU rendering at first contact and termination and confirmed exact matches to all recorded poses and success flags. We called the installed capture method, compared the stored and current pixels and separately found the logo using object segmentation. The physical logo was visible in all 100 captures. None touched the boundary of the square camera frame. The 384 × 256 display crops that image. Its border touched the logo mask in 38/100 stored images (Wilson 95% interval 29.1 to 47.8%). This agreed with all 100 geometric crop predictions. In the 23 cases that improved, the stored image did not update. The other 15 border contacts persisted, with no reversals. The stored image differed from the live image at completion in all 100. For the first 20 matched C controls the images agreed exactly, with zero border contacts (upper Wilson limit 16.1%). These are repeated measurements of the same motions. We did not feed pixels back to the programs.
+
+A display edge is a warning about framing. It does not measure the area cut off, image quality or what a human photographer would accept. Official scores remain unchanged. The display check exposed an ambiguity that the physical hand audit alone would miss. Two software display workers exited with errors. One had already saved every result. We recovered six missing replays from the other using separate displays and verified all 120 study records. [Screen audit and denominators](../tables/dex11_photo_screen.csv)
+
+### Resources and scientific review
+
+The three parent discoveries used 239,760 development commands and 3,426.1 CPU seconds combined. The engineering search for a supporting grip added 94,059 commands and 1,420.3 CPU seconds including 18 development replays. The two additional reference corrections used no simulator search. Evaluation of 1,600 episodes used 1,266,289 commands and 17,739.2 CPU seconds. One hundred support replays used 77,667 commands and 1,175.7 CPU seconds. Scoring and load checks added 70.8 CPU seconds. Discovery reasoning cost and token totals are unavailable. The optical replay used 76,774 commands and 1,118.7 worker CPU seconds across 121 verified receipts including one extra feasibility trial. Verification added 1.7 CPU seconds. This excludes startup and partial work on two failed display workers, which remain in the separate allocation log.
+
+Would a fresh shutter edge and full display framing better capture the intended goal? Should a brace count as a two-handed skill without sharing upward load? We are comparing grip under lateral force with the left arm active or parked. Replaying the undisturbed commands under the same force will test whether passive grip alone can explain any change. A separate registered instruction experiment will test whether a clearer goal helps new solvers discover the correct reference without access to prior controllers.

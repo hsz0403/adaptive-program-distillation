@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-On ten eligible tasks, continuing code discovery from minute 5 to 15 produced 285/320 native completions. A fixed-structure numerical search from the same programs produced 206/320. The paired gain was 24.7 percentage points (95% interval 21.6 to 27.8). The agent used about twice the simulator commands. Numerical search received success feedback and often stopped early. This difference measures the two procedures as run. It cannot isolate the value of structural edits. [Discovery and tuning](reports/dex11_scaling.md) · [Paired figure](figures/dex11_search.png) · [Puzzle protocol](reports/dex11_hanoi.md)
+Three independent camera controllers went from 0/100 to 100/100 official completions after an evaluator-informed change to their aiming reference. Only one of those three corrected programs passed the full physical audit. The corrected camera program E59 passed the physical capture checks in all 100 nominal trials. Its right hand lifted the camera first. Its left hand supported 39.6% of the weight around shutter contact. [Optical and load evidence](reports/dex11_photography.md) · [Comparison figure](figures/dex11_optics.png) · [Numerical study](reports/dex11_scaling.md) · [Shared height errors](reports/dex11_adaptation.md)
 
 
 ## X24 final review

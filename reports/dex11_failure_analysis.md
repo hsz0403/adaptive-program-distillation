@@ -123,3 +123,7 @@ Smoothing only the decision to advance to the next digit restored 14 of 64 table
 ## When three development successes were insufficient
 
 Numerical tuning gained 41 official completions over the starting versions but gained no net completions with the required hand roles. The camera alone accounted for 30 additional official completions, all without the specified left-hand hold. Five of ten numerical searches stopped immediately after three successful starts. Two of those programs then failed on 12/32 mouse starts and 4/32 microwave starts. [All failed and selected versions](dex11_scaling.md)
+
+## Scoring after the picture has been taken
+
+One corrected program held the shutter for an average of 789 ms before receiving credit. The logo touched the edge in 38/100 saved images but in only 15/100 live views at scoring. Inspecting the last frame alone misses 23 cases. The full square frame still contained the logo. The display crop made the difference. [Same-action rendering and physical audit](dex11_photography.md)

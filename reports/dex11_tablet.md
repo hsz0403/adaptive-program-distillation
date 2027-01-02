@@ -155,3 +155,9 @@ Filtering the decision alone greatly reduced the count of starts without any sam
 The 768 trials used 507,067 commands and 6,806.1 worker CPU seconds. Verification and reconstruction used 40.2 CPU seconds. No additional paid service was used. Model usage and inference cost remain unknown.
 
 [Counts and marginal Wilson intervals](../tables/dex11_tablet_channels.csv) · [Paired estimates and interaction](../tables/dex11_tablet_channel_contrasts.csv)
+
+## Can the tapping finger itself signal a press?
+
+The joint position of the pointing finger changes under load. Movement alone could reproduce this signal. In fresh development we compared a smoothed baseline with a longer approach, a coarse joint-response detector, and both changes together. The combined version passed our clean key, continuous grasp and 5 mm sampled contact check on 24/27 trials including 9/9 clean starts. The baseline passed 12/27. Only the combined version reached the 80% qualification threshold. These are development checks across nine layouts, without official scoring. The search used 58,346 commands over 165 development episodes, excluding the earlier parent and smoothing work.
+
+The registered comparison pairs all four programs on 80 new scenes under clean measurements, persistent 1 mm and 1° bias and framewise error of the same size. The primary outcome adds official success to the physical check, averaging the two error conditions within each scene. We seek a 30-point gain over the smoothed baseline, with a positive lower paired 95% interval and at most a five-point observed clean loss. The individual components and interaction are secondary. This is feedback during one execution.
