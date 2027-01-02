@@ -51,3 +51,7 @@ The smallest sets that reproduced every command on both recorded paths were as f
 | Position, orientation and fixture pose | Assembly |
 
 All tasks still received the initial external packet. The assembly tray counted as a fixture for this table-supported motor. In hammering, nail position changed without changing commands when held at reset. For glasses, the same was true of hinge angles. Replaying an altered input can reveal the first response. After that the recorded state may no longer follow the counterfactual action. These are exact command comparisons on two development paths each, with no additional simulated completions. To establish quality losses we need a separate closed-loop intervention. [Field-by-field checks](../tables/dex11_channel_pilot.csv)
+
+## Timing follow-up
+
+On three new layouts per task, feedback-timed queries, schedules copied from another layout and a fixed calendar gave identical physical success counts at every budget. In hammering, the live times themselves were identical across layouts. [Active sensing comparisons](dex11_active.md)

@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-On 22 development starts across 11 tasks, a switching estimator produced 20 official successes against 17 for holding the last observation. Both achieved seven passes under the strict hand contact screen. A fixed ego camera located the peg and tray within 5 mm on 10/12 images each. With the same calibration under official visual randomization the counts fell to 0/12 for both. [Review](reports/dex11_scientific_review.md) · [Assembly](reports/dex11_calibration.md) · [Sensing](reports/dex11_sensor_pilots.md) · [RGB](reports/dex11_ego.md) · [Puzzle](reports/dex11_hanoi.md) · [Matrix](tables/dex11_main_results.csv)
+On three new layouts per task, feedback-timed queries, schedules copied from another layout and a fixed calendar gave identical physical success counts at every budget. In hammering, the live times themselves were identical across layouts. One ego image yielded two official assembly passes in 12 development starts. Neither passed the physical insertion audit. Exact initialization plus a single later peg measurement gave 12 entries and no complete insertions. [Camera](reports/dex11_bracing.md) · [Timing](reports/dex11_active.md) · [RGB](reports/dex11_ego.md) · [Watering](reports/dex11_watering.md) · [Transfer design](reports/dex11_world.md) · [Matrix](tables/dex11_main_results.csv)
 
 
 ## X24 final review

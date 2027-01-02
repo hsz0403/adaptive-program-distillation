@@ -143,3 +143,7 @@ Every successful watering trial in the transfer comparison exceeded 5 mm of samp
 The sole failed fitted correction still had a late residual of 0.402 mm. In one retrospective replay this residual was sufficient to reproduce a wall strike under the altered load. [Mechanism analysis](dex11_calibration.md)
 
 On 22 development starts across 11 tasks, a switching estimator produced 20 official successes against 17 for holding the last observation. Both achieved seven passes under the strict hand contact screen. A fixed ego camera located the peg and tray within 5 mm on 10/12 images each. With the same calibration under official visual randomization the counts fell to 0/12 for both. [Sensor evidence](dex11_sensor_pilots.md) · [RGB localization](dex11_ego.md) · [Grasp calibration](dex11_calibration.md)
+
+## Failure despite bottom contact
+
+One ego image yielded two official assembly passes in 12 development starts. Neither passed the physical insertion audit. Exact initialization plus a single later peg measurement gave 12 entries and no complete insertions. The two official passes both produced sustained seating without satisfying the path check. [Full audit and numerical reproducibility](dex11_ego.md)

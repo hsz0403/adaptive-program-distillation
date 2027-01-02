@@ -1,5 +1,11 @@
 # What must a robot program know?
 
+## First closed-loop visual test and query timing
+
+One ego image yielded two official assembly passes in 12 development starts. Neither passed the physical insertion audit. Exact initialization plus a single later peg measurement gave 12 entries and no complete insertions. On three new layouts per task, feedback-timed queries, schedules copied from another layout and a fixed calendar gave identical physical success counts at every budget. In hammering, the live times themselves were identical across layouts. The control programs were inherited. Independent discovery is under way on assembly with target tasks withheld.
+
+[Camera stability](dex11_bracing.md) · [Timing](dex11_active.md) · [First-image assembly](dex11_ego.md) · [Watering](dex11_watering.md)
+
 January 2, 2027 at 04:01 UTC. Integrated study window from January 2 at 03:05:35 UTC to January 3 at 03:05:35 UTC. The earlier dexterity study retains its January 2 deadline. Manuscript target January 8.
 
 **New evidence from the existing transfer experiments.** Moving an estimated object pose with the wrist raised watering from 39/100 to 100/100 official passes. The same frozen transformation reduced hammering from 48/100 to 0/100. On a different assembly motor, updating the peg alone restored 50/50 supported insertions. On 100 fresh hammer layouts, delaying propagation until lift restored every strike with each of two related motors. A fixed clock matched it. The measured lift times varied by just one command per motor.

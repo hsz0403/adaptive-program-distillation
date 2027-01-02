@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The 7,700-execution rate study is in progress. Query timing and disturbance tests continue. One RGB audit worker could not reproduce an initial estimate within the recorded numerical tolerance. We are measuring that discrepancy before releasing closed-loop outcomes. All 20 randomized role assignments have launched. Their outcomes remain blinded until the panel closes. [Review](reports/dex11_scientific_review.md) · [Assembly](reports/dex11_calibration.md) · [Sensing](reports/dex11_sensor_pilots.md) · [RGB](reports/dex11_ego.md) · [Puzzle](reports/dex11_hanoi.md) · [Matrix](tables/dex11_main_results.csv)
+The 11-task observation sweep, delayed-lift study, sensor dropout study and fresh push tests are in progress. Source-only estimator discovery has begun. Next milestones are verification of the randomized instruction panel and paired timing tests. Official and physical outcomes remain separate. [Camera](reports/dex11_bracing.md) · [Timing](reports/dex11_active.md) · [RGB](reports/dex11_ego.md) · [Watering](reports/dex11_watering.md) · [Transfer design](reports/dex11_world.md) · [Matrix](tables/dex11_main_results.csv)
 
 
 ## X24 final review

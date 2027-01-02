@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-DEX11 through 04:01 UTC on January 2 had 4,181 settled allocations including 24 unsuccessful, 553,141 allocated core seconds and 537,903.9 measured CPU seconds. The integrated sensing study through 04:01 UTC separately recorded 9,580 settled core seconds and 9,152.5 measured CPU seconds. These totals include completed retries where accounted. GPU use and additional API payments remained zero. Model tokens and the cost of inference are unknown. Assembly used 700,914 actions and 10,136.9 simulation CPU seconds. The single-layout diagnostic added 5,406 actions and 90.1 CPU seconds. Hanoi used 502,671 actions and 8,758.8 CPU seconds. The two observation pilots used 97,351 and 71,560 commands, with 1,085.5 and 651.8 rollout CPU seconds respectively. They include sensor communication where used. Image estimates used 2.54 CPU seconds including successful scoring, excluding rendering and the failed serialization pass.
+Accounting retrieved January 2 at 04:32 UTC records 4,255 settled dexterity allocations including 24 unsuccessful, 567,215 allocated core seconds and 551,645.2 measured CPU seconds. The integrated sensing study separately recorded 13,731 settled core seconds and 13,157.0 measured CPU seconds at 04:32 UTC. Accounting lags completed work. No GPU allocations or new paid API charges. Token use and model inference cost are unknown. Across these six panels, 1,864 executions used 1,255,054 commands and 13,737.6 measured rollout CPU seconds. Audit, rendering and offline image fitting are separate.
 
 
 ## X24 final review

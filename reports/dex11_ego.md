@@ -35,3 +35,26 @@ Detection means the routine returned a finite location, including false positive
 **Next test.** Can a motor insert accurately after seeing only one fixed-camera image? Compare against the same forecaster with the exact initial reading, one additional exact measurement during transport and full privileged input. All four use the same development starts. Initial pose accuracy alone provides no closed-loop score.
 
 [Landmarks, missing outputs, latencies and tolerance counts](../tables/dex11_image_landmarks.csv)
+
+## January 2. A first image resolves the starting pose better than the grasp
+
+**One ego image yielded two official assembly passes in 12 development starts. Neither passed the physical insertion audit. Exact initialization plus a single later peg measurement gave 12 entries and no complete insertions.** All four conditions, including uninterrupted state, used the same inherited assembly motor on the same 12 fixed-camera layouts. It does not require a second hand to move the tray. The image condition used cached predictions from one 640 × 640 ego image with fixed nominal calibration and known shapes. Subsequent estimates used only the measured robot and prior predictions. The other arms supplied exact poses as diagnostic comparisons. None used a learned perception model. Layouts were already used to test geometry. These are development results with no held-out reliability claim.
+
+| External information | Queries across 12 trials | Official | Entry recognized | Physical insertion | Both holds at entry |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Initial RGB | 12 | 2 | 0 | 0 | 0 |
+| Exact initial state | 12 | 0 | 0 | 0 | 0 |
+| Exact initial state plus peg at command 220 | 24 | 0 | 12 | 0 | 0 |
+| Continuous exact feedback | 4,709 | 12 | 12 | 12 | 0 |
+
+The right hand carried the peg at some point on all 48 paths. Both official image successes included 30 consecutive bottom seating samples but lacked a verified entry with a clear path and prior carry. They remain official passes. The continuous reference achieves physical seating without satisfying the two-hand role. In the image arm the median initial peg position error was 2.18 mm. It reached 31.1 mm by command 219. Exact initialization alone produced almost the same 31.1 mm at that point. After a fresh measurement at 220, median error returned to 1.95 mm at 250 and 3.12 mm at 280. Even the small residual may matter near the socket. These data do not isolate angular error, movement after entry or changes in the controller's internal state. A separate privileged experiment is comparing later translation, orientation and complete poses.
+
+### Reproducibility exception
+
+A verification worker twice failed the original absolute tolerance of one part in a billion. Two full image sweeps with the simulation stack loaded before the fitting library reproduced the discrepancy on one tray quaternion, with a maximum difference of 1.779 × 10⁻⁹ in a coordinate. Both standalone fitting and fitting-library-first import reproduced all 12 saved poses exactly. This implicates software initialization, without identifying the underlying numerical library. We retained both failures, kept the same tolerance, independently refit the pixels outside the simulator and repeated all four trajectory audits in a separate location. The earlier 36 verified records matched exactly. All 48 original trajectories passed the separate audit with the original delivery hashes. No policies were changed or episodes repeated. The result applies to cached perception on this stack. Median perception time was 31.9 ms, above the 20 ms control interval, excluding rendering. The trial does not establish real-time feasibility.
+
+### A pose can be pointed in the right direction but far away
+
+In a new geometric fit on the 12 hammer development images, the median tool orientation error was 0.53 degrees but the median origin error was 100.7 mm. No tool origins and ten nail locations were within 5 mm. Both detections were absent on all 12 paired randomized-camera images. A review of the nominal part geometry found a misplaced metal feature in the perception model. A separate development test changes that dimension alone. This first detector remains a negative result.
+
+[All four assembly conditions](../tables/dex11_ego_insertion.csv) · [Pose errors](../tables/dex11_ego_pose_error.csv) · [Hammer fitting](../tables/dex11_ego_tool.csv) · [Costs](dex11_costs.md)

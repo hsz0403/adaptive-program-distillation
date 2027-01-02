@@ -2,11 +2,13 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 04:01 UTC. A correction estimated from a single tray grasp restored 128/128 supported insertions at nominal mass and 127/128 with randomized mass. Simple displacement correction yielded 81/128 and 76/128. No memory passed between trials.
+January 2, 2027 at 04:33 UTC. Bracing reduced peak camera displacement by 2.98 mm with live control and 3.00 mm during playback of undisturbed commands. On the same 24 layouts, late recovery could still depend on current measurements.
 
-On 22 development starts across 11 tasks, a switching estimator produced 20 official successes against 17 for holding the last observation. Both achieved seven passes under the strict hand contact screen. The 7,700-execution rate study is in progress. Query timing and disturbance tests continue. One RGB audit worker could not reproduce an initial estimate within the recorded numerical tolerance. We are measuring that discrepancy before releasing closed-loop outcomes. All 20 randomized role assignments have launched. Their outcomes remain blinded until the panel closes.
+One ego image yielded two official assembly passes in 12 development starts. Neither passed the physical insertion audit. Exact initialization plus a single later peg measurement gave 12 entries and no complete insertions.
 
-[Review](reports/dex11_scientific_review.md) · [Assembly](reports/dex11_calibration.md) · [Sensing](reports/dex11_sensor_pilots.md) · [RGB](reports/dex11_ego.md) · [Puzzle](reports/dex11_hanoi.md) · [Matrix](tables/dex11_main_results.csv)
+The 11-task observation sweep, delayed-lift study, sensor dropout study and fresh push tests are in progress. Source-only estimator discovery has begun. Next milestones are verification of the randomized instruction panel and paired timing tests. Official and physical outcomes remain separate.
+
+[Camera](reports/dex11_bracing.md) · [Timing](reports/dex11_active.md) · [RGB](reports/dex11_ego.md) · [Watering](reports/dex11_watering.md) · [Transfer design](reports/dex11_world.md) · [Matrix](tables/dex11_main_results.csv)
 
 
 ## X24 final review and handoff

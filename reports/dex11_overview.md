@@ -1,5 +1,11 @@
 # How far can heuristic learning go in dexterous manipulation?
 
+## January 2 update at 04:33 UTC
+
+Bracing reduced peak camera displacement by 2.98 mm with live control and 3.00 mm during playback of undisturbed commands. On the same 24 layouts, late recovery could still depend on current measurements. A revised watering grip passed all 100 native starts under a 500 Hz contact screen. The inherited grip met the composite criterion on 0/100 despite 99 official successes. One ego image yielded two official assembly passes in 12 development starts. Neither passed the physical insertion audit. Exact initialization plus a single later peg measurement gave 12 entries and no complete insertions.
+
+[Camera stability](dex11_bracing.md) · [Timing](dex11_active.md) · [First-image assembly](dex11_ego.md) · [Watering](dex11_watering.md)
+
 ## What changed at twelve hours?
 
 A correction estimated from a single tray grasp restored 128/128 supported insertions at nominal mass and 127/128 with randomized mass. Simple displacement correction yielded 81/128 and 76/128. No memory passed between trials. On two difficult rotated Hanoi layouts a change in finger clearance raised coordinated completion from 60/128 to 128/128. The revision also passed all 208 checks covering every unfinished arrangement at both tested rotations. [Correction and replay](dex11_calibration.md) · [Puzzle repair](dex11_hanoi.md) · [Scientific review](dex11_scientific_review.md)

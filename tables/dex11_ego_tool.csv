@@ -1,0 +1,13 @@
+camera,metric,total,detected,within5,median,maximum
+fixed,height_mm,12,12,12,0.8980553521963919,3.0072859784816552
+fixed,hammer_mm,12,12,0,100.70955474077596,109.041178196998
+fixed,degrees,12,12,12,0.5256220412148146,1.0363213463936591
+fixed,face_mm,12,12,0,101.04408207387985,109.31066575175828
+fixed,nail_mm,12,12,10,3.2331481725025375,32.16972243260168
+fixed,latency_us,12,12,,80440.7995,87735.332
+randomized,height_mm,12,12,0,211.135643239501,329.9588044681807
+randomized,hammer_mm,12,0,0,,
+randomized,degrees,12,0,0,,
+randomized,face_mm,12,0,0,,
+randomized,nail_mm,12,0,0,,
+randomized,latency_us,12,12,,29725.253,35573.57

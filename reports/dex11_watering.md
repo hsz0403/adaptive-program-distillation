@@ -136,3 +136,19 @@ In the contact table, hand, analytic, reported, other and external are depths in
 A thumb-only change looked promising on three development scenes. On twelve fresh starts it preserved lift in all twelve but completed the aimed, sustained pull within 650 steps in only three. We retained this failed validation. In a new eight-scene test the change passed six times. Extending the deadline to the native 1,000 commands rescued none of the two misses. Slower wrist rotation passed once. Applying more opposing finger load passed all eight. A separate 12-scene validation found 12 physical passes with added load versus two for the thumb change alone. These checks used a 5 mm sampled depth screen and no official feedback.
 
 We registered a new test of the original third discovery, the thumb revision and the combined change. The same 100 starts will be used in native, explicit native-contact and firmer thumb–table settings. We will require the official event, held aimed trigger actuation and maximum hand depth within 5 mm at 500 Hz. Our primary comparison is the incremental gain from opposing finger load under native dynamics, with a 30-point threshold and a positive lower paired 95% limit. This separate engineering experiment cannot change the failed development gate or the earlier independent controller results.
+
+## January 2. Can a second finger stabilize the revised grip?
+
+**A revised watering grip passed all 100 native starts under a 500 Hz contact screen. The inherited grip met the composite criterion on 0/100 despite 99 official successes.** Three versions of a single engineering lineage used the same 100 fresh layouts. The third version added load from the opposing finger to the revised thumb approach. Each ran with native dynamics, an explicit contact pair at native compliance and a firmer version of that pair. The latter two are sensitivity checks. They do not enter the native benchmark. We kept the task horizon and replayed every action at integration frequency.
+
+| Grip | Native official | Native composite | Explicit pair composite | Firmer pair composite |
+| --- | ---: | ---: | ---: | ---: |
+| Parent | 99 | 0 | 0 | 0 |
+| Shallower approach | 35 | 28 | 28 | 72 |
+| Added opposing load | 100 | 100 | 100 | 100 |
+
+Each denominator is 100. The composite requires official success, a supported and aimed trigger action for 25 consecutive control readings without plant contact, and at most 5 mm sampled overlap at hand contacts throughout the 500 Hz integration. All 900 command sequences passed the integrity audit. The primary native difference from adding opposing load was **+72 percentage points** with a 95% paired interval of +63 to +81 from 10,000 whole-layout resamples. There were 72 improvements and no reversals. The marginal 95% Wilson interval for each 100/100 count is 96.3% to 100%. These met the advance improvement and durability criteria. The three panels share layouts.
+
+Across all three panels, sampled hand overlap stayed under 4.27 mm, including less than 3.06 mm at the table. Decreasing compliance alone increased composite success for the intermediate version, while the parent's official success fell to zero. This lineage shows how a contact intervention can reverse a ranking. It supplies no evidence for learning between episodes or physical safety. A separate discovery study would have to recover the behavior without the earlier design. Would a similarly strong fixed grip survive different friction and tool dimensions?
+
+[All nine groups](../tables/dex11_grip_robustness.csv) · [Paired contrasts](../tables/dex11_grip_contrasts.csv) · [Costs](dex11_costs.md)
