@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Physical completions under a push were 950/1,000 with both arms and 984/1,000 with the second arm neutral. The estimated difference was −3.4 percentage points. The 95% interval across programs and layouts spanned −15.0 to +4.5. Two tablet programs accounted for the entire disagreement, in opposite directions. The second arm could reposition the object before the push. Less motion establishes a mechanical effect of the policy from reset. It does not identify active correction, lifting or learning. [Second-arm study](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+One program repeated the digit in 50/50 trials with both arms active under a negative-direction push. Another repeated it in 16/50 with the second arm neutral. The gap in the first program always lasted two sampled ticks. No other program failed. These two conditions were identified from the earlier results. The recurrences explain how the benchmark registered each failure. Their cause requires a separate intervention. [Contact audit](reports/dex11_key_errors.md) · [Second-arm study](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

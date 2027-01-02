@@ -151,3 +151,7 @@ On 22 development starts across 11 tasks, a switching estimator produced 20 offi
 ## Failure despite bottom contact
 
 One ego image yielded two official assembly passes in 12 development starts. Neither passed the physical insertion audit. Exact initialization plus a single later peg measurement gave 12 entries and no complete insertions. The two official passes both produced sustained seating without satisfying the path check. [Full audit and numerical reproducibility](dex11_ego.md)
+
+## Tablet failure audit
+
+All 66 tablet failures after a push began with a correct press of 1. The same fingertip lost contact and pressed 1 again. Reconstructing the emitted keys and the nonpositive-distance contacts independently gave identical event sequences for all 1,500 tablet trials. [Contact sequences](dex11_key_errors.md)

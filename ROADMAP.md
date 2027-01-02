@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Replaying the same forces with the original unpushed commands. The independent Hanoi study, RGB discovery, cross-task transfer and observation-rate studies continue. No revised controller is being selected on these trials. [Second-arm study](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Testing pulse timing and unchanged commands separately. Independent Hanoi and RGB discoveries, cross-task transfer and observation-budget tests continue. The short-job queue has delayed simulator access. [Contact audit](reports/dex11_key_errors.md) · [Second-arm study](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

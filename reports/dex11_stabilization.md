@@ -49,3 +49,7 @@ The second arm could reposition the object before the push. Less motion establis
 The 3,000 runs used 1,296,125 commands. Simulation and audit used 17,974.81 CPU seconds and 18,322 allocated core seconds in 51 allocations. This excludes the prior discovery and timing study and the separate replay study. No GPU or new paid API use. Model reasoning costs remain unknown.
 
 [Primary figure data](../tables/dex11_brace_primary.csv) · [Displacements and intervals](../tables/dex11_brace_response.csv) · [Outcomes and missing windows](../tables/dex11_brace_outcomes.csv) · [Individual program estimates](../tables/dex11_brace_by_program.csv) · [Resource use](../tables/dex11_brace_cost.csv)
+
+## Tablet failure audit
+
+All 66 tablet failures after a push began with a correct press of 1. The same fingertip lost contact and pressed 1 again. Reconstructing the emitted keys and the nonpositive-distance contacts independently gave identical event sequences for all 1,500 tablet trials. [Contact sequences](dex11_key_errors.md)

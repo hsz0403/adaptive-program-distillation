@@ -429,3 +429,9 @@ January 2 at 10:22 UTC. Dexterity totals cover 688,252 settled core seconds and 
 The 3,000 runs used 1,296,125 commands. Simulation and audit used 17,974.81 CPU seconds and 18,322 allocated core seconds in 51 allocations. This excludes the prior discovery and timing study and the separate replay study. No GPU or new paid API use. Model reasoning costs remain unknown. [Lateral forces](dex11_stabilization.md)
 
 January 2 at 10:29 UTC. Dexterity totals cover 690,768 settled core seconds and 671,282.2 CPU seconds. Sensing experiments recorded 255,975 settled core seconds and 249,184.5 CPU seconds as of 10:31 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Tablet key events
+
+This retrospective contact check used existing trajectories only. A naming conflict in the first audit stopped it before the data were read. The separately versioned correction kept the same inputs and rules. Both attempts together cost 8.80 CPU seconds and 21 allocated core seconds. No new simulation, GPU or paid API call. Earlier generation costs remain separate and model usage is unknown. [Failure diagnosis](dex11_key_errors.md)
+
+January 2 at 10:38 UTC. Dexterity totals cover 694,481 settled core seconds and 674,910.5 CPU seconds. Sensing experiments recorded 264,305 settled core seconds and 257,373.9 CPU seconds as of 10:38 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
