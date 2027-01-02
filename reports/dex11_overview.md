@@ -1,5 +1,15 @@
 # How far can heuristic learning go in dexterous manipulation?
 
+## What broke under controlled changes?
+
+At ±6° board rotation, combining two existing engineering revisions raised audited Hanoi completion from 0/312 to 299/312. The combined controller passed all 96 seven-move trials. All 12 official failures came from a single four-move layout. [Figure and paired analysis](dex11_hanoi.md)
+
+Changing only thumb–table contact compliance took one watering program from 32/32 to 0/32. A second controller stayed at 32/32. The first lost substantial tool height before it changed its commands. [Pressure, motion and task results](dex11_watering.md)
+
+Smoothing only the decision to advance to the next digit restored 14 of 64 tablet entries under framewise noise. The 21.9-point gain fell short of the 25-point target. Smoothing only finger motion restored none. [Factorial intervention](dex11_tablet.md)
+
+Independent solvers are testing whether an explicit hand-role instruction changes tablet and assembly behavior. A separate test of the first Hanoi grasp is in progress. The next scientific review is due at 04:01 UTC on January 2. We also registered a [randomized camera goal comparison](dex11_wording.md).
+
 ## Three independent discoveries per task
 
 In 33 independent discoveries, all three programs on each of ten tasks reached 100/100 native success. The three photography programs scored 100, 0 and 0. The official mean was 93.94% across 3,300 unseen starts. Six tasks met the 95/100 threshold on all three runs when we also checked specified hand roles. This count stays at six when shared grips are accepted on Hanoi.
@@ -9,8 +19,6 @@ In 33 independent discoveries, all three programs on each of ten tasks reached 1
 The 33 frozen controlled programs now have 13,200 verified trials across native, randomized dynamics and two sensor conditions. The task matrix keeps the first selection as its reference. The chart shows all three. [Full study, uncertainty and figure data](dex11_replication.md)
 
 Fixed pose errors cost 212 successes across the 33 controllers. Tablet entry accounted for 209 of those losses. Framewise noise cost 148 successes, including 136 on the tablet.
-
-We are testing whether an extra task instruction changes the roles agents discover. Independent work also tests calibration from grasp motion, rotated puzzles, camera alignment and contact forces. The next review is due at 04:01 UTC on January 2.
 
 ## First controlled pass
 

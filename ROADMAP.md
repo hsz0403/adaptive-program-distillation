@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-We are testing whether an extra task instruction changes the roles agents discover. Independent work also tests calibration from grasp motion, rotated puzzles, camera alignment and contact forces. The next review is due at 04:01 UTC on January 2. [Full replication report](reports/dex11_replication.md) · [All 33 programs](tables/dex11_native_runs.csv) · [Physical checks](tables/dex11_physical_runs.csv)
+Independent solvers are testing whether an explicit hand-role instruction changes tablet and assembly behavior. A separate test of the first Hanoi grasp is in progress. The next scientific review is due at 04:01 UTC on January 2. [Rotated puzzles](reports/dex11_hanoi.md) · [Contact intervention](reports/dex11_watering.md) · [Entry decisions](reports/dex11_tablet.md) · [New camera comparison](reports/dex11_wording.md)
 
 
 ## X24 final review

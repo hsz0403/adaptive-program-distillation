@@ -76,3 +76,33 @@ The independent replay unit is the layout trajectory. All 26 passed every move. 
 Mechanical verification used 22,008 replay commands and 571.4 worker CPU seconds. Inference use and charges are unknown. No additional paid service was used.
 
 [Contact and force summaries](../tables/dex11_layout_force.csv)
+
+## Does a change of frame carry over to an entire puzzle?
+
+At ±6° board rotation, combining two existing engineering revisions raised audited Hanoi completion from 0/312 to 299/312. The combined controller passed all 96 seven-move trials. All 12 official failures came from a single four-move layout.
+
+![Audited Hanoi outcomes by arrangement, with wrist and lift profiles for the systematic failure](../figures/dex11_rotation.png)
+
+**Prediction and scope.** A prior controller could rotate with a two-move preset. A second descendant of the same discovery handled all 26 unfinished arrangements at the original orientation. We expected their composition to gain at least 30 percentage points at 6° and to pass at least 80% of the seven-move subset. We froze a single combination with no joint search. This tests within-task reuse by an engineer. Both programs observe simulator poses. Neither has persistent memory.
+
+**Design.** We verified passive support before running 1,560 trials. For each arrangement we drew six new base scenes. We paired both programs on the same starts at five angles, rotating the board, posts and disks as a unit. Both programs produced identical actions at zero rotation. The off-preset conditions are custom tests with the native task clock and score. We retained the same audit of supported legal board transitions, held passage above the posts, two-hand contact at least 95% of the way across each passage, and sampled contact depth at most 5 mm. A strict pass also requires official completion. This contact measure alone cannot establish load sharing.
+
+| Rotation | Layout planner, official | With audit | Combined, official | With audit |
+|---|---:|---:|---:|---:|
+| −6° | 0/156 | 0/156 | 150/156 | 149/156 |
+| −3° | 21/156 | 9/156 | 156/156 | 156/156 |
+| 0° | 156/156 | 156/156 | 156/156 | 156/156 |
+| +3° | 96/156 | 37/156 | 156/156 | 156/156 |
+| +6° | 4/156 | 0/156 | 150/156 | 150/156 |
+
+The paired gain at 6° was **95.83 points** with a 95% interval of **95.19 to 96.15**. We averaged opposite signs within each start and resampled six starts within each fixed arrangement 10,000 times. Of 156 paired starts, 150 improved and none regressed. The direction was positive in 25 arrangements and unchanged in one. The tight limits describe repeated starts on these fixed layouts and programs. They say little about a new puzzle or another discovery. The secondary gain at 3° was 85.26 points [83.33, 87.18]. Its baseline showed substantial directional asymmetry. Pooling signs alone would obscure that difference.
+
+### The first failed move
+
+The failure starts with the large disk on the center post and both smaller disks on the opposite side from the goal. A palm hit the board assembly near command 50. At command 65 the mean vertical difference between wrists was 49.7 mm at −6°, 50.5 mm at +6° and 0.05 mm at zero. The high wrist switched sides with rotation. Over the first 140 commands the large disk rose by a mean peak of 61.4 and 30.8 mm at the two extreme angles, compared with 211.4 mm at zero. It never cleared the post on the intended first transfer. In the other four-move layout the disk starts at an outer post. There all 12 trials finished, but one had 21.6 mm sampled overlap and failed the audit. We cannot attribute difficulty to plan length alone.
+
+**Follow-up on new development starts.** We tested only the first 200 commands. Each variant saw three new scenes for each of two layouts at both signs. Physical placement required the disk on the goal support with no hand contact for the last ten readings. The original and a timing modification each achieved 6/12 clean placements. Three narrower approaches each achieved 12/12 and removed early hand contact with the board. These development proxies cannot show full puzzle completion. We selected the smallest change and registered a new test on both sensitive layouts with separate coverage of the full set. Does avoiding that early contact restore reliable full sequences without adding later failures?
+
+The combined controller occupies 5,188 source bytes. The three inherited discovery sessions used 115,543 development commands and 2,028.8 CPU seconds, counting the common parent once. Composition added no simulator search. Source assembly and checks took 0.011 CPU seconds, excluding design effort and model inference. The 1,560 trials used 1,251,606 commands and 18,869.6 worker CPU seconds. Audit and localization took 76.5 CPU seconds. The subsequent development probe used another 12,000 commands and 275.6 CPU seconds including checks. No additional paid API was used. Inference cost remains unknown.
+
+[Scores and pointwise Wilson limits](../tables/dex11_rotation_scores.csv) · [Matched effects](../tables/dex11_rotation_contrasts.csv) · [Each layout](../tables/dex11_rotation_layouts.csv) · [Prefix checks](../tables/dex11_rotation_prefix.csv) · [First lift](../tables/dex11_rotation_lift.csv) · [Aggregate profiles](../tables/dex11_rotation_profile.csv) · [Development variants](../tables/dex11_rotation_dev.csv)

@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Fixed pose errors cost 212 successes across the 33 controllers. Tablet entry accounted for 209 of those losses. Framewise noise cost 148 successes, including 136 on the tablet. A two-handed carry failed one assigned-hand test. Rechecking the same paths showed that the first Hanoi controller carried both disks with both hands, the second built the tower with one hand and the third used the specified hands. [Full replication report](reports/dex11_replication.md) · [All 33 programs](tables/dex11_native_runs.csv) · [Physical checks](tables/dex11_physical_runs.csv)
+Smoothing only the decision to advance to the next digit restored 14 of 64 tablet entries under framewise noise. The 21.9-point gain fell short of the 25-point target. Smoothing only finger motion restored none. Changing only thumb–table contact compliance took one watering program from 32/32 to 0/32. A second controller stayed at 32/32. The first lost substantial tool height before it changed its commands. [Rotated puzzles](reports/dex11_hanoi.md) · [Contact intervention](reports/dex11_watering.md) · [Entry decisions](reports/dex11_tablet.md) · [New camera comparison](reports/dex11_wording.md)
 
 
 ## X24 final review

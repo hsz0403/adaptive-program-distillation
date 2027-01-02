@@ -111,3 +111,11 @@ A two-handed carry failed one assigned-hand test. Rechecking the same paths show
 The three hammer controllers registered 601 nail advances in 300 trials. All 601 had face contact before the nail moved. None retained that contact when the same command returned. The initial assumption about the logging point failed. [Pre-update and returned contacts](dex11_hammer.md)
 
 On the third glasses program, all 100 trials ended with case-bottom contact. Only 59 had no hand contact throughout the last 100 ms at full physics resolution. The controller still pressed down in 34. [Signed force and penetration](dex11_glasses.md)
+
+## Three interventions with different limits
+
+At ±6° board rotation, combining two existing engineering revisions raised audited Hanoi completion from 0/312 to 299/312. The combined controller passed all 96 seven-move trials. All 12 official failures came from a single four-move layout. [Earliest failed motion](dex11_hanoi.md)
+
+Changing only thumb–table contact compliance took one watering program from 32/32 to 0/32. A second controller stayed at 32/32. The first lost substantial tool height before it changed its commands. The force also increased. The experiment cannot isolate the depth effect. [Contact response](dex11_watering.md)
+
+Smoothing only the decision to advance to the next digit restored 14 of 64 tablet entries under framewise noise. The 21.9-point gain fell short of the 25-point target. Smoothing only finger motion restored none. [Repeated presses and the practical threshold](dex11_tablet.md)

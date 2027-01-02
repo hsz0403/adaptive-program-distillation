@@ -134,3 +134,24 @@ With 1 mm and 1° errors changing every tick, a tablet controller advanced past 
 The 95% Wilson interval for the 94 early advances is 87.5–97.2%. The categories overlap. A missed touch at 50 Hz cannot exclude brief physical contact. Motion error might explain both an apparent early transition and the task failure. A registered follow-up uses 64 new starts to change temporal filtering independently in the finger movement and the decision to advance. It asks whether fixing recognition alone improves completion by at least 25 points under temporal noise without losing more than five observed points in clean scenes. We make no inference about other agents or learning across starts.
 
 The offline check reused 300 previously evaluated trajectories and consumed 42.4 worker CPU seconds. No new simulations or model calls were required by this audit. [Counts and pointwise intervals](../tables/dex11_tablet_timing.csv)
+
+## Separating the decision to advance from the movement of the finger
+
+Smoothing only the decision to advance to the next digit restored 14 of 64 tablet entries under framewise noise. The 21.9-point gain fell short of the 25-point target. Smoothing only finger motion restored none.
+
+A follow-up crossed two choices in the same frozen policy. One channel estimates when a press occurred. The other guides the tapping finger. Either could use current pose or a causal average of up to 12 recent readings, with rotation matrices projected back to a proper rotation. This is a researcher-designed change. It receives no task state or button feedback. The initial approach and left-hand grasp use the original signals throughout. Each of 64 new starts was repeated across all 12 cells. Paired conditions share the scene and error stream within each error model. The errors were 1 mm and 1° about random axes at each reported object origin. The audit checked pose transformations on all trials and reconstructed actions and decision times on the first five per cell.
+
+| Smoothed channel | Clean | Fixed error | Framewise error | Moved on early, framewise | No sampled press, framewise | Clean sequence with hold and completion, framewise |
+|---|---:|---:|---:|---:|---:|---:|
+| Neither | 64 | 11 | 0 | 61 | 48 | 0 |
+| Decision | 64 | 16 | 14 | 21 | 2 | 10 |
+| Movement | 64 | 10 | 0 | 62 | 53 | 0 |
+| Both | 64 | 12 | 18 | 20 | 1 | 16 |
+
+Each count is out of 64. The first three columns count official successes. An early transition means advancing past the first key before a sampled touch. A brief physical contact could occur between readings. The primary contrast gained 14 and lost zero starts, with a paired 95% bootstrap interval of 12.5 to 32.8 points and a two-sided exact discordance probability of 0.000122. Clean completion stayed at 64/64. The observed gain missed the practical criterion even though the evidence supports some effect. The secondary interaction was +6.25 points [−6.25, 18.75]. We used 10,000 resamples of whole starts. Secondary comparisons are descriptive.
+
+Filtering the decision alone greatly reduced the count of starts without any sampled key contact. It also produced repeated key onsets on 24 noisy starts, compared with zero without filtering in this panel. A longer dwell or a missed release could be costly. Under fixed error every variant yielded just 4/64 completions with a clean sequence and continuous left hold. A temporal average has no reason to remove a stable spatial offset. One design question is whether a finger's measured response to contact can provide a more reliable event marker. No persistent learning is involved.
+
+The 768 trials used 507,067 commands and 6,806.1 worker CPU seconds. Verification and reconstruction used 40.2 CPU seconds. No additional paid service was used. Model usage and inference cost remain unknown.
+
+[Counts and marginal Wilson intervals](../tables/dex11_tablet_channels.csv) · [Paired estimates and interaction](../tables/dex11_tablet_channel_contrasts.csv)

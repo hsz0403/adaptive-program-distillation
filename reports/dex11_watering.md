@@ -103,3 +103,30 @@ Four previous development failures clustered at one ambiguous starting angle. We
 We have locked a separate test with 160 continuously sampled angle pairs and 64 extreme pairs, using a fresh placement for each. We will compare the revision with the earlier midpoint choice and an accurate-sensor reference. A prespecified subset receives a full-rate peak check. The development gate for studying memory remains closed.
 
 Additional development of the fixed watering motion used 49,027 commands in 192 trials, with 514.5 simulation CPU seconds. The combined development budget used 101,157 of 200,000 commands. [All versions including failures](../tables/dex11_sprayer_variants.csv)
+
+## Does the deep table contact matter for function?
+
+Changing only thumb–table contact compliance took one watering program from 32/32 to 0/32. A second controller stayed at 32/32. The first lost substantial tool height before it changed its commands.
+
+We tested the third independent discovery (E45) against an earlier engineering controller (E51). We predicted that reducing E45’s peak hand–table overlap by at least half would cost at least 20 points in native completion. We drew 32 new matched layouts and ran both fixed controllers in all four contact settings. The intervention shortens the normal response time of the distal thumb capsule against the tabletop. The sham explicitly declares the native response time. We checked the active pair and other contacts every 2 ms and kept all episodes, including failures. The policy receives ordinary state. Only the evaluator reads forces.
+
+| Response time | E45 successes | Peak hand–table depth | Peak thumb force | Mean tool rise before feedback | E51 successes |
+|---|---:|---:|---:|---:|---:|
+| Native 20 ms | 32/32 | 26.96 mm | 29.3 N | 90.0 mm | 32/32 |
+| Sham 20 ms | 32/32 | 26.96 mm | 29.3 N | 90.0 mm | 32/32 |
+| 10 ms | 0/32 | 19.03 mm | 87.1 N | 50.8 mm | 32/32 |
+| 5 ms | 0/32 | 5.96 mm | 104.5 N | 44.7 mm | 32/32 |
+
+Middle columns show E45 means across trials. Depth and force are per-trial maxima. Shorter times are custom tests using the native success field. E51 never engaged the altered pair and averaged 2.47 mm peak hand–table overlap throughout. It controls for an unrelated disruption to the environment. How an equally loaded thumb would behave remains unknown. The sham reproduced the original task and contact measurements. No numerical warnings or invalid actions were observed.
+
+The strongest change lowered mean peak depth by 21.00 mm [20.94, 21.06]. All 32 E45 starts regressed. The paired bootstrap interval for the 100-point loss collapses at 100. Individual 95% Wilson intervals are 89.3–100% and 0–10.7%. We used 10,000 whole-layout bootstrap draws for pointwise changes. The control had zero observed change with the same boundary limitation. These are two specific programs.
+
+**Event order.** All 32 starts first touched the tabletop with the thumb during command 135, counting from zero. Wrist state differed by observation 136. Commands matched exactly through 324. When the first different command was due, mean rise was already 45.23 mm lower [45.05, 45.41] in the firm setting. At least two finger groups still touched the sprayer in all five preceding readings. Contact alone missed this loss. At 10 ms, 29/32 trials still lifted the tool by at least 50 mm, yet none actuated the trigger past the pull threshold. Hand contact with the plant occurred in 17/32 moderate and 32/32 firm trials, versus none under native contact.
+
+Changing compliance also increased peak normal force by 75.2 N [74.4, 76.0] and mean thumb impulse from 72.4 to 255.6 N·s. A penalty on overlap alone could hide the higher load and other collisions. The experiment shows sensitivity to this contact model. It cannot separate penetration from load, establish that deep penetration is necessary or predict hardware safety. Can a controller preserve the same functional sequence while keeping both overlap and force small?
+
+The thumb intervention used 133,092 commands, 1,737.6 worker CPU seconds and 6.9 seconds of CPU analysis. These costs exclude discovery and the two-scene instrumentation pilot. No paid API calls were added. Model cost is unknown.
+
+[Intervention by program](../tables/dex11_thumb_intervention.csv) · [Paired differences, first minus second](../tables/dex11_thumb_differences.csv) · [Motion up to the first change of command](../tables/dex11_thumb_motion.csv) · [Paired motion contrasts](../tables/dex11_thumb_motion_pairs.csv)
+
+In the contact table, hand, analytic, reported, other and external are depths in millimetres for hand–table, reconstructed tip, reported tip, other hand–table and remaining hand contacts. Impulses are in N·s. Joint pass combines success, the aimed pull witness and the 5 mm screen at 50 Hz. In the profile, command indexes start at zero and each record describes the resulting state. Motion comparisons use the ordinary condition as the first term.

@@ -147,3 +147,15 @@ The contact analysis used 0.96 CPU seconds on existing physics replays. Those re
 The 100 additional physics replays and checks for the third glasses program took 1,140.5 CPU seconds.
 
 [Costs by independent discovery](../tables/dex11_controlled_cost.csv)
+
+## Rotated puzzles, thumb compliance and tablet timing
+
+At 01:40 UTC on January 2, DEX11 had 3,288 settled allocations, including 21 unsuccessful records. They used 417,019 allocated core seconds and 405,515.4 measured CPU seconds. No GPUs or additional paid API calls were used. Inference cost and token usage are unknown.
+
+The combined controller occupies 5,188 source bytes. The three inherited discovery sessions used 115,543 development commands and 2,028.8 CPU seconds, counting the common parent once. Composition added no simulator search. Source assembly and checks took 0.011 CPU seconds, excluding design effort and model inference. The 1,560 trials used 1,251,606 commands and 18,869.6 worker CPU seconds. Audit and localization took 76.5 CPU seconds. The subsequent development probe used another 12,000 commands and 275.6 CPU seconds including checks.
+
+The thumb intervention used 133,092 commands, 1,737.6 worker CPU seconds and 6.9 seconds of CPU analysis. These costs exclude discovery and the two-scene instrumentation pilot.
+
+The 768 trials used 507,067 commands and 6,806.1 worker CPU seconds. Verification and reconstruction used 40.2 CPU seconds.
+
+Study charges overlap scheduler accounting. Active jobs are excluded from the settled totals.

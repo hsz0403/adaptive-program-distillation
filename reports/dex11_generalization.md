@@ -81,3 +81,9 @@ The faster glasses controller used 42.6% fewer commands per qualifying nominal d
 ## Sensitivity across three independent discoveries per task
 
 Fixed pose errors cost 212 successes across the 33 controllers. Tablet entry accounted for 209 of those losses. Framewise noise cost 148 successes, including 136 on the tablet. [Matched estimates and concentration](dex11_replication.md)
+
+## Geometry and contact response
+
+At ±6° board rotation, combining two existing engineering revisions raised audited Hanoi completion from 0/312 to 299/312. The combined controller passed all 96 seven-move trials. All 12 official failures came from a single four-move layout. [Paired test](dex11_hanoi.md)
+
+Changing only thumb–table contact compliance took one watering program from 32/32 to 0/32. A second controller stayed at 32/32. The first lost substantial tool height before it changed its commands. [Physical limitations](dex11_watering.md)
