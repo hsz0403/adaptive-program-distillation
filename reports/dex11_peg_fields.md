@@ -41,3 +41,7 @@ The successful position condition used 25,467 total actions against 25,136 for c
 The result concerns one frozen HL motor with a hand-designed schedule, exact simulator measurements and a wrist-based predictor. It does not establish a minimum observation budget or autonomous learning. The primary comparison tests an engineered interface on a state-based program. It cannot show that a coding agent discovered the measurement schedule. The next question is whether the same channel priority survives a physical disturbance and a change of motor. Should the main paper score physical insertion and bimanual compliance as co-primary outcomes for future replications?
 
 [Condition counts and intervals](../tables/dex11_fields_assembly.csv) · [Paired contrasts](../tables/dex11_fields_contrasts.csv) · [Resources](../tables/dex11_fields_resources.csv) · [Assembly audit](dex11_assembly.md) · [Research questions](dex11_hl.md)
+
+## Replaying the assembly decision
+
+In all 62 misses with late rotation readings, the assembly program chose to lower and release. At the decision it estimated a median 0.86 mm horizontal offset from the hole. The actual median was 3.22 mm. The program also chose to lower outside its actual alignment condition in all 64 successes with late position readings. Those estimates were closer to the truth, and the program could still correct the trajectory. [Decision audit](dex11_lowering.md)

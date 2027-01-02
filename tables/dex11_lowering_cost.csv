@@ -1,0 +1,2 @@
+study,allocations,failures,cpu_s,cpu_missing,allocated_core_s,gpu_allocations,eligible_queue_s,timed
+V32,1,0,341.679,0,355,0,1009.0,1

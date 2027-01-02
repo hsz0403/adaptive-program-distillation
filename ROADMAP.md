@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-All three new Hanoi programs are frozen for independent testing. The unpushed command replay, tablet timing, observation rates, cross-task transfer and RGB studies continue. Queue delays limit interactive visual discovery. [Review](reports/dex11_scientific_review.md) · [Correction](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Costs](COSTS.md)
+Testing measurement timing, target transfer, visual sensing and unseen Hanoi layouts. A photographic verification job imported the wrong verifier. Its repair checks the same archived trials, with no policy changes. [Assembly replay](reports/dex11_lowering.md) · [Independent review](reports/dex11_scientific_review.md) · [Tablet results](reports/dex11_key_errors.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

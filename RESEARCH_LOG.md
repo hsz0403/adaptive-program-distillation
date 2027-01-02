@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 10:46 UTC. An independent check reproduced the primary comparisons for photography, peg insertion and second-arm stabilization. It identified a denominator mismatch in the secondary 500 ms summaries. After 66 early exits, the residual displacement difference is −22.66 mm across the 434 complete pairs and −20.25 mm with equal task weights. Both estimates exclude early failures. Physical success still counts every trial. [Review](reports/dex11_scientific_review.md) · [Correction](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Costs](COSTS.md)
+January 2, 2027 at 10:53 UTC. In all 62 misses with late rotation readings, the assembly program chose to lower and release. At the decision it estimated a median 0.86 mm horizontal offset from the hole. The actual median was 3.22 mm. The program also chose to lower outside its actual alignment condition in all 64 successes with late position readings. Those estimates were closer to the truth, and the program could still correct the trajectory. [Assembly replay](reports/dex11_lowering.md) · [Independent review](reports/dex11_scientific_review.md) · [Tablet results](reports/dex11_key_errors.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review recorded January 1, 2027

@@ -441,3 +441,9 @@ January 2 at 10:38 UTC. Dexterity totals cover 694,481 settled core seconds and 
 This review reuses the original evidence. It added no simulation, GPU allocation or paid API calls. Reviewer inference cost and local analysis CPU time are unmetered.
 
 January 2 at 10:45 UTC. Dexterity totals cover 697,272 settled core seconds and 677,648.0 CPU seconds. Sensing experiments recorded 270,359 settled core seconds and 263,305.0 CPU seconds as of 10:44 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Assembly decisions
+
+The replay checked 34 integration trajectories and 1,088 evaluation trajectories. It added 341.68 CPU seconds and 355 allocated core seconds with 1,009 seconds of eligible queue time. No new simulated starts, GPU or paid API calls. Model reasoning costs remain unknown. [Audit](dex11_lowering.md)
+
+January 2 at 10:52 UTC. Dexterity totals cover 701,886 settled core seconds and 682,184.4 CPU seconds. Sensing experiments recorded 277,926 settled core seconds and 270,691.1 CPU seconds as of 10:52 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

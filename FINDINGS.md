@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-After 66 early exits, the residual displacement difference is −22.66 mm across the 434 complete pairs and −20.25 mm with equal task weights. Both estimates exclude early failures. Physical success still counts every trial. The second hand reduced displacement by 10.19 mm at 60 ms across all 500 pairs. The intervention allowed repositioning before the push. It cannot isolate active correction. [Review](reports/dex11_scientific_review.md) · [Correction](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Costs](COSTS.md)
+The program also chose to lower outside its actual alignment condition in all 64 successes with late position readings. Those estimates were closer to the truth, and the program could still correct the trajectory. This replay locates the error on existing paths. A fresh timing experiment will test whether an equally costly update helps more before or after lowering begins. [Assembly replay](reports/dex11_lowering.md) · [Independent review](reports/dex11_scientific_review.md) · [Tablet results](reports/dex11_key_errors.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
