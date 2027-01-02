@@ -1,5 +1,9 @@
 # How much does the contact measurement change the result?
 
+## Contact during the grasp
+
+Increasing grip pressure on a 25% heavier simulated carton reduced late contact depth. The hand then exceeded the same 5 mm limit earlier. Reducing pressure at the first fingertip moved the early peak to another finger in all 18 final development trials. All 18 final attempts passed the official bucket task and physical delivery check. Zero passed the added hand contact screen at either 50 or 500 Hz. No revision advanced to independent testing. [Full engineering results](dex11_bucket_grip.md)
+
 January 2, 2027 · RQ2 and RQ3 · Physical generalization and the cost per completed task
 
 We asked whether faster Heuristic Learning programs still qualify at higher measurement resolution and under a heavier load. Three studies kept the original controllers and official criteria. We distinguish benchmark success, a task-specific physical witness, and an additional numerical contact screen. The 5 mm cutoff is a diagnostic of simulated geometry. It does not establish physical safety. No model was called during execution and no controller received the contact measurements.

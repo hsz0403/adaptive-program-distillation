@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 06:52 UTC. On six new development layouts a second ego image reduced median hammer face error at planning from 20.8 to 5.3 mm. One frame produced 1/6 loaded strikes within the hand contact limit. Two frames produced 6/6, as did privileged control. The reset detector localized both landmarks within 15 mm on 10/12 fixed scenes and 0/12 under official visual randomization. Changing just the viewpoint or just the lighting and table appearance also gave 0/12. This second panel measures localization only. [Ego camera](reports/dex11_hammer_vision.md) · [Physical audit](reports/dex11_contact_sampling.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+January 2, 2027 at 07:20 UTC. Increasing grip pressure on a 25% heavier simulated carton reduced late contact depth. The hand then exceeded the same 5 mm limit earlier. Reducing pressure at the first fingertip moved the early peak to another finger in all 18 final development trials. All 18 final attempts passed the official bucket task and physical delivery check. Zero passed the added hand contact screen at either 50 or 500 Hz. No revision advanced to independent testing. [Bucket search](reports/dex11_bucket_grip.md) · [Ego RGB](reports/dex11_hammer_vision.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review recorded January 1, 2027

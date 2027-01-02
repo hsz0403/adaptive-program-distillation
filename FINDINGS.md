@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The reset detector localized both landmarks within 15 mm on 10/12 fixed scenes and 0/12 under official visual randomization. Changing just the viewpoint or just the lighting and table appearance also gave 0/12. This second panel measures localization only. The visual branches use calibrated RGB, nominal geometry, proprioception and inherited HL motors. The second image arrives at a fixed time. Neither experiment demonstrates learned timing, persistent adaptation or independent visual policy discovery. [Ego camera](reports/dex11_hammer_vision.md) · [Physical audit](reports/dex11_contact_sampling.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+All 18 final attempts passed the official bucket task and physical delivery check. Zero passed the added hand contact screen at either 50 or 500 Hz. No revision advanced to independent testing. This was a supervised search on one inherited Heuristic Learning (HL) motor. The contact threshold measures a numerical property of simulated geometry. Neither a hardware safety claim nor evidence for persistent adaptation follows. [Bucket search](reports/dex11_bucket_grip.md) · [Ego RGB](reports/dex11_hammer_vision.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

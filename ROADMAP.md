@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A 64-layout paired hammer trial is running. We are checking an observation replay failure in the mouse pilot. Assembly-to-tool transfer outcomes stay closed during independent target discovery. [Ego camera](reports/dex11_hammer_vision.md) · [Physical audit](reports/dex11_contact_sampling.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Active sensing is under test on 50 new paired assembly layouts after a brief lateral impulse. Ego RGB trials and independent photography discovery continue. Cross-task evaluation stays closed during target selection. [Bucket search](reports/dex11_bucket_grip.md) · [Ego RGB](reports/dex11_hammer_vision.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
