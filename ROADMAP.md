@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Independent observer discovery, measurement frequency tests, a hammer RGB pilot and the revised camera evaluation are under way. The next decision is whether calibration reuse can save time after counting the initial measurement. The camera study lost its primary endpoint to an evaluator fault. A fresh replication has started. [Paired study](reports/dex11_touch.md) · [Camera fault](reports/dex11_disturbances.md) · [Discovery](reports/dex11_instruction.md) · [Observers](reports/dex11_world.md) · [Costs](COSTS.md)
+The 11-task sensing sweep, assembly observer discovery, renewed camera evaluation and independent photography searches are under way. Queue time reduces the feedback available before each discovery deadline. Next we will check the sparse assembly comparison and the physical consequences of image localization error. [Development evidence](reports/dex11_sparse_pose.md) · [Calibration](reports/dex11_touch.md) · [Discovery](reports/dex11_instruction.md) · [Observers](reports/dex11_world.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

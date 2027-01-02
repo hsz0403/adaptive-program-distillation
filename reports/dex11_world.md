@@ -1,5 +1,9 @@
 # What must a robot program know?
 
+## Before contact and during motion
+
+On a single shared movement, carrying the estimated peg with the wrist increased position error before contact from 1.02 to 116.61 mm. During transport the same rule cut error from 201.15 to 18.61 mm. This is a mechanism check on one movement. After a shared early peg correction, late position updates yielded 12/12 physical insertions and late orientation updates yielded 1/12. Five timed full readings also yielded 12/12. None of these trials met the two-hand requirement. [Matched development tests](dex11_sparse_pose.md)
+
 ## January 2. First independent source observer frozen
 
 One source-only assembly observer is frozen. Its 45-minute session received 12,039 commands of development feedback before the deadline. Four distinct programs were tried. The sixth batch returned after selection and is charged separately.

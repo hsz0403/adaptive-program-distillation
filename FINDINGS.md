@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Fresh calibration achieved 64/64 role-qualified completions on each task. No task met the registered condition for testing whether persistent memory improves success. Avoiding repeat probes is a separate efficiency question. Mouse accounted for 39 of 48 extra completions over fixed controls. All 64 calibrated mouse runs exceeded 5 mm of sampled overlap. With the depth screen the pooled advantage fell to 5.9 points. [Paired study](reports/dex11_touch.md) · [Camera fault](reports/dex11_disturbances.md) · [Discovery](reports/dex11_instruction.md) · [Observers](reports/dex11_world.md) · [Costs](COSTS.md)
+On a single shared movement, carrying the estimated peg with the wrist increased position error before contact from 1.02 to 116.61 mm. During transport the same rule cut error from 201.15 to 18.61 mm. This is a mechanism check on one movement. On 12 fixed-camera development images, modeling occlusion reduced median hammer translation error from 44.26 to 4.23 mm with matched optimization. Both fits missed the tool on all 12 randomized views. [Development evidence](reports/dex11_sparse_pose.md) · [Calibration](reports/dex11_touch.md) · [Discovery](reports/dex11_instruction.md) · [Observers](reports/dex11_world.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

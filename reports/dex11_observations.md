@@ -1,5 +1,9 @@
 # When does a frozen controller need to see the scene again?
 
+## A smaller set of late measurements
+
+After a shared early peg correction, late position updates yielded 12/12 physical insertions and late orientation updates yielded 1/12. Five timed full readings also yielded 12/12. None of these trials met the two-hand requirement. These are development comparisons on 12 reused assembly layouts under exact, metered object sensing. The controller already knew how to insert the peg. Its observation schedule was designed with that motion in mind. [Matched development tests](dex11_sparse_pose.md)
+
 January 2, 2027. [RQ2 and its competing explanations](dex11_hl.md) · [Sensing study](dex11_world.md) · [Earlier control interventions](dex11_feedback.md)
 
 A second observation after 0.5 seconds raised official success from 178/528 to 225/528. Tablet unlocking gained 48 successes. The other ten tasks together lost one. With unannounced pre-grasp pushes, the microwave controller met the physical criteria in 133/144 trials at both 50 and 10 Hz. Different trials failed. A single extra food reading at either of two fixed times yielded 74 or 54 passes.

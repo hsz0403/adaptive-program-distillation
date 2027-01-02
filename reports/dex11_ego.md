@@ -1,5 +1,9 @@
 # How much can ego RGB reveal?
 
+## Which shape belongs in the camera model?
+
+On 12 fixed-camera development images, modeling occlusion reduced median hammer translation error from 44.26 to 4.23 mm with matched optimization. Both fits missed the tool on all 12 randomized views. [Matched development tests](dex11_sparse_pose.md)
+
 January 2, 2027. Rendering preflight complete. No visual task success is claimed.
 
 In eight short paired scenes across mouse, hammer, assembly and photography, an ego-only rendering path matched all 40 native ego frames exactly. Maximum tested state difference was zero. Median CPU-rendered step time was 1.413 s for native rendering, 0.467 s for ego alone and 0.00636 s without images.

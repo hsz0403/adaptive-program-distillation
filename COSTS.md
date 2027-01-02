@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2 accounting at 05:23 UTC recorded 4,475 settled dexterity allocations including 24 unsuccessful, 591,580 allocated core seconds and 575,170.2 measured CPU seconds. The integrated sensing study separately recorded 33,716 settled core seconds and 32,574.5 measured CPU seconds at 05:23 UTC. Accounting lags completed work. No GPU allocations or new paid API charges. Token use and model inference cost are unknown. The 1,792 evaluations used 1,086,917 commands and 11,870.5 simulation CPU seconds. Each active or sham probe took 239 commands (4.78 simulated seconds) inside the native horizon. Development used 95,520 commands in the earlier study. Neither allocated CPU time nor model access is economically free.
+January 2 accounting at 05:36 UTC recorded 594,464 settled dexterity core seconds and 577,970.0 measured CPU seconds. The integrated sensing experiments recorded 39,719 settled core seconds and 38,421.9 measured CPU seconds at 05:36 UTC. These totals lag live work. No additional paid API charges or GPU allocations in either study. Model token counts and inference costs are unknown. The 72 new assembly trajectories cost 39,532 commands and 422.88 worker CPU seconds plus 38.09 verification CPU seconds. Four forecasts on the archived movement added 2.57 CPU seconds and no simulations. The two matched image fits on 24 stored frames took 3.40 CPU seconds including verification. No new images were rendered. Counting the 12 old scenes again would overstate the number of independent layouts.
 
 
 ## X24 final review
