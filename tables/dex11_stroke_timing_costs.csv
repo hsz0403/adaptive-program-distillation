@@ -1,0 +1,5 @@
+study,allocations,failures,cpu_s,cpu_missing,allocated_core_s,gpu_allocations,eligible_queue_s,timed
+F13avg,1,0,0.137,0,2,0,207.0,1
+F13,5,0,381.892,0,402,0,158.0,5
+F14,65,0,4389.285,0,4575,0,7970.0,65
+F25,1,0,4.272,0,8,0,1050.0,1

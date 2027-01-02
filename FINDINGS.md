@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The three assembly estimators had median peg errors of 0.39, 0.49 and 0.57 mm on those starts. On the hammer task only one of them estimated the striking face within 2 mm at the median between readings. This audit reuses the original trajectories. A new experiment swaps one object estimate at a time on 64 independent starts to test the explanation. [Transfer audit](reports/dex11_estimate_audit.md) · [Search checkpoints](reports/dex11_headstart.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+With a brief wrist-command interruption, the measured and the mean lift predictors both finished 64/64. The measured predictor was more accurate but finished by the first stroke on 10 starts versus 28 for mean motion. The first-stroke comparison is exploratory. The primary final-score comparison showed no advantage for measured motion. Both rules were engineered after the motor was frozen. [First strike](reports/dex11_stroke_timing.md) · [Transfer audit](reports/dex11_estimate_audit.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review

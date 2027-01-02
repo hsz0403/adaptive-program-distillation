@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 12:17 UTC. Three hammer estimators failed when transferred unchanged to assembly. All three reported the last measured peg position on all 48 starts without a new reading at the decision step. Median position error was 109.8 mm. The three assembly estimators had median peg errors of 0.39, 0.49 and 0.57 mm on those starts. On the hammer task only one of them estimated the striking face within 2 mm at the median between readings. [Transfer audit](reports/dex11_estimate_audit.md) · [Search checkpoints](reports/dex11_headstart.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+January 2, 2027 at 12:21 UTC. Updating only orientation yielded 2/64 loaded hammer strikes. Updating horizontal position yielded 26/64. Updating height alone gave 64/64. The disadvantage of orientation disappeared when height was also current. With a brief wrist-command interruption, the measured and the mean lift predictors both finished 64/64. The measured predictor was more accurate but finished by the first stroke on 10 starts versus 28 for mean motion. [First strike](reports/dex11_stroke_timing.md) · [Transfer audit](reports/dex11_estimate_audit.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review recorded January 1, 2027

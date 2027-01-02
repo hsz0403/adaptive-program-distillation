@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Testing object replacement, late sensing after a disturbance and full-panel observation schedules. [Transfer audit](reports/dex11_estimate_audit.md) · [Search checkpoints](reports/dex11_headstart.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+Testing signed height errors, transfer of pose estimation and sparse feedback across independent controller discoveries. [First strike](reports/dex11_stroke_timing.md) · [Transfer audit](reports/dex11_estimate_audit.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review
