@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Across 50 paired layouts, removing information about a push from the camera pose increased residual error by 0.331 mm (95% interval 0.316 to 0.347). Every two-handed trial still passed the physical screen. These are state-based causal tests on two different frozen Heuristic Learning programs. Both expose feedback effects within an episode. Neither demonstrates persistent learning. [State interventions](reports/dex11_selective_feedback.md) · [Hammer RGB](reports/dex11_strike_images.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+One exact post-lift pose correction restored 8/8 audited captures. A second RGB view reduced median optical-axis error from 8.70° to 1.17° on these same eight paths. A fixed calibration could explain much of this improvement. This is a development study with one frozen Heuristic Learning motor and engineered perception. The exact correction is privileged. Offline image fitting does not establish success in a new episode. [Saved photographs](reports/dex11_lens.md) · [State interventions](reports/dex11_selective_feedback.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

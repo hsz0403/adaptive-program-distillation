@@ -1,5 +1,9 @@
 # Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation
 
+## A saved-image check
+
+One reset RGB image and wrist-based tracking yielded 8/8 official photographs, with both hands performing their roles. The subject met the crop boundary in every saved image. None passed the separate framing audit. One exact post-lift pose correction restored 8/8 audited captures. A second RGB view reduced median optical-axis error from 8.70° to 1.17° on these same eight paths. A fixed calibration could explain much of this improvement. [Optical evidence](dex11_lens.md)
+
 ## Which state measurements matter?
 
 With external state at 0.5 Hz, the frozen hammer program achieved 29/64 loaded strikes. Correcting height alone at one decision gave 64/64. Updating every hammer field except height gave 4/64. A wrist-based height estimate also gave 64/64 and needed no extra external reading. Across 50 paired layouts, removing information about a push from the camera pose increased residual error by 0.331 mm (95% interval 0.316 to 0.347). Every two-handed trial still passed the physical screen. [Matched interventions](dex11_selective_feedback.md)

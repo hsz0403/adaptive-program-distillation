@@ -22,7 +22,7 @@ The second view converted 44 failures and lost no successes, with 20 ties. Media
 
 ## Where does generalization fail?
 
-Study B used a disjoint set of native layouts. The same visual program kept its nominal calibration while the official environment varied viewpoint, lighting and textures together. Of the 60 fixed-view starts that reached execution, 53 passed. There were no conditional successes to estimate in the randomized condition because it never reached execution. The paired loss was 82.8 points (95% interval 73.4 to 92.2), with 53 losses, no wins and 11 ties. This shows a limit of the current initialization procedure. A separate test varying one factor at a time would distinguish calibration error from changes in appearance.
+Study B used a disjoint set of native layouts. The same visual program kept its nominal calibration while the official environment varied viewpoint, lighting and textures together. Of the 60 fixed-view starts that reached execution, 53 passed. There were no conditional successes to estimate in the randomized condition because it never reached execution. The paired loss was 82.8 points (95% interval 73.4 to 92.2), with 53 losses, no wins and 11 ties. This shows a limit of the current initialization procedure. The [earlier twelve-layout diagnostic](dex11_hammer_vision.md) found that changing viewpoint alone or changing lighting and table appearance alone reduced initial localization to 0/12. The 64-layout trial measures their combined effect on completion. Individual lighting and texture effects remain unresolved.
 
 ## How much did the second image cost?
 

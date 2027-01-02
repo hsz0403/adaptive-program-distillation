@@ -1,5 +1,9 @@
 # The camera body and the point the benchmark scores
 
+## A saved-image check
+
+One reset RGB image and wrist-based tracking yielded 8/8 official photographs, with both hands performing their roles. The subject met the crop boundary in every saved image. None passed the separate framing audit. One exact post-lift pose correction restored 8/8 audited captures. A second RGB view reduced median optical-axis error from 8.70° to 1.17° on these same eight paths. A fixed calibration could explain much of this improvement. [Optical evidence](dex11_lens.md)
+
 A second independent solver used the same short photography goal and a new development bank. Its own check for aiming and pressing passed 30 fresh development starts, yet the frozen program scored zero. We tested whether failure to press or aim explained this discrepancy. Another possibility was a difference between the position the agent controlled and the one the evaluator checks.
 
 ## Reconstructing the failure

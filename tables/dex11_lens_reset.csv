@@ -1,0 +1,5 @@
+view,height,n,joint,camera_found,target_found,both_found,median_camera_mm,median_target_mm,median_direction_deg
+fixed,support,12,12,12,12,12,3.9371971143510223,7.248353888698594,0.48876143967075925
+fixed,free,12,0,12,12,12,20.817861180319703,7.248353888698594,3.2687611184952408
+randomized,support,12,0,0,1,0,,1934.7759184564443,
+randomized,free,12,0,2,1,0,658.2099285620195,1934.7759184564443,
