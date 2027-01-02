@@ -1,0 +1,5 @@
+first,second,pairs,wins,losses,lower_abs_height,lower_displacement
+normal_q,normal_xy,4,0,1,0,0
+outage_infer,outage_clock,4,0,0,3,4
+outage_hold,normal_hold,4,3,0,4,4
+normal_z,normal_hold,4,3,0,4,4

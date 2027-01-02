@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-In four new tablet layouts, averaging three finger readings yielded 7/8 strict passes under 0.25 milliradian noise. The original controller passed 2/8 and a fixed schedule passed 5/8. Doubling the simulated noise left only 1/8 passes with averaging. At this level the fixed schedule still passed 5/8. [History pilot](reports/dex11_smooth.md) · [Eleven tasks](reports/dex11_channel.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+In a four-layout hammer pilot, updating height alone at the planning step gave four loaded strikes. Updating orientation alone gave none. Horizontal position alone preserved the single stale-pose success. A prediction based on an average of two previous lifts matched the measured wrist predictor on every outcome, even during wrist interruptions. The experiment has not established an advantage for live wrist feedback over this fixed control. [Hammer pilot](reports/dex11_masks.md) · [Tablet filters](reports/dex11_smooth.md) · [Eleven tasks](reports/dex11_channel.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

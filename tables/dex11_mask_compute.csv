@@ -1,0 +1,3 @@
+stage,allocations,failures,cpu_s,cpu_missing,allocated_core_s,gpu_allocations,eligible_queue_s,timed
+mean trajectory,1,0,0.137,0,2,0,207.0,1
+simulation and audit,5,0,381.892,0,402,0,158.0,5

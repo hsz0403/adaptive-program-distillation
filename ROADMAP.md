@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A fresh assembly test pairs three frozen source estimators with ten other independently discovered motors. Both camera searches and the last independent hammer observer search have fixed deadlines. Scheduler waits limit development. [History pilot](reports/dex11_smooth.md) · [Eleven tasks](reports/dex11_channel.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+On independent layouts the hammer study compares rotation and position updates and tests the fixed lift estimate. Additional studies test the same estimators across different assembly motors and across tasks. Some short trials have long queue delays. [Hammer pilot](reports/dex11_masks.md) · [Tablet filters](reports/dex11_smooth.md) · [Eleven tasks](reports/dex11_channel.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

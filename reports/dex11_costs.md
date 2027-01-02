@@ -345,3 +345,9 @@ January 2 at 08:45 UTC. Dexterity totals cover 659,000 settled core seconds and 
 The filter pilot and its verification used 56,471 commands, 860.87 CPU seconds and 880 allocated core seconds. Existing controllers are inherited. No new paid API or GPU use. Agent inference usage and economic cost are unknown. [Diagnostic](dex11_smooth.md)
 
 January 2 at 08:52 UTC. Dexterity totals cover 661,692 settled core seconds and 643,125.3 CPU seconds. Sensing experiments recorded 172,037 settled core seconds and 167,053.9 CPU seconds as of 08:52 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Hammer measurement groups
+
+The pilot used 56 episodes and 24,664 commands. Computing a mean from archived paths, simulation and verification cost 382.03 CPU seconds and 404 allocated core seconds. Six allocations accrued 365 seconds of eligible queue time in total. No additional GPU or paid model use. Earlier motor and example collection costs are excluded. Model usage remains unknown. [Diagnostic](dex11_masks.md)
+
+January 2 at 08:58 UTC. Dexterity totals cover 663,993 settled core seconds and 645,330.8 CPU seconds. Sensing experiments recorded 175,056 settled core seconds and 169,978.6 CPU seconds as of 08:58 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

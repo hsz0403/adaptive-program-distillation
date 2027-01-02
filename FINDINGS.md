@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Doubling the simulated noise left only 1/8 passes with averaging. At this level the fixed schedule still passed 5/8. These 120 development trials selected the filter. A separate 50-layout test is locked. Changing the controller during engineering and using a fixed history at deployment are distinct from persistent learning. [History pilot](reports/dex11_smooth.md) · [Eleven tasks](reports/dex11_channel.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+A prediction based on an average of two previous lifts matched the measured wrist predictor on every outcome, even during wrist interruptions. The experiment has not established an advantage for live wrist feedback over this fixed control. These four layouts serve as development evidence. A separate 64-layout test was locked on audit integrity before pilot success counts were opened. [Hammer pilot](reports/dex11_masks.md) · [Tablet filters](reports/dex11_smooth.md) · [Eleven tasks](reports/dex11_channel.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
