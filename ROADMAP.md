@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Independent discovery continues on photography and hammer estimation. Two camera-timing tests are in the queue or running. Transfer outcomes remain closed. [Tablet feedback](reports/dex11_tapping.md) · [Camera pilots](reports/dex11_exposure.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Independent discovery continues under variable scheduler delays. The observer transfer results stay closed until all matched target programs freeze. The repaired RGB broker passed a two-layout smoke test. The next review will separate reactive measurement timing from a fixed schedule on disturbed assembly. [Calibration reuse](reports/dex11_reuse.md) · [Tablet feedback](reports/dex11_tapping.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

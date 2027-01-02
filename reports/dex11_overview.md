@@ -1,5 +1,9 @@
 # Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation
 
+## Cross-task calibration costs
+
+With a shared height error, a stored photography calibration and a fresh Hanoi probe each gave 64/64 strict Hanoi passes. Reuse saved 4.776 simulated seconds on Hanoi (paired 95% interval 4.771 to 4.780). Charging both tasks reversed the time difference. Probing during photography took 0.068 seconds longer overall (0.047 to 0.090). The two-task pass counts were 64/64 and 61/64, respectively. [Two-task study](dex11_reuse.md)
+
 ## Timing on the current attempt
 
 With tablet pose errors, current finger-based timing passed 109/160 strict checks versus 67/160 with timing borrowed from another run. The paired gain was 26.25 percentage points (95% interval 18.75 to 33.13). The advantage was concentrated under persistent bias. Under framewise noise the strict gain was 5 points with an interval spanning zero. All three schedules passed 80/80 clean layouts. [Matched timing test](dex11_tapping.md)

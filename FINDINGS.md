@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The advantage was concentrated under persistent bias. Under framewise noise the strict gain was 5 points with an interval spanning zero. All three schedules passed 80/80 clean layouts. This is online feedback from one engineered extension of an HL program. The robot retains motion feedback even when we replace the keypress schedule. The result does not establish autonomous learning across episodes. [Tablet feedback](reports/dex11_tapping.md) · [Camera pilots](reports/dex11_exposure.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Charging both tasks reversed the time difference. Probing during photography took 0.068 seconds longer overall (0.047 to 0.090). The two-task pass counts were 64/64 and 61/64, respectively. One physical estimate carried over through an engineered interface between two existing Heuristic Learning programs. Swapping devices reduced strict Hanoi passes to 39/64. The evidence supports device-specific calibration and its conditional time value. It leaves autonomous discovery of a transferable estimator open. [Calibration reuse](reports/dex11_reuse.md) · [Tablet feedback](reports/dex11_tapping.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

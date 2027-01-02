@@ -2,16 +2,16 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 08:02 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 08:12 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**Tablet timing.** With tablet pose errors, current finger-based timing passed 109/160 strict checks versus 67/160 with timing borrowed from another run. The paired gain was 26.25 percentage points (95% interval 18.75 to 33.13).
+**Target cost.** With a shared height error, a stored photography calibration and a fresh Hanoi probe each gave 64/64 strict Hanoi passes. Reuse saved 4.776 simulated seconds on Hanoi (paired 95% interval 4.771 to 4.780).
 
-**Where it helped.** The advantage was concentrated under persistent bias. Under framewise noise the strict gain was 5 points with an interval spanning zero. All three schedules passed 80/80 clean layouts.
+**Full job.** Charging both tasks reversed the time difference. Probing during photography took 0.068 seconds longer overall (0.047 to 0.090). The two-task pass counts were 64/64 and 61/64, respectively.
 
-**Scope.** This is online feedback from one engineered extension of an HL program. The robot retains motion feedback even when we replace the keypress schedule. The result does not establish autonomous learning across episodes.
+**Scope.** One physical estimate carried over through an engineered interface between two existing Heuristic Learning programs. Swapping devices reduced strict Hanoi passes to 39/64. The evidence supports device-specific calibration and its conditional time value. It leaves autonomous discovery of a transferable estimator open.
 
-**In progress.** Independent discovery continues on photography and hammer estimation. Two camera-timing tests are in the queue or running. Transfer outcomes remain closed.
+**In progress.** Independent discovery continues under variable scheduler delays. The observer transfer results stay closed until all matched target programs freeze. The repaired RGB broker passed a two-layout smoke test. The next review will separate reactive measurement timing from a fixed schedule on disturbed assembly.
 
-[Tablet feedback](reports/dex11_tapping.md) · [Camera pilots](reports/dex11_exposure.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+[Calibration reuse](reports/dex11_reuse.md) · [Tablet feedback](reports/dex11_tapping.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)

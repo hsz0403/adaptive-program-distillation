@@ -309,3 +309,9 @@ January 2 at 07:55 UTC. Dexterity totals cover 642,352 settled core seconds and 
 The timing experiment used 5,063.74 CPU seconds and 5,242 allocated core seconds, including 45,967 pilot and 269,484 main-study commands. It includes the failed preflight verifier and its repair. Inherited program discovery and earlier engineering are separate. No additional paid API or GPU was used. Model inference cost is unknown. [Paired evidence](dex11_tapping.md)
 
 January 2 at 07:59 UTC. Dexterity totals cover 643,604 settled core seconds and 625,529.6 CPU seconds. Sensing experiments recorded 137,138 settled core seconds and 133,015.5 CPU seconds as of 07:59 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Reusing a height estimate
+
+Calibration reuse used 6,386.15 CPU seconds and 6,588 allocated core seconds across the registered experiment and integration attempts. This includes a preflight manifest failure before any simulated episode. No GPU or added API charge. Model tokens, inference costs and a monetary break-even remain unknown. [Marginal and joint costs](dex11_reuse.md)
+
+January 2 at 08:10 UTC. Dexterity totals cover 646,786 settled core seconds and 628,613.6 CPU seconds. Sensing experiments recorded 143,551 settled core seconds and 139,245.4 CPU seconds as of 08:10 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
