@@ -1,0 +1,5 @@
+program,n,native,clean_entry,left_continuous_hold,qualified,native_unclean,clean_without_hold,contact_exclusion
+base,160,52,52,29,29,0,23,0
+depth,160,74,73,36,36,1,37,0
+sense,160,108,99,89,81,9,18,0
+joint,160,160,160,118,118,0,42,0

@@ -1,5 +1,9 @@
 # From a two-move preset to a full three-disk puzzle
 
+## New bimanual stress tests
+
+On a custom Hanoi test, the same program passed all 156 legal manipulation checks with mass changes alone or sensor bias alone. With both changes together it passed 151/156. The 3.2-point drop fell short of the registered ten-point threshold. [Methods and physical audit](dex11_contact.md)
+
 **Development evidence only.** The native goal is an ordered stack on post C, with the largest disk already there. Can an engineering revision solve full towers and handle different initial arrangements without extending the native 1,500-command horizon? A policy that executes two well-rehearsed transfers could fail when it needs to move the largest disk.
 
 The new custom test changes only the initial disk placements. There are 27 assignments of three disks to three posts, including the solved goal. We excluded that goal. Four passive checks per remaining layout verified post alignment, object support, bounded settling and no unintended completion, 104 checks in all. We retained the 50 Hz command rate, physics, robot pose, table and base distributions, standard observations and native scoring. These layouts are a separate engineering study. They do not change benchmark coverage.

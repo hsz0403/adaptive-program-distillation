@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2 at 05:58 UTC. Dexterity accounting covers 599,440 settled core seconds and 582,751.0 CPU seconds. The sensing campaign recorded 47,640 settled core seconds and 46,095.4 CPU seconds at 05:58 UTC. Accounting lags running jobs. No GPU allocation or additional paid API use for these studies. The delay test cost 359,559 commands, 2,754.70 worker CPU seconds and 1,976.25 checking CPU seconds including impact replay. The geometric reanalysis used 17.38 additional CPU seconds. The camera diagnosis used 53,260 commands and 579.05 plus 118.79 checking CPU seconds. Its first images came from the earlier cache. Microwave timing used 194,936 commands and 2,074.66 plus 89.13 checking CPU seconds. These are measured batch components. Historical discovery, image acquisition, queuing and unobserved reasoning costs are separate.
+January 2 at 06:13 UTC. Dexterity totals cover 603,147 settled core seconds and 586,278.1 CPU seconds. Sensing experiments recorded 54,568 settled core seconds and 52,783.1 CPU seconds as of 06:13 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use. Tablet engineering used 58,346 development commands in 165 trials beyond the inherited motor and filtering studies. The 960 test trials used 445,082 commands, 5,890.14 CPU seconds and 39.38 more for scoring. The 780 puzzle trials used 660,751 commands, 10,644.17 CPU seconds and 64.19 more for scoring. An additional check of the same 1,740 trials used 25.52 CPU seconds. Inherited exploration, queue time and unobserved model costs are separate.
 
 
 ## X24 final review

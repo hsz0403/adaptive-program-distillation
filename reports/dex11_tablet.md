@@ -1,5 +1,9 @@
 # When tiny pose errors dominate tablet entry
 
+## New bimanual stress tests
+
+Two changes to a frozen tablet controller increased audited completion from 29/160 to 118/160 under pose errors. The paired gain was 55.6 percentage points (95% interval 47.5 to 63.1). All 160 revised runs passed the official test, but 42 failed continuous left-hand support. [Methods and physical audit](dex11_contact.md)
+
 ## Question and experiment
 
 Does one frozen controller keep its nominal performance when estimates of tablet and stand pose are imperfect? We tested the same 100 scene configurations with exact state, fixed bias, and errors resampled every control step. Each pose independently received a 1 mm translation and a 1 degree world-axis rotation about its reported origin. The table and robot state remained unmodified. No internal progress or key acceptance flags reached the controller. The perturbation levels were specified before this evaluation. Classification of physical failure modes was exploratory.

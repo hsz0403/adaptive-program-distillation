@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-With stale poses alone, the primary motor improved from 23/50 without delay to 50/50 at each delay. Slowing the lift reduced the median error in the estimated striking face from 53.2 to 11.8 mm at the two longest delays. This is an exploratory explanation. One calibrated RGB frame gave 0/12 loaded strikes with each of two estimators. Adding one exact hammer pose during lift gave 12/12. This diagnostic used privileged information. All trials failed a separate hand-overlap screen. [Lift and sensing](reports/dex11_lift.md) · [Discovery comparison](reports/dex11_continuation.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Two changes to a frozen tablet controller increased audited completion from 29/160 to 118/160 under pose errors. The paired gain was 55.6 percentage points (95% interval 47.5 to 63.1). All 160 revised runs passed the official test, but 42 failed continuous left-hand support. These are engineering follow-ups to previously discovered Heuristic Learning programs. The intervals cover new starts conditional on one controller family per task. No deployment-time code revision or persistent learning occurred. [Bimanual tests](reports/dex11_contact.md) · [Delayed lift](reports/dex11_lift.md) · [Discovery](reports/dex11_continuation.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

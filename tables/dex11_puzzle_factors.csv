@@ -1,0 +1,5 @@
+subset,n,failed,official_only,overlap,disk_table
+all,156,5,1,4,2
+five_or_more,96,5,1,4,2
+above_1p18,27,5,1,4,2
+combined_posthoc,17,5,1,4,2

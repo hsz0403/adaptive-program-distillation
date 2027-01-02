@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Independent searches, held-out assembly channel tests and cross-task calibration costs are in progress. We are checking a renderer mismatch and a floating-point accounting failure in the early stopping study. Neither is counted as an experimental failure by the robot. [Lift and sensing](reports/dex11_lift.md) · [Discovery comparison](reports/dex11_continuation.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Work continues on independent observer discovery, sparse sensing, visual hammer control and a tablet timing control. A renderer check reproduced all 12 original images on the original processor. Exact cross-processor pixel reproduction remains unresolved. The next test will ask whether a frozen assembly observer transfers to other motors. [Bimanual tests](reports/dex11_contact.md) · [Delayed lift](reports/dex11_lift.md) · [Discovery](reports/dex11_continuation.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
