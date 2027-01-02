@@ -50,3 +50,7 @@ The 40 hammer and 16 camera trials, shared calibration fit and checks used 870.6
 ## Independent visual test
 
 A fixed correction estimated from 16 development images gave 64/64 audited passes using just the reset image at deployment. A second image after grasp also gave 64/64. The second view beat uncorrected prediction but showed no advantage over the fixed correction. [Testing a second view](dex11_second_view.md)
+
+## Independent timing study
+
+At the same 40 ms delay, advancing a hammer image by two control steps raised audited strikes from 7/64 to 49/64. The paired gain was 65.6 percentage points, with a 95% interval of 53.1 to 76.6. This is a scheduled measurement for one frozen HL motor in simulation. In 22 of 60 early updates, visual processing alone exceeded one 20 ms control period. The delay experiment does not validate a real-time implementation. [Camera delivery](dex11_arrival.md)

@@ -2,16 +2,16 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 10:53 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 10:58 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**Assembly.** In all 62 misses with late rotation readings, the assembly program chose to lower and release. At the decision it estimated a median 0.86 mm horizontal offset from the hole. The actual median was 3.22 mm.
+**Camera timing.** At the same 40 ms delay, advancing a hammer image by two control steps raised audited strikes from 7/64 to 49/64. The paired gain was 65.6 percentage points, with a 95% interval of 53.1 to 76.6.
 
-**Alternative explanation.** The program also chose to lower outside its actual alignment condition in all 64 successes with late position readings. Those estimates were closer to the truth, and the program could still correct the trajectory.
+**Mechanism.** By swing time the two schedules had similar median hammer-face errors, 5.78 and 6.02 mm. With earlier delivery the motor changed its commands at step 103. With later delivery it first changed them at 157 or 158.
 
-**Limits.** This replay locates the error on existing paths. A fresh timing experiment will test whether an equally costly update helps more before or after lowering begins.
+**Limits.** This is a scheduled measurement for one frozen HL motor in simulation. In 22 of 60 early updates, visual processing alone exceeded one 20 ms control period. The delay experiment does not validate a real-time implementation.
 
-**In progress.** Testing measurement timing, target transfer, visual sensing and unseen Hanoi layouts. A photographic verification job imported the wrong verifier. Its repair checks the same archived trials, with no policy changes.
+**In progress.** The second independent visual discovery is underway. A replay checks hammer height errors. Transfer tests and the observation-rate study remain closed pending verification. CPU queues delay some reviews.
 
-[Assembly replay](reports/dex11_lowering.md) · [Independent review](reports/dex11_scientific_review.md) · [Tablet results](reports/dex11_key_errors.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+[RGB timing](reports/dex11_arrival.md) · [Peg alignment](reports/dex11_lowering.md) · [Task matrix](tables/dex11_main_results.csv) · [Costs](COSTS.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)

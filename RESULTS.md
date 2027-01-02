@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-In all 62 misses with late rotation readings, the assembly program chose to lower and release. At the decision it estimated a median 0.86 mm horizontal offset from the hole. The actual median was 3.22 mm. The program also chose to lower outside its actual alignment condition in all 64 successes with late position readings. Those estimates were closer to the truth, and the program could still correct the trajectory. [Assembly replay](reports/dex11_lowering.md) · [Independent review](reports/dex11_scientific_review.md) · [Tablet results](reports/dex11_key_errors.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+At the same 40 ms delay, advancing a hammer image by two control steps raised audited strikes from 7/64 to 49/64. The paired gain was 65.6 percentage points, with a 95% interval of 53.1 to 76.6. By swing time the two schedules had similar median hammer-face errors, 5.78 and 6.02 mm. With earlier delivery the motor changed its commands at step 103. With later delivery it first changed them at 157 or 158. [RGB timing](reports/dex11_arrival.md) · [Peg alignment](reports/dex11_lowering.md) · [Task matrix](tables/dex11_main_results.csv) · [Costs](COSTS.md)
 
 
 ## X24 final review

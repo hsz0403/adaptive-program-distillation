@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Testing measurement timing, target transfer, visual sensing and unseen Hanoi layouts. A photographic verification job imported the wrong verifier. Its repair checks the same archived trials, with no policy changes. [Assembly replay](reports/dex11_lowering.md) · [Independent review](reports/dex11_scientific_review.md) · [Tablet results](reports/dex11_key_errors.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+The second independent visual discovery is underway. A replay checks hammer height errors. Transfer tests and the observation-rate study remain closed pending verification. CPU queues delay some reviews. [RGB timing](reports/dex11_arrival.md) · [Peg alignment](reports/dex11_lowering.md) · [Task matrix](tables/dex11_main_results.csv) · [Costs](COSTS.md)
 
 
 ## X24 final review

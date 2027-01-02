@@ -45,3 +45,7 @@ A pass requires native success, approximately 40 mm or more of nail travel, a lo
 **For review.** Would a camera calibration procedure driven by visual landmarks survive new views, and how much execution delay can the second reading tolerate?
 
 [Rates](../tables/dex11_strike_rates.csv) · [Paired comparisons](../tables/dex11_strike_pairs.csv) · [Localization](../tables/dex11_strike_error.csv) · [Timing and failures](../tables/dex11_strike_usage.csv) · [Job costs](../tables/dex11_strike_costs.csv)
+
+## Independent timing study
+
+At the same 40 ms delay, advancing a hammer image by two control steps raised audited strikes from 7/64 to 49/64. The paired gain was 65.6 percentage points, with a 95% interval of 53.1 to 76.6. This is a scheduled measurement for one frozen HL motor in simulation. In 22 of 60 early updates, visual processing alone exceeded one 20 ms control period. The delay experiment does not validate a real-time implementation. [Camera delivery](dex11_arrival.md)
