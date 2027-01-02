@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 11:54 UTC. Three coding agents independently discovered coordinated Hanoi programs. On 20 unseen disk arrangements they completed 159, 160 and 160 of 160 trials under the 50 Hz physical audit. All three passed 100/100 native trials. Rotating the entire board by six degrees in either direction gave zero official successes in 80 trials per direction for every program on those unseen arrangements. [Three independent discoveries](reports/dex11_puzzle.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+January 2, 2027 at 12:01 UTC. One frozen mouse program completed all 100 paired trials at both 50 Hz and 10 Hz. Checking every physics step, 52 full-rate trajectories and zero sparse trajectories stayed within 5 mm of simulated hand contact penetration. At 10 Hz the average time beyond 5 mm increased by 736 milliseconds per episode (paired 95% interval 626 to 848). The largest change in finger commands during the slide increased on every layout. [High-rate contact audit](reports/dex11_depth_clock.md) · [Hanoi replication](reports/dex11_puzzle.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review recorded January 1, 2027

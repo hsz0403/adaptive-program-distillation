@@ -10,7 +10,7 @@ Among three independent Heuristic Learning searches per task, every task had a p
 
 ## Can HL discover a reusable physical estimator?
 
-Three independent HL searches produced frozen assembly estimators. At steps between 2 Hz measurements, the mean peg position errors were 0.313, 0.764 and 0.311 mm on six development trajectories per search. Holding the last pose gave 61.5 to 63.0 mm on those same movements. This is a replay of selected development programs. All 157 recorded development episodes reproduced their estimates exactly with unrequested poses removed. We have no blind estimate of task benefit from these results. [Development audit](dex11_source_observers.md)
+Three independent HL searches produced frozen assembly estimators. At steps between 2 Hz measurements, the mean peg position errors were 0.313, 0.764 and 0.311 mm on six development trajectories per search. Holding the last pose gave 61.5 to 63.0 mm on those same movements. This is a replay of selected development programs. All 157 recorded development episodes reproduced their estimates exactly with unrequested poses removed. This was a development diagnostic. In the [subsequent blind comparison](dex11_reverse.md), all three estimators supported 50/50 witnessed insertions. Only one reached 49/50 when transferred to hammering. The other two reached 13/50 each. [Development audit](dex11_source_observers.md)
 
 Concurrent studies already test informative probes, memory, the cost of calibration and successive program revisions. The sharper question is whether one frozen estimator improves physical performance across multiple existing task controllers. [Concurrent studies](dex11_world_review.md)
 
@@ -52,3 +52,7 @@ No experiment here establishes universal generalization, an advantage over neura
 ## How often must a frozen program see the world?
 
 At 10 Hz, frozen HL programs retained all 1,000 task events seen at 50 Hz and used 79.9% fewer external packets. Both schedules scored 1,100/1,100 officially. Adding the hand-role and 5 mm overlap checks reduced the 50 Hz count to 453. At 10 Hz only 400 passed. All 53 lost cases came from the mouse task. [Observation budgets across eleven tasks](dex11_frequency_study.md)
+
+## How do the three questions interact?
+
+Three independent [Hanoi discoveries](dex11_puzzle.md) met their reliability criteria on new disk arrangements. A modest change in board orientation defeated every one on those arrangements. For the [mouse program](dex11_depth_clock.md), fewer measurements preserved success but increased the time in deep simulated contact. These cases motivate reporting the cost of a completed task jointly with its observation contract, tested changes and physical verification. A revision made by a coding agent remains part of discovery even if it makes subsequent deployment more robust.

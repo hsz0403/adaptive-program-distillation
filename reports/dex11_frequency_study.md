@@ -59,3 +59,7 @@ Does the mouse result persist when checking all physics steps? Does the hammer r
 ## Random phase and planning
 
 At 2 Hz the hammer program produced 25 verified strikes in 25 starts when the latest reading was less than five steps old at planning. It produced 5 in 75 otherwise. The difference was 93.3 percentage points (95% interval 77.8 to 97.1). [Timing analysis](dex11_phase.md)
+
+## Mouse contact at 500 Hz
+
+One frozen mouse program completed all 100 paired trials at both 50 Hz and 10 Hz. Checking every physics step, 52 full-rate trajectories and zero sparse trajectories stayed within 5 mm of simulated hand contact penetration. [Independent replay](dex11_depth_clock.md)

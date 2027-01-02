@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Testing coordinate reuse across the three frozen programs, higher-rate contact evidence and sparse observations. [Three independent discoveries](reports/dex11_puzzle.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+Testing delayed feedback and smoothing in mouse manipulation, coordinate reuse in Hanoi and single-object interventions in assembly. [High-rate contact audit](reports/dex11_depth_clock.md) · [Hanoi replication](reports/dex11_puzzle.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review

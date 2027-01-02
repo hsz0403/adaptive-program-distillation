@@ -1,0 +1,3 @@
+stream,n,native,event,reported_hand_other,resolved_hand_mouse,commands,queries,mean_sampled,mean_peak,mean_over_ms,mean_longest_ms,mean_jump,mean_mean_update,mean_mean_between,peak_approach,first_over_approach,peak_slide,first_over_slide,peak_withdrawal,first_over_withdrawal,peak_retarget,first_over_retarget,peak_press,first_over_press,within_peak,within_sampled
+full,100,100,100,100,100,62597,62597,4.888164118499699,4.956385586162556,81.62,52.84,0.06769217267991251,0.007407677592147314,,0,0,83,48,0,0,0,0,17,0,52,53
+10hz,100,100,100,100,100,62592,12596,10.02157395483812,10.166347925510227,817.28,252.4,0.29412136389491667,0.07387941563880125,0.017737147975360655,0,0,100,100,0,0,0,0,0,0,0,0

@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Rotating the entire board by six degrees in either direction gave zero official successes in 80 trials per direction for every program on those unseen arrangements. The three discoveries share the simulator, task description and privileged pose interface. The custom resets probe two distinct changes within one task. Neither requires persistent memory. [Three independent discoveries](reports/dex11_puzzle.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+At 10 Hz the average time beyond 5 mm increased by 736 milliseconds per episode (paired 95% interval 626 to 848). The largest change in finger commands during the slide increased on every layout. A contact-depth diagnostic does not determine real forces, safety or hardware damage. The high-rate audit reuses the original starts. [High-rate contact audit](reports/dex11_depth_clock.md) · [Hanoi replication](reports/dex11_puzzle.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review

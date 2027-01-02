@@ -507,3 +507,9 @@ January 2 at 11:48 UTC. Dexterity totals cover 718,348 settled core seconds and 
 Discovery used 109 submissions, 46 distinct files counted within searches, 459 episodes, 346,591 commands and 6,518.22 worker CPU seconds. The 1,548 evaluation episodes used 1,151,709 commands and 21,610.65 episode CPU seconds. Separate primary audits used another 66.16 CPU seconds. No additional paid API use or GPU allocation. Token and model costs are unknown. [Development and evaluation](dex11_puzzle.md)
 
 January 2 at 11:54 UTC. Dexterity totals cover 719,050 settled core seconds and 699,065.0 CPU seconds. Sensing experiments recorded 325,258 settled core seconds and 316,860.9 CPU seconds as of 11:54 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Hand contact replay
+
+Replaying 125,189 archived commands under both conditions used 880.272 CPU seconds and 908 allocated core seconds. The sensor stream fell from 62,597 to 12,596 packets. No GPU allocation, additional paid API call or new model search. Historical inference usage is unknown. [Depth and cost](dex11_depth_clock.md)
+
+January 2 at 11:58 UTC. Dexterity totals cover 720,369 settled core seconds and 700,345.2 CPU seconds. Sensing experiments recorded 328,487 settled core seconds and 320,007.2 CPU seconds as of 11:58 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

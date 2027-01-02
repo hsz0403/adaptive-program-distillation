@@ -2,17 +2,17 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 11:54 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 12:01 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**Reproducibility.** Three coding agents independently discovered coordinated Hanoi programs. On 20 unseen disk arrangements they completed 159, 160 and 160 of 160 trials under the 50 Hz physical audit. All three passed 100/100 native trials.
+**Contact.** One frozen mouse program completed all 100 paired trials at both 50 Hz and 10 Hz. Checking every physics step, 52 full-rate trajectories and zero sparse trajectories stayed within 5 mm of simulated hand contact penetration.
 
-**Generalization.** Rotating the entire board by six degrees in either direction gave zero official successes in 80 trials per direction for every program on those unseen arrangements.
+**Mechanism.** At 10 Hz the average time beyond 5 mm increased by 736 milliseconds per episode (paired 95% interval 626 to 848). The largest change in finger commands during the slide increased on every layout.
 
-**Scope.** The three discoveries share the simulator, task description and privileged pose interface. The custom resets probe two distinct changes within one task. Neither requires persistent memory.
+**Scope.** A contact-depth diagnostic does not determine real forces, safety or hardware damage. The high-rate audit reuses the original starts.
 
-**In progress.** Testing coordinate reuse across the three frozen programs, higher-rate contact evidence and sparse observations.
+**In progress.** Testing delayed feedback and smoothing in mouse manipulation, coordinate reuse in Hanoi and single-object interventions in assembly.
 
-[Three independent discoveries](reports/dex11_puzzle.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+[High-rate contact audit](reports/dex11_depth_clock.md) · [Hanoi replication](reports/dex11_puzzle.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)
 
