@@ -1,5 +1,9 @@
 # What must a robot program know?
 
+## Which measurements matter?
+
+With full state the first frozen Heuristic Learning program on each of eleven tasks scored 550/550. Holding object position at reset cost 350 successes. Holding orientation instead cost 200. A material command change occurred in 1,150 sensor interventions. In 600 of those the robot still passed. Of the 550 reference passes, 500 had a physical event witness, 400 met the role check and 232 also fell within the sampled hand-depth screen. [Decision analysis](dex11_channel.md)
+
 ## Before contact and during motion
 
 On a single shared movement, carrying the estimated peg with the wrist increased position error before contact from 1.02 to 116.61 mm. During transport the same rule cut error from 201.15 to 18.61 mm. This is a mechanism check on one movement. After a shared early peg correction, late position updates yielded 12/12 physical insertions and late orientation updates yielded 1/12. Five timed full readings also yielded 12/12. None of these trials met the two-hand requirement. [Matched development tests](dex11_sparse_pose.md)

@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 08:39 UTC. A tablet pilot found 8/8 strict passes with exact finger angles and 8/8 under either sign of constant 0.25 milliradian bias. With 0.25 milliradian frame noise the same controller passed 0/8. A fixed schedule passed 6/8 under every finger condition. A change in press timing alone is a poor proxy for failure. [Closed-loop pilot](reports/dex11_precision.md) · [Assembly sensing](reports/dex11_trigger.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+January 2, 2027 at 08:45 UTC. With full state the first frozen Heuristic Learning program on each of eleven tasks scored 550/550. Holding object position at reset cost 350 successes. Holding orientation instead cost 200. A material command change occurred in 1,150 sensor interventions. In 600 of those the robot still passed. Of the 550 reference passes, 500 had a physical event witness, 400 met the role check and 232 also fell within the sampled hand-depth screen. [Observation groups](reports/dex11_channel.md) · [Tablet pilot](reports/dex11_precision.md) · [HL questions](reports/dex11_hl.md) · [Prior work](reports/dex11_world_review.md) · [Costs](COSTS.md)
 
 
 ## X24 final review recorded January 1, 2027

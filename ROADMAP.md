@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The larger tablet replication and filter development use separate layouts. We are checking the effects of withholding one observation channel at a time across eleven tasks. Independent hammer and camera discovery are subject to queue delays. [Closed-loop pilot](reports/dex11_precision.md) · [Assembly sensing](reports/dex11_trigger.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+The other 22 frozen programs are queued for a prospective test of the same pose dependencies. Periodic sensing, module transfer, tablet noise and challenged vision are under evaluation. Motor and observer discoveries have separate deadlines. Resource queues limit interactive trials. [Observation groups](reports/dex11_channel.md) · [Tablet pilot](reports/dex11_precision.md) · [HL questions](reports/dex11_hl.md) · [Prior work](reports/dex11_world_review.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

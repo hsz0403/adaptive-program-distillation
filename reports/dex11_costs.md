@@ -333,3 +333,9 @@ January 2 at 08:25 UTC. Dexterity totals cover 651,938 settled core seconds and 
 The closed-loop pilot used 31,664 commands, 542.43 CPU seconds and 557 allocated core seconds including verification. No GPU allocation or additional paid model calls. Discovery costs are separate. Inference usage remains unknown. [Diagnostic](dex11_precision.md)
 
 January 2 at 08:39 UTC. Dexterity totals cover 656,200 settled core seconds and 637,764.8 CPU seconds. Sensing experiments recorded 164,358 settled core seconds and 159,550.6 CPU seconds as of 08:39 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Which measurements matter?
+
+The paired study used 2,100 episodes, 1,438,600 actions, 14,733.59 CPU seconds and 15,136 allocated core seconds. Across 111 allocations, eligible queue time summed to 2,578 seconds, overlapping across workers. No new agent search, paid API calls or GPU allocations. Historical inference costs remain unknown. [Diagnostic](dex11_channel.md)
+
+January 2 at 08:45 UTC. Dexterity totals cover 659,000 settled core seconds and 640,505.9 CPU seconds. Sensing experiments recorded 168,606 settled core seconds and 163,703.6 CPU seconds as of 08:45 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

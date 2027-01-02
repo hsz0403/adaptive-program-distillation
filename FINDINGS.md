@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A fixed schedule passed 6/8 under every finger condition. A change in press timing alone is a poor proxy for failure. Four independent layouts contributed two trials each per condition. A larger test was locked before we read these pilot success counts. [Closed-loop pilot](reports/dex11_precision.md) · [Assembly sensing](reports/dex11_trigger.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+A material command change occurred in 1,150 sensor interventions. In 600 of those the robot still passed. Of the 550 reference passes, 500 had a physical event witness, 400 met the role check and 232 also fell within the sampled hand-depth screen. This isolates a single measurement group after initialization in each trial. Different discoveries could use different cues, and individual omissions do not identify a minimum joint sensor set. [Observation groups](reports/dex11_channel.md) · [Tablet pilot](reports/dex11_precision.md) · [HL questions](reports/dex11_hl.md) · [Prior work](reports/dex11_world_review.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
