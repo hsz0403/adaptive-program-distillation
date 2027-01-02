@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-On 64 different layouts the same two-image program passed 53 with the nominal view and zero with official visual randomization. All 64 randomized failures occurred before the first motor command. These tests isolate sensing for one frozen Heuristic Learning motor program with an engineered visual front end. They measure within-episode correction. Persistent adaptation and performance on real hardware remain open. [Hammer RGB](reports/dex11_strike_images.md) · [Timing pilots](reports/dex11_sensing_events.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Across 50 paired layouts, removing information about a push from the camera pose increased residual error by 0.331 mm (95% interval 0.316 to 0.347). Every two-handed trial still passed the physical screen. These are state-based causal tests on two different frozen Heuristic Learning programs. Both expose feedback effects within an episode. Neither demonstrates persistent learning. [State interventions](reports/dex11_selective_feedback.md) · [Hammer RGB](reports/dex11_strike_images.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

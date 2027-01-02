@@ -1,5 +1,9 @@
 # Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation
 
+## Which state measurements matter?
+
+With external state at 0.5 Hz, the frozen hammer program achieved 29/64 loaded strikes. Correcting height alone at one decision gave 64/64. Updating every hammer field except height gave 4/64. A wrist-based height estimate also gave 64/64 and needed no extra external reading. Across 50 paired layouts, removing information about a push from the camera pose increased residual error by 0.331 mm (95% interval 0.316 to 0.347). Every two-handed trial still passed the physical screen. [Matched interventions](dex11_selective_feedback.md)
+
 ## Hammering from one or two images
 
 A second RGB image increased physically supported hammer completions from 13/64 to 57/64 under fixed camera calibration. The gain was 68.8 percentage points with a paired 95% interval of 57.8 to 79.7. On 64 different layouts the same two-image program passed 53 with the nominal view and zero with official visual randomization. All 64 randomized failures occurred before the first motor command. [Paired tests and costs](dex11_strike_images.md)

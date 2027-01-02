@@ -285,3 +285,9 @@ January 2 at 07:31 UTC. Dexterity totals cover 634,004 settled core seconds and 
 The two hammer studies used 3,322.91 CPU seconds and 3,651 allocated core seconds in 130 allocations, including auditing. Summed eligible queue time was 2,130 seconds across jobs. No GPUs or additional paid APIs were used. The inherited motor discovery and visual engineering costs are separate. Model inference costs are unknown. [Per-completion costs](dex11_strike_images.md)
 
 January 2 at 07:35 UTC. Dexterity totals cover 634,967 settled core seconds and 617,101.0 CPU seconds. Sensing experiments recorded 117,290 settled core seconds and 113,604.9 CPU seconds as of 07:35 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Paired intervention cost
+
+The two completed studies and the hammer integration check used 11,262.33 CPU seconds and 11,597 allocated core seconds. The invalid first camera study separately used 1,993.13 CPU seconds and 2,080 core seconds, already recorded. There were no GPUs or additional paid API calls. Historical program discovery and unknown model costs are separate. [Measurements](dex11_selective_feedback.md)
+
+January 2 at 07:43 UTC. Dexterity totals cover 638,450 settled core seconds and 620,498.3 CPU seconds. Sensing experiments recorded 125,695 settled core seconds and 121,831.4 CPU seconds as of 07:43 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

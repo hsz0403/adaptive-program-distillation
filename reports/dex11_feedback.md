@@ -1,5 +1,9 @@
 # Which parts of a successful motion are necessary?
 
+## Which state measurements matter?
+
+With external state at 0.5 Hz, the frozen hammer program achieved 29/64 loaded strikes. Correcting height alone at one decision gave 64/64. Updating every hammer field except height gave 4/64. A wrist-based height estimate also gave 64/64 and needed no extra external reading. Across 50 paired layouts, removing information about a push from the camera pose increased residual error by 0.331 mm (95% interval 0.316 to 0.347). Every two-handed trial still passed the physical screen. [Matched interventions](dex11_selective_feedback.md)
+
 ## Two arms, two different questions
 
 Do both arms contribute to success? Does the controller require updated object readings? We originally expected both command streams to matter in microwave, Hanoi and photography, where both hands made contact in distinct roles. We also expected right-hand-only replay to work in tablet and assembly. These are exploratory predictions made after the first nominal contact audit and before the interventions.

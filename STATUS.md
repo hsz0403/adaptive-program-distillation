@@ -2,16 +2,16 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 07:38 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 07:44 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**Second image.** A second RGB image increased physically supported hammer completions from 13/64 to 57/64 under fixed camera calibration. The gain was 68.8 percentage points with a paired 95% interval of 57.8 to 79.7.
+**Hammer height.** With external state at 0.5 Hz, the frozen hammer program achieved 29/64 loaded strikes. Correcting height alone at one decision gave 64/64. Updating every hammer field except height gave 4/64. A wrist-based height estimate also gave 64/64 and needed no extra external reading.
 
-**Visual shift.** On 64 different layouts the same two-image program passed 53 with the nominal view and zero with official visual randomization. All 64 randomized failures occurred before the first motor command.
+**Camera support.** Across 50 paired layouts, removing information about a push from the camera pose increased residual error by 0.331 mm (95% interval 0.316 to 0.347). Every two-handed trial still passed the physical screen.
 
-**Scope.** These tests isolate sensing for one frozen Heuristic Learning motor program with an engineered visual front end. They measure within-episode correction. Persistent adaptation and performance on real hardware remain open.
+**Scope.** These are state-based causal tests on two different frozen Heuristic Learning programs. Both expose feedback effects within an episode. Neither demonstrates persistent learning.
 
-**In progress.** Independent discovery continues for camera manipulation and sparse hammer estimation. The target comparison remains blind. The next visual audit compares geometric framing with the saved photograph.
+**In progress.** Pilots are testing delayed RGB delivery and whether a single visual calibration can replace repeated camera measurements. Independent discovery continues. Transfer scores remain closed.
 
-[Hammer RGB](reports/dex11_strike_images.md) · [Timing pilots](reports/dex11_sensing_events.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+[State interventions](reports/dex11_selective_feedback.md) · [Hammer RGB](reports/dex11_strike_images.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)
