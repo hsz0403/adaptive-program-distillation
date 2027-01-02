@@ -70,7 +70,7 @@ With 1 mm and 1° errors changing every tick, a tablet controller advanced past 
 
 The third independent short-goal photography controller scored 0/100 in both nominal and randomized physics. Across three nominal discoveries the individual results are 100, 0 and 0 out of 100. The latest failure involved a sustained shutter contact. A supervised repair of the second controller is in development.
 
-The third water and glasses selections are frozen. Engineering evaluation for microwave recovery is queued or running. A strategy that waited for the load to settle failed all 12 noisy development probes, including all four without a push. The selected alternative completed the physical sequence in 10 of those 12. No independent test outcomes were used to choose it.
+The third water and glasses selections are frozen. The [microwave recovery study](dex11_microwave.md) has since finished. A strategy that waited for the load to settle failed all 12 noisy development probes, including all four without a push. The selected alternative completed the physical sequence in 10 of those 12. No independent test outcomes were used to choose it.
 
 [Contact and timing](dex11_bucket.md) · [Failed task transitions](dex11_tablet.md) · [Physical perturbations](dex11_disturbances.md)
 
@@ -127,3 +127,9 @@ Numerical tuning gained 41 official completions over the starting versions but g
 ## Scoring after the picture has been taken
 
 One corrected program held the shutter for an average of 789 ms before receiving credit. The logo touched the edge in 38/100 saved images but in only 15/100 live views at scoring. Inspecting the last frame alone misses 23 cases. The full square frame still contained the logo. The display crop made the difference. [Same-action rendering and physical audit](dex11_photography.md)
+
+## Displacement and passage
+
+A first crossing beside the oven can invalidate the original passage check. An added finite opening check agreed with official success on 1,440 custom trials. The extra check had been specified before these trials. The early tracking gain over the parent survived both definitions. [Paired evidence](dex11_microwave.md)
+
+On new development scenes a common height error left Hanoi and photography at 24/24 official completions each. Only 8 and 12 trials respectively passed the physical screen. Mouse lost 15 official completions and watering lost six. [Measurement audit](dex11_adaptation.md)

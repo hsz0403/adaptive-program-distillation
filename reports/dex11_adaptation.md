@@ -39,3 +39,55 @@ A fixed watering revision met all 54 physical checks across six development layo
 In all eleven tasks the surface height varies across starts. A common vertical registration error can preserve every displacement between visible objects while changing the hand's approach to the surface. We moved the measured heights of every object, fixture and the table together, keeping the underlying scene and robot readings exact. These are custom 5 and 10 mm shifts in both directions. The magnitudes are sensitivity tests. We have no specific hardware calibration measurements.
 
 The development screen pairs five conditions on six starts per task using one prior engineering controller each. We will consider up to four tasks with at least five physical completions on six clean starts and a mean decline of at least 15 percentage points under the shifted measurements. Perfect correction is equivalent to restoring the unmodified inputs. A robust fixed strategy or calibration from one interaction may already suffice. The limited range of table heights could itself support a statistical estimate. We will test such alternatives before attributing a gain to persistent manipulation memory.
+
+## When do hand and object heights have to agree?
+
+On new development scenes a common height error left Hanoi and photography at 24/24 official completions each. Only 8 and 12 trials respectively passed the physical screen. Mouse lost 15 official completions and watering lost six.
+
+The table gives **official / physical** counts, each out of six development layouts. Physical counts require official completion and a task-specific interaction check. We varied every nonrobot pose height together. Each layout contributes to all five columns. This is a coarse screening experiment on one existing engineering program per task, with neither new discoveries nor a benchmark average. At this size 6/6 gives a 95% Wilson interval of 61.0 to 100%. A single lost start changes the rate by nearly 17 points.
+
+| Task | Motor | Clean | −5 mm | +5 mm | −10 mm | +10 mm |
+|---|---|---:|---:|---:|---:|---:|
+| Water plant | E51 | 6 / 6 | 6 / 6 | 6 / 6 | 6 / 6 | 0 / 0 |
+| Fold glasses | E55 | 6 / 6 | 6 / 6 | 6 / 6 | 6 / 6 | 0 / 0 |
+| Click mouse | E33 | 6 / 6 | 1 / 0 | 2 / 1 | 6 / 1 | 0 / 0 |
+| Pinch tongs | U05 | 6 / 6 | 6 / 6 | 6 / 6 | 6 / 6 | 6 / 6 |
+| Pick bucket | E53 | 6 / 6 | 6 / 6 | 6 / 6 | 6 / 6 | 6 / 6 |
+| Hammer nail | E12 | 6 / 0 | 6 / 0 | 6 / 0 | 6 / 0 | 6 / 0 |
+| Microwave cook | E57 | 6 / 6 | 6 / 6 | 6 / 6 | 6 / 6 | 6 / 6 |
+| Unlock ipad | E14 | 6 / 0 | 6 / 0 | 6 / 0 | 0 / 0 | 0 / 0 |
+| Hanoi | E23 | 6 / 6 | 6 / 6 | 6 / 2 | 6 / 0 | 6 / 0 |
+| Assembly | E17 | 6 / 6 | 6 / 6 | 6 / 6 | 6 / 6 | 6 / 6 |
+| Photograph | E59 | 6 / 6 | 6 / 6 | 6 / 0 | 6 / 6 | 6 / 0 |
+
+The prespecified screen selected mouse, Hanoi, photography and watering by mean physical decline. Watering and glasses tied, so the lower maximum contact depth determined the fourth slot. Hammer results use a provisional command-frequency check that can miss strikes. The historical tablet controller used the stand and missed the holding condition even without error. These rows cannot diagnose lost hand roles from a clean success. Four tasks retained all physical completions across the tested shifts. No individual device was observed repeatedly.
+
+### Can the initial packet alone reveal the error?
+
+We constructed pairs of plausible scenes with a **20 mm** difference in true surface height. The lower scene received +10 mm measurement error and its higher counterpart −10 mm. We used the same random draws except for table height and translated object placements with the surface. We varied height within the supported range. These are custom controls, without official task scoring.
+
+At reset the largest difference in any permitted scalar after quaternion sign alignment was below 3 × 10⁻¹⁶ across 88 pairs, eight per task. Only 60/88 agreed exactly on every scalar comparison. We issued the same admissible resting command for 25 actions, with no deliberate probing. Robot measurements remained identical. Four pairs developed differences above 10⁻⁶ in other channels, one for tongs, one for Hanoi and two for assembly. The maximum was 0.000344 in the packet's native units. This suggests that tiny numerical differences can grow during passive contact. We cannot claim that every quiet history is indistinguishable.
+
+### A strong alternative explanation for a memory gain
+
+Suppose a sensor has a stable, uniform bias of width D = 20 mm, the true height varies independently over H = 50 mm, and the observation is the sum. A reading restricts the range of possible biases. After n different starts the remaining posterior is uniform on the intersection of these intervals and the original range. Two candidate biases separated by x survive the same observation with conditional probability 1 − x/H. Integrating over possible pairs gives the expected absolute error of the posterior midpoint in mm.
+
+$$
+\operatorname{MAE}(n) = \frac{1}{2D} \int_0^D (D-x)(1-x/H)^n\,dx.
+$$
+
+Before seeing any height the error is 5.00 mm. The query start alone reduces it to 4.33 mm. With ten support starts and the query, the error falls to 1.68 mm. These are analytical predictions about a passive sensor under an explicit distribution. They do not measure task success. We must compare a program that acts on the object with this simple source of information and with an in-episode probe. Can touching the table briefly recover the missing height with enough time left for manipulation? Should a costly dedicated calibration be repeated on every episode?
+
+The height screen used 330 development episodes, 168,664 commands and 1,810.6 simulation CPU seconds plus 5.8 seconds to check the physical outcomes. The controlled scene comparison added 176 episodes, 4,400 commands and 66.4 CPU seconds. These reuse existing motor programs or simple rest commands.
+
+[Screen and Wilson intervals](../tables/dex11_height_screen.csv) · [Paired state checks](../tables/dex11_height_identity.csv) · [Analytical prior benchmark](../tables/dex11_height_prior.csv)
+
+### Can the robot measure the table itself?
+
+The first hand motion missed the surface in all 16 endpoint trials. The wrist was still 14 mm above its commanded height at the last reading in one example. After increasing the available travel and changing the finger posture, the probe touched in 16/16 new trials. At the first detectable flexion the physical contact had begun one or two samples earlier. We used the observed posture and known geometry to estimate the height, including a small correction fitted in development. The peak sampled overlap was 1.91 mm or less.
+
+We froze this **classical calibration** for 32 further development trials at four intermediate offsets on two new layouts for each of the four tasks. The controller received robot and scene observations without contact measurements or feedback from the evaluator. Contact occurred on all 32. The reconstructed height estimate had mean absolute error **0.201 mm** and maximum **0.431 mm**. The peak sampled overlap was 1.95 mm or less. The recorded overlaps are geometric estimates at 50 Hz. They cannot rule out transient forces or damage. Only eight layouts underlie these 32 measurements.
+
+The first 64 calibration probes used 12,848 commands and 207.6 worker CPU seconds, excluding wrapper and audit overhead. [All three development stages](../tables/dex11_height_probe.csv)
+
+The probe consumes 239 commands, or 4.78 seconds. We are checking whether it leaves time for the actual task. The 84-trial development comparison includes repeated motion with the estimate discarded and with the exact state restored after probing. These comparisons can separate an inaccurate estimate from the cost of the motion itself. A successful calibration on a single start could reduce the incremental value of persistent memory.

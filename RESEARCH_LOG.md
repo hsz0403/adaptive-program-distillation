@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027. Three independent camera controllers went from 0/100 to 100/100 official completions after an evaluator-informed change to their aiming reference. Only one of those three corrected programs passed the full physical audit. One corrected program held the shutter for an average of 789 ms before receiving credit. The logo touched the edge in 38/100 saved images but in only 15/100 live views at scoring. Inspecting the last frame alone misses 23 cases. [Optical and load evidence](reports/dex11_photography.md) · [Comparison figure](figures/dex11_optics.png) · [Numerical study](reports/dex11_scaling.md) · [Shared height errors](reports/dex11_adaptation.md)
+January 2, 2027. After a 35 mm displacement of the food, the revised microwave program completed 80/80 trials with both hand roles and clear passage. The inherited controller completed 10/80. The paired gain was 87.5 percentage points (95% interval 81.25 to 93.75) across 40 layouts. On new development scenes a common height error left Hanoi and photography at 24/24 official completions each. Only 8 and 12 trials respectively passed the physical screen. Mouse lost 15 official completions and watering lost six. [Microwave evidence](reports/dex11_microwave.md) · [Timing figure](figures/dex11_microwave.png) · [Height controls](reports/dex11_adaptation.md) · [All 11 tasks](tables/dex11_main_results.csv)
 
 
 ## X24 final review recorded January 1, 2027

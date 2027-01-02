@@ -111,3 +111,7 @@ Errors matter when a controller uses the affected measurement. A poor estimate b
 The eight paired interventions used 400 trials, 432,381 commands and 5,827.7 simulation CPU seconds. Motion reconstruction, witness checks and the shared paired analyses took 65.4 additional CPU seconds. We reused one frozen program.
 
 [Success and error](../tables/dex11_peg_pose.csv) · [Failure stages](../tables/dex11_peg_path.csv) · [Paired contrasts](../tables/dex11_peg_contrasts.csv) · [Error windows](../tables/dex11_peg_windows.csv) · [Figure data](../tables/dex11_peg_motion.csv)
+
+## Feedback after displacement
+
+After a 35 mm displacement of the food, the revised microwave program completed 80/80 trials with both hand roles and clear passage. The inherited controller completed 10/80. The paired gain was 87.5 percentage points (95% interval 81.25 to 93.75) across 40 layouts. One extra observation recovered all 80 official completions when the push came early. When the push followed that observation, the same program fell to 10/80. The controller that tracked the food through approach still scored 80/80, with 13 deep contacts and 13 failures of the original doorway check. [Observation schedule and physical checks](dex11_microwave.md)

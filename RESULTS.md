@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Three independent camera controllers went from 0/100 to 100/100 official completions after an evaluator-informed change to their aiming reference. Only one of those three corrected programs passed the full physical audit. The corrected camera program E59 passed the physical capture checks in all 100 nominal trials. Its right hand lifted the camera first. Its left hand supported 39.6% of the weight around shutter contact. [Optical and load evidence](reports/dex11_photography.md) · [Comparison figure](figures/dex11_optics.png) · [Numerical study](reports/dex11_scaling.md) · [Shared height errors](reports/dex11_adaptation.md)
+After a 35 mm displacement of the food, the revised microwave program completed 80/80 trials with both hand roles and clear passage. The inherited controller completed 10/80. The paired gain was 87.5 percentage points (95% interval 81.25 to 93.75) across 40 layouts. One extra observation recovered all 80 official completions when the push came early. When the push followed that observation, the same program fell to 10/80. The controller that tracked the food through approach still scored 80/80, with 13 deep contacts and 13 failures of the original doorway check. [Microwave evidence](reports/dex11_microwave.md) · [Timing figure](figures/dex11_microwave.png) · [Height controls](reports/dex11_adaptation.md) · [All 11 tasks](tables/dex11_main_results.csv)
 
 
 ## X24 final review

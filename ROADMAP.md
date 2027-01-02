@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Independent assembly and tablet discoveries continue. A paired camera disturbance experiment tests whether the second hand actually limits displacement. Numerical search is continuing past early success across all 33 archived discoveries. The shared height error screen covers all 11 tasks. The next review is due at 04:01 UTC on January 2. [Optical and load evidence](reports/dex11_photography.md) · [Comparison figure](figures/dex11_optics.png) · [Numerical study](reports/dex11_scaling.md) · [Shared height errors](reports/dex11_adaptation.md)
+Five frozen food sensing schedules now face pushes at unannounced times with the same approach duration. A separate experiment tests whether a 4.78-second calibration leaves time to complete the task. Independent assembly and tablet discovery sessions continue. The next scientific review is due at 04:01 UTC on January 2. [Microwave evidence](reports/dex11_microwave.md) · [Timing figure](figures/dex11_microwave.png) · [Height controls](reports/dex11_adaptation.md) · [All 11 tasks](tables/dex11_main_results.csv)
 
 
 ## X24 final review

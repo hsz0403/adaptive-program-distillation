@@ -1,5 +1,13 @@
 # How far can heuristic learning go in dexterous manipulation?
 
+## Can the robot recover when the object moves?
+
+After a 35 mm displacement of the food, the revised microwave program completed 80/80 trials with both hand roles and clear passage. The inherited controller completed 10/80. The paired gain was 87.5 percentage points (95% interval 81.25 to 93.75) across 40 layouts. One extra observation recovered all 80 official completions when the push came early. When the push followed that observation, the same program fell to 10/80. The controller that tracked the food through approach still scored 80/80, with 13 deep contacts and 13 failures of the original doorway check. [Timing, uncertainty and contact](dex11_microwave.md)
+
+On new development scenes a common height error left Hanoi and photography at 24/24 official completions each. Only 8 and 12 trials respectively passed the physical screen. Mouse lost 15 official completions and watering lost six. A probe estimated the sensor error with a mean absolute error of 0.20 mm over 32 development trials. Whether the benefit outweighs the added task time remains open. [Height experiment and passive alternative](dex11_adaptation.md)
+
+Five frozen food sensing schedules now face pushes at unannounced times with the same approach duration. A separate experiment tests whether a 4.78-second calibration leaves time to complete the task. Independent assembly and tablet discovery sessions continue. The next scientific review is due at 04:01 UTC on January 2.
+
 ## Does the benchmark score the photograph that was saved?
 
 Three independent camera controllers went from 0/100 to 100/100 official completions after an evaluator-informed change to their aiming reference. Only one of those three corrected programs passed the full physical audit. One corrected program held the shutter for an average of 789 ms before receiving credit. The logo touched the edge in 38/100 saved images but in only 15/100 live views at scoring. Inspecting the last frame alone misses 23 cases. [Evidence from geometry, force and rendered displays](dex11_photography.md)
@@ -136,7 +144,7 @@ In 64 matched starts the mouse carry program scored 63 nominal clicks, 37 with a
 
 With the left arm held at its starting command, tablet entry stayed at 20/20. Assembly fell from 20/20 to 12/20 with live feedback and to 0/20 under right-hand replay. Can a single change to a command limit rescue failed insertions? A new 64-scene test holds the instructions and motor program fixed apart from that change. Further studies test pose assumptions, heavy loads and recovery after movement before pickup.
 
-Third independent short-goal sessions have begun on water, glasses and mouse. The three newly frozen camera and microwave assignments await independent assessment. A revised glasses controller is also under evaluation. All historical selections remain separate.
+The [full set of independent controlled discoveries](dex11_discovery.md) now includes three attempts for every task. The earlier selections remain frozen.
 
 [Robustness by condition](dex11_robustness.md) · [Why did eight insertions fail?](dex11_wording.md) · [Sensitivity to small errors](dex11_generalization.md) · [Current matrix](../tables/dex11_main_results.csv)
 
@@ -146,7 +154,7 @@ The revised bucket lift took 43% fewer commands. Both programs scored 100/100 un
 
 With 1 mm and 1° errors changing every tick, a tablet controller advanced past the first digit before any sampled first-key touch on 94/100 starts. It completed none. The third independent short-goal photography controller scored 0/100 in both nominal and randomized physics. Across three nominal discoveries the individual results are 100, 0 and 0 out of 100. The latest failure involved a sustained shutter contact. A supervised repair of the second controller is in development.
 
-The third water and glasses selections are frozen. Engineering evaluation for microwave recovery is queued or running. A strategy that waited for the load to settle failed all 12 noisy development probes, including all four without a push. The selected alternative completed the physical sequence in 10 of those 12. No independent test outcomes were used to choose it.
+The third water and glasses selections are frozen. The [microwave recovery study](dex11_microwave.md) has since finished. A strategy that waited for the load to settle failed all 12 noisy development probes, including all four without a push. The selected alternative completed the physical sequence in 10 of those 12. No independent test outcomes were used to choose it.
 
 [Bucket measurements](dex11_bucket.md) · [Applied forces](dex11_disturbances.md) · [Tablet transitions](dex11_tablet.md) · [Discovery outcomes](../tables/dex11_main_results.csv)
 
