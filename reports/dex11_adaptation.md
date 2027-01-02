@@ -1,5 +1,9 @@
 # When would persistent adaptation help?
 
+## Shared sensor error across four tasks
+
+On 64 fresh devices across four tasks, a single table touch per episode improved completion with the required hand roles by 18.8 percentage points over the strongest fixed controls and 30.1 points over the same motion without its measurement. Mouse accounted for 39 of 48 extra completions over fixed controls. All 64 calibrated mouse runs exceeded 5 mm of sampled overlap. With the depth screen the pooled advantage fell to 5.9 points. Fresh calibration achieved 64/64 role-qualified completions on each task. No task met the registered condition for testing whether persistent memory improves success. Avoiding repeat probes is a separate efficiency question. [Test and uncertainty](dex11_touch.md)
+
 A controller that corrects motions using live state can still have no memory from one episode to the next. We begin with strong fixed alternatives. The [tongs](dex11_density.md) and [tablet](dex11_tablet.md) studies evaluate those alternatives on new scenes. Neither supplies a persistent-learning result.
 
 ## Decision after fixed-control tests

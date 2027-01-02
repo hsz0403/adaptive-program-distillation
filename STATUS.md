@@ -2,12 +2,14 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 05:12 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 05:24 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**New evidence.** In ten randomized pairs of Heuristic Learning searches, adding an explicit grasp instruction increased the required hand behavior from 0/10 to 8/10 programs. All 20 passed every official trial. In 94 of 100 force replays from explicitly instructed programs, the left hand exerted a net downward force during the task event. None met the stricter test for carrying the load without surface support.
+**New evidence.** On 64 fresh devices across four tasks, a single table touch per episode improved completion with the required hand roles by 18.8 percentage points over the strongest fixed controls and 30.1 points over the same motion without its measurement. Mouse accounted for 39 of 48 extra completions over fixed controls. All 64 calibrated mouse runs exceeded 5 mm of sampled overlap. With the depth screen the pooled advantage fell to 5.9 points.
 
-**In progress.** The preregistered 3,000-trial stability test, frequency sweep, timing experiments and independent observer searches are under way. Scheduler delays limit development feedback. The next decision is whether a second hand improves completion as well as stability. The source-only estimator comparison remains blind.
+Fresh calibration achieved 64/64 role-qualified completions on each task. No task met the registered condition for testing whether persistent memory improves success. Avoiding repeat probes is a separate efficiency question.
 
-[Randomized comparison](reports/dex11_instruction.md) · [Physical validity](reports/dex11_replication.md) · [Active sensing](reports/dex11_active.md) · [Observers](reports/dex11_world.md) · [Cost ledger](COSTS.md)
+**In progress.** Independent observer discovery, measurement frequency tests, a hammer RGB pilot and the revised camera evaluation are under way. The next decision is whether calibration reuse can save time after counting the initial measurement. The camera study lost its primary endpoint to an evaluator fault. A fresh replication has started.
+
+[Paired study](reports/dex11_touch.md) · [Camera fault](reports/dex11_disturbances.md) · [Discovery](reports/dex11_instruction.md) · [Observers](reports/dex11_world.md) · [Costs](COSTS.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)

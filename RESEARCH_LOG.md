@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 05:12 UTC. In ten randomized pairs of Heuristic Learning searches, adding an explicit grasp instruction increased the required hand behavior from 0/10 to 8/10 programs. All 20 passed every official trial. One source-only assembly observer is frozen. Its 45-minute session received 12,039 commands of development feedback before the deadline. Four distinct programs were tried. The sixth batch returned after selection and is charged separately. [Randomized comparison](reports/dex11_instruction.md) · [Physical validity](reports/dex11_replication.md) · [Active sensing](reports/dex11_active.md) · [Observers](reports/dex11_world.md) · [Cost ledger](COSTS.md)
+January 2, 2027 at 05:24 UTC. On 64 fresh devices across four tasks, a single table touch per episode improved completion with the required hand roles by 18.8 percentage points over the strongest fixed controls and 30.1 points over the same motion without its measurement. The prospective camera response test is incomplete. A retained evaluator hook concatenated robot poses across successive scenes and stopped 800 of 1,000 episodes before their first command. All 800 failure traces pointed to the same adapter. We kept the 200 executed trials and all failures, with no primary estimate. An independent repeat on 50 fresh layouts isolates each layout in a new process. The controller, interventions, endpoints and analysis remain frozen. No original trial enters that repeat. [Paired study](reports/dex11_touch.md) · [Camera fault](reports/dex11_disturbances.md) · [Discovery](reports/dex11_instruction.md) · [Observers](reports/dex11_world.md) · [Costs](COSTS.md)
 
 
 ## X24 final review recorded January 1, 2027

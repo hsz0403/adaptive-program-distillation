@@ -1,5 +1,9 @@
 # What does the controller correct after a push?
 
+## A failed measurement run
+
+The prospective camera response test is incomplete. A retained evaluator hook concatenated robot poses across successive scenes and stopped 800 of 1,000 episodes before their first command. All 800 failure traces pointed to the same adapter. We kept the 200 executed trials and all failures, with no primary estimate. An independent repeat on 50 fresh layouts isolates each layout in a new process. The controller, interventions, endpoints and analysis remain frozen. No original trial enters that repeat. [Charged resources](../tables/dex11_camera_interruption.csv)
+
 A stable grasp can reject an external disturbance without a change in commands. We tested whether specific feedback channels helped after a real force, allowing the rest of each program to continue running. We also measured their contribution in unperturbed scenes.
 
 ## Two matched interventions

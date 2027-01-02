@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-In 94 of 100 force replays from explicitly instructed programs, the left hand exerted a net downward force during the task event. None met the stricter test for carrying the load without surface support. In a development pilot the second arm reduced tray motion after a push. Both arm settings still completed every insertion. The pre-push positions differed by up to 223 mm. [Randomized comparison](reports/dex11_instruction.md) · [Physical validity](reports/dex11_replication.md) · [Active sensing](reports/dex11_active.md) · [Observers](reports/dex11_world.md) · [Cost ledger](COSTS.md)
+Fresh calibration achieved 64/64 role-qualified completions on each task. No task met the registered condition for testing whether persistent memory improves success. Avoiding repeat probes is a separate efficiency question. Mouse accounted for 39 of 48 extra completions over fixed controls. All 64 calibrated mouse runs exceeded 5 mm of sampled overlap. With the depth screen the pooled advantage fell to 5.9 points. [Paired study](reports/dex11_touch.md) · [Camera fault](reports/dex11_disturbances.md) · [Discovery](reports/dex11_instruction.md) · [Observers](reports/dex11_world.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

@@ -1,0 +1,3 @@
+group,episodes,commands,cpu_seconds,primary_available
+failed_before_control,800,0,545.4899999999976,0
+executed,200,139338,1426.3500000000013,0

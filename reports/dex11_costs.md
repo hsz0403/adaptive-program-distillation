@@ -213,3 +213,9 @@ The short and expanded goals used 524,862 and 636,916 development commands and 7
 One source-only assembly observer is frozen. Its 45-minute session received 12,039 commands of development feedback before the deadline. Four distinct programs were tried. The sixth batch returned after selection and is charged separately. [Observer development costs](../tables/dex11_source_observer_budget.csv)
 
 Accounting retrieved January 2 at 05:12 UTC records 4,453 settled dexterity allocations including 24 unsuccessful, 589,496 allocated core seconds and 573,169.6 measured CPU seconds. The integrated sensing study separately recorded 29,638 settled core seconds and 28,612.6 measured CPU seconds at 05:12 UTC. Accounting lags completed work. No GPU allocations or new paid API charges. Token use and model inference cost are unknown.
+
+## Fresh calibration versus fixed control
+
+The 1,792 evaluations used 1,086,917 commands and 11,870.5 simulation CPU seconds. Each active or sham probe took 239 commands (4.78 simulated seconds) inside the native horizon. Development used 95,520 commands in the earlier study. Neither allocated CPU time nor model access is economically free. [Paired evaluation](dex11_touch.md) · [Failed camera evaluation costs](../tables/dex11_camera_interruption.csv)
+
+January 2 accounting at 05:23 UTC recorded 4,475 settled dexterity allocations including 24 unsuccessful, 591,580 allocated core seconds and 575,170.2 measured CPU seconds. The integrated sensing study separately recorded 33,716 settled core seconds and 32,574.5 measured CPU seconds at 05:23 UTC. Accounting lags completed work. No GPU allocations or new paid API charges. Token use and model inference cost are unknown.

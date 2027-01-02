@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The preregistered 3,000-trial stability test, frequency sweep, timing experiments and independent observer searches are under way. Scheduler delays limit development feedback. The next decision is whether a second hand improves completion as well as stability. The source-only estimator comparison remains blind. [Randomized comparison](reports/dex11_instruction.md) · [Physical validity](reports/dex11_replication.md) · [Active sensing](reports/dex11_active.md) · [Observers](reports/dex11_world.md) · [Cost ledger](COSTS.md)
+Independent observer discovery, measurement frequency tests, a hammer RGB pilot and the revised camera evaluation are under way. The next decision is whether calibration reuse can save time after counting the initial measurement. The camera study lost its primary endpoint to an evaluator fault. A fresh replication has started. [Paired study](reports/dex11_touch.md) · [Camera fault](reports/dex11_disturbances.md) · [Discovery](reports/dex11_instruction.md) · [Observers](reports/dex11_world.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

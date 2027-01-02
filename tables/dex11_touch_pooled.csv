@@ -1,0 +1,7 @@
+control,estimate,hi,lo,metric,interval_percent
+best_population_fixed,0.11328125,0.1328125,0.08203125,native,95
+sham,0.140625,0.171875,0.109375,native,95
+best_population_fixed,0.1875,0.23046875,0.140625,role,97.5
+sham,0.30078125,0.37890625,0.2265625,role,97.5
+best_population_fixed,0.05859375,0.09375,0.02734375,safe,95
+sham,0.171875,0.22265625,0.12109375,safe,95
