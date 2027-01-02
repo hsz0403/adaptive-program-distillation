@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Checking a fixed late reading against an active decision, object-specific errors in transfer and the effect of delayed measurements. [Sensing after a push](reports/dex11_push.md) · [Hanoi replication](reports/dex11_puzzle.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+Replicating observation budgets across all 33 original discoveries and testing which object estimate caused reverse transfer to fail. [Search checkpoints](reports/dex11_headstart.md) · [Contact audit](reports/dex11_depth_clock.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review

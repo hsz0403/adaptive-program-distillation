@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-After a brief lateral push, two independently discovered assembly estimators each achieved 50/50 insertions with live sensing. The third fell from 50/50 to 16/50. With the same third estimator and eight fixed readings, 50/50 succeeded. Across the three discoveries, live requests lost four insertions and gained none versus borrowing another trial’s schedule. The mean difference was −2.7 points. The 95% interval widened from −5.3 to −0.7 over layout pairs to −9.3 to 0 when resampling discoveries too. [Sensing after a push](reports/dex11_push.md) · [Hanoi replication](reports/dex11_puzzle.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+At 15 minutes the searches with an inherited assembly estimator averaged 22.7 percentage points more verified hammer strikes. One of three search pairs accounted for the entire difference. At final selection all six scored 50/50. The interval for the change in advantage was 18.0 to 26.7 points over layouts alone. Resampling the search pairs too widened it to 0 to 66.0 points. The earliest advantage did not replicate across discoveries. [Search checkpoints](reports/dex11_headstart.md) · [Contact audit](reports/dex11_depth_clock.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review

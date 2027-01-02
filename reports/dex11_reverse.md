@@ -53,3 +53,7 @@ The 1,250 evaluation trials used 726,338 commands, 54,056 measurement packets, 1
 An independent audit will compare estimates, actions and object associations on the stored paths. Can a mechanism distinguish a pose held fixed from one propagated by the wrong hand? Does transfer fail on the moving part, its fixture, or the interaction between them? The decisive outcome is the benefit over a strong generic alternative across fresh tasks. The higher of three discovery scores cannot answer it.
 
 [Per-program counts and intervals](../tables/dex11_reverse_scores.csv) · [Block comparisons](../tables/dex11_reverse_pairs.csv) · [Crossed and conditional intervals](../tables/dex11_reverse_studies.csv) · [Discovery and inherited costs](../tables/dex11_reverse_search.csv) · [Resource accounting](../tables/dex11_reverse_compute.csv)
+
+## A prospective test of archived checkpoints
+
+At 15 minutes the searches with an inherited assembly estimator averaged 22.7 percentage points more verified hammer strikes. One of three search pairs accounted for the entire difference. At final selection all six scored 50/50. The interval for the change in advantage was 18.0 to 26.7 points over layouts alone. Resampling the search pairs too widened it to 0 to 66.0 points. The earliest advantage did not replicate across discoveries. [The full search trajectories](dex11_headstart.md)

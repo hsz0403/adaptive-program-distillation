@@ -519,3 +519,9 @@ January 2 at 11:58 UTC. Dexterity totals cover 720,369 settled core seconds and 
 The 1,150 condition records used 1,110 actual rollouts and 502,531 commands. Identical paths were reused 40 times. The primary evaluation used 14,218.155 CPU seconds and 14,499 allocated core seconds. Diagnostic replay used 22.930 CPU seconds and 32 allocated core seconds. No GPU or additional paid API use. Historical model costs remain unknown. [Schedule and cost](dex11_push.md)
 
 January 2 at 12:06 UTC. Dexterity totals cover 722,568 settled core seconds and 702,506.5 CPU seconds. Sensing experiments recorded 335,045 settled core seconds and 326,456.8 CPU seconds as of 12:06 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Reuse before convergence
+
+The 1,350 evaluation episodes used 440,600 commands and 25,817 pose packets. The technical preflight added 14,726 commands. Including verification, this study used 7,463.173 CPU seconds and 7,706 allocated core seconds. No new policy discovery, GPU allocation or paid API use. Historical inference cost is unknown. [Checkpoint coverage](dex11_headstart.md)
+
+January 2 at 12:10 UTC. Dexterity totals cover 723,667 settled core seconds and 703,586.8 CPU seconds. Sensing experiments recorded 337,555 settled core seconds and 328,883.3 CPU seconds as of 12:11 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

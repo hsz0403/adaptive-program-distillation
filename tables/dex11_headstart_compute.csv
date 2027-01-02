@@ -1,0 +1,2 @@
+study,pilot_steps,allocations,failures,cpu_s,cpu_missing,allocated_core_s,gpu_allocations,eligible_queue_s,timed
+T05,14726,52,0,7463.173,0,7706,0,1211.0,52
