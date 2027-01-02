@@ -1,0 +1,15 @@
+metric,threshold_of_100,discoveries,programs,tasks,first,any_run,at_least_two,every_run
+nominal,1,33,31,11,11,11,10,10
+nominal,10,33,31,11,11,11,10,10
+nominal,50,33,31,11,11,11,10,10
+nominal,80,33,31,11,11,11,10,10
+nominal,90,33,31,11,11,11,10,10
+nominal,95,33,31,11,11,11,10,10
+nominal,100,33,31,11,11,11,10,10
+randomized,1,33,31,11,11,11,10,10
+randomized,10,33,31,11,11,11,10,10
+randomized,50,33,31,11,11,11,10,10
+randomized,80,33,31,11,11,11,10,10
+randomized,90,33,31,11,11,11,10,10
+randomized,95,33,31,11,11,11,10,10
+randomized,100,33,27,11,10,11,9,7

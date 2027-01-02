@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027. All 33 primary programs are frozen. Verified 400 assembly trials with a separate fixed-path analysis, 360 bucket trials, 928 folding trials and 40 full-rate replays. All 360 bucket trials delivered the carton. Averaging readings cut the peak overlap by about 0.34 mm under changing noise. That difference moved many deliveries across a 5 mm screen and none across a 6 mm screen. [Assembly feedback](reports/dex11_feedback.md) · [Faster folding](reports/dex11_glasses.md) · [Bucket sensing](reports/dex11_bucket.md) · [Calibration tests](reports/dex11_adaptation.md)
+January 2, 2027. Closed the controlled panel of 33 independent selections. In 33 independent discoveries, all three programs on each of ten tasks reached 100/100 native success. The three photography programs scored 100, 0 and 0. The official mean was 93.94% across 3,300 unseen starts. The three hammer controllers registered 601 nail advances in 300 trials. All 601 had face contact before the nail moved. None retained that contact when the same command returned. [Full replication report](reports/dex11_replication.md) · [All 33 programs](tables/dex11_native_runs.csv) · [Physical checks](tables/dex11_physical_runs.csv)
 
 
 ## X24 final review recorded January 1, 2027

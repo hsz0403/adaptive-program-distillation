@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-With object readings at 2 Hz, tracking the peg with the moving wrist recovered 50/50 physical insertions from 0/50 with stale poses. Updating position alone produced two official successes and one physically verified insertion. Both assembly programs completed 4/4 clean insertions. A 3 mm tray localization error left 6/16 and a 6 mm error left 0/16 for each program. The smaller error allowed all 16 pegs to enter the opening. Ten of those insertions per program failed the sustained seating test. The position-error results are development screens. [Assembly feedback](reports/dex11_feedback.md) · [Faster folding](reports/dex11_glasses.md) · [Bucket sensing](reports/dex11_bucket.md) · [Calibration tests](reports/dex11_adaptation.md)
+Fixed pose errors cost 212 successes across the 33 controllers. Tablet entry accounted for 209 of those losses. Framewise noise cost 148 successes, including 136 on the tablet. A two-handed carry failed one assigned-hand test. Rechecking the same paths showed that the first Hanoi controller carried both disks with both hands, the second built the tower with one hand and the third used the specified hands. [Full replication report](reports/dex11_replication.md) · [All 33 programs](tables/dex11_native_runs.csv) · [Physical checks](tables/dex11_physical_runs.csv)
 
 
 ## X24 final review

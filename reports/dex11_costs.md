@@ -133,3 +133,17 @@ Additional development of the fixed watering motion used 49,027 commands in 192 
 Rechecking the four independent nominal trajectories across 400 episodes used 4.2 CPU seconds. No additional model calls were needed.
 
 Two microwave workers stopped while constructing a native replay control before either issued an action in the affected trial. The two error records were retained. Recovery uses the same frozen actors, scene bank and intervention schedule. Claims await all eight matched reference replays.
+
+## Primary controlled panel and audit costs
+
+At 01:19 UTC on January 2 the scheduler accounted for 3,137 settled allocations, including 21 unsuccessful records. DEX11 used 390,910 allocated core seconds and 379,953.4 measured CPU seconds. No GPUs or additional paid API calls were used. Codex inference cost and token counts remain unknown. Individual experiment costs below overlap this total.
+
+The 33 controlled searches used 23,386.8 worker CPU seconds. Their paired native and randomized tests used 3,568,329 commands and 38,034.3 CPU seconds. Rechecking the panel, including the alternative Hanoi readings, took 116.5 CPU seconds.
+
+The two sensor conditions added 3,759,336 commands and 39,360.0 simulation CPU seconds for 6,600 trials. The independent packet and statistical checks consumed 85.4 CPU seconds.
+
+The contact analysis used 0.96 CPU seconds on existing physics replays. Those replays took 556.1 CPU seconds in total. These charges overlap the earlier contact studies.
+
+The 100 additional physics replays and checks for the third glasses program took 1,140.5 CPU seconds.
+
+[Costs by independent discovery](../tables/dex11_controlled_cost.csv)

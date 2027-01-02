@@ -103,3 +103,11 @@ Two microwave workers stopped while constructing a native replay control before 
 How should we value a faster delivery that crosses a contact threshold between recorded commands? Should a successful one-handed insertion count toward bimanual competence? Does estimating a sensor offset during the grasp leave any advantage for persistent memory?
 
 [Nominal physical checks on four additional programs](../tables/dex11_single_rechecks.csv)
+
+## What the repeated audits caught
+
+A two-handed carry failed one assigned-hand test. Rechecking the same paths showed that the first Hanoi controller carried both disks with both hands, the second built the tower with one hand and the third used the specified hands. [Interpretation and archived alternatives](dex11_replication.md)
+
+The three hammer controllers registered 601 nail advances in 300 trials. All 601 had face contact before the nail moved. None retained that contact when the same command returned. The initial assumption about the logging point failed. [Pre-update and returned contacts](dex11_hammer.md)
+
+On the third glasses program, all 100 trials ended with case-bottom contact. Only 59 had no hand contact throughout the last 100 ms at full physics resolution. The controller still pressed down in 34. [Signed force and penetration](dex11_glasses.md)

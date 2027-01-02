@@ -1,5 +1,19 @@
 # How far can heuristic learning go in dexterous manipulation?
 
+## Three independent discoveries per task
+
+In 33 independent discoveries, all three programs on each of ten tasks reached 100/100 native success. The three photography programs scored 100, 0 and 0. The official mean was 93.94% across 3,300 unseen starts. Six tasks met the 95/100 threshold on all three runs when we also checked specified hand roles. This count stays at six when shared grips are accepted on Hanoi.
+
+![All 33 independent selections and the physical audit](../figures/dex11_repetition.png)
+
+The 33 frozen controlled programs now have 13,200 verified trials across native, randomized dynamics and two sensor conditions. The task matrix keeps the first selection as its reference. The chart shows all three. [Full study, uncertainty and figure data](dex11_replication.md)
+
+Fixed pose errors cost 212 successes across the 33 controllers. Tablet entry accounted for 209 of those losses. Framewise noise cost 148 successes, including 136 on the tablet.
+
+We are testing whether an extra task instruction changes the roles agents discover. Independent work also tests calibration from grasp motion, rotated puzzles, camera alignment and contact forces. The next review is due at 04:01 UTC on January 2.
+
+## First controlled pass
+
 All 11 first discoveries scored 100/100 on native nominal starts. With native dynamics randomization ten scored 100/100 and tongs scored 99/100. The benchmark covers precise simulator state and a narrow family of resets. Four of the 11 tasks showed hand contact depths exceeding 5 mm. Two of five two-arm tasks were completed using fixture support and only one active hand.
 
 ![Official successes, two sensor conditions and peak nominal overlap by task](../figures/dex11_frontier.png)

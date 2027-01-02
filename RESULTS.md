@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-All 360 bucket trials delivered the carton. Averaging readings cut the peak overlap by about 0.34 mm under changing noise. That difference moved many deliveries across a 5 mm screen and none across a 6 mm screen. The faster glasses controller used 42.6% fewer commands per qualifying nominal delivery [41.4%, 43.2%]. Under official dynamics changes it lost nine qualifying deliveries per hundred. All trials still passed official scoring. The third independent discoveries on glasses, mouse, tongs and bucket each scored 100/100 nominally and 100/100 with official dynamics changes. On glasses only 64/100 met the terminal hand-release check. [Assembly feedback](reports/dex11_feedback.md) · [Faster folding](reports/dex11_glasses.md) · [Bucket sensing](reports/dex11_bucket.md) · [Calibration tests](reports/dex11_adaptation.md)
+The 33 frozen controlled programs now have 13,200 verified trials across native, randomized dynamics and two sensor conditions. The task matrix keeps the first selection as its reference. The chart shows all three. In 33 independent discoveries, all three programs on each of ten tasks reached 100/100 native success. The three photography programs scored 100, 0 and 0. The official mean was 93.94% across 3,300 unseen starts. [Full replication report](reports/dex11_replication.md) · [All 33 programs](tables/dex11_native_runs.csv) · [Physical checks](tables/dex11_physical_runs.csv)
 
 
 ## X24 final review

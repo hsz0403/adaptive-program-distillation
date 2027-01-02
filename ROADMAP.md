@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-How should we value a faster delivery that crosses a contact threshold between recorded commands? Should a successful one-handed insertion count toward bimanual competence? Does estimating a sensor offset during the grasp leave any advantage for persistent memory? All 33 primary independent programs are frozen, three per task. Blind scoring and the cross-program physical review are still in progress. Separate experiments cover randomized task wording, transfer of the motion estimate, and robustness to a tray position error. [Assembly feedback](reports/dex11_feedback.md) · [Faster folding](reports/dex11_glasses.md) · [Bucket sensing](reports/dex11_bucket.md) · [Calibration tests](reports/dex11_adaptation.md)
+We are testing whether an extra task instruction changes the roles agents discover. Independent work also tests calibration from grasp motion, rotated puzzles, camera alignment and contact forces. The next review is due at 04:01 UTC on January 2. [Full replication report](reports/dex11_replication.md) · [All 33 programs](tables/dex11_native_runs.csv) · [Physical checks](tables/dex11_physical_runs.csv)
 
 
 ## X24 final review

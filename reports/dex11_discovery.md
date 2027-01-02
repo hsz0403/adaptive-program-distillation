@@ -51,3 +51,7 @@ Across the first two controlled passes, 22 discovery sessions used 1,355,933 dev
 ## Three controlled discoveries per task frozen
 
 All 33 primary independent programs are frozen, three per task. Blind scoring and the cross-program physical review are still in progress. Separate experiments cover randomized task wording, transfer of the motion estimate, and robustness to a tray position error. The last of the 33, a hammering program, used 13 distinct files in 35 submissions, 259 development episodes, 66,154 commands and 657.9 worker CPU seconds. A complete discovery means that the policy was submitted and sealed. It does not imply successful evaluation. [Discovery receipts](../tables/dex11_discovery_runs.csv)
+
+## Three complete primary passes
+
+In 33 independent discoveries, all three programs on each of ten tasks reached 100/100 native success. The three photography programs scored 100, 0 and 0. The official mean was 93.94% across 3,300 unseen starts. The 33 frozen controlled programs now have 13,200 verified trials across native, randomized dynamics and two sensor conditions. The task matrix keeps the first selection as its reference. The chart shows all three. [All 33 outcomes and failures](dex11_replication.md)

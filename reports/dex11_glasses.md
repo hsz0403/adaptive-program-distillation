@@ -32,3 +32,13 @@ This is a sampling concern, even when the glasses end up resting in the case. Th
 Extra engineering used 109,574 commands over 156 trials and 919.6 measured worker CPU seconds, in addition to E02. The main and component tests used 824,266 commands over 928 trials, plus 36,123 commands in 40 replays. Simulation, replays and the accompanying checks used 7,028.2 CPU seconds. Model inference costs are unknown. These timing results compare simulated execution. They do not price physical wear, damage or safety.
 
 [Aggregate outcomes](../tables/dex11_glasses_delivery.csv) · [Cost ratios](../tables/dex11_glasses_ratios.csv) · [Paired differences](../tables/dex11_glasses_contrasts.csv) · [Physics check](../tables/dex11_glasses_peak.csv)
+
+## Touching, pressing and supporting
+
+On the third glasses program, all 100 trials ended with case-bottom contact. Only 59 had no hand contact throughout the last 100 ms at full physics resolution. The controller still pressed down in 34.
+
+The native score accepts a folded pair in the case. Our original five-reading release test identified 64 trials with no sampled hand contact. Replaying the original actions at the 2 ms physics step found contact between readings in five of those 64 and no changes in the opposite direction. The paired reduction of 5/100 has a Wilson interval of 2.2–11.2% for the fraction missed. The clear fraction at full resolution was 59% [49.2, 68.1].
+
+We separately averaged vertical hand force over the final 100 ms. A magnitude exceeding 10% of the weight counted as pressing when downward or supporting when upward. Of the 41 trials with some contact, 34 met the pressing criterion and none met the supporting criterion. Seven had contact without that much net load. This check distinguishes a tap from net load only approximately. We have no post-termination release data. How much extra time and motion would a verified release require? The 100 additional physics replays and checks for the third glasses program took 1,140.5 CPU seconds.
+
+[Counts and Wilson intervals](../tables/dex11_glasses_terminal.csv)

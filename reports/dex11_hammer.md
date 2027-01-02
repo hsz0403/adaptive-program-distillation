@@ -40,3 +40,21 @@ On the same 100 paired starts, the revised controller reduced the mean of the pe
 One apparent counterexample illustrates why command timing matters. The largest successive position target change increased from 102 to 172 mm. However, the original first command was already 500 mm from the initial measured position, while the revised first position matched the initial position. These are setpoints sent to the native arm controllers. They can move much farther than the physical hand in a single step. A 50 Hz record cannot detect every within-step peak or establish hardware safety. No new rollouts were needed. Intervals use 10,000 resamples of paired starts.
 
 [All measured motions](../tables/dex11_motion.csv) · [Paired hammer comparison](../tables/dex11_hammer_motion.csv)
+
+## The same command can give two different contact records
+
+The three hammer controllers registered 601 nail advances in 300 trials. All 601 had face contact before the nail moved. None retained that contact when the same command returned.
+
+Our first audit identified the task's contact recomputation. We extended the comparison across all three independent controllers. A new check initially assumed equality of the last physics sample and the returned contact list. It failed on the first replay. We retained that failure and compared the two measurement points explicitly. Every difference in detected face-to-head contact coincided with the environment advancing the nail. We checked final displacement and matched the observed states and official success on replay.
+
+| Discovery | Depth advances | Contact frames before task update | After update | Trials with any returned contact |
+|---|---:|---:|---:|---:|
+| First | 200 | 200 | 0 | 0/100 |
+| Second | 201 | 227 | 26 | 2/100 |
+| Third | 200 | 200 | 0 | 0/100 |
+
+The native task measures contact and motion, updates a kinematic nail and recomputes the scene. Reading every tenth physics step **before** the update detected face-to-head contact in 300/300 trials. The same command rate after the update detected contact in 2/300. Separately, we tracked the onset of a loaded face contact while moving down faster than 20 mm/s and touching the handle with at least two finger groups. Physics-rate logs showed at least one such onset in every trial. A single fixed sample just before the update captured those onsets in 100, 21 and 27 trials. Averaging the ten possible sampling phases gave 20%, 26.9% and 20% detection. Detection of a brief onset and detection of sustained contact are different questions.
+
+These measurements establish tool interaction inside this simulator. Insertion is scripted, so they cannot calibrate real penetration or demonstrate a physically sufficient blow. Should a future comparison measure an impulse criterion separately from depth? The contact analysis used 0.96 CPU seconds on existing physics replays. Those replays took 556.1 CPU seconds in total. These charges overlap the earlier contact studies.
+
+[Contact order](../tables/dex11_strike_order.csv) · [Detection and whole-trial intervals](../tables/dex11_strike_metrics.csv) · [Ten sampling phases](../tables/dex11_strike_phases.csv)
