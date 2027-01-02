@@ -1,5 +1,9 @@
 # Does it matter when the program looks?
 
+## Closed-loop tablet comparison
+
+With a biased tablet pose, 0.25 mrad of finger measurement noise reduced strict passes from 49 to 7 on 64 paired layouts. The fixed schedule retained 13 in each condition. On 50 further layouts a three-reading average recovered 32 strict passes versus 8 with raw timing and 15 with a fixed schedule. It lost two clean-signal grips. The joint requirement failed. [Results](dex11_signal.md)
+
 ## Prospective microwave timing test
 
 In a fresh 64-layout microwave comparison, active timing passed 59 physical checks and the same schedule with its trigger disabled passed 60. The paired difference was −1.56 percentage points (95% interval −4.69 to 0). Each passed 63 official trials. The program changed its delivery schedule in 60 layouts. The single additional physical failure was a sampled overlap above 5 mm. No layout improved against the fixed parent. [Paired analysis](dex11_calendar.md)

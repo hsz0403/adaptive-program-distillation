@@ -1,0 +1,13 @@
+study,condition,decreased,hi,increased,lo,mean,metric,primary,dose,gained,lost,ref
+TT7,G0,60,0.984375,0,0.875,0.9375,qualified,False,,,,
+TT7,G0,60,0.984375,0,0.875,0.9375,native,False,,,,
+TT7,G2_bias,42,0.765625,0,0.53125,0.65625,qualified,True,,,,
+TT7,G2_bias,56,0.953125,0,0.796875,0.875,native,False,,,,
+TT8,,,0.48,,0.2,0.34,qualified,,n25,18,1,fixed
+TT8,,,0.48,,0.2,0.34,native,,n25,18,1,fixed
+TT8,,,0.5,,0.22,0.36,qualified,,zero,18,0,fixed
+TT8,,,0.52,,0.24,0.38,native,,zero,19,0,fixed
+TT8,,,0.64,,0.32,0.48,qualified,,n25,26,2,live
+TT8,,,0.88,,0.64,0.76,native,,n25,38,0,live
+TT8,,,0.0,,-0.1,-0.04,qualified,,zero,0,2,live
+TT8,,,0.0,,0.0,0.0,native,,zero,0,0,live

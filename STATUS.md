@@ -2,14 +2,14 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 09:39 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 09:44 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**RQ3.** A three-trial check would have stopped 13 of 33 Heuristic Learning searches at five minutes. Charging the checks left a 17.7% reduction in simulator commands, below the registered 20% requirement.
+**RQ2.** With a biased tablet pose, 0.25 mrad of finger measurement noise reduced strict passes from 49 to 7 on 64 paired layouts. The fixed schedule retained 13 in each condition.
 
-**Physical interpretation.** Across 1,056 new paired starts the rule lost 10 official passes and 65 passes under the additional physical, role and depth checks. A stricter stopping rule preserved all observed totals but cost 7.8% more commands than continuing every search. These estimates replay choices on frozen search histories. A real coding agent might change its search under a different deadline. No live inference savings were measured.
+**Independent test.** On 50 further layouts a three-reading average recovered 32 strict passes versus 8 with raw timing and 15 with a fixed schedule. It lost two clean-signal grips. The joint requirement failed.
 
-**In progress.** The next checks concern whether smoothing can recover a noisy tablet signal and why the camera geometry changed benchmark completion. The independent Hanoi and estimator transfer panels remain open.
+**In progress.** The photography geometry audit examines whether the target reference point explains the change in scores. Independent Hanoi discoveries and cross-task estimator tests continue.
 
-[Stopping test](reports/dex11_routing.md) · [Photography](reports/dex11_marker.md) · [Microwave](reports/dex11_calendar.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+[Tablet study](reports/dex11_signal.md) · [Cost of early stopping](reports/dex11_routing.md) · [Photography](reports/dex11_marker.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)

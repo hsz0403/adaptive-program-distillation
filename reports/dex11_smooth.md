@@ -1,5 +1,9 @@
 # Does a short history make noisy contact timing usable?
 
+## Closed-loop tablet comparison
+
+With a biased tablet pose, 0.25 mrad of finger measurement noise reduced strict passes from 49 to 7 on 64 paired layouts. The fixed schedule retained 13 in each condition. On 50 further layouts a three-reading average recovered 32 strict passes versus 8 with raw timing and 15 with a fixed schedule. It lost two clean-signal grips. The joint requirement failed. [Results](dex11_signal.md)
+
 January 2, 2027 · Heuristic Learning · RQ2 · Engineering and development selection
 
 In four new tablet layouts, averaging three finger readings yielded 7/8 strict passes under 0.25 milliradian noise. The original controller passed 2/8 and a fixed schedule passed 5/8. Doubling the simulated noise left only 1/8 passes with averaging. At this level the fixed schedule still passed 5/8.

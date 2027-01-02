@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The next checks concern whether smoothing can recover a noisy tablet signal and why the camera geometry changed benchmark completion. The independent Hanoi and estimator transfer panels remain open. [Stopping test](reports/dex11_routing.md) · [Photography](reports/dex11_marker.md) · [Microwave](reports/dex11_calendar.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+The photography geometry audit examines whether the target reference point explains the change in scores. Independent Hanoi discoveries and cross-task estimator tests continue. [Tablet study](reports/dex11_signal.md) · [Cost of early stopping](reports/dex11_routing.md) · [Photography](reports/dex11_marker.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

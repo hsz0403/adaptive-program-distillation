@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Across 1,056 new paired starts the rule lost 10 official passes and 65 passes under the additional physical, role and depth checks. A stricter stopping rule preserved all observed totals but cost 7.8% more commands than continuing every search. These estimates replay choices on frozen search histories. A real coding agent might change its search under a different deadline. No live inference savings were measured. [Stopping test](reports/dex11_routing.md) · [Photography](reports/dex11_marker.md) · [Microwave](reports/dex11_calendar.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+On 50 further layouts a three-reading average recovered 32 strict passes versus 8 with raw timing and 15 with a fixed schedule. It lost two clean-signal grips. The joint requirement failed. A fast feedback signal can compensate for poor object measurements only if the signal itself is sufficiently accurate. This controller illustrates a trade-off between the two sensors. Hardware tolerance and transfer to other policies remain open. [Tablet study](reports/dex11_signal.md) · [Cost of early stopping](reports/dex11_routing.md) · [Photography](reports/dex11_marker.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

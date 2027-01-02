@@ -1,0 +1,5 @@
+study,stage,allocations,cpu_s,core_s
+TT7,simulation,32,2953.138,3056
+TT7,verification,1,125.173,131
+TT8,simulation,25,1655.869,1739
+TT8,verification,1,39.667,42

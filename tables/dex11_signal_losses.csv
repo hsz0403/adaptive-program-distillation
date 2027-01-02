@@ -1,0 +1,5 @@
+dose,ref,lost,lost_native,lost_grip_given_native,gained,one_sided_upper
+zero,live,2,0,2,0,0.12061415542204412
+zero,fixed,0,0,0,18,
+n25,live,2,0,2,26,
+n25,fixed,1,1,0,18,
