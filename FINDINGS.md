@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A prediction based on an average of two previous lifts matched the measured wrist predictor on every outcome, even during wrist interruptions. The experiment has not established an advantage for live wrist feedback over this fixed control. These four layouts serve as development evidence. A separate 64-layout test was locked on audit integrity before pilot success counts were opened. [Hammer pilot](reports/dex11_masks.md) · [Tablet filters](reports/dex11_smooth.md) · [Eleven tasks](reports/dex11_channel.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+If a search stopped at the first program to meet the hand-role threshold, the three-try ceiling would cost 1.93 million discovery and validation commands across eleven tasks, averaged over all orders. This is a retrospective scenario. Three estimators tracked the assembly peg on development paths. Transfer to other motors and tasks is still being tested. An accurate replay does not establish better control. [Six-hour review](reports/dex11_world.md) · [Search budget](reports/dex11_effort.md) · [Related work](reports/dex11_world_review.md) · [Observation groups](reports/dex11_channel.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

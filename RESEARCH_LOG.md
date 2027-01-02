@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 08:59 UTC. In a four-layout hammer pilot, updating height alone at the planning step gave four loaded strikes. Updating orientation alone gave none. Horizontal position alone preserved the single stale-pose success. A prediction based on an average of two previous lifts matched the measured wrist predictor on every outcome, even during wrist interruptions. The experiment has not established an advantage for live wrist feedback over this fixed control. [Hammer pilot](reports/dex11_masks.md) · [Tablet filters](reports/dex11_smooth.md) · [Eleven tasks](reports/dex11_channel.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+January 2, 2027 at 09:05 UTC. Among three independent Heuristic Learning searches per task, every task had a program with at least 90 official passes in 100 trials. Nine tasks met the same threshold for intended hand roles and six also met the sampled depth screen. If a search stopped at the first program to meet the hand-role threshold, the three-try ceiling would cost 1.93 million discovery and validation commands across eleven tasks, averaged over all orders. This is a retrospective scenario. [Six-hour review](reports/dex11_world.md) · [Search budget](reports/dex11_effort.md) · [Related work](reports/dex11_world_review.md) · [Observation groups](reports/dex11_channel.md) · [Costs](COSTS.md)
 
 
 ## X24 final review recorded January 1, 2027

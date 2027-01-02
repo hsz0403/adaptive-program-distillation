@@ -20,6 +20,8 @@ A second observation after 0.5 seconds raised official success from 178/528 to 2
 
 ## RQ3. Efficiency and economics
 
+If a search stopped at the first program to meet the hand-role threshold, the three-try ceiling would cost 1.93 million discovery and validation commands across eleven tasks, averaged over all orders. This is a retrospective scenario. [Search effort and acceptance criteria](reports/dex11_effort.md)
+
 The 33 searches used 2,136,495 development commands. The median selected program contained 3,565 source bytes. The median of the 33 nominal per-program median action times was 173.4 microseconds. Fast actions alone cannot establish financial break-even. [Discovery budgets](reports/dex11_scaling.md) · [Controller costs](reports/dex11_costs.md) · [Economic comparisons](reports/economic_analysis.md)
 
 Across 33 five-minute programs on 11 DexJoCo tasks, the coding agents’ 15-minute versions passed 984/1,056 new paired starts. Numerical search on the same starting programs passed 535/1,056. The official gain was 42.5 percentage points (95% interval 31.8 to 54.1). [Matched command ceilings and costs](reports/dex11_continuation.md)

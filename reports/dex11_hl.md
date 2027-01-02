@@ -1,5 +1,9 @@
 # Heuristic Learning for dexterous manipulation
 
+## How much does another discovery buy?
+
+Among three independent Heuristic Learning searches per task, every task had a program with at least 90 official passes in 100 trials. Nine tasks met the same threshold for intended hand roles and six also met the sampled depth screen. [Cost scenarios](dex11_effort.md) · [Prior work on physical verification and efficiency](dex11_world_review.md)
+
 ## Can HL discover a reusable physical estimator?
 
 Three independent HL searches produced frozen assembly estimators. At steps between 2 Hz measurements, the mean peg position errors were 0.313, 0.764 and 0.311 mm on six development trajectories per search. Holding the last pose gave 61.5 to 63.0 mm on those same movements. This is a replay of selected development programs. All 157 recorded development episodes reproduced their estimates exactly with unrequested poses removed. We have no blind estimate of task benefit from these results. [Development audit](dex11_source_observers.md)

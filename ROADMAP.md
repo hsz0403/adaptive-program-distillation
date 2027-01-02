@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-On independent layouts the hammer study compares rotation and position updates and tests the fixed lift estimate. Additional studies test the same estimators across different assembly motors and across tasks. Some short trials have long queue delays. [Hammer pilot](reports/dex11_masks.md) · [Tablet filters](reports/dex11_smooth.md) · [Eleven tasks](reports/dex11_channel.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+The two remaining discoveries per task are being checked on fresh paired starts. Transfer, camera and selective sensing studies are under way. Long queues limit interactive discovery. The next decision is whether measurement savings survive imperfect finger readings. [Six-hour review](reports/dex11_world.md) · [Search budget](reports/dex11_effort.md) · [Related work](reports/dex11_world_review.md) · [Observation groups](reports/dex11_channel.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
