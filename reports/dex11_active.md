@@ -1,5 +1,14 @@
 # Does it matter when the program looks?
 
+## January 2. Two prospective timing experiments
+
+Predicting object motion may help even when the choice of measurement times is unimportant. In the first study, we cross holding or predicting poses with five timing rules for assembly and hammering. We compare requests triggered by the current trial with a development-selected fixed calendar, times borrowed from another trial, uniform spacing and random times. The hard caps are 4, 8, 16 and 32 external packets, including reset. One initial reading and full feedback anchor the curves.
+
+We registered 4,300 conditions over 50 fresh layouts per task. Swapped timing creates 25 independent pairs per task. Exact schedule matches can share a trajectory after checking controller identity and every delivered input. Each comparator is charged its realized readings, and simulation costs are charged only once. We will report both totals. The replay and analysis preflight verified four masked cases and synthetic controls. The primary physical comparison averages over tasks and caps. To favor live requests over both fixed and borrowed timing we require at least five percentage points, a positive lower bound in both 97.5% paired intervals and at most 0.25 extra readings per episode in each comparison.
+
+The second study is a development pilot motivated by the [unknown push times](dex11_observations.md). Only the food pose is metered. The robot and other channels stay live. The pilot tests whether an extra burst after a measured movement helps before grasp. It includes matched schedules, two fixed alternatives, a borrowed schedule and a prediction ablation. A request must precede access to the current food pose. The frozen motor's known reading window limits this finding to one engineering design. This study has no persistent state between episodes.
+
+
 January 2, 2027 UTC · Two engineering pilots on hammering and assembly
 
 **On three new layouts per task, feedback-timed queries, schedules copied from another layout and a fixed calendar gave identical physical success counts at every budget. In hammering, the live times themselves were identical across layouts.** This comparison tests two particular heuristics. It does not establish equivalence or an optimal sensing rate.

@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The January 8 paper addresses reproducibility, generalization and adaptation, and deployment economics in Heuristic Learning. The 11-task frequency sweep and independent observer discovery are under way. Queue delays reduce the number of development trials available within fixed deadlines. Next we will verify the task-wording comparison and test frozen source estimators with target motors held fixed. RGB manipulation and a monetary break-even remain unresolved. [Three questions](reports/dex11_hl.md) · [Timing experiments](reports/dex11_observations.md) · [RGB](reports/dex11_ego.md) · [Costs](reports/dex11_costs.md)
+The preregistered 3,000-trial stability test, frequency sweep, timing experiments and independent observer searches are under way. Scheduler delays limit development feedback. The next decision is whether a second hand improves completion as well as stability. The source-only estimator comparison remains blind. [Randomized comparison](reports/dex11_instruction.md) · [Physical validity](reports/dex11_replication.md) · [Active sensing](reports/dex11_active.md) · [Observers](reports/dex11_world.md) · [Cost ledger](COSTS.md)
 
 
 ## X24 final review

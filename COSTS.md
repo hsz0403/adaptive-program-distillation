@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Accounting retrieved January 2 at 04:49 UTC records 4,390 settled dexterity allocations including 24 unsuccessful, 584,059 allocated core seconds and 567,924.1 measured CPU seconds. The integrated sensing study separately recorded 22,774 settled core seconds and 21,923.5 measured CPU seconds at 04:49 UTC. Accounting lags completed work. No GPU allocations or new paid API charges. Token use and model inference cost are unknown. The two observation experiments used 2,610,495 commands and 26,609.8 rollout CPU seconds across 3,192 executions. These are components of the scheduler ledger. Offline discovery and audits are separate.
+Accounting retrieved January 2 at 05:12 UTC records 4,453 settled dexterity allocations including 24 unsuccessful, 589,496 allocated core seconds and 573,169.6 measured CPU seconds. The integrated sensing study separately recorded 29,638 settled core seconds and 28,612.6 measured CPU seconds at 05:12 UTC. Accounting lags completed work. No GPU allocations or new paid API charges. Token use and model inference cost are unknown. The short and expanded goals used 524,862 and 636,916 development commands and 7,488.5 and 9,382.3 measured worker CPU seconds. Median time to last recorded activity was 1,853 and 2,407 seconds. These include queue exposure. Median source size rose from 3,534.5 to 4,623.5 bytes. Median controller action latency across program medians rose from 389 to 544 microseconds.
 
 
 ## X24 final review

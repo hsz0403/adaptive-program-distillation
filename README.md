@@ -10,6 +10,8 @@ The 365 bytes refer to Weng's reported program. We measure program size alongsid
 
 Across 33 independent searches on 11 simulated DexJoCo tasks, 31 programs achieved 100/100 official successes. Requiring evidence for the intended hand roles reduced the pooled count from 3,100 to 2,264 of 3,300 trials. [Independent replications](reports/dex11_replication.md) · [Engineering interventions](reports/dex11_overview.md)
 
+In ten randomized pairs of Heuristic Learning searches, adding an explicit grasp instruction increased the required hand behavior from 0/10 to 8/10 programs. All 20 passed every official trial. [Grasping and support forces](reports/dex11_instruction.md)
+
 ## RQ2. Generalization and adaptation
 
 A second observation after 0.5 seconds raised official success from 178/528 to 225/528. Tablet unlocking gained 48 successes. The other ten tasks together lost one. We distinguish fixed feedback, within-episode state estimation, persistent memory and transfer of a frozen estimator. [Observation timing](reports/dex11_observations.md) · [State estimation and transfer](reports/dex11_world.md) · [Adaptation](reports/dex11_adaptation.md) · [RGB](reports/dex11_ego.md)

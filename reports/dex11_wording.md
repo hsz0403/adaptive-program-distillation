@@ -1,5 +1,9 @@
 # Does stating the hand roles change the manipulation?
 
+## Randomized follow-up complete
+
+In ten randomized pairs of Heuristic Learning searches, adding an explicit grasp instruction increased the required hand behavior from 0/10 to 8/10 programs. All 20 passed every official trial. In 94 of 100 force replays from explicitly instructed programs, the left hand exerted a net downward force during the task event. None met the stricter test for carrying the load without surface support. [Results, force replay and pilot](dex11_instruction.md)
+
 All four new paired-instruction programs scored 100/100 nominally. Both full-instruction programs met their hand-role check on 100/100 starts. Neither short-goal program ever moved its left hand command. The contact result leaves a mechanical ambiguity. Either hand could steady an object while a fixture bears its weight.
 
 ## Exploratory comparison

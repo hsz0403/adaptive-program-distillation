@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-One early update missed the prespecified 15-point improvement criterion. A second observation after 0.5 seconds raised official success from 178/528 to 225/528. Tablet unlocking gained 48 successes. The other ten tasks together lost one. With unannounced pre-grasp pushes, the microwave controller met the physical criteria in 133/144 trials at both 50 and 10 Hz. Different trials failed. A single extra food reading at either of two fixed times yielded 74 or 54 passes. [Three questions](reports/dex11_hl.md) · [Timing experiments](reports/dex11_observations.md) · [RGB](reports/dex11_ego.md) · [Costs](reports/dex11_costs.md)
+In 94 of 100 force replays from explicitly instructed programs, the left hand exerted a net downward force during the task event. None met the stricter test for carrying the load without surface support. In a development pilot the second arm reduced tray motion after a push. Both arm settings still completed every insertion. The pre-push positions differed by up to 223 mm. [Randomized comparison](reports/dex11_instruction.md) · [Physical validity](reports/dex11_replication.md) · [Active sensing](reports/dex11_active.md) · [Observers](reports/dex11_world.md) · [Cost ledger](COSTS.md)
 
 
 ## X24 final review

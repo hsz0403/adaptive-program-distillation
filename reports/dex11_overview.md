@@ -1,5 +1,9 @@
 # Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation
 
+## RQ1. A randomized test of grasp instructions
+
+In ten randomized pairs of Heuristic Learning searches, adding an explicit grasp instruction increased the required hand behavior from 0/10 to 8/10 programs. All 20 passed every official trial. In 94 of 100 force replays from explicitly instructed programs, the left hand exerted a net downward force during the task event. None met the stricter test for carrying the load without surface support. [Results, force replay and pilot](dex11_instruction.md)
+
 [Heuristic Learning and prior work](dex11_hl.md) · [Observation timing](dex11_observations.md) · [Estimator transfer](dex11_world.md) · [Earlier microwave tests](dex11_microwave.md)
 
 ## January 2 research questions

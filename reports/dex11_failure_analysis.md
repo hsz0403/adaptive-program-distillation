@@ -1,5 +1,9 @@
 # What counts as dexterous manipulation?
 
+## Downward force from the second hand
+
+In 94 of 100 force replays from explicitly instructed programs, the left hand exerted a net downward force during the task event. None met the stricter test for carrying the load without surface support. In a development pilot the second arm reduced tray motion after a push. Both arm settings still completed every insertion. The pre-push positions differed by up to 223 mm. [Results, force replay and pilot](dex11_instruction.md)
+
 ## Question
 
 Does an official success demonstrate the intended physical behavior, especially cooperation between hands? We expected a score based on the final state to admit multiple strategies. We studied the first 11 frozen state-based programs. Each result below uses the same 100 nominal starts as the primary score. No candidate was selected using the audit. Native success remains unchanged.

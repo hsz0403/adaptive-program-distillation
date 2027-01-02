@@ -1,5 +1,16 @@
 # What must a robot program know?
 
+## January 2. First independent source observer frozen
+
+One source-only assembly observer is frozen. Its 45-minute session received 12,039 commands of development feedback before the deadline. Four distinct programs were tried. The sixth batch returned after selection and is charged separately.
+
+The solver received a sparse measurement interface and opaque assembly motor without the previous wrist solution, demonstrations, target information or official success flags. An independent context and a separate work area provided procedural isolation. We reviewed the selected 6,712-byte program and its dependencies. It distinguishes free motion from attachment, uses finger measurements and updates estimates after release. These are mechanisms visible in the program. We have not established that their corrections generalize, or that the extra terms improve task performance.
+
+The first five batches returned 25 development trajectories. They spent 1,797 seconds between submission and worker start in total. The last batch contributed three late trajectories and 1,182 commands. Across all six, the worker used 161.22 CPU seconds. Every attempt remains in the ledger. No extra discovery time was granted. [Development and queue costs](../tables/dex11_source_observer_budget.csv)
+
+We will compare the frozen estimates on identical reference motions before contact, during transport and after grasping. This distinguishes the effect of prediction from the effect of following an easier trajectory. Ten target tasks have frozen motors and declarative sensor bindings. The independent transfer comparison awaits the remaining source discoveries and a common seal. No blind outcomes informed these choices.
+
+
 ## First closed-loop visual test and query timing
 
 One ego image yielded two official assembly passes in 12 development starts. Neither passed the physical insertion audit. Exact initialization plus a single later peg measurement gave 12 entries and no complete insertions. On three new layouts per task, feedback-timed queries, schedules copied from another layout and a fixed calendar gave identical physical success counts at every budget. In hammering, the live times themselves were identical across layouts. The control programs were inherited. Independent discovery is under way on assembly with target tasks withheld.

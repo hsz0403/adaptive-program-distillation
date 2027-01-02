@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 04:51 UTC. Adopted the working title *Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation* and credited Weng’s demonstration. Existing protocols, cohorts and deadlines remain fixed. A second observation after 0.5 seconds raised official success from 178/528 to 225/528. Tablet unlocking gained 48 successes. The other ten tasks together lost one. With unannounced pre-grasp pushes, the microwave controller met the physical criteria in 133/144 trials at both 50 and 10 Hz. Different trials failed. A single extra food reading at either of two fixed times yielded 74 or 54 passes. [Three questions](reports/dex11_hl.md) · [Timing experiments](reports/dex11_observations.md) · [RGB](reports/dex11_ego.md) · [Costs](reports/dex11_costs.md)
+January 2, 2027 at 05:12 UTC. In ten randomized pairs of Heuristic Learning searches, adding an explicit grasp instruction increased the required hand behavior from 0/10 to 8/10 programs. All 20 passed every official trial. One source-only assembly observer is frozen. Its 45-minute session received 12,039 commands of development feedback before the deadline. Four distinct programs were tried. The sixth batch returned after selection and is charged separately. [Randomized comparison](reports/dex11_instruction.md) · [Physical validity](reports/dex11_replication.md) · [Active sensing](reports/dex11_active.md) · [Observers](reports/dex11_world.md) · [Cost ledger](COSTS.md)
 
 
 ## X24 final review recorded January 1, 2027
