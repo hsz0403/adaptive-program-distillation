@@ -46,3 +46,7 @@ These are small engineering pilots with two inherited Heuristic Learning motors.
 The 40 hammer and 16 camera trials, shared calibration fit and checks used 870.61 CPU seconds and 922 allocated core seconds across 15 allocations. Eligible queue time summed to 325 seconds. The 16 development exposures used to fit the calibration came from the earlier camera studies. Inference costs are unknown. No GPUs or additional paid APIs were used.
 
 [Measurements and costs](../tables/dex11_exposure_pilots.csv) · [Paired wins and losses](../tables/dex11_exposure_pairs.csv) · [Job accounting](../tables/dex11_exposure_costs.csv)
+
+## Independent visual test
+
+A fixed correction estimated from 16 development images gave 64/64 audited passes using just the reset image at deployment. A second image after grasp also gave 64/64. The second view beat uncorrected prediction but showed no advantage over the fixed correction. [Testing a second view](dex11_second_view.md)

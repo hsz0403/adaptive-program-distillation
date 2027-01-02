@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-In a four-layout assembly replay, estimating noise online gave no extra insertions over a fixed threshold. With shared finger noise it spent 0.262 more readings per episode at the tested lower doses. The microwave study examines sensitivity to a physical screen. The assembly diagnostic isolates a decision with the rest of the sensor stream kept accurate. Neither analysis establishes that all adaptive sensing is ineffective. [Control checks](reports/dex11_control_checks.md) · [Eighteen-hour review](reports/dex11_scientific_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+A fixed correction estimated from 16 development images gave 64/64 audited passes using just the reset image at deployment. A second image after grasp also gave 64/64. The second view beat uncorrected prediction but showed no advantage over the fixed correction. One inherited motor, standard calibrated view, nominal dynamics and 64 new paired layouts. The camera can settle predictably in the hand. This result gives no guarantee under changed grip geometry or visual conditions. [Photography](reports/dex11_second_view.md) · [Scientific review](reports/dex11_scientific_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

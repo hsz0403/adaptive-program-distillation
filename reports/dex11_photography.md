@@ -124,3 +124,7 @@ Would a fresh shutter edge and full display framing better capture the intended 
 ## Stability intervention
 
 Bracing reduced peak camera displacement by 2.98 mm with live control and 3.00 mm during playback of undisturbed commands. On the same 24 layouts, late recovery could still depend on current measurements. [Paired study and feedback controls](dex11_bracing.md)
+
+## Independent visual test
+
+A fixed correction estimated from 16 development images gave 64/64 audited passes using just the reset image at deployment. A second image after grasp also gave 64/64. The second view beat uncorrected prediction but showed no advantage over the fixed correction. [Testing a second view](dex11_second_view.md)

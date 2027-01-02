@@ -1,0 +1,13 @@
+metric,control,delta,win,loss,tie,lo,hi,p,primary,met
+official,carry,0.0,0,0,64,0.0,0.0,1.0,False,
+official,shared,0.0,0,0,64,0.0,0.0,1.0,False,
+witness,carry,1.0,64,0,0,1.0,1.0,1.0842021724855044e-19,False,
+witness,shared,0.0,0,0,64,0.0,0.0,1.0,False,
+role,carry,1.0,64,0,0,1.0,1.0,1.0842021724855044e-19,False,
+role,shared,0.0,0,0,64,0.0,0.0,1.0,False,
+qualified,carry,1.0,64,0,0,1.0,1.0,1.0842021724855044e-19,False,
+qualified,shared,0.0,0,0,64,0.0,0.0,1.0,False,
+optical,carry,1.0,64,0,0,1.0,1.0,1.0842021724855044e-19,True,True
+optical,shared,0.0,0,0,64,0.0,0.0,1.0,True,False
+clean,carry,1.0,64,0,0,1.0,1.0,1.0842021724855044e-19,False,
+clean,shared,0.0,0,0,64,0.0,0.0,1.0,False,

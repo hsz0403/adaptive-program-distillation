@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-New closed-loop trials separate position and orientation corrections. Independent RGB discovery has begun. Cross-task and second-motor tests remain under verification. [Control checks](reports/dex11_control_checks.md) · [Eighteen-hour review](reports/dex11_scientific_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Testing hammer exposure timing and assembly pose channels on fresh starts. Independent RGB discovery is active. The next camera question is whether the shared correction survives different grasp dynamics. [Photography](reports/dex11_second_view.md) · [Scientific review](reports/dex11_scientific_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
