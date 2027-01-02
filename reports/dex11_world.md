@@ -70,3 +70,7 @@ At 10 Hz, frozen HL programs retained all 1,000 task events seen at 50 Hz and us
 ## Bidirectional module transfer
 
 Three estimators discovered for assembly scored 50/50 each there. Without modification they achieved 13, 13 and 49 verified hammer strikes out of 50. Transferring in the other direction gave zero insertions for each of three hammer estimators. [Independent target searches](dex11_reverse.md)
+
+## A push interrupted sensing
+
+After a brief lateral push, two independently discovered assembly estimators each achieved 50/50 insertions with live sensing. The third fell from 50/50 to 16/50. With the same third estimator and eight fixed readings, 50/50 succeeded. Across the three discoveries, live requests lost four insertions and gained none versus borrowing another trial’s schedule. The mean difference was −2.7 points. The 95% interval widened from −5.3 to −0.7 over layout pairs to −9.3 to 0 when resampling discoveries too. [Complete disturbance comparison](dex11_push.md)

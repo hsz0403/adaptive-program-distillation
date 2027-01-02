@@ -513,3 +513,9 @@ January 2 at 11:54 UTC. Dexterity totals cover 719,050 settled core seconds and 
 Replaying 125,189 archived commands under both conditions used 880.272 CPU seconds and 908 allocated core seconds. The sensor stream fell from 62,597 to 12,596 packets. No GPU allocation, additional paid API call or new model search. Historical inference usage is unknown. [Depth and cost](dex11_depth_clock.md)
 
 January 2 at 11:58 UTC. Dexterity totals cover 720,369 settled core seconds and 700,345.2 CPU seconds. Sensing experiments recorded 328,487 settled core seconds and 320,007.2 CPU seconds as of 11:58 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Assembly after a push
+
+The 1,150 condition records used 1,110 actual rollouts and 502,531 commands. Identical paths were reused 40 times. The primary evaluation used 14,218.155 CPU seconds and 14,499 allocated core seconds. Diagnostic replay used 22.930 CPU seconds and 32 allocated core seconds. No GPU or additional paid API use. Historical model costs remain unknown. [Schedule and cost](dex11_push.md)
+
+January 2 at 12:06 UTC. Dexterity totals cover 722,568 settled core seconds and 702,506.5 CPU seconds. Sensing experiments recorded 335,045 settled core seconds and 326,456.8 CPU seconds as of 12:06 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

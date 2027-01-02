@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Testing delayed feedback and smoothing in mouse manipulation, coordinate reuse in Hanoi and single-object interventions in assembly. [High-rate contact audit](reports/dex11_depth_clock.md) · [Hanoi replication](reports/dex11_puzzle.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+Checking a fixed late reading against an active decision, object-specific errors in transfer and the effect of delayed measurements. [Sensing after a push](reports/dex11_push.md) · [Hanoi replication](reports/dex11_puzzle.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review

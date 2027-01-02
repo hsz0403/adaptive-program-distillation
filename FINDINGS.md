@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-At 10 Hz the average time beyond 5 mm increased by 736 milliseconds per episode (paired 95% interval 626 to 848). The largest change in finger commands during the slide increased on every layout. A contact-depth diagnostic does not determine real forces, safety or hardware damage. The high-rate audit reuses the original starts. [High-rate contact audit](reports/dex11_depth_clock.md) · [Hanoi replication](reports/dex11_puzzle.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+Across the three discoveries, live requests lost four insertions and gained none versus borrowing another trial’s schedule. The mean difference was −2.7 points. The 95% interval widened from −5.3 to −0.7 over layout pairs to −9.3 to 0 when resampling discoveries too. The live and comparison schedules had the same ceiling and different realized costs. No method passed the separate requirement to hold both objects at insertion. [Sensing after a push](reports/dex11_push.md) · [Hanoi replication](reports/dex11_puzzle.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review

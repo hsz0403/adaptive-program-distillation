@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-One frozen mouse program completed all 100 paired trials at both 50 Hz and 10 Hz. Checking every physics step, 52 full-rate trajectories and zero sparse trajectories stayed within 5 mm of simulated hand contact penetration. At 10 Hz the average time beyond 5 mm increased by 736 milliseconds per episode (paired 95% interval 626 to 848). The largest change in finger commands during the slide increased on every layout. [High-rate contact audit](reports/dex11_depth_clock.md) · [Hanoi replication](reports/dex11_puzzle.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+After a brief lateral push, two independently discovered assembly estimators each achieved 50/50 insertions with live sensing. The third fell from 50/50 to 16/50. With the same third estimator and eight fixed readings, 50/50 succeeded. Across the three discoveries, live requests lost four insertions and gained none versus borrowing another trial’s schedule. The mean difference was −2.7 points. The 95% interval widened from −5.3 to −0.7 over layout pairs to −9.3 to 0 when resampling discoveries too. [Sensing after a push](reports/dex11_push.md) · [Hanoi replication](reports/dex11_puzzle.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review
