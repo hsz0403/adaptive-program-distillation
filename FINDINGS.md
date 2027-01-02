@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-At 1 Hz the program recorded 56 strikes versus 30 at 2 Hz on the same 100 starts. A much older measurement sometimes coincided with a successful strike. This is a secondary analysis of the original frequency sweep. Random phase changes earlier measurements as well. A fresh intervention now holds the grasp measurements fixed. [Planning and sensing](reports/dex11_phase.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+Rotating the entire board by six degrees in either direction gave zero official successes in 80 trials per direction for every program on those unseen arrangements. The three discoveries share the simulator, task description and privileged pose interface. The custom resets probe two distinct changes within one task. Neither requires persistent memory. [Three independent discoveries](reports/dex11_puzzle.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review

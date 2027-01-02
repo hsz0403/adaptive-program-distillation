@@ -1,0 +1,4 @@
+evaluation,task,track,replicate,budget_s,command_cap,submissions,unique_sources,normalized_trees,steps,episodes,distinct_starts,failed_jobs,episode_errors,first_submission_s,selected_source_first_s,selection_s,last_activity_s,launch_wait_s,measured_cpu_s,missing_cpu,policy_bytes,ast_nodes
+E141,bimanual_hanoi,AR,41,5400.0,140000,39,14,12,128301,168,154,0,0,32.28,1265.53,4299.93,4299.93,811.52,2398.23,0,3940,1179
+E142,bimanual_hanoi,AR,42,5400.0,140000,27,13,10,78989,96,92,0,0,24.11,1011.15,2545.48,2545.48,503.23,1438.3,0,4546,1272
+E143,bimanual_hanoi,AR,43,5400.0,140000,43,19,14,139301,195,185,0,0,32.79,2512.05,4676.81,4676.81,853.35,2681.69,0,5941,1640

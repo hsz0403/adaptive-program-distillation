@@ -126,3 +126,7 @@ The two prespecified layouts each used 32 new starts at both signs of six degree
 Four additional starts per arrangement at each rotation verified shortest legal coordinated completion across 26 arrangements. Each pair of signs shared the initial draw. Four starts per layout give little precision about a rare failure. The next stress test crosses altered mass, pose uncertainty and sparse sensing. Independent discovery of a planner and grasp together remains a separate question.
 
 [Matched layouts and controls](../tables/dex11_clearance_test.csv) · [Contrasts](../tables/dex11_clearance_pairs.csv) · [All arrangements](../tables/dex11_clearance_coverage.csv)
+
+## Independent replications
+
+Three coding agents independently discovered coordinated Hanoi programs. On 20 unseen disk arrangements they completed 159, 160 and 160 of 160 trials under the 50 Hz physical audit. All three passed 100/100 native trials. Rotating the entire board by six degrees in either direction gave zero official successes in 80 trials per direction for every program on those unseen arrangements. [All three discoveries](dex11_puzzle.md)

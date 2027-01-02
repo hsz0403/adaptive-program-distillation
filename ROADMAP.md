@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Checking last-read timing in fresh starts, higher-frequency physical evidence on Hanoi, and all three independent discoveries under sparse sensing. [Planning and sensing](reports/dex11_phase.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+Testing coordinate reuse across the three frozen programs, higher-rate contact evidence and sparse observations. [Three independent discoveries](reports/dex11_puzzle.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review
