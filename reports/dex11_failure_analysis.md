@@ -133,3 +133,7 @@ One corrected program held the shutter for an average of 789 ms before receiving
 A first crossing beside the oven can invalidate the original passage check. An added finite opening check agreed with official success on 1,440 custom trials. The extra check had been specified before these trials. The early tracking gain over the parent survived both definitions. [Paired evidence](dex11_microwave.md)
 
 On new development scenes a common height error left Hanoi and photography at 24/24 official completions each. Only 8 and 12 trials respectively passed the physical screen. Mouse lost 15 official completions and watering lost six. [Measurement audit](dex11_adaptation.md)
+
+## Moving a stationary estimate
+
+Every successful watering trial in the transfer comparison exceeded 5 mm of sampled hand overlap. All strikes by the original hammer controller exceeded the separate self-contact threshold. The revised hammer controller passed both the strike and self-contact checks in 100/100 lift-triggered trials. On 100 fresh hammer layouts, delaying propagation until lift restored every strike with each of two related motors. A fixed clock matched it. The measured lift times varied by just one command per motor. [Transfer tests](dex11_observer.md)

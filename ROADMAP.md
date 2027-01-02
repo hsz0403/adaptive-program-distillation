@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Five frozen food sensing schedules now face pushes at unannounced times with the same approach duration. A separate experiment tests whether a 4.78-second calibration leaves time to complete the task. Independent assembly and tablet discovery sessions continue. The next scientific review is due at 04:01 UTC on January 2. [Microwave evidence](reports/dex11_microwave.md) · [Timing figure](figures/dex11_microwave.png) · [Height controls](reports/dex11_adaptation.md) · [All 11 tasks](tables/dex11_main_results.csv)
+The 154-trial observation pilot has finished simulation. A missing import interrupted result serialization. Verification is being rerun on the unchanged traces. The original randomized discovery assignments and independent evaluations continue. The next formal DEX11 review is due at 04:01 UTC. [Study](reports/dex11_world.md) · [Transfer](reports/dex11_observer.md) · [RGB](reports/dex11_ego.md) · [Prior work](reports/dex11_world_review.md) · [All tasks](tables/dex11_main_results.csv)
 
 
 ## X24 final review

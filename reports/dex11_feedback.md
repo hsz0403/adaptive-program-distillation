@@ -115,3 +115,7 @@ The eight paired interventions used 400 trials, 432,381 commands and 5,827.7 sim
 ## Feedback after displacement
 
 After a 35 mm displacement of the food, the revised microwave program completed 80/80 trials with both hand roles and clear passage. The inherited controller completed 10/80. The paired gain was 87.5 percentage points (95% interval 81.25 to 93.75) across 40 layouts. One extra observation recovered all 80 official completions when the push came early. When the push followed that observation, the same program fell to 10/80. The controller that tracked the food through approach still scored 80/80, with 13 deep contacts and 13 failures of the original doorway check. [Observation schedule and physical checks](dex11_microwave.md)
+
+## Sparse state prediction
+
+Moving an estimated object pose with the wrist raised watering from 39/100 to 100/100 official passes. The same frozen transformation reduced hammering from 48/100 to 0/100. On a different assembly motor, updating the peg alone restored 50/50 supported insertions. On 100 fresh hammer layouts, delaying propagation until lift restored every strike with each of two related motors. A fixed clock matched it. The measured lift times varied by just one command per motor. [Matched trials](dex11_observer.md)

@@ -1,12 +1,16 @@
 # How far can heuristic learning go in dexterous manipulation?
 
+## What must a robot program know?
+
+Moving an estimated object pose with the wrist raised watering from 39/100 to 100/100 official passes. The same frozen transformation reduced hammering from 48/100 to 0/100. On a different assembly motor, updating the peg alone restored 50/50 supported insertions. On 100 fresh hammer layouts, delaying propagation until lift restored every strike with each of two related motors. A fixed clock matched it. The measured lift times varied by just one command per motor. [Transfer evidence](dex11_observer.md) · [New study](dex11_world.md) · [Competing work](dex11_world_review.md) · [RGB checks](dex11_ego.md)
+
 ## Can the robot recover when the object moves?
 
 After a 35 mm displacement of the food, the revised microwave program completed 80/80 trials with both hand roles and clear passage. The inherited controller completed 10/80. The paired gain was 87.5 percentage points (95% interval 81.25 to 93.75) across 40 layouts. One extra observation recovered all 80 official completions when the push came early. When the push followed that observation, the same program fell to 10/80. The controller that tracked the food through approach still scored 80/80, with 13 deep contacts and 13 failures of the original doorway check. [Timing, uncertainty and contact](dex11_microwave.md)
 
 On new development scenes a common height error left Hanoi and photography at 24/24 official completions each. Only 8 and 12 trials respectively passed the physical screen. Mouse lost 15 official completions and watering lost six. A probe estimated the sensor error with a mean absolute error of 0.20 mm over 32 development trials. Whether the benefit outweighs the added task time remains open. [Height experiment and passive alternative](dex11_adaptation.md)
 
-Five frozen food sensing schedules now face pushes at unannounced times with the same approach duration. A separate experiment tests whether a 4.78-second calibration leaves time to complete the task. Independent assembly and tablet discovery sessions continue. The next scientific review is due at 04:01 UTC on January 2.
+The equal-duration sensing and height studies have separate cohorts and retain their own stopping rules.
 
 ## Does the benchmark score the photograph that was saved?
 

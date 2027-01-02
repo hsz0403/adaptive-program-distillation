@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A first crossing beside the oven can invalidate the original passage check. An added finite opening check agreed with official success on 1,440 custom trials. The extra check had been specified before these trials. The early tracking gain over the parent survived both definitions. On new development scenes a common height error left Hanoi and photography at 24/24 official completions each. Only 8 and 12 trials respectively passed the physical screen. Mouse lost 15 official completions and watering lost six. [Microwave evidence](reports/dex11_microwave.md) · [Timing figure](figures/dex11_microwave.png) · [Height controls](reports/dex11_adaptation.md) · [All 11 tasks](tables/dex11_main_results.csv)
+Every successful watering trial in the transfer comparison exceeded 5 mm of sampled hand overlap. All strikes by the original hammer controller exceeded the separate self-contact threshold. The revised hammer controller passed both the strike and self-contact checks in 100/100 lift-triggered trials. On 100 fresh hammer layouts, delaying propagation until lift restored every strike with each of two related motors. A fixed clock matched it. The measured lift times varied by just one command per motor. [Study](reports/dex11_world.md) · [Transfer](reports/dex11_observer.md) · [RGB](reports/dex11_ego.md) · [Prior work](reports/dex11_world_review.md) · [All tasks](tables/dex11_main_results.csv)
 
 
 ## X24 final review
