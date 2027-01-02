@@ -321,3 +321,9 @@ January 2 at 08:10 UTC. Dexterity totals cover 646,786 settled core seconds and 
 The assembly trigger pilot used 107,270 executed commands plus replay checks, 2,759.74 measured CPU seconds and 2,815 allocated core seconds. No GPU use or additional paid API calls. Historical motor and observer discovery costs are separate. Inference costs and token usage remain unknown. [Timing and insertion](dex11_trigger.md)
 
 January 2 at 08:17 UTC. Dexterity totals cover 649,317 settled core seconds and 631,064.8 CPU seconds. Sensing experiments recorded 149,176 settled core seconds and 144,758.6 CPU seconds as of 08:17 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Finger measurement precision
+
+The tablet diagnostic used 5.78 CPU seconds and 9 allocated core seconds to examine existing records. No new actions, GPU allocation or paid model calls. The original trials are charged separately in the preceding timing study. [Diagnostic](dex11_joint.md)
+
+January 2 at 08:25 UTC. Dexterity totals cover 651,938 settled core seconds and 633,619.7 CPU seconds. Sensing experiments recorded 155,247 settled core seconds and 150,670.7 CPU seconds as of 08:25 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

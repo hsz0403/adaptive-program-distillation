@@ -1,5 +1,9 @@
 # Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation
 
+## Finger measurement precision
+
+On 240 archived tablet paths, all 720 finger responses followed sampled contact with the intended key. The median delay was 40 ms. Adding 0.25 milliradians of Gaussian noise to the decision signal changed at least one event time on 236/240 paths. The effect reached all 80 layouts in at least one condition. [Decision analysis](dex11_joint.md)
+
 ## Assembly sensing after a push
 
 On four assembly layouts with four push directions each, a finger-motion detector fired one command after onset in 16/16 cases. Taking a pose reading immediately yielded 3/16 physical insertions. Waiting 20 commands yielded 5/16. A fixed late reading gave 16/16 insertions with the same three readings on pushed trials. None of the 140 pilot trials passed the separate two-hand hold requirement. The detector failed its prespecified expansion rule. [Trigger study](dex11_trigger.md)

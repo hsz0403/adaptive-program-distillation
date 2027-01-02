@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A fixed late reading gave 16/16 insertions with the same three readings on pushed trials. None of the 140 pilot trials passed the separate two-hand hold requirement. The detector failed its prespecified expansion rule. A useful alarm need not indicate a good time to measure. All trials used one inherited motor. Only four layouts are independent. This result makes no claim about learning between episodes. [Assembly sensing](reports/dex11_trigger.md) · [Calibration costs](reports/dex11_reuse.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Adding 0.25 milliradians of Gaussian noise to the decision signal changed at least one event time on 236/240 paths. The effect reached all 80 layouts in at least one condition. The actions in this analysis are fixed. A change in an event time alone cannot establish a loss of task success. A separate closed-loop pilot tests that possibility on new layouts. [Finger measurement](reports/dex11_joint.md) · [Assembly sensing](reports/dex11_trigger.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Target observer and camera control discovery continue. Scheduler delays consume part of the fixed discovery time. A separate 64-layout hammer test has been submitted. Transfer outcomes remain closed. Next checks address measurement timing and dependence on joint accuracy. [Assembly sensing](reports/dex11_trigger.md) · [Calibration costs](reports/dex11_reuse.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+A new assembly pilot asks whether finger motion can determine the need for a late observation. Joint precision and hammer tests are in the queue or in progress. Matched target discovery and camera discovery remain separate. Queue delays limit interactive trials. [Finger measurement](reports/dex11_joint.md) · [Assembly sensing](reports/dex11_trigger.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
