@@ -489,3 +489,9 @@ January 2 at 11:28 UTC. Dexterity totals cover 715,235 settled core seconds and 
 The 1,250 evaluation trials used 726,338 commands, 54,056 measurement packets, 11,183.803 CPU seconds and 11,511 allocated core seconds including verification. No GPU use or additional API charge. Token counts and inference costs remain unknown. [Discovery and marginal reuse](dex11_reverse.md)
 
 January 2 at 11:35 UTC. Dexterity totals cover 716,485 settled core seconds and 696,545.9 CPU seconds. Sensing experiments recorded 312,528 settled core seconds and 304,417.2 CPU seconds as of 11:36 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Displacement replay
+
+The 800 additional physics replays used 242,941 commands, 3,093.381 CPU seconds and 3,138 allocated core seconds. The original 3,000 trials are charged separately. No GPU or additional API charge. Inference usage is unknown. [Conditions](dex11_command_replay.md)
+
+January 2 at 11:40 UTC. Dexterity totals cover 717,228 settled core seconds and 697,278.3 CPU seconds. Sensing experiments recorded 315,020 settled core seconds and 306,840.7 CPU seconds as of 11:40 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

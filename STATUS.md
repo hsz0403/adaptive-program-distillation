@@ -2,17 +2,17 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 11:36 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 11:40 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**Transfer.** Three estimators discovered for assembly scored 50/50 each there. Without modification they achieved 13, 13 and 49 verified hammer strikes out of 50. Transferring in the other direction gave zero insertions for each of three hammer estimators.
+**Response to force.** The second arm reduced movement after a push by 10.24 mm with live commands and 10.27 mm when replaying commands recorded without a push. The difference was 0.030 mm at 60 ms.
 
-**Primary result.** All six hammer searches achieved 50/50, with or without an inherited estimator. A classical switch matched them. Starting with an assembly program gave no measured advantage in the primary comparison.
+**Why it matters.** Even though the right-hand commands changed promptly in 180 of 200 intact comparisons, the short-term displacement advantage remained with the original commands.
 
-**Scope.** The estimator moved between tasks. Each task retained its own frozen motor controller. No assembly arm met both hand roles. No newly discovered hammer estimator passed the 5 mm screen on the hammer trials.
+**Scope.** The replay keeps low-level feedback. The result is consistent with positioning, servo response or mechanical constraint. It provides no evidence of learning across episodes.
 
-**In progress.** Auditing the object mappings and action traces. The eleven-task observation replication, broader transfer comparison and independent visual discovery continue.
+**In progress.** Testing pushes at different stages, auditing the reverse-transfer trajectories, and repeating the sensing comparison across independent discoveries.
 
-[Transfer and refinement](reports/dex11_reverse.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Research questions](reports/dex11_hl.md)
+[Command replay](reports/dex11_command_replay.md) · [Module transfer](reports/dex11_reverse.md) · [Observation budgets](reports/dex11_frequency_study.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)
 

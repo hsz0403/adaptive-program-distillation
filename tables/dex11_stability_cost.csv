@@ -1,0 +1,5 @@
+study,stage,allocations,cpu_s,core_s
+R2C,simulation,50,17917.554,18245
+R2C,verification,1,57.255,77
+R2D,simulation,10,3093.186,3136
+R2D,verification,1,0.195,2

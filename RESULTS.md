@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Three estimators discovered for assembly scored 50/50 each there. Without modification they achieved 13, 13 and 49 verified hammer strikes out of 50. Transferring in the other direction gave zero insertions for each of three hammer estimators. All six hammer searches achieved 50/50, with or without an inherited estimator. A classical switch matched them. Starting with an assembly program gave no measured advantage in the primary comparison. [Transfer and refinement](reports/dex11_reverse.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Research questions](reports/dex11_hl.md)
+The second arm reduced movement after a push by 10.24 mm with live commands and 10.27 mm when replaying commands recorded without a push. The difference was 0.030 mm at 60 ms. Even though the right-hand commands changed promptly in 180 of 200 intact comparisons, the short-term displacement advantage remained with the original commands. [Command replay](reports/dex11_command_replay.md) · [Module transfer](reports/dex11_reverse.md) · [Observation budgets](reports/dex11_frequency_study.md)
 
 
 ## X24 final review

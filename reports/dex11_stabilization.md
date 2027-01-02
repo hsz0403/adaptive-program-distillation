@@ -66,3 +66,7 @@ The 3,000 runs used 1,296,125 commands. Simulation and audit used 17,974.81 CPU 
 ## Tablet failure audit
 
 All 66 tablet failures after a push began with a correct press of 1. The same fingertip lost contact and pressed 1 again. Reconstructing the emitted keys and the nonpositive-distance contacts independently gave identical event sequences for all 1,500 tablet trials. [Contact sequences](dex11_key_errors.md)
+
+## Does a new command matter?
+
+The second arm reduced movement after a push by 10.24 mm with live commands and 10.27 mm when replaying commands recorded without a push. The difference was 0.030 mm at 60 ms. [Replay controls](dex11_command_replay.md)

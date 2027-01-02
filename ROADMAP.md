@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Auditing the object mappings and action traces. The eleven-task observation replication, broader transfer comparison and independent visual discovery continue. [Transfer and refinement](reports/dex11_reverse.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Research questions](reports/dex11_hl.md)
+Testing pushes at different stages, auditing the reverse-transfer trajectories, and repeating the sensing comparison across independent discoveries. [Command replay](reports/dex11_command_replay.md) · [Module transfer](reports/dex11_reverse.md) · [Observation budgets](reports/dex11_frequency_study.md)
 
 
 ## X24 final review

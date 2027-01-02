@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-All six hammer searches achieved 50/50, with or without an inherited estimator. A classical switch matched them. Starting with an assembly program gave no measured advantage in the primary comparison. The estimator moved between tasks. Each task retained its own frozen motor controller. No assembly arm met both hand roles. No newly discovered hammer estimator passed the 5 mm screen on the hammer trials. [Transfer and refinement](reports/dex11_reverse.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Research questions](reports/dex11_hl.md)
+Even though the right-hand commands changed promptly in 180 of 200 intact comparisons, the short-term displacement advantage remained with the original commands. The replay keeps low-level feedback. The result is consistent with positioning, servo response or mechanical constraint. It provides no evidence of learning across episodes. [Command replay](reports/dex11_command_replay.md) · [Module transfer](reports/dex11_reverse.md) · [Observation budgets](reports/dex11_frequency_study.md)
 
 
 ## X24 final review
