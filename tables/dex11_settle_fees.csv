@@ -1,0 +1,3 @@
+attempt,allocations,failures,cpu_s,cpu_missing,allocated_core_s,gpu_allocations,eligible_queue_s,timed
+original,1,1,0.862,0,3,0,837.0,1
+repaired,1,0,43.667,0,47,0,869.0,1

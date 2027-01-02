@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-By selection, valid results covered 3,065 to 46,212 commands per search. Of 169,180 charged commands, 4,415 finished after the deadline and another 876 finished after selection but before the deadline. A usable result can arrive while the solver works on something else. The timestamps establish availability. They cannot tell us whether a solver read the result or whether it improved performance. [Search costs](reports/dex11_availability.md) · [Photography geometry](reports/dex11_projection.md) · [Tablet timing](reports/dex11_signal.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+On four development layouts with four push directions each, the median assembly position error was 9.04 mm after an immediate measurement and 0.66 mm after a late one. The comparison holds the motion fixed. The original closed-loop result favored a fixed late measurement. An earlier event can signal that the robot should look again without specifying the best time to look. [Scientific review](reports/dex11_scientific_review.md) · [Assembly replay](reports/dex11_settle.md) · [Related work](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

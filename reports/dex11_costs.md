@@ -399,3 +399,9 @@ January 2 at 09:44 UTC. Dexterity totals cover 677,198 settled core seconds and 
 Across 143 development jobs we counted 787 episode records, 2,343.36 CPU seconds and 2,723 allocated core seconds. Eligibility to start summed to 14,532 seconds across jobs. This is a workload measure with overlaps. No GPU allocation or new paid API services. Coding-model tokens, reasoning time and economic cost remain unknown. [All nine searches](dex11_availability.md)
 
 January 2 at 09:49 UTC. Dexterity totals cover 677,991 settled core seconds and 658,797.7 CPU seconds. Sensing experiments recorded 217,115 settled core seconds and 211,179.7 CPU seconds as of 09:49 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Reconstructing assembly measurement timing
+
+The replay processed 117,624 control steps from archived trajectories, with no new simulator commands. It used 44.53 CPU seconds and 50 allocated core seconds, including the failed first attempt. Combined eligible queue time was 1,706 seconds. Original trajectory costs are separate. No new GPU allocation or paid API use. Inference costs are unknown. [Details](dex11_settle.md)
+
+January 2 at 10:01 UTC. Dexterity totals cover 681,125 settled core seconds and 661,843.6 CPU seconds. Sensing experiments recorded 230,435 settled core seconds and 224,167.7 CPU seconds as of 10:01 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

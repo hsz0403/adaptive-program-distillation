@@ -1,5 +1,9 @@
 # Can a robot tell when it can skip a measurement?
 
+## Matched path replay
+
+On four development layouts with four push directions each, the median assembly position error was 9.04 mm after an immediate measurement and 0.66 mm after a late one. The comparison holds the motion fixed. [Mechanism audit](dex11_settle.md)
+
 January 2, 2027 UTC · Heuristic Learning · RQ2 and RQ3 · Assembly development experiment
 
 In four assembly layouts tested with and without a push, a conditional third measurement preserved all eight physical insertions with 20 readings. Always measuring used 24 readings. Two per episode gave five insertions with 16 readings. No trial passed the separate two-hand check. The sensing rule was engineered after an earlier negative result. It used a frozen Heuristic Learning motor and predictor.

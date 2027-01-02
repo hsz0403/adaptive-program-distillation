@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Cross-task tests, native sensing sweeps and independent puzzle searches continue. A new tablet diagnostic compares temporal smoothing with a simple delay. [Search costs](reports/dex11_availability.md) · [Photography geometry](reports/dex11_projection.md) · [Tablet timing](reports/dex11_signal.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Pending work includes new puzzle starts, arm stabilization, sparse feedback, frozen estimator transfer and camera controls. Independent verification must finish before these panels can support a claim. Start with the eighteen-hour review. [Scientific review](reports/dex11_scientific_review.md) · [Assembly replay](reports/dex11_settle.md) · [Related work](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

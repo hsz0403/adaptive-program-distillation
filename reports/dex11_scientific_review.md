@@ -1,3 +1,39 @@
+# Eighteen-hour scientific review
+
+January 2, 2027 UTC · **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+
+Jiayi Weng's [Heuristic Learning work and the 365-byte example](dex11_hl.md) motivate the investigation. We ask whether independent searches succeed, what a frozen program needs when conditions change and how much work a usable solution costs. The main study uses privileged simulator poses. RGB and engineering studies have different information and development budgets.
+
+## RQ1. What does reliable discovery establish?
+
+The 33 original selections remain frozen. Thirty-one passed all 100 nominal starts. Two failed every start. Of 3,300 nominal trials, 3,100 passed the benchmark, 2,864 met the physical event check, 2,264 also met the hand roles and 1,146 passed the additional 5 mm sampled overlap screen. The physical screens are sensitive to sampling and tolerance. They are neither official labels nor safety certification. [Independent repetitions](dex11_replication.md)
+
+An instruction experiment isolated a way to change behavior while the official score stays saturated. In ten randomized pairs on assembly and tablet, explicitly requesting a grasp increased hand-role compliance from zero to eight programs out of ten, with a paired exact probability of 0.0078. All 20 passed every official start. Downward force in 94 of 100 selected replays cautions against describing the second hand as carrying the load. Testing its contribution during a sideways push is more informative than counting touches. [Grasp roles and forces](dex11_instruction.md)
+
+Changing the photographic goal gave a less decisive result. Eight of eight agents with the marker relation specified reached at least 95 official passes, compared with three of eight without it. The registered two-sided test missed its threshold at 0.0625. All 500 failures missed the axial bound. Every first exposure contained the logo in the full view. These are two related observations about goal specification. We cannot pool their randomization tests or claim that detailed instructions always solve the problem. [Photography](dex11_marker.md) · [Reference-point audit](dex11_projection.md)
+
+## RQ2. What does a frozen program still need?
+
+For the first discovery on each task, withholding position updates lost 350 of 550 official passes, and withholding orientation updates lost 200. Across the tested interventions 600 of 1,150 material command changes preserved success. The 22 additional discoveries remain essential for assessing whether the findings characterize the tasks or just the first controllers. Sensor withdrawal changes what a program receives after initialization. It does not establish what an agent could discover with restricted sensors from the start. [Channel study](dex11_channel.md)
+
+In a new test, the tablet timing filter gained 48 percentage points over raw timing under independent finger noise, with a paired interval of 32 to 64. Two clean-signal grip losses left the exact one-sided upper bound at 12.06%, missing the joint requirement. A lag control tests a competing explanation. In microwave recovery, selective timing passed 59 of 64 physical screens versus 60 for its fixed parent. The four-layout assembly replay suggests that predicting the consequences of a push immediately can be less useful than measuring close to insertion. A late fixed measurement remains an important baseline. [Tablet](dex11_signal.md) · [Microwave](dex11_calendar.md) · [Assembly timing](dex11_settle.md)
+
+Changing code between development rollouts, reacting within one episode and retaining useful state across episodes answer different questions. None of the timing findings demonstrates persistent learning. The assembly observers are frozen for transfer to other task-specific motors. We withhold a transfer claim pending complete independent verification, including harmful changes and all selected programs. A fixed controller that already succeeds limits the practical value of another update.
+
+## RQ3. Does less search reduce cost at comparable performance?
+
+A prospective check of early checkpoints on fresh starts, conditional on existing search histories, fell short of the required 20% savings. Charging validation gave 17.7% fewer commands, ten lost official passes and 65 lost strict passes. Requiring more convincing evidence of physical behavior preserved the observed totals but increased simulation effort by 7.8%. A solver instructed to stop early could behave differently. [Stopping comparison](dex11_routing.md)
+
+In nine independent estimator searches with identical ceilings, one session saw valid results covering 46,212 commands while another saw only 3,065. The shared queue and order of access limit attribution to model reasoning. No model bill or reliable measure of active reasoning is available. The CPU cost of refining an existing source is an incremental figure. Starting from scratch also incurs the source cost. The available data do not support a monetary break-even. [Search accounting](dex11_availability.md) · [Overall costs](dex11_costs.md)
+
+## Decisions for the final six hours
+
+Prioritize the independent puzzle arrangements, the physical role of the second hand and replication of sensor sensitivity. Keep altered puzzle configurations apart from native results. Continue the integrated transfer and camera studies on their original schedule. Confirm masked sensor streams, matched geometry, action bounds and failure counts before opening scores. Maintain the same physical endpoints through analysis. Any prospective study that misses its gate remains negative under its original rule.
+
+The paper's strongest case is a controlled measurement of how task instructions, sensory precision and the success definition change the apparent capability and cost of HL. Which physical requirements should count as task completion, and which are useful diagnostics only? Should the main cost comparison charge reuse from the first source discovery or from an already deployed source? We will show both denominators. Current [competing work](dex11_world_review.md) rules out a priority claim for agent-generated manipulation or for inferring contact from robot motion.
+
+---
+
 # Twelve-hour scientific review
 
 January 2, 2027. The strongest result concerns the gap between benchmark completion and how a program completes the task. The most informative new question is how much external information the same motor requires during execution.
