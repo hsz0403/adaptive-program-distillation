@@ -40,3 +40,7 @@ The study varies the time structure of synthetic sensor noise on one tablet moto
 The 600 new evaluation trials used 228,500 commands, 3,880.35 CPU seconds and 3,977 allocated core seconds including verification. The 48 pilot runs used 17,798 commands, 307.49 CPU seconds and 319 core seconds. No GPU or additional paid API cost. Prior discovery costs are separate. Model usage and inference costs remain unknown.
 
 [All counts, missing transitions and timing](../tables/dex11_lag_counts.csv) · [Paired effects and enumeration](../tables/dex11_lag_pairs.csv) · [Noise checks](../tables/dex11_lag_noise.csv) · [Resource ledger](../tables/dex11_lag_cost.csv)
+
+## Matched movement follow-up
+
+On 50 fixed pre-contact paths, the risk of any early trigger with a live finger reading fell from 68.55% to 34.05% when noise became persistent. The mean number of above-threshold ticks stayed near 1.18. [Explanatory analysis](dex11_prefix.md)

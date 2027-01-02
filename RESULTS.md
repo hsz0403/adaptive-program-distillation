@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-At the same finger noise level, averaging three readings beat a one-step delay by 58 percentage points with independent errors and 12 points with persistent errors. The paired difference between these advantages was 46 points, with a 97.5% interval of 30 to 62. The live detector improved from 4 to 16 strict passes out of 50 when the errors became correlated. The average fell from 34 to 20. The fixed schedule remained at 11. [Finger timing](reports/dex11_lag.md) · [Three-search coverage](reports/dex11_replication.md) · [RGB timing](reports/dex11_arrival.md) · [Research questions](reports/dex11_hl.md)
+On 50 fixed pre-contact paths, the risk of any early trigger with a live finger reading fell from 68.55% to 34.05% when noise became persistent. The mean number of above-threshold ticks stayed near 1.18. For the three-reading average, the same change raised the risk from 1.33% to 22.10%. Holding the variance after averaging fixed reversed that increase. [Fixed paths](reports/dex11_prefix.md) · [Closed-loop timing](reports/dex11_lag.md) · [Prior work](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md)
 
 
 ## X24 final review

@@ -2,16 +2,16 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 11:11 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 11:17 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**Sensor noise.** At the same finger noise level, averaging three readings beat a one-step delay by 58 percentage points with independent errors and 12 points with persistent errors. The paired difference between these advantages was 46 points, with a 97.5% interval of 30 to 62.
+**Before contact.** On 50 fixed pre-contact paths, the risk of any early trigger with a live finger reading fell from 68.55% to 34.05% when noise became persistent. The mean number of above-threshold ticks stayed near 1.18.
 
-**Unexpected result.** The live detector improved from 4 to 16 strict passes out of 50 when the errors became correlated. The average fell from 34 to 20. The fixed schedule remained at 11.
+**Unexpected result.** For the three-reading average, the same change raised the risk from 1.33% to 22.10%. Holding the variance after averaging fixed reversed that increase.
 
-**Scope.** The study varies the time structure of synthetic sensor noise on one tablet motor. An offline design change improves some conditions but does not show learning after deployment.
+**Scope.** This secondary analysis reuses prior movements. It identifies a sensor effect before first contact. It cannot predict the rest of the closed-loop trajectory.
 
-**In progress.** Testing false triggers on common movements. The eleven-task frequency study awaits final checks. Estimator transfer, visual discovery and new Hanoi layouts continue under the original clocks.
+**In progress.** The frequency sweep passed its first audit and awaits independent checks on coverage and cost. Transfer, visual discovery and altered Hanoi layouts are under study. The remaining question is when fresh information arrives too late to change an action.
 
-[Finger timing](reports/dex11_lag.md) · [Three-search coverage](reports/dex11_replication.md) · [RGB timing](reports/dex11_arrival.md) · [Research questions](reports/dex11_hl.md)
+[Fixed paths](reports/dex11_prefix.md) · [Closed-loop timing](reports/dex11_lag.md) · [Prior work](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)

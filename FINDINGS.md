@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The live detector improved from 4 to 16 strict passes out of 50 when the errors became correlated. The average fell from 34 to 20. The fixed schedule remained at 11. The study varies the time structure of synthetic sensor noise on one tablet motor. An offline design change improves some conditions but does not show learning after deployment. [Finger timing](reports/dex11_lag.md) · [Three-search coverage](reports/dex11_replication.md) · [RGB timing](reports/dex11_arrival.md) · [Research questions](reports/dex11_hl.md)
+For the three-reading average, the same change raised the risk from 1.33% to 22.10%. Holding the variance after averaging fixed reversed that increase. This secondary analysis reuses prior movements. It identifies a sensor effect before first contact. It cannot predict the rest of the closed-loop trajectory. [Fixed paths](reports/dex11_prefix.md) · [Closed-loop timing](reports/dex11_lag.md) · [Prior work](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md)
 
 
 ## X24 final review

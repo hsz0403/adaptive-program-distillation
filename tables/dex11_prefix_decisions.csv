@@ -1,0 +1,10 @@
+detector,noise,layouts,before,no_advance,other_advance,missing_contact,strict
+live,none,50,0,0,50,0,38
+live,independent,50,32,0,18,31,4
+live,AR0.9,50,20,0,30,19,16
+lag1,none,50,0,0,50,0,34
+lag1,independent,50,32,0,18,29,5
+lag1,AR0.9,50,19,0,31,19,14
+mean3,none,50,0,0,50,0,34
+mean3,independent,50,0,0,50,0,34
+mean3,AR0.9,50,13,0,37,13,20

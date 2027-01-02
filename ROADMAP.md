@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Testing false triggers on common movements. The eleven-task frequency study awaits final checks. Estimator transfer, visual discovery and new Hanoi layouts continue under the original clocks. [Finger timing](reports/dex11_lag.md) · [Three-search coverage](reports/dex11_replication.md) · [RGB timing](reports/dex11_arrival.md) · [Research questions](reports/dex11_hl.md)
+The frequency sweep passed its first audit and awaits independent checks on coverage and cost. Transfer, visual discovery and altered Hanoi layouts are under study. The remaining question is when fresh information arrives too late to change an action. [Fixed paths](reports/dex11_prefix.md) · [Closed-loop timing](reports/dex11_lag.md) · [Prior work](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md)
 
 
 ## X24 final review
