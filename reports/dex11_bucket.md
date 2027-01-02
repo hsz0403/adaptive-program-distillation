@@ -41,3 +41,25 @@ The third checkpoint gained 28 qualifying lifts over the second under fresh nois
 The parent used 18 distinct files in 23 submissions, 90 development episodes, 77,611 commands and 538.5 worker CPU seconds. The additional engineering search used 21 distinct programs, 217 trials, 119,027 commands and 985.4 worker CPU seconds including the separate development measurements. The program grew from 4,578 to 6,463 bytes. Median action time in the paired nominal study rose from 356 to 381 microseconds. The bucket comparisons used 800 standard trials and 800 measurement trials, 1,019,835 commands and 8,362.0 worker CPU seconds. Trace checks used 29.7 CPU seconds and the 40 fine-grained replays used 449.7. Token and inference costs remain unknown. No additional API payment or GPU use. This is a single inherited controller lineage with privileged state and exposure to noisy development observations. No persistent device memory was used.
 
 [Matched trials](../tables/dex11_bucket.csv) · [Paired estimates](../tables/dex11_bucket_pairs.csv) · [Threshold sweep](../tables/dex11_bucket_tails.csv) · [Force replay](../tables/dex11_bucket_force.csv) · [All error levels](../tables/dex11_bucket_noise.csv) · [Checkpoint contrasts](../tables/dex11_bucket_noise_pairs.csv) · [Interaction](../tables/dex11_bucket_interaction.csv)
+
+## What did averaging change?
+
+All 360 bucket trials delivered the carton. Averaging readings cut the peak overlap by about 0.34 mm under changing noise. That difference moved many deliveries across a 5 mm screen and none across a 6 mm screen.
+
+Earlier versions changed the timing, settling correction and use of multiple readings together. We expected averaging to help with independent measurement noise and to leave persistent error largely intact. We froze a common motor and observation schedule, then compared averaging with the middle or last reading of the same window. This is a component test within one engineered program. Forty new scenes and matched sensor errors were used for each condition. The two error settings apply 5 mm and 5° perturbations, either fixed throughout the episode or redrawn each tick.
+
+| Setting | Average | Middle reading | Last reading |
+|---|---:|---:|---:|
+| Clean | 40/40 | 40/40 | 40/40 |
+| Independent noise | 40/40 | 16/40 | 12/40 |
+| Persistent error | 17/40 | 17/40 | 17/40 |
+
+The table requires native success, a physically supported delivery and sampled hand overlap within 5 mm. Every trial passed the first two requirements. With changing noise, the gain over the middle reading was 60 points [45, 75] and the gain over the last reading was 70 [55, 82.5]. With persistent bias the gain was zero. The prespecified difference of the gains, averaging the two single-reading controls, was **65 points [53.75, 75]**. Thirty-five layouts improved, five tied and none worsened on that contrast. This exceeds the 15-point target. We resampled complete layouts 10,000 times. The individual Wilson intervals for 40, 16, 12 and 17 out of 40 are 91.2–100%, 26.3–55.4%, 18.1–45.4% and 28.5–57.8%.
+
+### How much does the cutoff matter?
+
+Under changing noise the three mean peak hand depths were 4.80, 5.10 and 5.18 mm. Expressed in millimetres, the paired difference of the gains was −0.342 [−0.409, −0.274]. Two scene contrasts went in the opposite direction. The percentage gain drops to 12.5 points [5, 20] at a 5.5 mm cutoff and zero at 6 mm. This sensitivity analysis was added after the primary score was known. We see a small improvement in simulated contact geometry, with no measured difference in task completion. This does not establish safety or learning across episodes. Which continuous measures of loading or geometric clearance would make this change consequential?
+
+The bucket comparison used 40 layouts in nine settings, 189,874 commands, 1,852.8 simulation CPU seconds and 9.0 verification CPU seconds.
+
+[Counts and Wilson intervals](../tables/dex11_bucket_windows.csv) · [Paired tests](../tables/dex11_bucket_single.csv) · [Threshold analysis](../tables/dex11_bucket_thresholds.csv) · [Threshold counts](../tables/dex11_bucket_threshold_counts.csv)

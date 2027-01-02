@@ -93,3 +93,13 @@ Each program has a separate bank. The table describes outcomes across controller
 We have registered a pair-specific contact stiffness test with an unchanged-settings control. It will ask whether reducing overlap hurts completion. We have no evidence yet that this program needs the overlap. No hardware safety claim follows from the contact model.
 
 The third watering discovery used 15 distinct files in 26 submissions, 131 development episodes, 73,816 commands and 642.2 worker CPU seconds. Its 200 nominal and dynamics tests used 116,864 commands and 1,002.8 CPU seconds. The contact audits reused 800 records and ran 28 replays with 15,979 commands. Analysis and replay used 197.4 CPU seconds. [Depth and completion by program](../tables/dex11_sprayer_contact.csv) · [Independent geometry and replay checks](../tables/dex11_thumb_geometry.csv)
+
+## Does a single robust choice suffice?
+
+A fixed watering revision met all 54 physical checks across six development layouts and nine angle combinations per layout. Two alternatives passed 49 and 45. Their trigger pulls succeeded just as often. The difference came from contact depth.
+
+Four previous development failures clustered at one ambiguous starting angle. We tested five versions on two more layouts where actual rotations and sensor errors cancel. On another six layouts we compared two fixed corrections with a third that became smaller as the range of possible real angles narrowed. All used the same motor. We withheld official flags. The winning version had a maximum sampled overlap of 4.93 mm, only 0.07 mm below the screen, so the choice could reflect the measurement convention.
+
+We have locked a separate test with 160 continuously sampled angle pairs and 64 extreme pairs, using a fresh placement for each. We will compare the revision with the earlier midpoint choice and an accurate-sensor reference. A prespecified subset receives a full-rate peak check. The development gate for studying memory remains closed.
+
+Additional development of the fixed watering motion used 49,027 commands in 192 trials, with 514.5 simulation CPU seconds. The combined development budget used 101,157 of 200,000 commands. [All versions including failures](../tables/dex11_sprayer_variants.csv)

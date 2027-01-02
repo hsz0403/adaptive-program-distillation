@@ -47,3 +47,7 @@ The second microwave program completed the two-hand sequence on all 100 nominal 
 Across the first two controlled passes, 22 discovery sessions used 1,355,933 development commands and 14,329.2 worker CPU seconds. The 2,600 newly reported follow-up trials used 1,344,512 commands and 14,366.6 CPU seconds. These totals include the 400 matched tablet evaluations. No separately paid model was used. Model charges and token counts remain unknown.
 
 [All 22 programs](../tables/dex11_rediscovery.csv) · [New physical witnesses](../tables/dex11_repeat_witness.csv) · [Follow-up tests](../tables/dex11_followup.csv) · [Discovery cost](../tables/dex11_discovery_runs.csv)
+
+## Three controlled discoveries per task frozen
+
+All 33 primary independent programs are frozen, three per task. Blind scoring and the cross-program physical review are still in progress. Separate experiments cover randomized task wording, transfer of the motion estimate, and robustness to a tray position error. The last of the 33, a hammering program, used 13 distinct files in 35 submissions, 259 development episodes, 66,154 commands and 657.9 worker CPU seconds. A complete discovery means that the policy was submitted and sealed. It does not imply successful evaluation. [Discovery receipts](../tables/dex11_discovery_runs.csv)

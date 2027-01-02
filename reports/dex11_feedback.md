@@ -72,3 +72,42 @@ We count action differences over 0.000001 in any component. Timing, failures, co
 ## Feedback under applied force
 
 All 400 hammer and Hanoi runs passed with or without the tested correction. The stronger pulse added 0.79 mm of placement benefit in Hanoi but made the hammer correction 0.32 mm worse after subtracting its nominal effect. See the [paired physical tests](dex11_disturbances.md).
+
+## When does a stale measurement stop being useful?
+
+With object readings at 2 Hz, tracking the peg with the moving wrist recovered 50/50 physical insertions from 0/50 with stale poses. Updating position alone produced two official successes and one physically verified insertion.
+
+![Assembly error on fixed reference paths and physical insertions under eight observation conditions](../figures/dex11_peg_motion.png)
+
+### Question and design
+
+The first assembly program, E03, moves the peg with the right hand and leaves the tray on the table. Sparse measurements had disrupted this program. We asked whether its decision times require fresh object measurements or whether an estimate between readings would suffice. A four-layout pilot motivated an independent test. Those four layouts are excluded.
+
+For 50 new layouts we kept the 50 Hz robot stream. At reset the entire object pose was available. Sparse channels received their next measurement on one of 25 clock phases and then every 25 commands. Each phase was assigned twice. The eight conditions used identical layouts and phase assignments. A label such as “hold tray only” means the peg measurements remain at full rate. In the movement conditions, we used the measured wrist motion to estimate changes in peg pose since its last reading. We held the tray between samples. No contact signal or task progress entered the estimator. This was a researcher-designed addition to a frozen controller. We checked the delivered byte streams and independently reconstructed the transformations using rotation matrices.
+
+| Input | Lifted | Entered mouth | Official | Verified insertion |
+|---|---:|---:|---:|---:|
+| Full feedback | 50 | 50 | 50 | 50 |
+| Hold both poses between readings | 50 | 0 | 0 | 0 |
+| Hold peg only | 50 | 1 | 0 | 0 |
+| Hold tray only | 50 | 50 | 50 | 50 |
+| Follow the right wrist | 50 | 50 | 50 | 50 |
+| Follow the left wrist | 50 | 0 | 0 | 0 |
+| Update peg position only | 50 | 8 | 2 | 1 |
+| Update peg rotation only | 50 | 0 | 0 | 0 |
+
+The primary contrast improved by 100 points. All 50 paired differences were +1. Resampling whole layouts 10,000 times gives [100, 100] points because the observed signs never vary. The individual Wilson intervals are 92.9–100% and 0–7.1%. Neither supports population certainty. The prespecified 50-point recovery and 10-point maximum observed shortfall from full feedback were met. No claim of equivalence follows. All conditions used one program, and none demonstrated two-handed insertion.
+
+### Which part of the motion failed?
+
+All runs had opposing finger contacts during transport and lifted the peg over 50 mm. In the world-fixed condition none entered the opening. Nine trajectories later went more than 50 mm below the initial peg height. Maximum sampled contact penetration was 42.1 mm in that condition and below 1.59 mm in each of the three conditions with 50 verified insertions. A successful insertion required a carried peg, geometric passage and a sustained seat with bottom contact. One of the two official position-only successes missed that stricter test.
+
+When the programs actually ran, the wrist estimate reduced average peg position error over the specified alignment interval from 92.60 to 1.41 mm. These numbers combine estimation and control. Once the actions diverge, the estimators are tracking different movements.
+
+We therefore reconstructed every phase of each estimator on **the same 50 full-feedback paths** in a secondary analysis. Before pickup, over commands 1–70, the moving-wrist estimate was wrong by 98.90 mm on average. Holding the last pose gave only 0.39 mm error because the peg was nearly stationary. Over commands 222–259 the ranking reversed. Holding the pose gave 68.25 mm [67.10, 69.41] and moving with the wrist gave 1.42 mm [1.40, 1.44]. Orientation errors fell from 9.32° to 0.70°. We averaged clock phase within each path before resampling. The plot's vertical band marks that interval.
+
+Errors matter when a controller uses the affected measurement. A poor estimate before grasp did not preclude insertion. The same correction may harm a controller that tracks the tool continuously during approach. We registered tests on two other tools and a two-handed control that also moves the tray. Can this estimate work when both objects slide or when the hand moves before grasp?
+
+The eight paired interventions used 400 trials, 432,381 commands and 5,827.7 simulation CPU seconds. Motion reconstruction, witness checks and the shared paired analyses took 65.4 additional CPU seconds. We reused one frozen program.
+
+[Success and error](../tables/dex11_peg_pose.csv) · [Failure stages](../tables/dex11_peg_path.csv) · [Paired contrasts](../tables/dex11_peg_contrasts.csv) · [Error windows](../tables/dex11_peg_windows.csv) · [Figure data](../tables/dex11_peg_motion.csv)

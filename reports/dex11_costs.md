@@ -115,3 +115,21 @@ The four bimanual replications used 800 nominal and randomized trials, 669,925 c
 The third watering discovery used 15 distinct files in 26 submissions, 131 development episodes, 73,816 commands and 642.2 worker CPU seconds. Its 200 nominal and dynamics tests used 116,864 commands and 1,002.8 CPU seconds. The contact audits reused 800 records and ran 28 replays with 15,979 commands. Analysis and replay used 197.4 CPU seconds.
 
 The supervised camera revision used 94,059 commands over 118 development rollouts and 18 force replays. Across nine distinct files including the inherited motor, the workers used 1,420.3 CPU seconds. The original discovery effort is additional.
+
+## Cost of sensor and movement tests
+
+At 00:54 UTC on January 2, accounting covered 2,893 settled allocations, including 20 unsuccessful records. DEX11 used 358,247 allocated core seconds and 348,097.4 measured CPU seconds. No GPUs or additional paid API calls were used. Inference costs and token counts per discovery remain unknown. The costs below are components of the campaign total.
+
+The eight paired interventions used 400 trials, 432,381 commands and 5,827.7 simulation CPU seconds. Motion reconstruction, witness checks and the shared paired analyses took 65.4 additional CPU seconds. We reused one frozen program.
+
+The bucket comparison used 40 layouts in nine settings, 189,874 commands, 1,852.8 simulation CPU seconds and 9.0 verification CPU seconds.
+
+Extra engineering used 109,574 commands over 156 trials and 919.6 measured worker CPU seconds, in addition to E02. The main and component tests used 824,266 commands over 928 trials, plus 36,123 commands in 40 replays. Simulation, replays and the accompanying checks used 7,028.2 CPU seconds.
+
+The socket screen used 41,028 commands and 606.6 simulation CPU seconds. The four repeated layouts cannot support precise estimates of reliability. A failed diagnostic export was retained. A corrected calculation clipped rounding errors before converting angles and saved arrays correctly, without rerunning any trial.
+
+Additional development of the fixed watering motion used 49,027 commands in 192 trials, with 514.5 simulation CPU seconds. The combined development budget used 101,157 of 200,000 commands.
+
+Rechecking the four independent nominal trajectories across 400 episodes used 4.2 CPU seconds. No additional model calls were needed.
+
+Two microwave workers stopped while constructing a native replay control before either issued an action in the affected trial. The two error records were retained. Recovery uses the same frozen actors, scene bank and intervention schedule. Claims await all eight matched reference replays.

@@ -71,3 +71,9 @@ The entries require official success and independently detected insertion. The t
 With the left arm held neutral the original bound was reached in 50 trials. All 50 first action differences were confined to the constrained coordinate when the original bound applied. Twelve trials stayed at the bound for the final 50 commands, including all ten failures. The wider version had no such stalls. Maximum tray motion before insertion or timeout was 0.192 mm in the original neutral condition. Mean peak motion with both arms active was 184.2 mm. The original left hand performed useful transport. Reaching a stationary tray was also feasible. This mechanism concerns one program, separate from the randomized instruction study.
 
 The four assembly conditions used 256 trials, 127,585 commands, 1,900.1 simulation CPU seconds and 4.6 analysis CPU seconds. [Counts and displacement](../tables/dex11_assembly_range.csv) · [Paired outcomes](../tables/dex11_assembly_range_pairs.csv)
+
+## Sparse sensors and uncertain locations
+
+With object readings at 2 Hz, tracking the peg with the moving wrist recovered 50/50 physical insertions from 0/50 with stale poses. Updating position alone produced two official successes and one physically verified insertion. [Motion and input checks](dex11_feedback.md)
+
+Both assembly programs completed 4/4 clean insertions. A 3 mm tray localization error left 6/16 and a 6 mm error left 0/16 for each program. The smaller error allowed all 16 pegs to enter the opening. Ten of those insertions per program failed the sustained seating test. These are four development layouts in a separate stress test. [Misregistration study](dex11_adaptation.md)

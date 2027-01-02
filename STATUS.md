@@ -2,9 +2,9 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027. The third independent watering controller scored 100/100 but placed the center of its simulated thumb tip below the tabletop on all 100 layouts. We retain its score and flag the motion as physically questionable. A software reach limit explained ten failed insertions when we withheld the left arm. Widening it restored all ten. The tray barely moved and the one-arm variant still violated the assigned hand roles. [Watering](reports/dex11_watering.md) · [Assembly](reports/dex11_assembly.md) · [Camera](reports/dex11_photography.md) · [Mouse](reports/dex11_mouse.md)
+January 2, 2027. With object readings at 2 Hz, tracking the peg with the moving wrist recovered 50/50 physical insertions from 0/50 with stale poses. Updating position alone produced two official successes and one physically verified insertion. The faster glasses controller used 42.6% fewer commands per qualifying nominal delivery [41.4%, 43.2%]. Under official dynamics changes it lost nine qualifying deliveries per hundred. All trials still passed official scoring. [Assembly feedback](reports/dex11_feedback.md) · [Faster folding](reports/dex11_glasses.md) · [Bucket sensing](reports/dex11_bucket.md) · [Calibration tests](reports/dex11_adaptation.md)
 
-All 33 independent short-instruction attempts have started across the eleven tasks. Counts include active attempts. The first two sessions of the randomized instruction study are underway. A supervised camera repair is frozen for paired evaluation. Additional work examines contact stiffness, angle ambiguity and separating object mass from placement.
+All 33 primary independent programs are frozen, three per task. Blind scoring and the cross-program physical review are still in progress. Separate experiments cover randomized task wording, transfer of the motion estimate, and robustness to a tray position error.
 
 
 ## X24 final review and handoff

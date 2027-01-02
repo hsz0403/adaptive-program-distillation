@@ -71,3 +71,9 @@ In 64 matched starts the mouse carry program scored 63 nominal clicks, 37 with a
 ## Real rotation and angular sensor error
 
 Two watering programs each scored 192/288. One failed every time the sprayer was turned −10°. The other failed every time the sensor added +10°. A single average concealed both failure boundaries. These settings use a privileged numeric pose stream. [Full grid and timing](dex11_watering.md)
+
+## Sensor averaging and a faster motor
+
+All 360 bucket trials delivered the carton. Averaging readings cut the peak overlap by about 0.34 mm under changing noise. That difference moved many deliveries across a 5 mm screen and none across a 6 mm screen. [Measurement error and depth](dex11_bucket.md)
+
+The faster glasses controller used 42.6% fewer commands per qualifying nominal delivery [41.4%, 43.2%]. Under official dynamics changes it lost nine qualifying deliveries per hundred. All trials still passed official scoring. [Contact and time comparisons](dex11_glasses.md)

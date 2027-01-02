@@ -127,3 +127,17 @@ The third short-goal camera program and the role-specific program each scored 0/
 All 33 independent short-instruction attempts have started across the eleven tasks. Counts include active attempts. The first two sessions of the randomized instruction study are underway. A supervised camera repair is frozen for paired evaluation. Additional work examines contact stiffness, angle ambiguity and separating object mass from placement. Should a task count as credible when an aimed pull succeeds with a thumb below the tabletop? Can a description specify the camera goal precisely without giving away a solution? Which repeated shifts still require memory after fixed motors improve?
 
 [Contact geometry and sensor errors](dex11_watering.md) · [Reach intervention](dex11_assembly.md) · [Camera roles](dex11_photography.md) · [Screen for recoverable loss](dex11_mouse.md) · [Verified comparisons](../tables/dex11_followup.csv)
+
+## Can wrist readings replace some object measurements?
+
+With object readings at 2 Hz, tracking the peg with the moving wrist recovered 50/50 physical insertions from 0/50 with stale poses. Updating position alone produced two official successes and one physically verified insertion.
+
+![Peg estimate and insertions](../figures/dex11_peg_motion.png)
+
+All 360 bucket trials delivered the carton. Averaging readings cut the peak overlap by about 0.34 mm under changing noise. That difference moved many deliveries across a 5 mm screen and none across a 6 mm screen.
+
+The faster glasses controller used 42.6% fewer commands per qualifying nominal delivery [41.4%, 43.2%]. Under official dynamics changes it lost nine qualifying deliveries per hundred. All trials still passed official scoring.
+
+All 33 primary independent programs are frozen, three per task. Blind scoring and the cross-program physical review are still in progress. Separate experiments cover randomized task wording, transfer of the motion estimate, and robustness to a tray position error. How should we value a faster delivery that crosses a contact threshold between recorded commands? Should a successful one-handed insertion count toward bimanual competence? Does estimating a sensor offset during the grasp leave any advantage for persistent memory?
+
+[Matched observation interventions](dex11_feedback.md) · [Timed folding study](dex11_glasses.md) · [Sensor averaging](dex11_bucket.md) · [Development gates for calibration](dex11_adaptation.md) · [Additional verified scores](../tables/dex11_followup.csv)

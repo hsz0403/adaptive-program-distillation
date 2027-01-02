@@ -13,3 +13,23 @@ Do other persistent shifts justify a memory study? Require meaningful loss, demo
 Choosing a mouse controller with true mass gained 2.8 points over the best pooled fixed alternative [−5.6, 11.1]. The heavy setting defeated every attempted carry, even with parameter information.
 
 Holding finger control fixed, the two angle rules each passed 24/36 development trials. A simple blend reached 32/36. The remaining 11.1-point gap to an informed reference fell below the 15-point threshold for investing in memory. Both are development decisions. No evidence of repeated learning follows from a choice made with known parameters. [Carry screen](dex11_mouse.md) · [Angle ambiguity](dex11_watering.md)
+
+## Before testing memory, can a grasp identify a position error?
+
+Both assembly programs completed 4/4 clean insertions. A 3 mm tray localization error left 6/16 and a 6 mm error left 0/16 for each program. The smaller error allowed all 16 pegs to enter the opening. Ten of those insertions per program failed the sustained seating test.
+
+**Development evidence.** The radial clearance is 2.4 mm. We deliberately misregistered the tray measurement relative to the other channels, leaving the physical scene unchanged. Each of four new layouts received all four horizontal directions at each nonzero magnitude. E03 uses a supported tray and E17 lifts it. We checked sustained physical seating within 700 commands and withheld native scoring. The clean trajectory also represents exact cancellation of a fixed sensor offset. These stress levels follow the simulated clearance. We have no evidence they represent the error distribution of a particular camera.
+
+Cheok, Franaszek, Van Wyk and Marvel studied registration error in *Improving Automated Insertion Task in Robotics by Reducing Registration Error* (International Precision Assembly Seminar, 2021). Marvel, Bostelman and Falco surveyed search methods in *Multi-Robot Assembly Strategies and Metrics* (ACM Computing Surveys, 2018). The question here is whether a frozen program can use information in ordinary manipulation before dedicating any extra trials to calibration.
+
+A constant translation cancels in the difference between successive tray readings. It can still change that difference by moving the hand's approach point. With the lifted tray, we tried four linear calibration models using the deliberately imposed development offsets. Average error was 1.96 mm with a simple displacement estimate. Using the observed tray movement and finger configuration reduced that estimate to 0.20 mm. All 36 errors were below 1 mm for this last fit when leaving one full layout out at a time.
+
+These numbers helped select the representation. The interventions covered two axes and only four layouts. We froze the calibration and registered 36 fresh development layouts with new directions. We will compare insertion with uncorrected measurements, the simple displacement estimate, the selected fit and exact correction. This is classical calibration using known development perturbations. No program in this comparison learns across episodes. Can an estimate obtained during the grasp already remove the advantage of carrying information from one trial to the next?
+
+The socket screen used 41,028 commands and 606.6 simulation CPU seconds. The four repeated layouts cannot support precise estimates of reliability. A failed diagnostic export was retained. A corrected calculation clipped rounding errors before converting angles and saved arrays correctly, without rerunning any trial.
+
+[Physical outcomes and layout ranges](../tables/dex11_socket_screen.csv) · [Calibration errors](../tables/dex11_socket_estimates.csv)
+
+## Fixed-control alternative on watering
+
+A fixed watering revision met all 54 physical checks across six development layouts and nine angle combinations per layout. Two alternatives passed 49 and 45. Their trigger pulls succeeded just as often. The difference came from contact depth. [Development comparisons](dex11_watering.md)

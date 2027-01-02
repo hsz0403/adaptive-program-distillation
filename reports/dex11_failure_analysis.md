@@ -91,3 +91,15 @@ Choosing a mouse controller with true mass gained 2.8 points over the best poole
 Should a task count as credible when an aimed pull succeeds with a thumb below the tabletop? Can a description specify the camera goal precisely without giving away a solution? Which repeated shifts still require memory after fixed motors improve?
 
 [First principles check of thumb position](dex11_watering.md) · [Geometric origin of missed photos](dex11_photography.md) · [Reach diagnosis](dex11_assembly.md)
+
+## Does completion establish release?
+
+The third independent discoveries on glasses, mouse, tongs and bucket each scored 100/100 nominally and 100/100 with official dynamics changes. On glasses only 64/100 met the terminal hand-release check. The missing release checks mean that the hand still touched the glasses in one or more of the last five readings. Whether these contacts bore load remains a separate question. At 50 Hz the fractions with any sampled penetration above 5 mm were 89/100 on glasses, 100/100 on mouse, 0/100 on tongs and 100/100 on bucket. The statistic includes contacts before grasp. We report hand-specific contact separately when available. The tongs program completed three closures per trial, with only two cycles clearing the 5 cm elevation and contact screen throughout. The stronger interpretation depends on the motion requirement.
+
+The faster glasses controller used 42.6% fewer commands per qualifying nominal delivery [41.4%, 43.2%]. Under official dynamics changes it lost nine qualifying deliveries per hundred. All trials still passed official scoring. [Placement and contact timing](dex11_glasses.md)
+
+Two microwave workers stopped while constructing a native replay control before either issued an action in the affected trial. The two error records were retained. Recovery uses the same frozen actors, scene bank and intervention schedule. Claims await all eight matched reference replays.
+
+How should we value a faster delivery that crosses a contact threshold between recorded commands? Should a successful one-handed insertion count toward bimanual competence? Does estimating a sensor offset during the grasp leave any advantage for persistent memory?
+
+[Nominal physical checks on four additional programs](../tables/dex11_single_rechecks.csv)
