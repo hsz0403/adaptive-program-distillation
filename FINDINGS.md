@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-On three new layouts per task, feedback-timed queries, schedules copied from another layout and a fixed calendar gave identical physical success counts at every budget. In hammering, the live times themselves were identical across layouts. One ego image yielded two official assembly passes in 12 development starts. Neither passed the physical insertion audit. Exact initialization plus a single later peg measurement gave 12 entries and no complete insertions. [Camera](reports/dex11_bracing.md) · [Timing](reports/dex11_active.md) · [RGB](reports/dex11_ego.md) · [Watering](reports/dex11_watering.md) · [Transfer design](reports/dex11_world.md) · [Matrix](tables/dex11_main_results.csv)
+One early update missed the prespecified 15-point improvement criterion. A second observation after 0.5 seconds raised official success from 178/528 to 225/528. Tablet unlocking gained 48 successes. The other ten tasks together lost one. With unannounced pre-grasp pushes, the microwave controller met the physical criteria in 133/144 trials at both 50 and 10 Hz. Different trials failed. A single extra food reading at either of two fixed times yielded 74 or 54 passes. [Three questions](reports/dex11_hl.md) · [Timing experiments](reports/dex11_observations.md) · [RGB](reports/dex11_ego.md) · [Costs](reports/dex11_costs.md)
 
 
 ## X24 final review

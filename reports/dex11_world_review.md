@@ -1,4 +1,13 @@
-# What would be new about a transferable observer?
+# Prior work on Heuristic Learning, manipulation and physical state
+
+[Weng's demonstration and study questions](dex11_hl.md) · [Earlier literature assessment](literature_review.md)
+
+## How the comparisons affect the paper
+
+For **RQ1**, the relevant comparison is the probability of independent discovery under a stated budget. A published demonstration alone gives no denominator of unsuccessful searches. For **RQ2**, a supplied object pose and a pose inferred from images have different information and compute costs. Cross-task use of the same estimator with a different motor needs its own controls. For **RQ3**, program size cannot substitute for the development expense or the cost of sensing. A reported zero runtime model-call count does not identify the cost of the agent that produced the program.
+
+## Transferable observers
+
 
 **Evidence check on January 2, 2027, UTC.** Several groups already report that coding agents can produce useful dexterous manipulation programs. Estimating object motion from hand motion and paying for only some observations also have precedents. The question we can test is narrower. After a source-only search, does the same executable estimator preserve manipulation on different tools when the motor, sensor schedule, permitted channels and physical checks are held fixed?
 

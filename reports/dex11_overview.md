@@ -1,4 +1,16 @@
-# How far can heuristic learning go in dexterous manipulation?
+# Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation
+
+[Heuristic Learning and prior work](dex11_hl.md) · [Observation timing](dex11_observations.md) · [Estimator transfer](dex11_world.md) · [Earlier microwave tests](dex11_microwave.md)
+
+## January 2 research questions
+
+**RQ1. Capability and reproducibility.** Across 33 independent searches on 11 simulated DexJoCo tasks, 31 programs achieved 100/100 official successes. Requiring evidence for the intended hand roles reduced the pooled count from 3,100 to 2,264 of 3,300 trials.
+
+**RQ2. Generalization and adaptation.** A second observation after 0.5 seconds raised official success from 178/528 to 225/528. Tablet unlocking gained 48 successes. The other ten tasks together lost one. With unannounced pre-grasp pushes, the microwave controller met the physical criteria in 133/144 trials at both 50 and 10 Hz. Different trials failed. A single extra food reading at either of two fixed times yielded 74 or 54 passes.
+
+**RQ3. Efficiency and economics.** The 33 searches used 2,136,495 development commands. The median selected program contained 3,565 source bytes. The median of the 33 nominal per-program median action times was 173.4 microseconds.
+
+## Earlier results
 
 ## January 2 update at 04:33 UTC
 

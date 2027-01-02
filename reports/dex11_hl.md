@@ -1,0 +1,36 @@
+# Heuristic Learning for dexterous manipulation
+
+January 2, 2027. This page records the scientific framing of *Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation*. The three research questions organize prior and ongoing studies. They do not change the experiments or convert exploratory findings into advance hypotheses.
+
+## What the 365 bytes refer to
+
+Jiayi Weng describes Heuristic Learning (HL) in [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/). His Unitree example reports a 365-byte Python program that catches and spins a falling pen in simulation. Weng describes a coding agent developing its own feedback from rollouts, and a controller using the starting state to select how to execute a short motion sequence. This suggests a testable alternative to interpreting repeated success as continuous state tracking. An informative first reading can suffice on some starts.
+
+Weng's [first public post](https://x.com/Trinkle23897/status/2137789994047852852) and [related post](https://x.com/Trinkle23897/status/2138731170716414161) are provided as pointers. We could verify the blog and its Unitree appendix. Direct access to both posts was unavailable during this check. We attribute the byte count and demonstration to the blog. Its success rate is not a baseline on our tasks. Our [earlier pen diagnostics](from_scratch_hl.md) keep rotation scoring distinct from physical behavior. The original follow-up already raised oscillatory scoring.
+
+## What is being learned, and when?
+
+| Phase | What changes | Test that can distinguish the mechanism |
+| --- | --- | --- |
+| HL discovery | A coding agent revises executable code and parameters after development experiments | Repeat discovery from independent contexts under the same ceilings |
+| Fixed feedback | Actions respond to current measurements under a fixed rule | Withhold or delay readings on matched starts |
+| Within-episode estimation | An internal state predicts what is no longer observed | Compare prediction with holding the last sample under identical timing |
+| Persistent adaptation | Information survives a reset on the same device | Test new starts against reset, swapped, one-shot and strong fixed controls |
+| Transfer | A frozen component learned on a source reaches a distinct target | Keep the target motor fixed and compare against generic alternatives without target tuning |
+| Rediscovery | A coding agent changes the executable after a shift | Charge new development, selection and testing separately |
+
+These mechanisms can coexist. A changing state variable alone establishes none of the proposed benefits. Engineering that inherits a motor, timing schedule or earlier failure analysis has a separate label. All executable policies are frozen for their independent test.
+
+## Three questions and competing explanations
+
+**RQ1. Capability and reproducibility.** If competence is reproducible, new independent searches should often meet both the benchmark and physical requirements. A competing explanation is that the benchmark omits important actions. We retain all runs, compare official success with hand roles, and separately test how task wording affects physical behavior. A development-selected engineering solution does not estimate typical search reliability.
+
+**RQ2. Generalization and adaptation.** If the programs track relevant physical state, withholding observations should matter most when unobserved motion changes the required action. Initial alignment, passive contact and timing are alternatives. We use matched starts, altered dynamics, delayed measurements, unannounced forces, action playback, memory interventions and frozen module transfer. Testing a source estimator inside a task-specific motor cannot establish zero-shot solution of a new task. RGB and privileged poses require separate evidence.
+
+**RQ3. Efficiency and economics.** We ask when repeated trials justify investing in a more general policy. Compare direct reuse, robust fixed control, onboard calibration and fresh HL search at comparable physical completion and sensor access. For each alternative, the cost over a deployment includes initial discovery, all sensing and execution, failures and recovery, and any later agent revisions. When the incremental upfront cost is positive, a finite crossover requires a positive saving per task at comparable quality. Missing inference charges prevent an observed dollar crossover here.
+
+## How this relates to other work
+
+Weng's compact demonstration motivates controlled replication. Prior programmatic manipulation studies, including PyRUA-Dex, make an unqualified claim of novelty for discovering dexterous programs untenable. Their inputs and per-task evaluation protocols differ. Code as Policies established executable policy generation. Classical state estimation and adaptive control provide competing explanations for the behavior of generated code. Our proposed contribution is a joint empirical evaluation of independent discovery, physical validity, observation interventions and measured reuse costs. It remains conditional on the evidence. See the [comparison by observation, training and runtime access](dex11_world_review.md) and [earlier literature review](literature_review.md).
+
+No experiment here establishes universal generalization, an advantage over neural policies or deployment on physical hardware. A comparison against a learned policy would need comparable state access, demonstrations, development resources, starts and evaluation criteria. We make no claim to priority.

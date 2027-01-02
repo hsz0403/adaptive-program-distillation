@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Bracing reduced peak camera displacement by 2.98 mm with live control and 3.00 mm during playback of undisturbed commands. On the same 24 layouts, late recovery could still depend on current measurements. A revised watering grip passed all 100 native starts under a 500 Hz contact screen. The inherited grip met the composite criterion on 0/100 despite 99 official successes. One ego image yielded two official assembly passes in 12 development starts. Neither passed the physical insertion audit. Exact initialization plus a single later peg measurement gave 12 entries and no complete insertions. [Camera](reports/dex11_bracing.md) · [Timing](reports/dex11_active.md) · [RGB](reports/dex11_ego.md) · [Watering](reports/dex11_watering.md) · [Transfer design](reports/dex11_world.md) · [Matrix](tables/dex11_main_results.csv)
+Across 33 independent searches on 11 simulated DexJoCo tasks, 31 programs achieved 100/100 official successes. Requiring evidence for the intended hand roles reduced the pooled count from 3,100 to 2,264 of 3,300 trials. A second observation after 0.5 seconds raised official success from 178/528 to 225/528. Tablet unlocking gained 48 successes. The other ten tasks together lost one. With unannounced pre-grasp pushes, the microwave controller met the physical criteria in 133/144 trials at both 50 and 10 Hz. Different trials failed. A single extra food reading at either of two fixed times yielded 74 or 54 passes. [Three questions](reports/dex11_hl.md) · [Timing experiments](reports/dex11_observations.md) · [RGB](reports/dex11_ego.md) · [Costs](reports/dex11_costs.md)
 
 
 ## X24 final review

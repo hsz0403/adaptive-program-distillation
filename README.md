@@ -1,31 +1,25 @@
-# What Survives Program Distillation?
+# Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation
 
-## [Dexterous manipulation frontier](reports/dex11_overview.md)
+[Current briefing](STATUS.md) · [Results](RESULTS.md) · [Task matrix](tables/dex11_main_results.csv) · [Methods and prior work](reports/dex11_hl.md) · [Cost ledger](COSTS.md)
 
-A new state-based benchmark study covers six single-arm and five bimanual tasks. The earlier adaptation results remain frozen.
+How reliably can a coding agent discover a robot controller, and how much of that work can a frozen program reuse? We study **Heuristic Learning (HL)**, inspired by [Jiayi Weng's work and simulated pen-spinning demonstration](reports/dex11_hl.md). The agent writes, runs and revises programs during discovery. The deployed controllers act without language-model calls or neural policies.
 
+The 365 bytes refer to Weng's reported program. We measure program size alongside physical behavior, generalization and cost. Our main setting supplies privileged robot and object state. RGB experiments are separate. All results are from simulation.
 
-**Latest campaign**  [Can frozen programs continue learning?](reports/campaign_24h.md) · [Current advisor briefing](STATUS.md)
+## RQ1. Capability and reproducibility
 
+Across 33 independent searches on 11 simulated DexJoCo tasks, 31 programs achieved 100/100 official successes. Requiring evidence for the intended hand roles reduced the pooled count from 3,100 to 2,264 of 3,300 trials. [Independent replications](reports/dex11_replication.md) · [Engineering interventions](reports/dex11_overview.md)
 
-**Current study**  [Adaptive heuristic learning](reports/adaptive_hl.md)  ·  [Paired evidence](STATUS.md)
+## RQ2. Generalization and adaptation
 
-### Measuring adaptation and cross-task transfer in executable robot policies
+A second observation after 0.5 seconds raised official success from 178/528 to 225/528. Tablet unlocking gained 48 successes. The other ten tasks together lost one. We distinguish fixed feedback, within-episode state estimation, persistent memory and transfer of a frozen estimator. [Observation timing](reports/dex11_observations.md) · [State estimation and transfer](reports/dex11_world.md) · [Adaptation](reports/dex11_adaptation.md) · [RGB](reports/dex11_ego.md)
 
-**[From-scratch heuristic learning](reports/from_scratch_hl.md)**
+## RQ3. Efficiency and economics
 
-**[Advisor briefing](STATUS.md)** · [Experiment index](EXPERIMENTS.md) · [Results](RESULTS.md) · [Costs](COSTS.md) · [Roadmap](ROADMAP.md)
+The 33 searches used 2,136,495 development commands. The median selected program contained 3,565 source bytes. The median of the 33 nominal per-program median action times was 173.4 microseconds. Fast actions alone cannot establish financial break-even. [Discovery budgets](reports/dex11_scaling.md) · [Controller costs](reports/dex11_costs.md) · [Economic comparisons](reports/economic_analysis.md)
 
-A robot learns about its actuators while spinning a mechanism. Can the same calibration help it reach a different goal? We freeze the program, change the task and swap its memory with another device’s. The difference reveals how much the identity of the device matters.
+## Research record
 
-![Turn reward gained by matching the device, with grouped confidence intervals](figures/matching.png)
+[Earlier dashboard and studies](reports/dex11_dashboard_history.md) · [Research log](RESEARCH_LOG.md) · [Limitations](FINDINGS.md) · [Roadmap](ROADMAP.md)
 
-- **[Source selection](reports/study-0006.md)** improved target reward in one program family. The extra benefit of matching a particular device is uncertain.
-- **[Independent Codex writers](reports/study-0007.md)** discovered accurate estimators even without teacher labels. The first numerical teacher was less accurate than the programs.
-- **[DexJoCo](reports/study-0010.md)** gave different answers on restored demonstrations and new scenes. Several controls failed to improve on reset.
-
-This public dashboard contains simulation evidence and [scientific limitations](FINDINGS.md). The original study, *Compile Once, Adapt Many?*, remains available in the [initial evaluation](reports/finger.md). This project has no physical deployment evidence or demonstrated economic break-even.
-
-## [Adaptive heuristic learning](reports/adaptive_hl.md)
-
-[Screened shifts](tables/ahl_shifts.csv) · [Current assessment](STATUS.md)
+This repository contains reviewed reports, figures and aggregate data. Controller implementations and raw trajectories remain private. The January 8, 2027 manuscript is in preparation.

@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The 11-task observation sweep, delayed-lift study, sensor dropout study and fresh push tests are in progress. Source-only estimator discovery has begun. Next milestones are verification of the randomized instruction panel and paired timing tests. Official and physical outcomes remain separate. [Camera](reports/dex11_bracing.md) · [Timing](reports/dex11_active.md) · [RGB](reports/dex11_ego.md) · [Watering](reports/dex11_watering.md) · [Transfer design](reports/dex11_world.md) · [Matrix](tables/dex11_main_results.csv)
+The January 8 paper addresses reproducibility, generalization and adaptation, and deployment economics in Heuristic Learning. The 11-task frequency sweep and independent observer discovery are under way. Queue delays reduce the number of development trials available within fixed deadlines. Next we will verify the task-wording comparison and test frozen source estimators with target motors held fixed. RGB manipulation and a monetary break-even remain unresolved. [Three questions](reports/dex11_hl.md) · [Timing experiments](reports/dex11_observations.md) · [RGB](reports/dex11_ego.md) · [Costs](reports/dex11_costs.md)
 
 
 ## X24 final review

@@ -58,3 +58,7 @@ A verification worker twice failed the original absolute tolerance of one part i
 In a new geometric fit on the 12 hammer development images, the median tool orientation error was 0.53 degrees but the median origin error was 100.7 mm. No tool origins and ten nail locations were within 5 mm. Both detections were absent on all 12 paired randomized-camera images. A review of the nominal part geometry found a misplaced metal feature in the perception model. A separate development test changes that dimension alone. This first detector remains a negative result.
 
 [All four assembly conditions](../tables/dex11_ego_insertion.csv) · [Pose errors](../tables/dex11_ego_pose_error.csv) · [Hammer fitting](../tables/dex11_ego_tool.csv) · [Costs](dex11_costs.md)
+
+## January 2. A corrected part dimension made perception worse
+
+We corrected just the position of a metal feature in the hammer's nominal shape model. On the same 12 fixed-camera development images median origin error increased from 100.7 to 143.3 mm and median orientation error from 0.53 to 1.46 degrees. Neither version produced a tool location within 5 mm. Both failed to detect the tool and nail on the 12 matched visually randomized images. This falsifies the explanation that the misplaced feature alone accounted for the earlier range error. We next need to test segmentation and monocular range separately. [Aggregate results](../tables/dex11_claw_followup.csv)
