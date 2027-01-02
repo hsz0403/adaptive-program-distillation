@@ -225,3 +225,9 @@ January 2 accounting at 05:23 UTC recorded 4,475 settled dexterity allocations i
 The 72 new assembly trajectories cost 39,532 commands and 422.88 worker CPU seconds plus 38.09 verification CPU seconds. Four forecasts on the archived movement added 2.57 CPU seconds and no simulations. The two matched image fits on 24 stored frames took 3.40 CPU seconds including verification. No new images were rendered. Counting the 12 old scenes again would overstate the number of independent layouts. [Pose information and image localization](dex11_sparse_pose.md)
 
 January 2 accounting at 05:36 UTC recorded 594,464 settled dexterity core seconds and 577,970.0 measured CPU seconds. The integrated sensing experiments recorded 39,719 settled core seconds and 38,421.9 measured CPU seconds at 05:36 UTC. These totals lag live work. No additional paid API charges or GPU allocations in either study. Model token counts and inference costs are unknown.
+
+## Continuing numerical search under the original command ceilings
+
+Numerical development tried 376 programs including starting versions in 748 episodes, with 57 execution failures. Actual usage was 574,015 commands (87.8% of the ceiling) and 5,818.3 simulation CPU seconds. Charging failed episodes a full horizon brought consumption to 632,063 of 653,841 commands (96.7%). The agent window had 246 submissions, 1,258 development episodes, 653,841 recorded commands and 6,860.7 CPU seconds. Both inherit the first five minutes. Model token and inference costs are unknown. [Outcomes and audit](dex11_continuation.md)
+
+January 2 at 05:45 UTC. Dexterity accounting includes 596,558 settled core seconds and 579,977.1 CPU seconds. The integrated sensing experiments recorded 43,580 settled core seconds and 42,178.2 CPU seconds at 05:45 UTC. Totals lag current work. No additional paid API charges or GPU allocations in either campaign.

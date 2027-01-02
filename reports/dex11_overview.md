@@ -1,5 +1,9 @@
 # Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation
 
+## Continued discovery on all 33 early programs
+
+Across 33 five-minute programs on 11 DexJoCo tasks, the coding agents’ 15-minute versions passed 984/1,056 new paired starts. Numerical search on the same starting programs passed 535/1,056. The official gain was 42.5 percentage points (95% interval 31.8 to 54.1). In an exploratory split, 17 programs failed all three initial development checks. They accounted for 433 of 449 net extra successes from further coding. A good start could change the return on more discovery time. The comparison reused existing discovery sessions. Both branches had the same simulator command ceiling. Feedback, reasoning and actual commands differed. The test concerns one numerical procedure and one benchmark. [Results and independent verification](dex11_continuation.md)
+
 ## Shared sensor error across four tasks
 
 On 64 fresh devices across four tasks, a single table touch per episode improved completion with the required hand roles by 18.8 percentage points over the strongest fixed controls and 30.1 points over the same motion without its measurement. Mouse accounted for 39 of 48 extra completions over fixed controls. All 64 calibrated mouse runs exceeded 5 mm of sampled overlap. With the depth screen the pooled advantage fell to 5.9 points. Fresh calibration achieved 64/64 role-qualified completions on each task. No task met the registered condition for testing whether persistent memory improves success. Avoiding repeat probes is a separate efficiency question. [Test and uncertainty](dex11_touch.md)

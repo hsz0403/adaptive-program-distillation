@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-After a shared early peg correction, late position updates yielded 12/12 physical insertions and late orientation updates yielded 1/12. Five timed full readings also yielded 12/12. None of these trials met the two-hand requirement. These are development comparisons on 12 reused assembly layouts under exact, metered object sensing. The controller already knew how to insert the peg. Its observation schedule was designed with that motion in mind. [Development evidence](reports/dex11_sparse_pose.md) · [Calibration](reports/dex11_touch.md) · [Discovery](reports/dex11_instruction.md) · [Observers](reports/dex11_world.md) · [Costs](COSTS.md)
+Across 33 five-minute programs on 11 DexJoCo tasks, the coding agents’ 15-minute versions passed 984/1,056 new paired starts. Numerical search on the same starting programs passed 535/1,056. The official gain was 42.5 percentage points (95% interval 31.8 to 54.1). The comparison reused existing discovery sessions. Both branches had the same simulator command ceiling. Feedback, reasoning and actual commands differed. The test concerns one numerical procedure and one benchmark. [Search comparison](reports/dex11_continuation.md) · [Sensing](reports/dex11_sparse_pose.md) · [Calibration](reports/dex11_touch.md) · [Instruction experiment](reports/dex11_instruction.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

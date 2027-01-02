@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The 11-task sensing sweep, assembly observer discovery, renewed camera evaluation and independent photography searches are under way. Queue time reduces the feedback available before each discovery deadline. Next we will check the sparse assembly comparison and the physical consequences of image localization error. [Development evidence](reports/dex11_sparse_pose.md) · [Calibration](reports/dex11_touch.md) · [Discovery](reports/dex11_instruction.md) · [Observers](reports/dex11_world.md) · [Costs](COSTS.md)
+The observation sweep, camera response study and independent discovery sessions continue. Queuing is delaying development feedback. Next we will examine whether a rule for stopping early preserves physical task quality. No new result on persistent cross-task learning. [Search comparison](reports/dex11_continuation.md) · [Sensing](reports/dex11_sparse_pose.md) · [Calibration](reports/dex11_touch.md) · [Instruction experiment](reports/dex11_instruction.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

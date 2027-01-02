@@ -1,5 +1,9 @@
 # When did nominal manipulation emerge?
 
+## Continued discovery on all 33 early programs
+
+Across 33 five-minute programs on 11 DexJoCo tasks, the coding agents’ 15-minute versions passed 984/1,056 new paired starts. Numerical search on the same starting programs passed 535/1,056. The official gain was 42.5 percentage points (95% interval 31.8 to 54.1). In an exploratory split, 17 programs failed all three initial development checks. They accounted for 433 of 449 net extra successes from further coding. A good start could change the return on more discovery time. The comparison reused existing discovery sessions. Both branches had the same simulator command ceiling. Feedback, reasoning and actual commands differed. The test concerns one numerical procedure and one benchmark. [Results and independent verification](dex11_continuation.md)
+
 Was native completion already common after a few minutes, or did it emerge only after several iterations? We expected the most complex sequences to need more time. The coarse time grid cannot distinguish most of their transition times.
 
 ![Task-level checkpoint and observation counts](../figures/dex11_time_feedback.png)
