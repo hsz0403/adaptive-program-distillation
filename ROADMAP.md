@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Replicating observation budgets across all 33 original discoveries and testing which object estimate caused reverse transfer to fail. [Search checkpoints](reports/dex11_headstart.md) · [Contact audit](reports/dex11_depth_clock.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+Testing object replacement, late sensing after a disturbance and full-panel observation schedules. [Transfer audit](reports/dex11_estimate_audit.md) · [Search checkpoints](reports/dex11_headstart.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review

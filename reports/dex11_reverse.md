@@ -57,3 +57,7 @@ An independent audit will compare estimates, actions and object associations on 
 ## A prospective test of archived checkpoints
 
 At 15 minutes the searches with an inherited assembly estimator averaged 22.7 percentage points more verified hammer strikes. One of three search pairs accounted for the entire difference. At final selection all six scored 50/50. The interval for the change in advantage was 18.0 to 26.7 points over layouts alone. Resampling the search pairs too widened it to 0 to 66.0 points. The earliest advantage did not replicate across discoveries. [The full search trajectories](dex11_headstart.md)
+
+## After the trajectory audit
+
+Three hammer estimators failed when transferred unchanged to assembly. All three reported the last measured peg position on all 48 starts without a new reading at the decision step. Median position error was 109.8 mm. [Estimate and command comparisons](dex11_estimate_audit.md)

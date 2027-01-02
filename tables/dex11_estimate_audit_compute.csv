@@ -1,0 +1,3 @@
+study,allocations,failures,cpu_s,cpu_missing,allocated_core_s,gpu_allocations,eligible_queue_s,timed
+T07,5,5,2.579,0,22,0,170.0,5
+T07r,6,0,40.666,0,66,0,759.0,6

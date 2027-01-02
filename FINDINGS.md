@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The interval for the change in advantage was 18.0 to 26.7 points over layouts alone. Resampling the search pairs too widened it to 0 to 66.0 points. The earliest advantage did not replicate across discoveries. These were checkpoints from searches with 45-minute budgets. An independent short-budget study is registered. All six final estimators missed the additional 5 mm hand-overlap screen on every start. [Search checkpoints](reports/dex11_headstart.md) · [Contact audit](reports/dex11_depth_clock.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+The three assembly estimators had median peg errors of 0.39, 0.49 and 0.57 mm on those starts. On the hammer task only one of them estimated the striking face within 2 mm at the median between readings. This audit reuses the original trajectories. A new experiment swaps one object estimate at a time on 64 independent starts to test the explanation. [Transfer audit](reports/dex11_estimate_audit.md) · [Search checkpoints](reports/dex11_headstart.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review
