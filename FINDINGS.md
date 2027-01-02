@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-One program repeated the digit in 50/50 trials with both arms active under a negative-direction push. Another repeated it in 16/50 with the second arm neutral. The gap in the first program always lasted two sampled ticks. No other program failed. These two conditions were identified from the earlier results. The recurrences explain how the benchmark registered each failure. Their cause requires a separate intervention. [Contact audit](reports/dex11_key_errors.md) · [Second-arm study](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Costs](COSTS.md)
+After 66 early exits, the residual displacement difference is −22.66 mm across the 434 complete pairs and −20.25 mm with equal task weights. Both estimates exclude early failures. Physical success still counts every trial. The second hand reduced displacement by 10.19 mm at 60 ms across all 500 pairs. The intervention allowed repositioning before the push. It cannot isolate active correction. [Review](reports/dex11_scientific_review.md) · [Correction](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

@@ -435,3 +435,9 @@ January 2 at 10:29 UTC. Dexterity totals cover 690,768 settled core seconds and 
 This retrospective contact check used existing trajectories only. A naming conflict in the first audit stopped it before the data were read. The separately versioned correction kept the same inputs and rules. Both attempts together cost 8.80 CPU seconds and 21 allocated core seconds. No new simulation, GPU or paid API call. Earlier generation costs remain separate and model usage is unknown. [Failure diagnosis](dex11_key_errors.md)
 
 January 2 at 10:38 UTC. Dexterity totals cover 694,481 settled core seconds and 674,910.5 CPU seconds. Sensing experiments recorded 264,305 settled core seconds and 257,373.9 CPU seconds as of 10:38 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Independent checks of three comparisons
+
+This review reuses the original evidence. It added no simulation, GPU allocation or paid API calls. Reviewer inference cost and local analysis CPU time are unmetered.
+
+January 2 at 10:45 UTC. Dexterity totals cover 697,272 settled core seconds and 677,648.0 CPU seconds. Sensing experiments recorded 270,359 settled core seconds and 263,305.0 CPU seconds as of 10:44 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

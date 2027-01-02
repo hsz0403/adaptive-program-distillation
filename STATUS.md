@@ -2,16 +2,16 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 10:38 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 10:46 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**Failure mechanism.** All 66 tablet failures after a push began with a correct press of 1. The same fingertip lost contact and pressed 1 again. Reconstructing the emitted keys and the nonpositive-distance contacts independently gave identical event sequences for all 1,500 tablet trials.
+**Independent review.** An independent check reproduced the primary comparisons for photography, peg insertion and second-arm stabilization. It identified a denominator mismatch in the secondary 500 ms summaries.
 
-**Across programs.** One program repeated the digit in 50/50 trials with both arms active under a negative-direction push. Another repeated it in 16/50 with the second arm neutral. The gap in the first program always lasted two sampled ticks. No other program failed.
+**Correction.** After 66 early exits, the residual displacement difference is −22.66 mm across the 434 complete pairs and −20.25 mm with equal task weights. Both estimates exclude early failures. Physical success still counts every trial.
 
-**Limits.** These two conditions were identified from the earlier results. The recurrences explain how the benchmark registered each failure. Their cause requires a separate intervention.
+**Scope.** The second hand reduced displacement by 10.19 mm at 60 ms across all 500 pairs. The intervention allowed repositioning before the push. It cannot isolate active correction.
 
-**In progress.** Testing pulse timing and unchanged commands separately. Independent Hanoi and RGB discoveries, cross-task transfer and observation-budget tests continue. The short-job queue has delayed simulator access.
+**In progress.** All three new Hanoi programs are frozen for independent testing. The unpushed command replay, tablet timing, observation rates, cross-task transfer and RGB studies continue. Queue delays limit interactive visual discovery.
 
-[Contact audit](reports/dex11_key_errors.md) · [Second-arm study](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Costs](COSTS.md)
+[Review](reports/dex11_scientific_review.md) · [Correction](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Costs](COSTS.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)

@@ -1,5 +1,18 @@
 # The second arm steadied the target without a clear gain in task completion
 
+## January 2 correction to secondary endpoints
+
+A separate review found that the original response table placed arm means over all available episodes beside differences that require both arm settings and both push directions. For the 500 ms window the denominators differ because all 66 early exits were failures. The [aligned comparison](../tables/dex11_brace_denominators.csv) gives the two means and the difference on identical observations. It keeps the marginal means and their episode counts separately. The 60 ms primary comparison and task completion have complete coverage. Neither estimate changes.
+
+| Displacement in mm | Complete layout and program pairs | Average over complete pairs | Average over the two task means |
+|---|---:|---:|---:|
+| At 60 ms | 500/500 | −10.19 | −10.19 |
+| At 500 ms | 434/500 | −22.66 | −20.25 |
+| Peak through 500 ms | 434/500 | −24.54 | −22.49 |
+
+Differences subtract the neutral setting from the intact one. The two later rows condition on reaching the end of the window. The tablet retains 184 pairs and the tray retains 250. Neither weighting recovers missing outcomes. The original six-program sensitivity check at 60 ms weights five tablet programs and one tray program equally. Its estimated change is −6.30 mm. Giving each task half of the weight gives −10.19 mm, with a single tray program. The intervention also changes the tray position before the force. Passive support and object repositioning remain alternatives to active feedback.
+
+
 January 2, 2027 UTC · Heuristic Learning · RQ1 and RQ2 · Preregistered physical intervention
 
 A second arm reduced mean target displacement after a 60 ms push from 11.09 to 0.91 mm. Every one of the 500 program and layout combinations had less motion after averaging both directions. Ten independent HL programs contributed to this test.

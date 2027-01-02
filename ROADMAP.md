@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Testing pulse timing and unchanged commands separately. Independent Hanoi and RGB discoveries, cross-task transfer and observation-budget tests continue. The short-job queue has delayed simulator access. [Contact audit](reports/dex11_key_errors.md) · [Second-arm study](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Costs](COSTS.md)
+All three new Hanoi programs are frozen for independent testing. The unpushed command replay, tablet timing, observation rates, cross-task transfer and RGB studies continue. Queue delays limit interactive visual discovery. [Review](reports/dex11_scientific_review.md) · [Correction](reports/dex11_stabilization.md) · [Assembly](reports/dex11_peg_fields.md) · [Photography](reports/dex11_second_view.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

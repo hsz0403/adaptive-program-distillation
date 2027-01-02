@@ -1,4 +1,4 @@
-# An assembly controller needs different parts of the pose at different times
+# Late position readings outperform late rotation readings for one assembly controller
 
 Heuristic Learning · January 2, 2027 UTC · RQ2 and RQ3 · Prospective measurement experiment
 
@@ -30,7 +30,7 @@ All 64 previously unseen layouts had the same starts across conditions. We check
 
 Each outcome column counts passes out of 64 layouts. Each quaternion costs four reported scalars. Counts exclude robot measurements. The main contrast matches exposure times, with nine late position scalars versus twelve rotation scalars. There were 62 wins, two ties and no losses. The exact paired two-sided probability is 4.34 × 10⁻¹⁹. We used 20,000 paired resamples of whole layouts and Wilson intervals for each rate. The primary comparison passed its registered rule. All other contrasts are descriptive. The tied comparison of five full readings with continuous feedback has a one-sided 95% upper loss probability of 4.57%. Its zero observed losses cannot establish equivalence.
 
-At command 310 the median remaining rotation error after measuring position was 1.91 degrees. The median remaining position error after measuring orientation was 6.48 mm. The observed component has zero error by construction at that instant. These are two different closed-loop trajectories, so the errors do not identify a universal insertion tolerance. Without the first full correction, three late positions still yielded 59 passes. With an earlier orientation reading they yielded 64. This suggests a possible role for rotation before the final alignment. It was one of several secondary comparisons.
+At command 310 the median remaining rotation error after measuring position was 1.91 degrees. The median remaining position error after measuring orientation was 6.48 mm. The observed component has zero error by construction at that instant. These are two different closed-loop trajectories, so the errors do not identify a universal insertion tolerance. Without the first full correction, three late positions still yielded 59 passes. With an earlier orientation reading they yielded 64. This suggests a possible role for rotation before the final alignment. The early orientation contrast has five discordances, all favorable, and an unadjusted two-sided exact p of 0.0625. It was one of several secondary comparisons. The study does not establish an early requirement for rotation measurements.
 
 ## Costs and implications
 

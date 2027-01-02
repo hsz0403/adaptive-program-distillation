@@ -27,7 +27,7 @@ The fresh view won 64 pairs and lost none against rigid carry. The gain was 100 
 
 ## What was actually learned?
 
-At step 255 the median camera position error was 13.95 mm under rigid carry, 6.59 mm with the shared correction and 6.36 mm with the second view. By step 410 those errors were 12.65, 7.27 and 7.08 mm. A small change in median position error need not change the final image. All visual methods still use initial scene information and continuing robot measurements. The correction was developed offline. No program edited its source or learned across these test episodes. The paired layouts measure performance of a fixed program. They cannot estimate independent discovery reliability.
+At step 255 the median camera position error was 13.95 mm under rigid carry, 6.59 mm with the shared correction and 6.36 mm with the second view. By step 410 those errors were 12.65, 7.27 and 7.08 mm. The corresponding median orientation errors rose from 1.15 to 1.33 degrees at step 255 and from 2.10 to 2.34 degrees at step 410 when switching from the shared correction to a new image. A small change in median position error need not change the final image. All visual methods still use initial scene information and continuing robot measurements. The correction was developed offline. No program edited its source or learned across these test episodes. The paired layouts measure performance of a fixed program. They cannot estimate independent discovery reliability.
 
 ## Cost and next test
 
