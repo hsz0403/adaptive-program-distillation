@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Charging both tasks reversed the time difference. Probing during photography took 0.068 seconds longer overall (0.047 to 0.090). The two-task pass counts were 64/64 and 61/64, respectively. One physical estimate carried over through an engineered interface between two existing Heuristic Learning programs. Swapping devices reduced strict Hanoi passes to 39/64. The evidence supports device-specific calibration and its conditional time value. It leaves autonomous discovery of a transferable estimator open. [Calibration reuse](reports/dex11_reuse.md) · [Tablet feedback](reports/dex11_tapping.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+A fixed late reading gave 16/16 insertions with the same three readings on pushed trials. None of the 140 pilot trials passed the separate two-hand hold requirement. The detector failed its prespecified expansion rule. A useful alarm need not indicate a good time to measure. All trials used one inherited motor. Only four layouts are independent. This result makes no claim about learning between episodes. [Assembly sensing](reports/dex11_trigger.md) · [Calibration costs](reports/dex11_reuse.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

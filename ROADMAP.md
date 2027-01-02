@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Independent discovery continues under variable scheduler delays. The observer transfer results stay closed until all matched target programs freeze. The repaired RGB broker passed a two-layout smoke test. The next review will separate reactive measurement timing from a fixed schedule on disturbed assembly. [Calibration reuse](reports/dex11_reuse.md) · [Tablet feedback](reports/dex11_tapping.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Target observer and camera control discovery continue. Scheduler delays consume part of the fixed discovery time. A separate 64-layout hammer test has been submitted. Transfer outcomes remain closed. Next checks address measurement timing and dependence on joint accuracy. [Assembly sensing](reports/dex11_trigger.md) · [Calibration costs](reports/dex11_reuse.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

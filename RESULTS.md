@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-With a shared height error, a stored photography calibration and a fresh Hanoi probe each gave 64/64 strict Hanoi passes. Reuse saved 4.776 simulated seconds on Hanoi (paired 95% interval 4.771 to 4.780). Charging both tasks reversed the time difference. Probing during photography took 0.068 seconds longer overall (0.047 to 0.090). The two-task pass counts were 64/64 and 61/64, respectively. [Calibration reuse](reports/dex11_reuse.md) · [Tablet feedback](reports/dex11_tapping.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+On four assembly layouts with four push directions each, a finger-motion detector fired one command after onset in 16/16 cases. Taking a pose reading immediately yielded 3/16 physical insertions. Waiting 20 commands yielded 5/16. A fixed late reading gave 16/16 insertions with the same three readings on pushed trials. None of the 140 pilot trials passed the separate two-hand hold requirement. The detector failed its prespecified expansion rule. [Assembly sensing](reports/dex11_trigger.md) · [Calibration costs](reports/dex11_reuse.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

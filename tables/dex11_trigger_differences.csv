@@ -1,0 +1,7 @@
+method,comparison,layouts,repeated_cases,gains,losses,layout_gains,layout_losses,min_net,max_net,mean_gain
+late,none,4,16,13,0,4,0,2,4,0.8125
+late,now,4,16,13,0,4,0,2,4,0.8125
+late,short,4,16,12,0,4,0,2,4,0.75
+late,long,4,16,11,0,4,0,1,4,0.6875
+late,early,4,16,10,0,4,0,1,4,0.625
+late,full,4,16,0,0,0,0,0,0,0.0
