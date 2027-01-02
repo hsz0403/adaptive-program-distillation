@@ -1,5 +1,9 @@
 # Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation
 
+## Does a late image arrive in time?
+
+A second RGB image reduced median mouse click-point error from 18.54 to 1.65 mm in the nine layouts that reached it. All 12 layouts produced physical clicks in both conditions. Adding a late-click and contact screen left 0/12 passes with one image and 1/12 with two. At 500 Hz, 11 of the 12 image-guided pushes had already exceeded 5 mm of hand overlap before the second reading. Even an exact mouse pose at that time produced only 1/12 late clicks within the limit. [Mouse experiment](dex11_mouse_vision.md)
+
 ## Contact during the grasp
 
 Increasing grip pressure on a 25% heavier simulated carton reduced late contact depth. The hand then exceeded the same 5 mm limit earlier. Reducing pressure at the first fingertip moved the early peak to another finger in all 18 final development trials. All 18 final attempts passed the official bucket task and physical delivery check. Zero passed the added hand contact screen at either 50 or 500 Hz. No revision advanced to independent testing. [Full engineering results](dex11_bucket_grip.md)

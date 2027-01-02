@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Active sensing is under test on 50 new paired assembly layouts after a brief lateral impulse. Ego RGB trials and independent photography discovery continue. Cross-task evaluation stays closed during target selection. [Bucket search](reports/dex11_bucket_grip.md) · [Ego RGB](reports/dex11_hammer_vision.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Assembly recovery and independent photography discovery continue. Hammer and camera trials are in verification. Transfer outcomes stay closed during target selection. [Mouse contact timing](reports/dex11_mouse_vision.md) · [Bucket search](reports/dex11_bucket_grip.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

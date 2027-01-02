@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-All 18 final attempts passed the official bucket task and physical delivery check. Zero passed the added hand contact screen at either 50 or 500 Hz. No revision advanced to independent testing. This was a supervised search on one inherited Heuristic Learning (HL) motor. The contact threshold measures a numerical property of simulated geometry. Neither a hardware safety claim nor evidence for persistent adaptation follows. [Bucket search](reports/dex11_bucket_grip.md) · [Ego RGB](reports/dex11_hammer_vision.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+At 500 Hz, 11 of the 12 image-guided pushes had already exceeded 5 mm of hand overlap before the second reading. Even an exact mouse pose at that time produced only 1/12 late clicks within the limit. These are development results from a fixed camera, a known relative layout and one inherited Heuristic Learning (HL) controller. Three runs ended before the second image opportunity and count in all performance rates. [Mouse contact timing](reports/dex11_mouse_vision.md) · [Bucket search](reports/dex11_bucket_grip.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
