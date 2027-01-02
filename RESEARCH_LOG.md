@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 07:49 UTC. One reset RGB image and wrist-based tracking yielded 8/8 official photographs, with both hands performing their roles. The subject met the crop boundary in every saved image. None passed the separate framing audit. One exact post-lift pose correction restored 8/8 audited captures. A second RGB view reduced median optical-axis error from 8.70° to 1.17° on these same eight paths. A fixed calibration could explain much of this improvement. [Saved photographs](reports/dex11_lens.md) · [State interventions](reports/dex11_selective_feedback.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+January 2, 2027 at 07:58 UTC. At the same 40 ms delay, acquiring the second hammer image two control ticks earlier raised physical passes from 1/8 to 5/8. By swing time the median position errors were similar, 3.9 and 4.1 mm. In a different four-layout integration test, a single shared calibration and a fresh post-lift image both gave 4/4 audited photographs. Uncorrected wrist propagation gave 0/4. All twelve of these image-based attempts passed the official score. [Timing and calibration](reports/dex11_exposure.md) · [Saved photographs](reports/dex11_lens.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review recorded January 1, 2027

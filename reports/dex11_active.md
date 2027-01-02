@@ -1,5 +1,9 @@
 # Does it matter when the program looks?
 
+## Paying for a second image
+
+At the same 40 ms delay, acquiring the second hammer image two control ticks earlier raised physical passes from 1/8 to 5/8. By swing time the median position errors were similar, 3.9 and 4.1 mm. In a different four-layout integration test, a single shared calibration and a fresh post-lift image both gave 4/4 audited photographs. Uncorrected wrist propagation gave 0/4. All twelve of these image-based attempts passed the official score. [Timing and calibration](dex11_exposure.md)
+
 ## Responding to an unexpected push
 
 Three independently discovered assembly observers changed motor commands 20 ms after a strong push, before any new object reading. Two supported four physical insertions out of four. The third supported two. None established a simultaneous two-hand hold at entry. In a separate microwave pilot the active eight-reading rule passed 10/10 pushes, compared with 9/10 for uniform and late fixed readings. One layout accounts for that difference. Reserving the last reading did not improve the four-reading result. [Timing and alternatives](dex11_sensing_events.md)

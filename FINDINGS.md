@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-One exact post-lift pose correction restored 8/8 audited captures. A second RGB view reduced median optical-axis error from 8.70° to 1.17° on these same eight paths. A fixed calibration could explain much of this improvement. This is a development study with one frozen Heuristic Learning motor and engineered perception. The exact correction is privileged. Offline image fitting does not establish success in a new episode. [Saved photographs](reports/dex11_lens.md) · [State interventions](reports/dex11_selective_feedback.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+In a different four-layout integration test, a single shared calibration and a fresh post-lift image both gave 4/4 audited photographs. Uncorrected wrist propagation gave 0/4. All twelve of these image-based attempts passed the official score. These are small engineering pilots with two inherited Heuristic Learning motors. The evidence concerns sensing and reuse within frozen programs. There is no evidence here of autonomous learning across episodes. [Timing and calibration](reports/dex11_exposure.md) · [Saved photographs](reports/dex11_lens.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

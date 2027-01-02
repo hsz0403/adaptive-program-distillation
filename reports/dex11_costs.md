@@ -297,3 +297,9 @@ January 2 at 07:43 UTC. Dexterity totals cover 638,450 settled core seconds and 
 Localization, the 32 live trials, optical replay and offline fitting used 1,017.21 CPU seconds and 1,070 allocated core seconds. No new paid API or GPU was used. The original motor, shared reset images and historical development have separate costs. Model inference cost is unknown. [Exposure and fit costs](dex11_lens.md)
 
 January 2 at 07:47 UTC. Dexterity totals cover 638,999 settled core seconds and 621,029.0 CPU seconds. Sensing experiments recorded 127,979 settled core seconds and 124,065.1 CPU seconds as of 07:47 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Camera timing and reuse
+
+The 40 hammer and 16 camera trials, shared calibration fit and checks used 870.61 CPU seconds and 922 allocated core seconds across 15 allocations. Eligible queue time summed to 325 seconds. The 16 development exposures used to fit the calibration came from the earlier camera studies. Inference costs are unknown. No GPUs or additional paid APIs were used. [Sensing tradeoffs](dex11_exposure.md)
+
+January 2 at 07:55 UTC. Dexterity totals cover 642,352 settled core seconds and 624,311.2 CPU seconds. Sensing experiments recorded 135,021 settled core seconds and 130,958.0 CPU seconds as of 07:55 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

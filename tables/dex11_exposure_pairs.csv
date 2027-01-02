@@ -1,0 +1,7 @@
+task,method,control,n,win,loss,tie,delta
+hammer,early,late,8,4,0,4,0.5
+hammer,now,late,8,4,0,4,0.5
+hammer,early,now,8,0,0,8,0.0
+hammer,long,early,8,1,0,7,0.125
+photograph,fit,carry,4,4,0,0,1.0
+photograph,fit,shared,4,0,0,4,0.0

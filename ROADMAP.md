@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A frozen follow-up compares a second ego view with fixed calibration. The assembly-to-hammer comparison remains blind during target discovery. Paired timing studies continue. [Saved photographs](reports/dex11_lens.md) · [State interventions](reports/dex11_selective_feedback.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Two 64-layout comparisons have been submitted. The tablet timing study is under review. Independent discovery continues. Transfer scores remain closed. [Timing and calibration](reports/dex11_exposure.md) · [Saved photographs](reports/dex11_lens.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
