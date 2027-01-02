@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-In a separate microwave pilot the active eight-reading rule passed 10/10 pushes, compared with 9/10 for uniform and late fixed readings. One layout accounts for that difference. Reserving the last reading did not improve the four-reading result. These are small, matched development experiments. A changed command alone does not show successful correction or learning across episodes. All three observers used a common motor. [Disturbances](reports/dex11_sensing_events.md) · [Mouse timing](reports/dex11_mouse_vision.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+On 64 different layouts the same two-image program passed 53 with the nominal view and zero with official visual randomization. All 64 randomized failures occurred before the first motor command. These tests isolate sensing for one frozen Heuristic Learning motor program with an engineered visual front end. They measure within-episode correction. Persistent adaptation and performance on real hardware remain open. [Hammer RGB](reports/dex11_strike_images.md) · [Timing pilots](reports/dex11_sensing_events.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

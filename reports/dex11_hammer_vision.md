@@ -1,5 +1,9 @@
 # When does a second image help a hammer strike?
 
+## Hammering from one or two images
+
+A second RGB image increased physically supported hammer completions from 13/64 to 57/64 under fixed camera calibration. The gain was 68.8 percentage points with a paired 95% interval of 57.8 to 79.7. On 64 different layouts the same two-image program passed 53 with the nominal view and zero with official visual randomization. All 64 randomized failures occurred before the first motor command. [Paired tests and costs](dex11_strike_images.md)
+
 January 2, 2027 · RQ2 and RQ3 · Development evidence only
 
 On six new development layouts a second ego image reduced median hammer face error at planning from 20.8 to 5.3 mm. One frame produced 1/6 loaded strikes within the hand contact limit. Two frames produced 6/6, as did privileged control. The reset detector localized both landmarks within 15 mm on 10/12 fixed scenes and 0/12 under official visual randomization. Changing just the viewpoint or just the lighting and table appearance also gave 0/12. This second panel measures localization only.

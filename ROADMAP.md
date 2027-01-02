@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Paired timing studies are under way on 64 microwave and 50 assembly layouts. Optical verification is checking what the simulated camera saved. Transfer outcomes remain closed during target selection. [Disturbances](reports/dex11_sensing_events.md) · [Mouse timing](reports/dex11_mouse_vision.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Independent discovery continues for camera manipulation and sparse hammer estimation. The target comparison remains blind. The next visual audit compares geometric framing with the saved photograph. [Hammer RGB](reports/dex11_strike_images.md) · [Timing pilots](reports/dex11_sensing_events.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

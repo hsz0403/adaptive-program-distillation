@@ -279,3 +279,9 @@ January 2 at 07:26 UTC. Dexterity totals cover 631,522 settled core seconds and 
 The microwave and assembly pilots used 4,891.34 CPU seconds and 4,991 allocated core seconds including verification and diagnostics. The 370 microwave records include ten matched no-force references. All 64 assembly trajectories were replayed to verify physics. There were no new paid API calls or GPU allocations. Discovery costs for the inherited programs are separate and inference costs are unknown. [Measurement and cost](dex11_sensing_events.md)
 
 January 2 at 07:31 UTC. Dexterity totals cover 634,004 settled core seconds and 616,174.8 CPU seconds. Sensing experiments recorded 115,870 settled core seconds and 112,236.8 CPU seconds as of 07:31 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Cost of a second hammer image
+
+The two hammer studies used 3,322.91 CPU seconds and 3,651 allocated core seconds in 130 allocations, including auditing. Summed eligible queue time was 2,130 seconds across jobs. No GPUs or additional paid APIs were used. The inherited motor discovery and visual engineering costs are separate. Model inference costs are unknown. [Per-completion costs](dex11_strike_images.md)
+
+January 2 at 07:35 UTC. Dexterity totals cover 634,967 settled core seconds and 617,101.0 CPU seconds. Sensing experiments recorded 117,290 settled core seconds and 113,604.9 CPU seconds as of 07:35 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
