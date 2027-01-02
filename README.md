@@ -14,6 +14,8 @@ In ten randomized pairs of Heuristic Learning searches, adding an explicit grasp
 
 ## RQ2. Generalization and adaptation
 
+At 10 Hz, frozen HL programs retained all 1,000 task events seen at 50 Hz and used 79.9% fewer external packets. Both schedules scored 1,100/1,100 officially. Adding the hand-role and 5 mm overlap checks reduced the 50 Hz count to 453. At 10 Hz only 400 passed. All 53 lost cases came from the mouse task. [Frequency and physical checks](reports/dex11_frequency_study.md)
+
 With full state the first frozen Heuristic Learning program on each of eleven tasks scored 550/550. Holding object position at reset cost 350 successes. Holding orientation instead cost 200. [Which measurements matter?](reports/dex11_channel.md) · [Prior work on the cost of sensing](reports/dex11_world_review.md)
 
 A second observation after 0.5 seconds raised official success from 178/528 to 225/528. Tablet unlocking gained 48 successes. The other ten tasks together lost one. We distinguish fixed feedback, within-episode state estimation, persistent memory and transfer of a frozen estimator. [Observation timing](reports/dex11_observations.md) · [State estimation and transfer](reports/dex11_world.md) · [Adaptation](reports/dex11_adaptation.md) · [RGB](reports/dex11_ego.md)

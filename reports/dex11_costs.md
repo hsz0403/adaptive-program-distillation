@@ -477,3 +477,9 @@ January 2 at 11:15 UTC. Dexterity totals cover 711,178 settled core seconds and 
 Reproducing the serialized measurements on 320 archived trajectories used 324.11 CPU seconds and 338 allocated core seconds. No extra robot steps, model calls at deployment, GPU allocation or new API charge. Discovery inference usage remains unknown. [Components](dex11_height.md)
 
 January 2 at 11:24 UTC. Dexterity totals cover 713,375 settled core seconds and 693,497.6 CPU seconds. Sensing experiments recorded 302,608 settled core seconds and 294,721.0 CPU seconds as of 11:24 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Periodic external measurements
+
+The full sweep used 7,700 rollouts, 4,909,052 commands and 799,665 external packets. The sweep and independent accounting used 52,426.843 CPU seconds and 53,399 allocated core seconds. No GPU allocation or new API charge. Model usage and inherited discovery cost are separate. [Resource trade-offs](dex11_frequency_study.md)
+
+January 2 at 11:28 UTC. Dexterity totals cover 715,235 settled core seconds and 695,319.1 CPU seconds. Sensing experiments recorded 306,118 settled core seconds and 298,158.2 CPU seconds as of 11:28 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

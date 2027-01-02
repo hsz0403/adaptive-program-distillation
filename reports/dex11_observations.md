@@ -50,3 +50,7 @@ A physical pass required official success, the finite doorway sequence, both han
 Later sampling can miss the opportunity to correct an early displacement. A scheduled observation can also precede the disturbance. Both mechanisms can reduce reliability. A causal request policy must compete with periodic sampling and schedules taken from other trials at comparable cost. This remains an open test. These are within-episode interventions on one motor lineage. They cannot demonstrate persistent adaptation or independent rediscovery.
 
 [Timing and official outcomes](../tables/dex11_pulse_summary.csv) · [Signs, costs and audits](../tables/dex11_pulse_times.csv) · [All prespecified and secondary contrasts](../tables/dex11_pulse_contrasts.csv)
+
+## How often must a frozen program see the world?
+
+At 10 Hz, frozen HL programs retained all 1,000 task events seen at 50 Hz and used 79.9% fewer external packets. Both schedules scored 1,100/1,100 officially. Adding the hand-role and 5 mm overlap checks reduced the 50 Hz count to 453. At 10 Hz only 400 passed. All 53 lost cases came from the mouse task. [Observation budgets across eleven tasks](dex11_frequency_study.md)

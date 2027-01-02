@@ -1,8 +1,8 @@
-# What survives program distillation?
+# Heuristic Learning research roadmap
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The hammer replanning test, independent observation audit, estimator transfer, visual discovery and Hanoi checks remain in the research queue. [Hammer errors](reports/dex11_height.md) · [Original comparison](reports/dex11_arrival.md) · [Sensor timing](reports/dex11_prefix.md) · [Research questions](reports/dex11_hl.md)
+Checking the mouse at 500 Hz and testing the effect of measurement timing. Estimator transfer, independent visual discovery and held-out Hanoi arrangements remain under study. [All 11 tasks](reports/dex11_frequency_study.md) · [Thresholds](tables/dex11_retention.csv) · [Independent discovery](reports/dex11_replication.md) · [Research questions](reports/dex11_hl.md)
 
 
 ## X24 final review

@@ -62,3 +62,7 @@ On 22 development starts across 11 tasks, a switching estimator produced 20 offi
 The 7,700-execution rate study is in progress. Query timing and disturbance tests continue. One RGB audit worker could not reproduce an initial estimate within the recorded numerical tolerance. We are measuring that discrepancy before releasing closed-loop outcomes. All 20 randomized role assignments have launched. Their outcomes remain blinded until the panel closes.
 
 Open issues include selection across discoveries, conditions in which early prediction errors affect actions and the difference between observing an exact pose and obtaining it from a real image. No economic superiority is assumed. The competing work already includes programmatic control, sparse visual sensing, object estimation and recovery. A candidate contribution is a controlled test of what transfers when each of these components is separated.
+
+## How often must a frozen program see the world?
+
+At 10 Hz, frozen HL programs retained all 1,000 task events seen at 50 Hz and used 79.9% fewer external packets. Both schedules scored 1,100/1,100 officially. Adding the hand-role and 5 mm overlap checks reduced the 50 Hz count to 453. At 10 Hz only 400 passed. All 53 lost cases came from the mouse task. [Observation budgets across eleven tasks](dex11_frequency_study.md)

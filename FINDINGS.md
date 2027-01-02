@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The two median height errors were 2.26 and 14.93 mm at planning, then 2.37 and 2.41 mm at the swing. Accurate late estimates coexisted with missed strikes. This diagnostic replays the original camera trials. It motivates a fresh test of whether recomputing the plan can recover the lost strikes. [Hammer errors](reports/dex11_height.md) · [Original comparison](reports/dex11_arrival.md) · [Sensor timing](reports/dex11_prefix.md) · [Research questions](reports/dex11_hl.md)
+Adding the hand-role and 5 mm overlap checks reduced the 50 Hz count to 453. At 10 Hz only 400 passed. All 53 lost cases came from the mouse task. The comparison uses one frozen discovery per task and 100 paired starts per discovery. The rates are empirical thresholds for these programs and measurements. [All 11 tasks](reports/dex11_frequency_study.md) · [Thresholds](tables/dex11_retention.csv) · [Independent discovery](reports/dex11_replication.md) · [Research questions](reports/dex11_hl.md)
 
 
 ## X24 final review

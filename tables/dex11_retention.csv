@@ -1,0 +1,45 @@
+task,metric,reference,possible_90,possible_95,lower_90,point_90,lower_95,point_95
+water_plant,native,100,True,True,5hz,5hz,5hz,5hz
+water_plant,witness,100,True,True,5hz,5hz,5hz,5hz
+water_plant,role,100,True,True,5hz,5hz,5hz,5hz
+water_plant,qualified,0,False,False,no reference successes,no reference successes,no reference successes,no reference successes
+fold_glasses,native,100,True,True,1hz,05hz,5hz,1hz
+fold_glasses,witness,100,True,True,1hz,05hz,5hz,1hz
+fold_glasses,role,100,True,True,1hz,05hz,5hz,1hz
+fold_glasses,qualified,100,True,True,2hz,2hz,5hz,2hz
+click_mouse,native,100,True,True,05hz,05hz,1hz,05hz
+click_mouse,witness,100,True,True,05hz,05hz,1hz,05hz
+click_mouse,role,100,True,True,05hz,05hz,1hz,05hz
+click_mouse,qualified,53,True,False,unestablished,unestablished,unestablished,unestablished
+pinch_tongs,native,100,True,True,05hz,05hz,05hz,05hz
+pinch_tongs,witness,100,True,True,05hz,05hz,05hz,05hz
+pinch_tongs,role,100,True,True,05hz,05hz,05hz,05hz
+pinch_tongs,qualified,100,True,True,05hz,05hz,05hz,05hz
+pick_bucket,native,100,True,True,initial,initial,initial,initial
+pick_bucket,witness,100,True,True,initial,initial,initial,initial
+pick_bucket,role,100,True,True,initial,initial,initial,initial
+pick_bucket,qualified,0,False,False,no reference successes,no reference successes,no reference successes,no reference successes
+hammer_nail,native,100,True,True,10hz,10hz,10hz,10hz
+hammer_nail,witness,100,True,True,10hz,10hz,10hz,10hz
+hammer_nail,role,100,True,True,10hz,10hz,10hz,10hz
+hammer_nail,qualified,0,False,False,no reference successes,no reference successes,no reference successes,no reference successes
+bimanual_microwave_cook,native,100,True,True,initial,initial,initial,initial
+bimanual_microwave_cook,witness,100,True,True,initial,initial,initial,initial
+bimanual_microwave_cook,role,100,True,True,initial,initial,initial,initial
+bimanual_microwave_cook,qualified,100,True,True,initial,initial,initial,initial
+bimanual_unlock_ipad,native,100,True,True,1hz,1hz,1hz,1hz
+bimanual_unlock_ipad,witness,100,True,True,1hz,1hz,1hz,1hz
+bimanual_unlock_ipad,role,0,False,False,no reference successes,no reference successes,no reference successes,no reference successes
+bimanual_unlock_ipad,qualified,0,False,False,no reference successes,no reference successes,no reference successes,no reference successes
+bimanual_hanoi,native,100,True,True,initial,initial,initial,initial
+bimanual_hanoi,witness,0,False,False,no reference successes,no reference successes,no reference successes,no reference successes
+bimanual_hanoi,role,0,False,False,no reference successes,no reference successes,no reference successes,no reference successes
+bimanual_hanoi,qualified,0,False,False,no reference successes,no reference successes,no reference successes,no reference successes
+bimanual_assembly,native,100,True,True,5hz,5hz,5hz,5hz
+bimanual_assembly,witness,100,True,True,5hz,5hz,5hz,5hz
+bimanual_assembly,role,0,False,False,no reference successes,no reference successes,no reference successes,no reference successes
+bimanual_assembly,qualified,0,False,False,no reference successes,no reference successes,no reference successes,no reference successes
+bimanual_photograph,native,100,True,True,2hz,2hz,2hz,2hz
+bimanual_photograph,witness,100,True,True,2hz,2hz,2hz,2hz
+bimanual_photograph,role,100,True,True,2hz,2hz,2hz,2hz
+bimanual_photograph,qualified,100,True,True,2hz,2hz,2hz,2hz
