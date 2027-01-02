@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 10:15 UTC. All four methods scored 64/64 on the official photography task. When the robot carried forward its initial pose estimate using wrist motion, the target touched the edge of the saved frame on all 64 starts. None passed the image and physical checks. A fixed correction estimated from 16 development images gave 64/64 audited passes using just the reset image at deployment. A second image after grasp also gave 64/64. The second view beat uncorrected prediction but showed no advantage over the fixed correction. [Photography](reports/dex11_second_view.md) · [Scientific review](reports/dex11_scientific_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+January 2, 2027 at 10:24 UTC. After one full peg update, three position readings gave 64/64 physical insertions. Three rotation readings at the same times gave 2/64. The paired advantage was 96.9 percentage points, with a 95% interval from 92.2 to 100. No condition passed the additional two-hand requirement, including continuous state feedback. This separates successful insertion from the specified division of labor. [Assembly](reports/dex11_peg_fields.md) · [Photographs](reports/dex11_second_view.md) · [Three HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review recorded January 1, 2027

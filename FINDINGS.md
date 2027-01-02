@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A fixed correction estimated from 16 development images gave 64/64 audited passes using just the reset image at deployment. A second image after grasp also gave 64/64. The second view beat uncorrected prediction but showed no advantage over the fixed correction. One inherited motor, standard calibrated view, nominal dynamics and 64 new paired layouts. The camera can settle predictably in the hand. This result gives no guarantee under changed grip geometry or visual conditions. [Photography](reports/dex11_second_view.md) · [Scientific review](reports/dex11_scientific_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+No condition passed the additional two-hand requirement, including continuous state feedback. This separates successful insertion from the specified division of labor. The result concerns one frozen HL motor with a hand-designed schedule, exact simulator measurements and a wrist-based predictor. It does not establish a minimum observation budget or autonomous learning. [Assembly](reports/dex11_peg_fields.md) · [Photographs](reports/dex11_second_view.md) · [Three HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

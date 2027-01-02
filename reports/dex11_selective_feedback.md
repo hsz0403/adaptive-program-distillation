@@ -54,3 +54,7 @@ The two completed studies and the hammer integration check used 11,262.33 CPU se
 Would changing grasp geometry invalidate the height forecast? Can another controller exploit the same scalar measurement? Should practical recovery be judged by final success, transient contact or both?
 
 [Hammer cells](../tables/dex11_planning_state.csv) · [Hammer contrasts](../tables/dex11_planning_effect.csv) · [Camera cells](../tables/dex11_braced_stream.csv) · [Camera contrasts](../tables/dex11_braced_pair.csv) · [Costs](../tables/dex11_mask_cost.csv)
+
+## Independent assembly comparison
+
+After one full peg update, three position readings gave 64/64 physical insertions. Three rotation readings at the same times gave 2/64. The paired advantage was 96.9 percentage points, with a 95% interval from 92.2 to 100. No condition passed the additional two-hand requirement, including continuous state feedback. This separates successful insertion from the specified division of labor. [Measurement components](dex11_peg_fields.md)

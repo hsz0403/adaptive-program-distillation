@@ -2,16 +2,16 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 10:15 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 10:24 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**RQ1.** All four methods scored 64/64 on the official photography task. When the robot carried forward its initial pose estimate using wrist motion, the target touched the edge of the saved frame on all 64 starts. None passed the image and physical checks.
+**RQ2.** After one full peg update, three position readings gave 64/64 physical insertions. Three rotation readings at the same times gave 2/64. The paired advantage was 96.9 percentage points, with a 95% interval from 92.2 to 100.
 
-**RQ2 and RQ3.** A fixed correction estimated from 16 development images gave 64/64 audited passes using just the reset image at deployment. A second image after grasp also gave 64/64. The second view beat uncorrected prediction but showed no advantage over the fixed correction.
+**Physical audit.** No condition passed the additional two-hand requirement, including continuous state feedback. This separates successful insertion from the specified division of labor.
 
-**Limits.** One inherited motor, standard calibrated view, nominal dynamics and 64 new paired layouts. The camera can settle predictably in the hand. This result gives no guarantee under changed grip geometry or visual conditions.
+**Limits.** The result concerns one frozen HL motor with a hand-designed schedule, exact simulator measurements and a wrist-based predictor. It does not establish a minimum observation budget or autonomous learning.
 
-**In progress.** Testing hammer exposure timing and assembly pose channels on fresh starts. Independent RGB discovery is active. The next camera question is whether the shared correction survives different grasp dynamics.
+**In progress.** Testing which measurements help after a push. Two of three independent Hanoi controllers have frozen. The final discovery and an independent RGB search remain active. Cross-task and observation-rate panels are still under evaluation.
 
-[Photography](reports/dex11_second_view.md) · [Scientific review](reports/dex11_scientific_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+[Assembly](reports/dex11_peg_fields.md) · [Photographs](reports/dex11_second_view.md) · [Three HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)

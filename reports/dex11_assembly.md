@@ -81,3 +81,7 @@ Both assembly programs completed 4/4 clean insertions. A 3 mm tray localization 
 ## Independent localization test
 
 A correction estimated from a single tray grasp restored 128/128 supported insertions at nominal mass and 127/128 with randomized mass. Simple displacement correction yielded 81/128 and 76/128. No memory passed between trials. [Evidence and failure replay](dex11_calibration.md)
+
+## Independent assembly comparison
+
+After one full peg update, three position readings gave 64/64 physical insertions. Three rotation readings at the same times gave 2/64. The paired advantage was 96.9 percentage points, with a 95% interval from 92.2 to 100. No condition passed the additional two-hand requirement, including continuous state feedback. This separates successful insertion from the specified division of labor. [Measurement components](dex11_peg_fields.md)

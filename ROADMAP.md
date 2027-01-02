@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Testing hammer exposure timing and assembly pose channels on fresh starts. Independent RGB discovery is active. The next camera question is whether the shared correction survives different grasp dynamics. [Photography](reports/dex11_second_view.md) · [Scientific review](reports/dex11_scientific_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Testing which measurements help after a push. Two of three independent Hanoi controllers have frozen. The final discovery and an independent RGB search remain active. Cross-task and observation-rate panels are still under evaluation. [Assembly](reports/dex11_peg_fields.md) · [Photographs](reports/dex11_second_view.md) · [Three HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
