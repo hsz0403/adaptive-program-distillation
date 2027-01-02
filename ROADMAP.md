@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-A separate geometry audit is checking the first shutter and replaying a fixed subset. The six hammer estimator selections are frozen. Transfer across tasks and budgets is in evaluation. Three new Hanoi discoveries are in progress. [Photography comparison](reports/dex11_marker.md) · [Microwave timing](reports/dex11_calendar.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+The next checks concern whether smoothing can recover a noisy tablet signal and why the camera geometry changed benchmark completion. The independent Hanoi and estimator transfer panels remain open. [Stopping test](reports/dex11_routing.md) · [Photography](reports/dex11_marker.md) · [Microwave](reports/dex11_calendar.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

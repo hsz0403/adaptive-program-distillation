@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2 at 09:31 UTC. Dexterity totals cover 674,672 settled core seconds and 655,593.6 CPU seconds. Sensing experiments recorded 200,547 settled core seconds and 194,948.0 CPU seconds as of 09:29 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use. Development used 2,049 episodes, 1,148,152 commands and 14,876.00 measured CPU seconds. Independent tests used 998,351 commands and 13,258.29 CPU seconds. Verification and earlier goal diagnostics are additional. No extra paid model or GPU use. Inference tokens and costs remain unknown.
+January 2 at 09:36 UTC. Dexterity totals cover 675,605 settled core seconds and 656,473.6 CPU seconds. Sensing experiments recorded 205,296 settled core seconds and 199,588.0 CPU seconds as of 09:36 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use. The new certification panel used 99 episodes, 88,429 commands and 765.38 simulation CPU seconds. The 2,112 paired executions used 1,577,058 commands and 18,065.32 simulation CPU seconds. Audit CPU times were 32.48 and 562.42 seconds respectively, including physical replay. No extra paid requests or GPU use. Model usage and monetary savings remain unknown.
 
 
 ## X24 final review

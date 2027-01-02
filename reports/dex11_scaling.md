@@ -1,5 +1,9 @@
 # When did nominal manipulation emerge?
 
+## Testing a stopping rule
+
+A three-trial check would have stopped 13 of 33 Heuristic Learning searches at five minutes. Charging the checks left a 17.7% reduction in simulator commands, below the registered 20% requirement. Across 1,056 new paired starts the rule lost 10 official passes and 65 passes under the additional physical, role and depth checks. A stricter stopping rule preserved all observed totals but cost 7.8% more commands than continuing every search. [Paired comparison and cost audit](dex11_routing.md)
+
 ## Continued discovery on all 33 early programs
 
 Across 33 five-minute programs on 11 DexJoCo tasks, the coding agents’ 15-minute versions passed 984/1,056 new paired starts. Numerical search on the same starting programs passed 535/1,056. The official gain was 42.5 percentage points (95% interval 31.8 to 54.1). In an exploratory split, 17 programs failed all three initial development checks. They accounted for 433 of 449 net extra successes from further coding. A good start could change the return on more discovery time. The comparison reused existing discovery sessions. Both branches had the same simulator command ceiling. Feedback, reasoning and actual commands differed. The test concerns one numerical procedure and one benchmark. [Results and independent verification](dex11_continuation.md)

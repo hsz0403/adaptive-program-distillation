@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The observed gain was 62.5 percentage points. The two-sided exact randomization probability was 0.0625, above the registered 0.05 threshold. The primary test did not pass. All 1,600 first shutter presses placed the whole logo inside the modeled optical frame. The narrower display crop contained it in 698/800 standard and 800/800 explicit trials. The official score changed more than optical framing. [Photography comparison](reports/dex11_marker.md) · [Microwave timing](reports/dex11_calendar.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Across 1,056 new paired starts the rule lost 10 official passes and 65 passes under the additional physical, role and depth checks. A stricter stopping rule preserved all observed totals but cost 7.8% more commands than continuing every search. These estimates replay choices on frozen search histories. A real coding agent might change its search under a different deadline. No live inference savings were measured. [Stopping test](reports/dex11_routing.md) · [Photography](reports/dex11_marker.md) · [Microwave](reports/dex11_calendar.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
