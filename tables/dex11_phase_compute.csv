@@ -1,0 +1,2 @@
+study,allocations,failures,cpu_s,cpu_missing,allocated_core_s,gpu_allocations,eligible_queue_s,timed
+W03,1,0,2.606,0,4,0,837.0,1

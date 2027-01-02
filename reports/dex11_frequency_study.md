@@ -55,3 +55,7 @@ We report observed packet and command costs per success under independent retrie
 Does the mouse result persist when checking all physics steps? Does the hammer result reflect sampling during a specific motion? The best test of generality is to run the same interventions on independently developed motors. The main sweep cannot distinguish an information requirement of the task from a dependency introduced by one program.
 
 [Per-task counts, Wilson intervals and retention](../tables/dex11_frequency.csv) · [Point and confidence thresholds](../tables/dex11_retention.csv) · [Paired effects](../tables/dex11_frequency_summary.csv) · [Measured packets and timing](../tables/dex11_packet_cost.csv) · [Cost per success and trade-offs](../tables/dex11_packet_trade.csv) · [Compute](../tables/dex11_frequency_compute.csv)
+
+## Random phase and planning
+
+At 2 Hz the hammer program produced 25 verified strikes in 25 starts when the latest reading was less than five steps old at planning. It produced 5 in 75 otherwise. The difference was 93.3 percentage points (95% interval 77.8 to 97.1). [Timing analysis](dex11_phase.md)

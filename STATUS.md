@@ -2,17 +2,17 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 11:40 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 11:48 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**Response to force.** The second arm reduced movement after a push by 10.24 mm with live commands and 10.27 mm when replaying commands recorded without a push. The difference was 0.030 mm at 60 ms.
+**Timing.** At 2 Hz the hammer program produced 25 verified strikes in 25 starts when the latest reading was less than five steps old at planning. It produced 5 in 75 otherwise. The difference was 93.3 percentage points (95% interval 77.8 to 97.1).
 
-**Why it matters.** Even though the right-hand commands changed promptly in 180 of 200 intact comparisons, the short-term displacement advantage remained with the original commands.
+**Reversal.** At 1 Hz the program recorded 56 strikes versus 30 at 2 Hz on the same 100 starts. A much older measurement sometimes coincided with a successful strike.
 
-**Scope.** The replay keeps low-level feedback. The result is consistent with positioning, servo response or mechanical constraint. It provides no evidence of learning across episodes.
+**Scope.** This is a secondary analysis of the original frequency sweep. Random phase changes earlier measurements as well. A fresh intervention now holds the grasp measurements fixed.
 
-**In progress.** Testing pushes at different stages, auditing the reverse-transfer trajectories, and repeating the sensing comparison across independent discoveries.
+**In progress.** Checking last-read timing in fresh starts, higher-frequency physical evidence on Hanoi, and all three independent discoveries under sparse sensing.
 
-[Command replay](reports/dex11_command_replay.md) · [Module transfer](reports/dex11_reverse.md) · [Observation budgets](reports/dex11_frequency_study.md)
+[Planning and sensing](reports/dex11_phase.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)
 

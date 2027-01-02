@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Even though the right-hand commands changed promptly in 180 of 200 intact comparisons, the short-term displacement advantage remained with the original commands. The replay keeps low-level feedback. The result is consistent with positioning, servo response or mechanical constraint. It provides no evidence of learning across episodes. [Command replay](reports/dex11_command_replay.md) · [Module transfer](reports/dex11_reverse.md) · [Observation budgets](reports/dex11_frequency_study.md)
+At 1 Hz the program recorded 56 strikes versus 30 at 2 Hz on the same 100 starts. A much older measurement sometimes coincided with a successful strike. This is a secondary analysis of the original frequency sweep. Random phase changes earlier measurements as well. A fresh intervention now holds the grasp measurements fixed. [Planning and sensing](reports/dex11_phase.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review

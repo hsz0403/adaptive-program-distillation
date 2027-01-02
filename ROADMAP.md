@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Testing pushes at different stages, auditing the reverse-transfer trajectories, and repeating the sensing comparison across independent discoveries. [Command replay](reports/dex11_command_replay.md) · [Module transfer](reports/dex11_reverse.md) · [Observation budgets](reports/dex11_frequency_study.md)
+Checking last-read timing in fresh starts, higher-frequency physical evidence on Hanoi, and all three independent discoveries under sparse sensing. [Planning and sensing](reports/dex11_phase.md) · [Frequency sweep](reports/dex11_frequency_study.md) · [Bidirectional transfer](reports/dex11_reverse.md)
 
 
 ## X24 final review
