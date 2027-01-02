@@ -1,5 +1,11 @@
 # Contact depth during a sustained spray
 
+## Updated measurement and load tests
+
+A fixed watering revision qualified on 160/160 perturbed layouts at 50 Hz and 158/160 with the finer contact check. Accurate sensing qualified on 160/160 at both rates. This comparison leaves little measured room for calibration. [Evidence and limitations](dex11_contact_sampling.md)
+
+## Previous results
+
 Watering kept 100/100 official successes with both programs. The revision reduced mean peak hand overlap by 1.55 mm at a cost of 18.94 commands on nominal starts. Can a controller maintain a held, aimed trigger pull with shallower contact? We set a threshold of at least 50 points improvement on the combined check with at most five points loss in official success. We inherited the first-pass program, revised it with separate development trajectories including pose errors, then froze the selection. The revised result is engineering with exposure to sensor noise.
 
 ## Results on fresh matched starts

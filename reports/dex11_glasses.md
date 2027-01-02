@@ -1,5 +1,11 @@
 # A faster fold and a harder landing
 
+## Updated measurement and load tests
+
+The faster glasses program completed all 100 layouts. With a 5 mm overlap screen it qualified on 99 at the usual 50 Hz check and 81 at 500 Hz. In the 80 pairs reserved for the follow-up measurement, the revision had 14 more missed violations than the parent (+17.5 points, paired 95% interval 10.0 to 26.3). [Evidence and limitations](dex11_contact_sampling.md)
+
+## Previous results
+
 The faster glasses controller used 42.6% fewer commands per qualifying nominal delivery [41.4%, 43.2%]. Under official dynamics changes it lost nine qualifying deliveries per hundred. All trials still passed official scoring.
 
 ## What counts as a time saving?

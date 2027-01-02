@@ -1,5 +1,11 @@
 # How fast can a program complete a loaded lift?
 
+## Updated measurement and load tests
+
+Increasing only the simulated carton mass by 25% raised hand overlap above 5 mm in 45/48 bucket lifts, up from 0/48 (+93.8 points, 95% interval 85.4 to 100). All 96 still passed the delivery check. [Evidence and limitations](dex11_contact_sampling.md)
+
+## Previous results
+
 The original program always loaded the carton and lifted the bucket. It also crossed our hand contact monitor in every nominal test. Could an engineering revision complete the task faster with shallower contact? We retained the original program, developed a revision on separate scenes, and froze both before assigning new paired starts.
 
 ![Contact depth and the effect of averaging sensor readings](../figures/dex11_bucket.png)

@@ -249,3 +249,9 @@ January 2 at 06:13 UTC. Dexterity totals cover 603,147 settled core seconds and 
 The three searches used 67,221 commands over 157 episodes and 785.78 worker CPU seconds. That includes 3,539 commands from two late batches that could not change the selected programs. Causal replay used 89.62 additional CPU seconds. The original motors and the engineering baselines have separate development costs. Token counts and the monetary value of inference are unknown. [Detailed budgets](dex11_source_observers.md)
 
 January 2 at 06:23 UTC. Dexterity totals cover 607,147 settled core seconds and 590,162.1 CPU seconds. Sensing experiments recorded 61,967 settled core seconds and 59,955.7 CPU seconds as of 06:23 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Monitoring and delivery cost
+
+Rechecking 200 glasses trials at every physics step used 2,349.08 CPU seconds. The 672 watering trials used 1,760.54 CPU seconds and 1,936.75 for full replay including the pilot replays. The new bucket panel used 3,082.00 CPU seconds for 480 trials. These are overlapping accounting categories with earlier reports. The cost table separates executed commands from replays and analysis. Discovery, waiting and model costs are separate. No measured model price or deployment break-even is available. [Physical measurement tests](dex11_contact_sampling.md)
+
+January 2 at 06:37 UTC. Dexterity totals cover 612,675 settled core seconds and 595,492.9 CPU seconds. Sensing experiments recorded 70,890 settled core seconds and 68,621.9 CPU seconds as of 06:37 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

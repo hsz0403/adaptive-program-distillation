@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The registered transfer evaluation is running. Its outcomes stay closed until six separate target discovery and refinement choices are frozen. Parallel work covers blinded photography discovery, observation rates, sensing schedules and an ego-camera hammer pilot. [Source replay](reports/dex11_source_observers.md) · [Related work](reports/dex11_world_review.md) · [Bimanual tests](reports/dex11_contact.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Discovery continues on photography and sparse hammer estimation. Fresh load experiments test why heavier cartons slip or remain in contact. The 64-layout visual hammer comparison is underway. Cross-task estimator outcomes remain closed during target development. [Measurement audit](reports/dex11_contact_sampling.md) · [Source replay](reports/dex11_source_observers.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

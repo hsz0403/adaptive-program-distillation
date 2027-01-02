@@ -1,0 +1,5 @@
+task,phase,episodes,cpu_s,commands,analysis_cpu_s
+glasses,physics replay,200,2349.075,180632,2.168
+watering,original,672,1760.54,188634,6.2044
+watering,physics replay,672,1936.745,188634,0.6423
+bucket,new evaluation,480,3082.0,350192,13.7318
