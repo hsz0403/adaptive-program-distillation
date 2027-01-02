@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Across 33 original Heuristic Learning discoveries, 31 passed every nominal start. A randomized grasp instruction changed hand roles in eight of ten pairs even though all 20 programs passed every official test. On four development layouts with four push directions each, the median assembly position error was 9.04 mm after an immediate measurement and 0.66 mm after a late one. The comparison holds the motion fixed. [Scientific review](reports/dex11_scientific_review.md) · [Assembly replay](reports/dex11_settle.md) · [Related work](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Active microwave timing changed 60 of 64 command streams. Its only extra physical failure involved one sample of food against the oven above the 5 mm overlap limit. In a four-layout assembly replay, estimating noise online gave no extra insertions over a fixed threshold. With shared finger noise it spent 0.262 more readings per episode at the tested lower doses. [Control checks](reports/dex11_control_checks.md) · [Eighteen-hour review](reports/dex11_scientific_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

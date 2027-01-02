@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2 at 10:01 UTC. Dexterity totals cover 681,125 settled core seconds and 661,843.6 CPU seconds. Sensing experiments recorded 230,435 settled core seconds and 224,167.7 CPU seconds as of 10:01 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use. The replay processed 117,624 control steps from archived trajectories, with no new simulator commands. It used 44.53 CPU seconds and 50 allocated core seconds, including the failed first attempt. Combined eligible queue time was 1,706 seconds. Original trajectory costs are separate. No new GPU allocation or paid API use. Inference costs are unknown.
+January 2 at 10:01 UTC. Dexterity totals cover 681,125 settled core seconds and 661,843.6 CPU seconds. Sensing experiments recorded 230,435 settled core seconds and 224,167.7 CPU seconds as of 10:01 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use. The two diagnostics reused existing trajectories and added no new simulator commands. Together they used 5.32 CPU seconds and 11 allocated core seconds. Eligible queue time summed to 1,654 seconds. Earlier simulation and development costs remain in their respective studies. No extra paid API or GPU use. Model usage and price remain unknown.
 
 
 ## X24 final review

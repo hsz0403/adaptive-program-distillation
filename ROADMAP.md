@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Pending work includes new puzzle starts, arm stabilization, sparse feedback, frozen estimator transfer and camera controls. Independent verification must finish before these panels can support a claim. Start with the eighteen-hour review. [Scientific review](reports/dex11_scientific_review.md) · [Assembly replay](reports/dex11_settle.md) · [Related work](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+New closed-loop trials separate position and orientation corrections. Independent RGB discovery has begun. Cross-task and second-motor tests remain under verification. [Control checks](reports/dex11_control_checks.md) · [Eighteen-hour review](reports/dex11_scientific_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

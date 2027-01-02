@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 10:01 UTC. Eighteen-hour review. On four development layouts with four push directions each, the median assembly position error was 9.04 mm after an immediate measurement and 0.66 mm after a late one. The comparison holds the motion fixed. An early stopping rule saved 17.7% of simulation commands but lost 65 strict passes on 1,056 paired starts. Monetary savings remain unknown. [Scientific review](reports/dex11_scientific_review.md) · [Assembly replay](reports/dex11_settle.md) · [Related work](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+January 2, 2027 at 10:04 UTC. Active microwave timing changed 60 of 64 command streams. Its only extra physical failure involved one sample of food against the oven above the 5 mm overlap limit. In a four-layout assembly replay, estimating noise online gave no extra insertions over a fixed threshold. With shared finger noise it spent 0.262 more readings per episode at the tested lower doses. [Control checks](reports/dex11_control_checks.md) · [Eighteen-hour review](reports/dex11_scientific_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review recorded January 1, 2027

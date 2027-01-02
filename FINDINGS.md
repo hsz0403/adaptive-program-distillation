@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-On four development layouts with four push directions each, the median assembly position error was 9.04 mm after an immediate measurement and 0.66 mm after a late one. The comparison holds the motion fixed. The original closed-loop result favored a fixed late measurement. An earlier event can signal that the robot should look again without specifying the best time to look. [Scientific review](reports/dex11_scientific_review.md) · [Assembly replay](reports/dex11_settle.md) · [Related work](reports/dex11_world_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+In a four-layout assembly replay, estimating noise online gave no extra insertions over a fixed threshold. With shared finger noise it spent 0.262 more readings per episode at the tested lower doses. The microwave study examines sensitivity to a physical screen. The assembly diagnostic isolates a decision with the rest of the sensor stream kept accurate. Neither analysis establishes that all adaptive sensing is ineffective. [Control checks](reports/dex11_control_checks.md) · [Eighteen-hour review](reports/dex11_scientific_review.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

@@ -1,5 +1,9 @@
 # Does a better time to look depend on the episode?
 
+## Additional fixed controls
+
+Active microwave timing changed 60 of 64 command streams. Its only extra physical failure involved one sample of food against the oven above the 5 mm overlap limit. In a four-layout assembly replay, estimating noise online gave no extra insertions over a fixed threshold. With shared finger noise it spent 0.262 more readings per episode at the tested lower doses. [Evidence](dex11_control_checks.md)
+
 January 2, 2027 UTC · Heuristic Learning · RQ2 and RQ3 · Prospective microwave comparison
 
 In a fresh 64-layout microwave comparison, active timing passed 59 physical checks and the same schedule with its trigger disabled passed 60. The paired difference was −1.56 percentage points (95% interval −4.69 to 0). Each passed 63 official trials. The program changed its delivery schedule in 60 layouts. The single additional physical failure was a sampled overlap above 5 mm. No layout improved against the fixed parent.

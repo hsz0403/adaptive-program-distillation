@@ -1,5 +1,9 @@
 # Can a robot tell when it can skip a measurement?
 
+## Additional fixed controls
+
+Active microwave timing changed 60 of 64 command streams. Its only extra physical failure involved one sample of food against the oven above the 5 mm overlap limit. In a four-layout assembly replay, estimating noise online gave no extra insertions over a fixed threshold. With shared finger noise it spent 0.262 more readings per episode at the tested lower doses. [Evidence](dex11_control_checks.md)
+
 ## Matched path replay
 
 On four development layouts with four push directions each, the median assembly position error was 9.04 mm after an immediate measurement and 0.66 mm after a late one. The comparison holds the motion fixed. [Mechanism audit](dex11_settle.md)
