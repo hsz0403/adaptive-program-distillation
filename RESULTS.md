@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-At the same 40 ms delay, advancing a hammer image by two control steps raised audited strikes from 7/64 to 49/64. The paired gain was 65.6 percentage points, with a 95% interval of 53.1 to 76.6. By swing time the two schedules had similar median hammer-face errors, 5.78 and 6.02 mm. With earlier delivery the motor changed its commands at step 103. With later delivery it first changed them at 157 or 158. [RGB timing](reports/dex11_arrival.md) · [Peg alignment](reports/dex11_lowering.md) · [Task matrix](tables/dex11_main_results.csv) · [Costs](COSTS.md)
+All three HL searches produced a program reaching 90/100 official passes on ten of eleven tasks. The corresponding counts were eight tasks for task events, six for assigned roles and one for the additional 5 mm screen. An independent reviewer matched all 33 discovery IDs, task names and trial counts. Two different checks account for the gap between 3,100 official and 2,264 role passes. The task-event check removes 236 trials. Additional hand roles remove 600. [Replication and uncertainty](reports/dex11_replication.md) · [Camera timing](reports/dex11_arrival.md) · [Task matrix](tables/dex11_main_results.csv) · [HL questions](reports/dex11_hl.md)
 
 
 ## X24 final review

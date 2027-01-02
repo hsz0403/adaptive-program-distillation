@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-By swing time the two schedules had similar median hammer-face errors, 5.78 and 6.02 mm. With earlier delivery the motor changed its commands at step 103. With later delivery it first changed them at 157 or 158. This is a scheduled measurement for one frozen HL motor in simulation. In 22 of 60 early updates, visual processing alone exceeded one 20 ms control period. The delay experiment does not validate a real-time implementation. [RGB timing](reports/dex11_arrival.md) · [Peg alignment](reports/dex11_lowering.md) · [Task matrix](tables/dex11_main_results.csv) · [Costs](COSTS.md)
+An independent reviewer matched all 33 discovery IDs, task names and trial counts. Two different checks account for the gap between 3,100 official and 2,264 role passes. The task-event check removes 236 trials. Additional hand roles remove 600. Three searches per task give only a small sample of program discovery. Even a perfect 100/100 score gives a 92.42% simultaneous lower bound under the conservative four-endpoint analysis, below a 95% reliability target. [Replication and uncertainty](reports/dex11_replication.md) · [Camera timing](reports/dex11_arrival.md) · [Task matrix](tables/dex11_main_results.csv) · [HL questions](reports/dex11_hl.md)
 
 
 ## X24 final review

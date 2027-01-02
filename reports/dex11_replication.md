@@ -1,5 +1,34 @@
 # How reliably did independent controllers complete the tasks?
 
+## January 2 review of discovery reliability
+
+**All three HL searches produced a program reaching 90/100 official passes on ten of eleven tasks. The corresponding counts were eight tasks for task events, six for assigned roles and one for the additional 5 mm screen.** These figures use a 90/100 threshold to connect with the economic analysis. The original 95/100 summaries below happen to give the same task counts on these four endpoints.
+
+| Criterion | Trial passes of 3,300 | Programs at 90/100 of 33 | Tasks with at least one of three | Tasks with all three |
+|---|---:|---:|---:|---:|
+| Native flag | 3,100 | 31 | 11 | 10 |
+| Also task event | 2,864 | 28 | 11 | 8 |
+| Also hand roles | 2,264 | 22 | 9 | 6 |
+| Also 5 mm screen | 1,146 | 10 | 6 | 1 |
+
+The event check excludes 200 Hanoi trials under the prescribed disk carriage and 36 glasses trials under the sampled release check. Some task events already concern coordination. The extra role requirements exclude 300 tablet and 300 assembly trials. Tongs is the only task for which all three programs reach 90/100 through the 5 mm check. Some original short instructions omitted the later hand-role tests and early clarifications varied. A missed diagnostic does not establish a failure to follow the instructions. Permitting the separately documented shared grip restores 100 Hanoi role passes without changing how many tasks pass on all three discoveries. [Alternative interpretations](../tables/dex11_role_readings.csv)
+
+### What can 100 trials resolve?
+
+This retrospective sensitivity analysis asks about each frozen policy on new nominal starts. It makes no inference about the probability that a future agent will discover a successful program. Use a binomial model for independent layouts within a program and a one-sided exact lower limit on its pass probability. The family contains 33 programs and four nested rules, for 132 limits. Dividing .05 by 132 controls the chance of any overstatement in this family under the model. This conservative adjustment permits dependence between rules and programs. It does not cover other experiments or all possible choices of endpoint.
+
+For 100 successes in 100 trials, the lower limit is (.05/132) raised to the power 1/100, or 92.42%. The unadjusted limit is 97.05%. At a 90% target the simultaneous lower bounds give exactly the coverage counts in the table. At a 95% target no program can qualify under this adjustment with 100 trials. This is a precision limit and offers no evidence of a physical failure. A future fixed sample with the same 132 comparisons would need at least 154 independent successes without a miss for the lower limit to reach 95%. The original panel stays closed.
+
+[All 132 limits](../tables/dex11_reliability_bounds.csv) · [Targets and coverage](../tables/dex11_reliability_check.csv) · [Original counts](../tables/dex11_physical_runs.csv)
+
+### What was independently checked?
+
+A reviewer matched program identities, costs and task counts across the published aggregates. We then recomputed nested counts, coverage and exact limits. External readers can check aggregate statistics. Controllers and raw trajectories remain private, limiting independent executable reproduction. This reanalysis uses the original 33 searches and 3,300 nominal evaluation trials. It adds no simulation or paid API use. Review inference and local analysis costs are unknown.
+
+The [measurement intervention](dex11_channel.md) is a different study with only the first discovery per task. Of 1,550 withdrawals, 1,150 changed a command and 600 of those preserved success. The position and orientation conditions alone account for 1,100 withdrawals, 950 changes and 400 preserved successes. The other conditions covered articulation and fixture measurements. A further 550 trials had full input.
+
+## Original nominal and randomized studies
+
 In 33 independent discoveries, all three programs on each of ten tasks reached 100/100 native success. The three photography programs scored 100, 0 and 0. The official mean was 93.94% across 3,300 unseen starts.
 
 ![Native, randomized, event, hand-role and contact checks for every independent discovery](../figures/dex11_repetition.png)

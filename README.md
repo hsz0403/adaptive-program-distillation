@@ -8,7 +8,7 @@ The 365 bytes refer to Weng's reported program. We measure program size alongsid
 
 ## RQ1. Capability and reproducibility
 
-Across 33 independent searches on 11 simulated DexJoCo tasks, 31 programs achieved 100/100 official successes. Requiring evidence for the intended hand roles reduced the pooled count from 3,100 to 2,264 of 3,300 trials. [Independent replications](reports/dex11_replication.md) · [Engineering interventions](reports/dex11_overview.md)
+Across 33 independent searches on 11 simulated DexJoCo tasks, 31 programs achieved 100/100 official successes. Of 3,100 official passes in 3,300 trials, 2,864 met the task-event criteria. Adding hand-role requirements retained 2,264. A further 5 mm sampled overlap screen retained 1,146. [Independent replications](reports/dex11_replication.md) · [Engineering interventions](reports/dex11_overview.md)
 
 In ten randomized pairs of Heuristic Learning searches, adding an explicit grasp instruction increased the required hand behavior from 0/10 to 8/10 programs. All 20 passed every official trial. [Grasping and support forces](reports/dex11_instruction.md)
 

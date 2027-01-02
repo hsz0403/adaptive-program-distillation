@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The second independent visual discovery is underway. A replay checks hammer height errors. Transfer tests and the observation-rate study remain closed pending verification. CPU queues delay some reviews. [RGB timing](reports/dex11_arrival.md) · [Peg alignment](reports/dex11_lowering.md) · [Task matrix](tables/dex11_main_results.csv) · [Costs](COSTS.md)
+The independent visual mouse study and unseen Hanoi layouts are under evaluation or development. The sensing and transfer panels await their registered checks. Short-job queues restrict development time. [Replication and uncertainty](reports/dex11_replication.md) · [Camera timing](reports/dex11_arrival.md) · [Task matrix](tables/dex11_main_results.csv) · [HL questions](reports/dex11_hl.md)
 
 
 ## X24 final review

@@ -453,3 +453,9 @@ January 2 at 10:52 UTC. Dexterity totals cover 701,886 settled core seconds and 
 The 320 trials and their checks used 162,313 commands, 560 RGB frames, 3,682.71 CPU seconds and 3,866 allocated core seconds. The sum of eligible queue times over 65 allocations was 6,929 seconds. Image rendering used 352.76 CPU seconds in the test episodes. No GPU or new paid API use. Historical motor discovery and perception development are separate. Model inference costs remain unknown. [Timing study](dex11_arrival.md)
 
 January 2 at 10:53 UTC. Dexterity totals cover 702,102 settled core seconds and 682,397.6 CPU seconds. Sensing experiments recorded 280,509 settled core seconds and 273,189.2 CPU seconds as of 10:56 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Reliability accounting
+
+This reanalysis uses the original 33 searches and 3,300 nominal evaluation trials. It adds no simulation or paid API use. Review inference and local analysis costs are unknown.
+
+January 2 at 11:02 UTC. Dexterity totals cover 705,752 settled core seconds and 685,984.4 CPU seconds. Sensing experiments recorded 285,724 settled core seconds and 278,251.3 CPU seconds as of 11:02 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

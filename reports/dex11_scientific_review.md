@@ -106,3 +106,7 @@ An independent check reproduced the primary comparisons for photography, peg ins
 The review checks arithmetic and interpretation. Archived replay and contact verification remain separate. The reviewer did not independently reproduce the displacement bootstrap. The next intervention replays the same commands with and without a force. How much stabilization can the mechanical interaction alone explain?
 
 This review reuses the original evidence. It added no simulation, GPU allocation or paid API calls. Reviewer inference cost and local analysis CPU time are unmetered.
+
+## January 2. Coverage and denominators
+
+An independent reviewer matched all 33 discovery IDs, task names and trial counts. Two different checks account for the gap between 3,100 official and 2,264 role passes. The task-event check removes 236 trials. Additional hand roles remove 600. All three HL searches produced a program reaching 90/100 official passes on ten of eleven tasks. The corresponding counts were eight tasks for task events, six for assigned roles and one for the additional 5 mm screen. Three searches per task give only a small sample of program discovery. Even a perfect 100/100 score gives a 92.42% simultaneous lower bound under the conservative four-endpoint analysis, below a 95% reliability target. [Review](dex11_replication.md)
