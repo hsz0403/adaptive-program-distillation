@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Two changes to a frozen tablet controller increased audited completion from 29/160 to 118/160 under pose errors. The paired gain was 55.6 percentage points (95% interval 47.5 to 63.1). All 160 revised runs passed the official test, but 42 failed continuous left-hand support. These are engineering follow-ups to previously discovered Heuristic Learning programs. The intervals cover new starts conditional on one controller family per task. No deployment-time code revision or persistent learning occurred. [Bimanual tests](reports/dex11_contact.md) · [Delayed lift](reports/dex11_lift.md) · [Discovery](reports/dex11_continuation.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Three independent HL searches produced frozen assembly estimators. At steps between 2 Hz measurements, the mean peg position errors were 0.313, 0.764 and 0.311 mm on six development trajectories per search. Holding the last pose gave 61.5 to 63.0 mm on those same movements. Concurrent studies already test informative probes, memory, the cost of calibration and successive program revisions. The sharper question is whether one frozen estimator improves physical performance across multiple existing task controllers. [Source replay](reports/dex11_source_observers.md) · [Related work](reports/dex11_world_review.md) · [Bimanual tests](reports/dex11_contact.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

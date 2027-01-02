@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2, 2027 at 06:14 UTC. Two changes to a frozen tablet controller increased audited completion from 29/160 to 118/160 under pose errors. The paired gain was 55.6 percentage points (95% interval 47.5 to 63.1). All 160 revised runs passed the official test, but 42 failed continuous left-hand support. On a custom Hanoi test, the same program passed all 156 legal manipulation checks with mass changes alone or sensor bias alone. With both changes together it passed 151/156. The 3.2-point drop fell short of the registered ten-point threshold. [Bimanual tests](reports/dex11_contact.md) · [Delayed lift](reports/dex11_lift.md) · [Discovery](reports/dex11_continuation.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+January 2, 2027 at 06:25 UTC. Three independent HL searches produced frozen assembly estimators. At steps between 2 Hz measurements, the mean peg position errors were 0.313, 0.764 and 0.311 mm on six development trajectories per search. Holding the last pose gave 61.5 to 63.0 mm on those same movements. This is a replay of selected development programs. All 157 recorded development episodes reproduced their estimates exactly with unrequested poses removed. We have no blind estimate of task benefit from these results. [Source replay](reports/dex11_source_observers.md) · [Related work](reports/dex11_world_review.md) · [Bimanual tests](reports/dex11_contact.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review recorded January 1, 2027

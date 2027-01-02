@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-January 2 at 06:13 UTC. Dexterity totals cover 603,147 settled core seconds and 586,278.1 CPU seconds. Sensing experiments recorded 54,568 settled core seconds and 52,783.1 CPU seconds as of 06:13 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use. Tablet engineering used 58,346 development commands in 165 trials beyond the inherited motor and filtering studies. The 960 test trials used 445,082 commands, 5,890.14 CPU seconds and 39.38 more for scoring. The 780 puzzle trials used 660,751 commands, 10,644.17 CPU seconds and 64.19 more for scoring. An additional check of the same 1,740 trials used 25.52 CPU seconds. Inherited exploration, queue time and unobserved model costs are separate.
+January 2 at 06:23 UTC. Dexterity totals cover 607,147 settled core seconds and 590,162.1 CPU seconds. Sensing experiments recorded 61,967 settled core seconds and 59,955.7 CPU seconds as of 06:23 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use. The three searches used 67,221 commands over 157 episodes and 785.78 worker CPU seconds. That includes 3,539 commands from two late batches that could not change the selected programs. Causal replay used 89.62 additional CPU seconds. The original motors and the engineering baselines have separate development costs. Token counts and the monetary value of inference are unknown.
 
 
 ## X24 final review

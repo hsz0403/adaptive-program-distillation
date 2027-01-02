@@ -1,0 +1,4 @@
+discovery,cap_s,command_cap,submissions,sources,invalid,elapsed_s,commands,episodes,distinct_starts,cpu_s,sum_queue_s,late_batches,late_commands,selected_bytes,selected_submit_s,selected_return_s,audit_cpu_s,panel_commands,panel_queries,median_episode_action_us,median_episode_p95_us
+B01,2700,52000,6,4,0,2065.34,13221,28,26,161.22,2572.78,1,1182,6712,1384.32,2049.27,29.22,2358,99,886.4549999999999,1025.9952749999998
+B02,2700,52000,4,3,0,2471.98,7788,17,16,88.09,2863.78,1,2357,4819,1311.47,1552.94,22.07,2363,102,353.00975000000005,425.95449999999994
+B03,2700,52000,21,6,0,2213.93,46212,112,110,536.47,1375.07,0,0,5826,1603.97,1686.92,38.33,2355,99,183.13575,212.64577500000001

@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Work continues on independent observer discovery, sparse sensing, visual hammer control and a tablet timing control. A renderer check reproduced all 12 original images on the original processor. Exact cross-processor pixel reproduction remains unresolved. The next test will ask whether a frozen assembly observer transfers to other motors. [Bimanual tests](reports/dex11_contact.md) · [Delayed lift](reports/dex11_lift.md) · [Discovery](reports/dex11_continuation.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+The registered transfer evaluation is running. Its outcomes stay closed until six separate target discovery and refinement choices are frozen. Parallel work covers blinded photography discovery, observation rates, sensing schedules and an ego-camera hammer pilot. [Source replay](reports/dex11_source_observers.md) · [Related work](reports/dex11_world_review.md) · [Bimanual tests](reports/dex11_contact.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
