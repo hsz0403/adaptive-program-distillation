@@ -41,3 +41,7 @@ The three discoveries share the simulator, task description and privileged pose 
 Discovery used 109 submissions, 46 distinct files counted within searches, 459 episodes, 346,591 commands and 6,518.22 worker CPU seconds. The 1,548 evaluation episodes used 1,151,709 commands and 21,610.65 episode CPU seconds. Separate primary audits used another 66.16 CPU seconds. No additional paid API use or GPU allocation. Token and model costs are unknown. Selection times include queueing. These data do not measure pure model reasoning time or an economic break-even point.
 
 [Outcomes](../tables/dex11_puzzle_scores.csv) · [Paired effects](../tables/dex11_puzzle_rotation.csv) · [Move counts](../tables/dex11_puzzle_stages.csv) · [Failure stages](../tables/dex11_puzzle_issues.csv) · [Search](../tables/dex11_puzzle_search.csv) · [Evaluation cost](../tables/dex11_puzzle_tests.csv) · [Earlier engineering and registered protocol](dex11_hanoi.md)
+
+## Verification between commands
+
+Every unrotated Hanoi pass in the replay sample survived the finer physical screen, 20/20 per independent discovery. Both hands touched the disk at every measured instant above the posts on all 318 passages. After a six-degree rotation in either direction, 117 of 120 trials had a reported contact depth over 5 mm. No rotated trial achieved the official goal. The highest reading, 66.55 mm, also appeared with stationary commands before the hands arrived. [Contact audit and neutral comparison](dex11_transport_clock.md)

@@ -2,17 +2,17 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 12:21 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 12:40 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**Field intervention.** Updating only orientation yielded 2/64 loaded hammer strikes. Updating horizontal position yielded 26/64. Updating height alone gave 64/64. The disadvantage of orientation disappeared when height was also current.
+**Physical verification.** Every unrotated Hanoi pass in the replay sample survived the finer physical screen, 20/20 per independent discovery. Both hands touched the disk at every measured instant above the posts on all 318 passages.
 
-**Timing.** With a brief wrist-command interruption, the measured and the mean lift predictors both finished 64/64. The measured predictor was more accurate but finished by the first stroke on 10 starts versus 28 for mean motion.
+**Rotated board.** After a six-degree rotation in either direction, 117 of 120 trials had a reported contact depth over 5 mm. No rotated trial achieved the official goal. The highest reading, 66.55 mm, also appeared with stationary commands before the hands arrived.
 
-**Scope.** The first-stroke comparison is exploratory. The primary final-score comparison showed no advantage for measured motion. Both rules were engineered after the motor was frozen.
+**Scope.** The 180 replays used existing commands, with one start per withheld arrangement and matched board orientations. These observations describe simulated contact geometry, without certifying force balance or real-world safety.
 
-**In progress.** Testing signed height errors, transfer of pose estimation and sparse feedback across independent controller discoveries.
+**In progress.** Applying one previously frozen change of coordinates to the three new programs on fresh matched starts. A second physics-rate audit was locked before these results were opened.
 
-[First strike](reports/dex11_stroke_timing.md) · [Transfer audit](reports/dex11_estimate_audit.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+[Hanoi substeps](reports/dex11_transport_clock.md) · [Program discovery](reports/dex11_puzzle.md) · [First strike](reports/dex11_stroke_timing.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)
 

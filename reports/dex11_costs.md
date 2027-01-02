@@ -537,3 +537,9 @@ January 2 at 12:17 UTC. Dexterity totals cover 725,954 settled core seconds and 
 The 896 main trials used 395,425 commands, 4,999 scheduled packets and 512 additional reads. Including the timing reference, pilot, verification and archived replay, the study used 4,775.586 CPU seconds and 4,987 allocated core seconds. No additional model search, paid API use or GPU allocation. Historical inference costs are unknown. [Cost and outcomes](dex11_stroke_timing.md)
 
 January 2 at 12:21 UTC. Dexterity totals cover 726,350 settled core seconds and 706,225.4 CPU seconds. Sensing experiments recorded 346,867 settled core seconds and 338,011.5 CPU seconds as of 12:21 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Checking contact between commands
+
+Replaying the 143,968 commands generated 1,439,680 substep observations. The pilot, full replay, verification and diagnostic cost 2,910.629 CPU seconds and 2,960 allocated core seconds. No new search, GPU allocation or separate paid API use. Historical inference cost is unknown. [Contact and cost](dex11_transport_clock.md)
+
+January 2 at 12:39 UTC. Dexterity totals cover 731,824 settled core seconds and 711,626.0 CPU seconds. Sensing experiments recorded 365,277 settled core seconds and 356,077.1 CPU seconds as of 12:39 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

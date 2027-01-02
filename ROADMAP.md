@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Testing signed height errors, transfer of pose estimation and sparse feedback across independent controller discoveries. [First strike](reports/dex11_stroke_timing.md) · [Transfer audit](reports/dex11_estimate_audit.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+Applying one previously frozen change of coordinates to the three new programs on fresh matched starts. A second physics-rate audit was locked before these results were opened. [Hanoi substeps](reports/dex11_transport_clock.md) · [Program discovery](reports/dex11_puzzle.md) · [First strike](reports/dex11_stroke_timing.md)
 
 
 ## X24 final review

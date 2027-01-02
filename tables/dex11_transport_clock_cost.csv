@@ -1,0 +1,7 @@
+stage,allocations,allocated_s,cpu_s
+technical,1,30,28.287
+replay,12,2515,2475.254
+verification,1,1,0.248
+peak_diagnostic,1,237,233.781
+passive_diagnostic,1,173,170.069
+failed_passive_check,1,4,2.99

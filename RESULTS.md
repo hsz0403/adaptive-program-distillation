@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Updating only orientation yielded 2/64 loaded hammer strikes. Updating horizontal position yielded 26/64. Updating height alone gave 64/64. The disadvantage of orientation disappeared when height was also current. With a brief wrist-command interruption, the measured and the mean lift predictors both finished 64/64. The measured predictor was more accurate but finished by the first stroke on 10 starts versus 28 for mean motion. [First strike](reports/dex11_stroke_timing.md) · [Transfer audit](reports/dex11_estimate_audit.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+Every unrotated Hanoi pass in the replay sample survived the finer physical screen, 20/20 per independent discovery. Both hands touched the disk at every measured instant above the posts on all 318 passages. After a six-degree rotation in either direction, 117 of 120 trials had a reported contact depth over 5 mm. No rotated trial achieved the official goal. The highest reading, 66.55 mm, also appeared with stationary commands before the hands arrived. [Hanoi substeps](reports/dex11_transport_clock.md) · [Program discovery](reports/dex11_puzzle.md) · [First strike](reports/dex11_stroke_timing.md)
 
 
 ## X24 final review

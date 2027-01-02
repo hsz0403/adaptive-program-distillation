@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-With a brief wrist-command interruption, the measured and the mean lift predictors both finished 64/64. The measured predictor was more accurate but finished by the first stroke on 10 starts versus 28 for mean motion. The first-stroke comparison is exploratory. The primary final-score comparison showed no advantage for measured motion. Both rules were engineered after the motor was frozen. [First strike](reports/dex11_stroke_timing.md) · [Transfer audit](reports/dex11_estimate_audit.md) · [Bidirectional transfer](reports/dex11_reverse.md)
+After a six-degree rotation in either direction, 117 of 120 trials had a reported contact depth over 5 mm. No rotated trial achieved the official goal. The highest reading, 66.55 mm, also appeared with stationary commands before the hands arrived. The 180 replays used existing commands, with one start per withheld arrangement and matched board orientations. These observations describe simulated contact geometry, without certifying force balance or real-world safety. [Hanoi substeps](reports/dex11_transport_clock.md) · [Program discovery](reports/dex11_puzzle.md) · [First strike](reports/dex11_stroke_timing.md)
 
 
 ## X24 final review
