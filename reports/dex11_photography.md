@@ -1,5 +1,9 @@
 # The camera body and the point the benchmark scores
 
+## Specifying the camera goal
+
+In a randomized comparison of 16 independent photography discoveries, 8/8 programs reached at least 95 official passes in 100 starts with an explicit geometric goal. With standard wording, 3/8 did. Five pairs improved and three tied. The observed gain was 62.5 percentage points. The two-sided exact randomization probability was 0.0625, above the registered 0.05 threshold. The primary test did not pass. [Discovery and optical evidence](dex11_marker.md)
+
 ## A saved-image check
 
 One reset RGB image and wrist-based tracking yielded 8/8 official photographs, with both hands performing their roles. The subject met the crop boundary in every saved image. None passed the separate framing audit. One exact post-lift pose correction restored 8/8 audited captures. A second RGB view reduced median optical-axis error from 8.70° to 1.17° on these same eight paths. A fixed calibration could explain much of this improvement. [Optical evidence](dex11_lens.md)

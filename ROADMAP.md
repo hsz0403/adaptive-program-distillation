@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-An exploratory contact audit checks sensitivity to the 5 mm screen. Sixteen photography programs are frozen. Their joint evaluation awaits the final independent checks. Two Hanoi searches are under way. Transfer testing continues under heavy queue pressure. [Paired microwave test](reports/dex11_calendar.md) · [Assembly pilot](reports/dex11_decision.md) · [Six-hour review](reports/dex11_world.md) · [HL research](reports/dex11_hl.md) · [Costs](COSTS.md)
+A separate geometry audit is checking the first shutter and replaying a fixed subset. The six hammer estimator selections are frozen. Transfer across tasks and budgets is in evaluation. Three new Hanoi discoveries are in progress. [Photography comparison](reports/dex11_marker.md) · [Microwave timing](reports/dex11_calendar.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

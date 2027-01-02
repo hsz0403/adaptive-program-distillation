@@ -2,14 +2,14 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 09:25 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 09:36 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**Independent check.** In a fresh 64-layout microwave comparison, active timing passed 59 physical checks and the same schedule with its trigger disabled passed 60. The paired difference was −1.56 percentage points (95% interval −4.69 to 0). Each passed 63 official trials.
+**RQ1.** In a randomized comparison of 16 independent photography discoveries, 8/8 programs reached at least 95 official passes in 100 starts with an explicit geometric goal. With standard wording, 3/8 did. Five pairs improved and three tied. The observed gain was 62.5 percentage points. The two-sided exact randomization probability was 0.0625, above the registered 0.05 threshold. The primary test did not pass.
 
-**Mechanism.** The program changed its delivery schedule in 60 layouts. The single additional physical failure was a sampled overlap above 5 mm. No layout improved against the fixed parent. All five physical failures under active timing followed late pushes. Even dense food feedback failed three of those ten layouts. Other state channels remained live throughout.
+**Physical interpretation.** All 1,600 first shutter presses placed the whole logo inside the modeled optical frame. The narrower display crop contained it in 698/800 standard and 800/800 explicit trials. The official score changed more than optical framing.
 
-**In progress.** An exploratory contact audit checks sensitivity to the 5 mm screen. Sixteen photography programs are frozen. Their joint evaluation awaits the final independent checks. Two Hanoi searches are under way. Transfer testing continues under heavy queue pressure.
+**In progress.** A separate geometry audit is checking the first shutter and replaying a fixed subset. The six hammer estimator selections are frozen. Transfer across tasks and budgets is in evaluation. Three new Hanoi discoveries are in progress.
 
-[Paired microwave test](reports/dex11_calendar.md) · [Assembly pilot](reports/dex11_decision.md) · [Six-hour review](reports/dex11_world.md) · [HL research](reports/dex11_hl.md) · [Costs](COSTS.md)
+[Photography comparison](reports/dex11_marker.md) · [Microwave timing](reports/dex11_calendar.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)

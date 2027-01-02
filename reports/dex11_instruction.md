@@ -1,5 +1,9 @@
 # Does asking for a grasp change what the robot does?
 
+## Specifying the camera goal
+
+In a randomized comparison of 16 independent photography discoveries, 8/8 programs reached at least 95 official passes in 100 starts with an explicit geometric goal. With standard wording, 3/8 did. Five pairs improved and three tied. The observed gain was 62.5 percentage points. The two-sided exact randomization probability was 0.0625, above the registered 0.05 threshold. The primary test did not pass. [Discovery and optical evidence](dex11_marker.md)
+
 January 2, 2027. [The three Heuristic Learning questions](dex11_hl.md) · [Registered contrast and earlier exploratory evidence](dex11_wording.md) · [Independent discovery panel](dex11_replication.md)
 
 In ten randomized pairs of Heuristic Learning searches, adding an explicit grasp instruction increased the required hand behavior from 0/10 to 8/10 programs. All 20 passed every official trial. In 94 of 100 force replays from explicitly instructed programs, the left hand exerted a net downward force during the task event. None met the stricter test for carrying the load without surface support.

@@ -1,5 +1,9 @@
 # Heuristic Learning for dexterous manipulation
 
+## Specifying the camera goal
+
+In a randomized comparison of 16 independent photography discoveries, 8/8 programs reached at least 95 official passes in 100 starts with an explicit geometric goal. With standard wording, 3/8 did. Five pairs improved and three tied. The observed gain was 62.5 percentage points. The two-sided exact randomization probability was 0.0625, above the registered 0.05 threshold. The primary test did not pass. [Discovery and optical evidence](dex11_marker.md)
+
 ## How much does another discovery buy?
 
 Among three independent Heuristic Learning searches per task, every task had a program with at least 90 official passes in 100 trials. Nine tasks met the same threshold for intended hand roles and six also met the sampled depth screen. [Cost scenarios](dex11_effort.md) · [Prior work on physical verification and efficiency](dex11_world_review.md)

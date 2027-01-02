@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-The program changed its delivery schedule in 60 layouts. The single additional physical failure was a sampled overlap above 5 mm. No layout improved against the fixed parent. All five physical failures under active timing followed late pushes. Even dense food feedback failed three of those ten layouts. Other state channels remained live throughout. [Paired microwave test](reports/dex11_calendar.md) · [Assembly pilot](reports/dex11_decision.md) · [Six-hour review](reports/dex11_world.md) · [HL research](reports/dex11_hl.md) · [Costs](COSTS.md)
+The observed gain was 62.5 percentage points. The two-sided exact randomization probability was 0.0625, above the registered 0.05 threshold. The primary test did not pass. All 1,600 first shutter presses placed the whole logo inside the modeled optical frame. The narrower display crop contained it in 698/800 standard and 800/800 explicit trials. The official score changed more than optical framing. [Photography comparison](reports/dex11_marker.md) · [Microwave timing](reports/dex11_calendar.md) · [Research questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review
