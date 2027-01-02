@@ -1,5 +1,9 @@
 # When tiny pose errors dominate tablet entry
 
+## Timing on the current attempt
+
+With tablet pose errors, current finger-based timing passed 109/160 strict checks versus 67/160 with timing borrowed from another run. The paired gain was 26.25 percentage points (95% interval 18.75 to 33.13). The advantage was concentrated under persistent bias. Under framewise noise the strict gain was 5 points with an interval spanning zero. All three schedules passed 80/80 clean layouts. [Matched timing test](dex11_tapping.md)
+
 ## New bimanual stress tests
 
 Two changes to a frozen tablet controller increased audited completion from 29/160 to 118/160 under pose errors. The paired gain was 55.6 percentage points (95% interval 47.5 to 63.1). All 160 revised runs passed the official test, but 42 failed continuous left-hand support. [Methods and physical audit](dex11_contact.md)

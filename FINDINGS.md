@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-In a different four-layout integration test, a single shared calibration and a fresh post-lift image both gave 4/4 audited photographs. Uncorrected wrist propagation gave 0/4. All twelve of these image-based attempts passed the official score. These are small engineering pilots with two inherited Heuristic Learning motors. The evidence concerns sensing and reuse within frozen programs. There is no evidence here of autonomous learning across episodes. [Timing and calibration](reports/dex11_exposure.md) · [Saved photographs](reports/dex11_lens.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+The advantage was concentrated under persistent bias. Under framewise noise the strict gain was 5 points with an interval spanning zero. All three schedules passed 80/80 clean layouts. This is online feedback from one engineered extension of an HL program. The robot retains motion feedback even when we replace the keypress schedule. The result does not establish autonomous learning across episodes. [Tablet feedback](reports/dex11_tapping.md) · [Camera pilots](reports/dex11_exposure.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

@@ -2,7 +2,7 @@
 
 ## [Dexterous manipulation frontier](reports/dex11_overview.md)
 
-Two 64-layout comparisons have been submitted. The tablet timing study is under review. Independent discovery continues. Transfer scores remain closed. [Timing and calibration](reports/dex11_exposure.md) · [Saved photographs](reports/dex11_lens.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+Independent discovery continues on photography and hammer estimation. Two camera-timing tests are in the queue or running. Transfer outcomes remain closed. [Tablet feedback](reports/dex11_tapping.md) · [Camera pilots](reports/dex11_exposure.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 
 ## X24 final review

@@ -303,3 +303,9 @@ January 2 at 07:47 UTC. Dexterity totals cover 638,999 settled core seconds and 
 The 40 hammer and 16 camera trials, shared calibration fit and checks used 870.61 CPU seconds and 922 allocated core seconds across 15 allocations. Eligible queue time summed to 325 seconds. The 16 development exposures used to fit the calibration came from the earlier camera studies. Inference costs are unknown. No GPUs or additional paid APIs were used. [Sensing tradeoffs](dex11_exposure.md)
 
 January 2 at 07:55 UTC. Dexterity totals cover 642,352 settled core seconds and 624,311.2 CPU seconds. Sensing experiments recorded 135,021 settled core seconds and 130,958.0 CPU seconds as of 07:55 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.
+
+## Tablet timing controls
+
+The timing experiment used 5,063.74 CPU seconds and 5,242 allocated core seconds, including 45,967 pilot and 269,484 main-study commands. It includes the failed preflight verifier and its repair. Inherited program discovery and earlier engineering are separate. No additional paid API or GPU was used. Model inference cost is unknown. [Paired evidence](dex11_tapping.md)
+
+January 2 at 07:59 UTC. Dexterity totals cover 643,604 settled core seconds and 625,529.6 CPU seconds. Sensing experiments recorded 137,138 settled core seconds and 133,015.5 CPU seconds as of 07:59 UTC. Pending and unsettled usage is excluded. No GPU allocation or new paid API use.

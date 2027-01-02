@@ -1,0 +1,7 @@
+condition,metric,both_pass,clock_only,donor_only,both_fail
+G0,native,80,0,0,0
+G0,qualified,80,0,0,0
+G2_noise,native,61,8,8,3
+G2_noise,qualified,40,9,8,23
+G2_bias,native,41,7,7,25
+G2_bias,qualified,11,11,8,50

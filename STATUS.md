@@ -2,16 +2,16 @@
 
 ## [Heuristic Learning research briefing](reports/dex11_overview.md)
 
-January 2, 2027 at 07:58 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
+January 2, 2027 at 08:02 UTC. **Beyond 365 Bytes: Generalization and Efficiency of Heuristic Learning for Dexterous Manipulation**
 
-**Hammer timing.** At the same 40 ms delay, acquiring the second hammer image two control ticks earlier raised physical passes from 1/8 to 5/8. By swing time the median position errors were similar, 3.9 and 4.1 mm.
+**Tablet timing.** With tablet pose errors, current finger-based timing passed 109/160 strict checks versus 67/160 with timing borrowed from another run. The paired gain was 26.25 percentage points (95% interval 18.75 to 33.13).
 
-**Camera calibration.** In a different four-layout integration test, a single shared calibration and a fresh post-lift image both gave 4/4 audited photographs. Uncorrected wrist propagation gave 0/4. All twelve of these image-based attempts passed the official score.
+**Where it helped.** The advantage was concentrated under persistent bias. Under framewise noise the strict gain was 5 points with an interval spanning zero. All three schedules passed 80/80 clean layouts.
 
-**Scope.** These are small engineering pilots with two inherited Heuristic Learning motors. The evidence concerns sensing and reuse within frozen programs. There is no evidence here of autonomous learning across episodes.
+**Scope.** This is online feedback from one engineered extension of an HL program. The robot retains motion feedback even when we replace the keypress schedule. The result does not establish autonomous learning across episodes.
 
-**In progress.** Two 64-layout comparisons have been submitted. The tablet timing study is under review. Independent discovery continues. Transfer scores remain closed.
+**In progress.** Independent discovery continues on photography and hammer estimation. Two camera-timing tests are in the queue or running. Transfer outcomes remain closed.
 
-[Timing and calibration](reports/dex11_exposure.md) · [Saved photographs](reports/dex11_lens.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
+[Tablet feedback](reports/dex11_tapping.md) · [Camera pilots](reports/dex11_exposure.md) · [HL questions](reports/dex11_hl.md) · [Costs](COSTS.md)
 
 [Research questions](reports/dex11_hl.md) | [Task matrix](tables/dex11_main_results.csv) | [Earlier briefings](reports/dex11_dashboard_history.md)
